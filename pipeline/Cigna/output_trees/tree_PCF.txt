@@ -1,0 +1,65 @@
+├── S0 | CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion
+│   ├── S1 | Effective Date: August 04, 2026
+│   └── S2 | Instructions for use
+├── S3 | Table of Contents
+│   ├── S4 | CMM-604.1: General Guidelines
+│   │   ├── S5 | Guideline Page
+│   │   ├── S6 | General Guidelines.......................................................................................................... 4
+│   │   ├── S7 | Application of Guideline
+│   │   ├── S8 | Urgent/Emergent Indications/Conditions
+│   │   └── S9 | General Guidelines
+│   │       └── S10 | Health Equity Considerations
+│   └── S11 | CMM-604.2: Osteotomy
+│       ├── S12 | Guideline Page
+│       ├── S13 | CMM-604.2: Osteotomy...................................................................................................7
+│       ├── S14 | Posterior Column Osteotomy (PCO)
+│       ├── S15 | Three-Column Osteotomy or Vertebral Column Resection
+│       └── S16 | CMM-604.2: Osteotomy
+├── S17 | CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis
+│   ├── S18 | CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis
+│   │   ├── S19 | Symptomatic Cervical Spondylosis with Instability
+│   │   │   ├── S20 | Instability Meeting Urgent/Emergent Criteria
+│   │   │   └── S21 | Instability Not Meeting Urgent/Emergent Criteria
+│   │   └── S22 | Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability
+│   │       ├── S23 | Instability Meeting Urgent/Emergent Criteria
+│   │       └── S24 | Rheumatoid Arthritis or Condition with Increased Incidence of Instability
+│   └── S25 | CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis
+│       └── S26 | CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis
+│           ├── S27 | Radiculopathy
+│           ├── S28 | Myelopathy
+│           ├── S29 | Concurrent Stabilization Procedure
+│           ├── S30 | Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability
+│           │   ├── S31 | Instability Meeting Urgent/Emergent Criteria
+│           │   └── S32 | Rheumatoid Arthritis or Condition with Increased Incidence of Instability
+│           └── S33 | Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion
+│               ├── S34 | Instability Meeting Urgent/Emergent Criteria
+│               └── S35 | Instability Not Meeting Urgent/Emergent Criteria
+└── S36 | CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis
+    ├── S37 | CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis
+    │   ├── S38 | Unremitting Neck Pain with Pseudoarthrosis
+    │   ├── S39 | Radiculopathy with Pseudoarthrosis
+    │   └── S40 | Myelopathy with Pseudoarthrosis
+    ├── S41 | CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis
+    │   ├── S42 | Guideline
+    │   └── S43 | CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis
+    │       └── S44 | Malposition or Failure of Implant/Instrumentation or Structural Bone Graft
+    ├── S45 | CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery
+    │   └── S46 | CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery
+    │       ├── S47 | Failed Cervical Disc Arthroplasty Implant
+    │       ├── S48 | Unremitting Neck Pain
+    │       ├── S49 | Radiculopathy
+    │       └── S50 | Myelopathy
+    ├── S51 | CMM-604.8: Non-Indications
+    │   ├── S52 | Guideline Page
+    │   └── S53 | Not Medically Necessary
+    │       ├── S54 | Posterior Cervical Fusion (with or without Posterior Cervical Decompression)
+    │       └── S55 | Osteotomy
+    ├── S56 | Codes (CMM-604)
+    │   └── S57 | Codes (CMM-604)
+    ├── S58 | Evidence Discussion (CMM-604)
+    │   ├── S59 | Guideline Page
+    │   └── S60 | Evidence Discussion (CMM-604)
+    │       └── S61 | Posterior Cervical Fusion
+    └── S62 | References (CMM-604)
+        ├── S63 | Guideline Page
+        └── S64 | References (CMM-604)

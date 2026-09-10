@@ -1,0 +1,53 @@
+├── S0 | CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-311: Knee Replacement/
+└── S1 | Arthroplasty
+    ├── S2 | Effective Date: August 04, 2026
+    ├── S3 | Instructions for use
+    ├── S4 | Table of Contents
+    ├── S5 | Definitions
+    │   ├── S6 | Guideline Page
+    │   ├── S7 | Focal Articular Resurfacing
+    │   ├── S8 | Kellgren-Lawrence Grading System
+    │   ├── S9 | Knee Arthroplasty
+    │   ├── S10 | Knee Replacement
+    │   └── S11 | Definitions
+    │       └── S12 | CMM.JT.DF.311
+    │           ├── S13 | Modified Outerbridge Classification
+    │           ├── S14 | Non-Surgical Management (with regard to the treatment of lower extremity joint pain)
+    │           └── S15 | Outerbridge Classification
+    ├── S16 | General Guidelines
+    │   ├── S17 | Guideline Page
+    │   ├── S18 | General Guidelines.......................................................................................................... 8
+    │   ├── S19 | Application of Guideline
+    │   ├── S20 | Health Equity Considerations
+    │   └── S21 | General Guidelines
+    ├── S22 | Partial Knee Replacement
+    │   ├── S23 | Guideline Page
+    │   ├── S24 | Partial Knee Replacement Indications
+    │   │   ├── S25 | Partial Knee Replacement - Unicompartmental (Medial, Lateral, or Patellofemoral)
+    │   │   └── S26 | Patellofemoral Unicompartmental Replacement Following a Total Knee Replacement
+    │   └── S27 | Partial Knee Replacement NonIndications
+    │       ├── S28 | Not Medically Necessary
+    │       └── S29 | Experimental, Investigational, or Unproven (EIU)
+    ├── S30 | Total Knee Replacement
+    │   ├── S31 | Guideline Page
+    │   ├── S32 | Total Knee Replacement Indications
+    │   │   ├── S33 | Fracture of Distal Femur
+    │   │   └── S34 | Osteoarthritis (OA) or Avascular Necrosis (AVN)
+    │   └── S35 | Total Knee Replacement Non-Indications
+    │       ├── S36 | Not Medically Necessary
+    │       └── S37 | Experimental, Investigational, or Unproven
+    ├── S38 | Revision of Knee Replacement
+    │   ├── S39 | Revision of Knee Replacement (Partial or Total) Indications
+    │   ├── S40 | Revision of Knee Replacement (Partial or Total) Non-Indications
+    │   │   └── S41 | Not Medically Necessary
+    │   ├── S42 | Isolated Polyethylene Liner Exchange (IPE) Indications
+    │   └── S43 | Isolated Polyethylene Liner Exchange (IPE) Non-Indications
+    ├── S44 | Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau
+    │   └── S45 | Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications
+    │       └── S46 | Not Medically Necessary
+    ├── S47 | Codes (CMM-311)
+    │   ├── S48 | Guideline Page
+    │   └── S49 | Codes (CMM-311)
+    └── S50 | References (CMM-311)
+        ├── S51 | Guideline Page
+        └── S52 | References (CMM-311)

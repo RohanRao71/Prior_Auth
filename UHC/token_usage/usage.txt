@@ -1,0 +1,66 @@
+Query: What documentation is should be submitted for a prior auth request for Cell free fetal DNA testing
+ 
+Call 1:
+input_tokens: 1711
+output_tokens: 116
+total_tokens: 1827
+output_token_details: {'reasoning': 105}
+call: 1
+
+Query: What documentation is should be submitted for a prior auth request for Cell free fetal DNA testing
+ 
+Call 1:
+input_tokens: 1711
+output_tokens: 214
+total_tokens: 1925
+output_token_details: {'reasoning': 203}
+call: 1
+
+ 
+Call 2:
+input_tokens: 388
+output_tokens: 483
+total_tokens: 871
+output_token_details: {'reasoning': 305}
+call: 2
+
+Query token usage: 2796
+ 
+Query: What documentation should be submitted for a prior auth request for Cell free fetal DNA testing
+ 
+Call 1:
+input_tokens: 1710
+output_tokens: 123
+total_tokens: 1833
+output_token_details: {'reasoning': 112}
+call: 1
+
+ 
+Call 2:
+input_tokens: 392
+output_tokens: 649
+total_tokens: 1041
+output_token_details: {'reasoning': 407}
+call: 2
+
+Query token usage: 2874
+ 
+Query: What documentation should be submitted for a prior auth request for Mechanical stretching devices
+ 
+Call 1:
+input_tokens: 1708
+output_tokens: 120
+total_tokens: 1828
+output_token_details: {'reasoning': 109}
+call: 1
+
+ 
+Call 2:
+input_tokens: 340
+output_tokens: 466
+total_tokens: 806
+output_token_details: {'reasoning': 186}
+call: 2
+
+Query token usage: 2634
+ 

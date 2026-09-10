@@ -1,0 +1,19 @@
+├── S0 | UnitedHealthcare ®  Community Plan
+├── S1 | Antiemetics for Oncology
+├── S2 | Application
+├── S3 | Coverage Rationale
+│   ├── S4 | Commercial Policy
+│   ├── S5 | Preferred Product Criteria
+│   └── S6 | Diagnosis-Specific Criteria
+├── S7 | Definitions
+├── S8 | Applicable Codes
+├── S9 | Background
+│   ├── S10 | Neurokinin 1 Receptor Antagonist (NK1 RA)
+│   └── S12 | NK1 RA and 5HT3 RA Combination
+├── S13 | Clinical Evidence
+│   ├── S14 | National Comprehensive Cancer Network
+│   └── S15 | American Society of Clinical Oncology (ASCO) 28
+├── S16 | U.S. Food and Drug Administration (FDA)
+├── S17 | References
+└── S18 | Policy History/Revision Information
+    └── S19 | Instructions for Use

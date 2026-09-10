@@ -1,0 +1,25 @@
+├── S0 | Application
+├── S1 | Coverage Rationale
+├── S2 | Ambulance Services
+│   └── S3 | Commercial Policy
+├── S4 | Medical Records Documentation Used for Reviews
+├── S5 | Definitions
+│   └── S6 | Independent Freestanding Emergency Department : A health care facility that:
+├── S7 | Applicable Codes
+├── S8 | Description of Services
+├── S9 | Benefit Considerations
+│   ├── S10 | Non-Emergency Ambulance (Ground and Air)
+│   ├── S11 | Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance
+│   │   └── S12 | Air Ambulance
+│   └── S13 | Coverage Limitations and Exclusions
+├── S14 | Clinical Evidence
+│   └── S15 | Clinical Practice Guidelines
+│       ├── S16 | National Expert Panel on Field Triage
+│       │   ├── S17 | High risk
+│       │   └── S18 | Moderate risk
+│       ├── S19 | National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA)
+│       └── S20 | Air Medical Physician Association (AMPA)
+├── S21 | U.S. Food and Drug Administration (FDA)
+├── S22 | References
+├── S23 | Policy History/Revision Information
+└── S24 | Instructions for Use

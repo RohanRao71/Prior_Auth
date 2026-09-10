@@ -1,0 +1,38 @@
+├── S0 | CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)
+│   ├── S1 | Effective Date: August 04, 2026
+│   └── S2 | Instructions for use
+└── S3 | Table of Contents
+    ├── S4 | Guideline
+    ├── S5 | CMM-606.1: General Guidelines
+    │   ├── S6 | Guideline Page
+    │   ├── S7 | General Guidelines.......................................................................................................... 4
+    │   ├── S8 | Application of Guideline
+    │   ├── S9 | Urgent/Emergent Indications/Conditions
+    │   └── S10 | General Guidelines
+    │       ├── S11 | Credentialed Spine Surgeon Required
+    │       └── S12 | Health Equity Considerations
+    ├── S13 | CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)
+    │   └── S14 | CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)
+    │       ├── S15 | Neurogenic Claudication
+    │       └── S16 | Radiculopathy
+    ├── S17 | CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level
+    │   └── S18 | CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level
+    │       ├── S19 | Neurogenic Claudication
+    │       └── S20 | Radiculopathy
+    ├── S21 | CMM-606.4: Non-Indications
+    │   ├── S22 | Guideline Page
+    │   ├── S23 | CMM-606.4: Non-Indications......................................................................................... 13
+    │   ├── S24 | Not Medically Necessary
+    │   ├── S25 | Experimental, Investigational, or Unproven (EIU)
+    │   └── S26 | CMM-606.4: Non-Indications
+    ├── S27 | Codes (CMM-606)
+    │   ├── S28 | Guideline Page
+    │   └── S29 | Codes (CMM-606)
+    ├── S30 | Evidence Discussion (CMM-606)
+    │   ├── S31 | Guideline Page
+    │   └── S32 | Evidence Discussion (CMM-606)
+    │       └── S33 | Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)
+    └── S34 | References (CMM-606)
+        ├── S35 | Guideline Page
+        ├── S36 | References (CMM-606)................................................................................................. 20
+        └── S37 | References (CMM-606)

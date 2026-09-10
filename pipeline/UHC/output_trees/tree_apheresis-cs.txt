@@ -1,0 +1,53 @@
+├── S0 | Application
+├── S1 | Coverage Rationale
+│   └── S2 | UnitedHealthcare ®  Community Plan
+├── S3 | Apheresis
+├── S4 | Medical Records Documentation Used for Reviews
+├── S5 | Applicable Codes
+│   ├── S6 | CPT Code
+│   └── S7 | Description
+├── S8 | Description of Services
+├── S9 | Clinical Evidence
+│   ├── S10 | Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment
+│   ├── S11 | Acute Liver Failure
+│   │   └── S12 | Cryoglobulinemia, Second Line Therapy
+│   ├── S13 | Desensitization for Kidney Transplants
+│   ├── S14 | Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia
+│   ├── S15 | Hypertriglyceridemic Pancreatitis
+│   ├── S16 | Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption
+│   ├── S17 | Inflammatory Bowel Disease (IBD)
+│   │   └── S18 | Myasthenia Gravis, Acute
+│   ├── S19 | Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy
+│   ├── S20 | Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy
+│   ├── S21 | Pediatric ABO-Incompatible Heart Transplantation
+│   ├── S22 | Rheumatoid Arthritis
+│   │   ├── S23 | Sickle Cell Disease
+│   │   ├── S24 | Acute Chest Syndrome
+│   │   ├── S25 | Individuals Requiring Chronic Transfusion
+│   │   └── S26 | Stroke Prophylaxis
+│   ├── S27 | Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis
+│   │   └── S28 | Alzheimer's Disease ( Mild or Moderate)
+│   ├── S29 | Focal Segmental Glomerulosclerosis (FSGS)
+│   ├── S30 | Idiopathic Inflammatory Myopathies
+│   ├── S31 | Immune Thrombocytopenia (ITP)
+│   │   └── S32 | Pemphigus Vulgaris
+│   ├── S33 | Post Transfusion Purpura (PTP)
+│   │   ├── S34 | Sepsis With Multiorgan Failure
+│   │   └── S35 | Stiff-Person Syndrome
+│   ├── S36 | Sydenham's Chorea
+│   └── S37 | Toxic Epidermal Necrolysis (TEN)
+│       ├── S38 | Vasculitis Kawasaki Disease
+│       └── S39 | Clinical Practice Guidelines
+│           ├── S40 | American Academy of Pediatrics (AAP)
+│           ├── S41 | American Academy of Neurology (AAN)
+│           ├── S42 | American Society for Apheresis (ASFA)
+│           │   └── S43 | Regarding sickle cell disease, ASFA states:
+│           ├── S44 | American Society of Hematology (ASH)
+│           ├── S45 | European Atherosclerosis Society (EAS)
+│           ├── S46 | National Comprehensive Cancer Network (NCCN)
+│           ├── S47 | National Institute for Health and Care Excellence (NICE)
+│           └── S48 | National Institute of Neurological Disorders and Stroke (NINDS)
+├── S49 | U.S. Food and Drug Administration (FDA)
+├── S50 | References
+├── S51 | Policy History/Revision Information
+└── S52 | Instructions for Use

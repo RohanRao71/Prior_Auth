@@ -1,0 +1,17 @@
+  S1 | Application -> page 1
+  S2 | Coverage Rationale -> page 1
+    S3 | Preferred Product Criteria -> page 2
+    S4 | Diagnosis-Specific Criteria -> page 2
+  S5 | Definitions -> page 3
+  S6 | Applicable Codes -> page 4
+  S7 | Background -> page 4
+    S8 | Neurokinin 1 Receptor Antagonist (NK1 RA) -> page 4
+    S9 | 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA) -> page 5
+    S10 | NK1 RA and 5HT3 RA Combination -> page 5
+  S11 | Clinical Evidence -> page 5
+    S12 | National Comprehensive Cancer Network -> page 5
+    S13 | American Society of Clinical Oncology (ASCO)28 -> page 6
+  S14 | U.S. Food and Drug Administration (FDA) -> page 7
+  S15 | References -> page 8
+  S16 | Policy History/Revision Information -> page 9
+  S17 | Instructions for Use -> page 10

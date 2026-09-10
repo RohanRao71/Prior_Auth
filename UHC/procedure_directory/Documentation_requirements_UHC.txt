@@ -1,0 +1,105 @@
+S1 | Abnormal Uterine Bleeding and Uterine Fibroids
+S2 | Airway Clearance Devices
+S3 | Ambulance Service ‒ Non-Emergency Transport (Ground or Air)
+S4 | Apheresis
+S5 | Bariatric Surgery
+S6 | Beds and Mattresses
+S7 | Breast Imaging for Screening and Diagnosing Cancer
+S8 | Breast Reconstruction
+S9 | Breast Reduction Surgery
+S10 | Brow Ptosis and Eyelid Repair
+S11 | Carrier Testing Panels for Genetic Diseases
+S12 | Catheter Ablation for Atrial Fibrillation
+S13 | Cell-Free Fetal DNA Testing
+S14 | Chromosome Microarray Testing (Non-Oncology Conditions)
+S15 | Clinical Trials
+S16 | Cochlear Implants
+S17 | Computed Tomographic Colonography
+S18 | Continuous Glucose Monitoring and Insulin Delivery for Managing Diabetes
+S19 | Cosmetic & Reconstructive
+S20 | Cosmetic & Reconstructive – Tissue Transfer (Flap) Repair
+S21 | Deep Brain and Cortical Stimulation
+S22 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements - Home Mechanical Ventilator (HMV)
+S23 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements - Mobility Devices, Options, and Accessories
+S24 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements - Orthotics
+S25 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements - Patient Lifts
+S26 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements – Seat Lifts
+S27 | Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements – Speech Generating Devices
+S28 | Electric Tumor Treatment Field Therapy
+S29 | Electrical and Ultrasonic Bone Growth Stimulators
+S30 | Electrical Stimulation for the Treatment of Pain and Muscle Rehabilitation - Functional Neuromuscular Stimulation (FES)
+S31 | Electrical Stimulation for the Treatment of Pain and Muscle Rehabilitation - Neuromuscular Electrical Stimulators (NMES)
+S32 | Electrical Stimulation for the Treatment of Pain and Muscle Rehabilitation - Transcutaneous Electrical Nerve Stimulation (TENS)
+S33 | Epidural Steroid Injections for Spinal Pain
+S34 | Facet Joint and Medial Branch Block Injections for Spinal Pain
+S35 | FDA Cleared or Approved Companion Diagnostic Testing
+S36 | Gender Dysphoria
+S37 | Genetic Testing for Cardiac Disease
+S38 | Genetic Testing for Hereditary Cancer
+S39 | Genetic Testing for Neurological Disorders
+S40 | Gynecomastia Surgery
+S41 | Hearing Aids and Devices Including Wearable, Bone-Anchored and Semi-Implantable
+S42 | Hysterectomy
+S43 | Implantable Loop Recorders and Wearable Heart Rhythm Monitors
+S44 | Implanted Electrical Stimulator for the Spinal Cord
+S45 | Implanted Spinal Drug Delivery Systems
+S46 | Infertility Diagnosis, Treatment and Fertility Preservation
+S47 | Injectables for Reconstructive Procedures
+S48 | Intensity Modulated Radiation Therapy (IMRT)
+S49 | Interspinous Fusion and Decompression Devices
+S50 | Light and Laser Therapy
+S51 | Liposuction for Lipedema
+S52 | Lower Extremity Endovascular Procedures
+S53 | Lower Extremity Prosthetics
+S54 | Magnetic Resonance Imaging (MRI) and Computed Tomography (CT) Scan – Site of Service
+S55 | Mechanical Stretching Devices
+S56 | Minimally Invasive Procedures for the Treatment of Upper Gastrointestinal Diseases
+S57 | Molecular Oncology Testing for Hematologic Cancer Diagnosis, Prognosis, and Treatment Decisions
+S58 | Molecular Oncology Testing for Solid Tumor Cancer Diagnosis, Prognosis, and Treatment Decisions
+S59 | naviHealth Admissions for Inpatient Rehabilitation Facility (IRF)
+S60 | naviHealth Admissions for Long Term Acute Care (LTAC)
+S61 | naviHealth Admissions for Skilled Nursing Facility (SNF)
+S62 | Negative Pressure Wound Therapy - Wound VAC
+S63 | Obstructive and Central Sleep Apnea Treatment - Oral Appliances
+S64 | Obstructive and Central Sleep Apnea Treatment - Surgical
+S65 | Office Based Procedures Site of Service for Commercial Plans
+S66 | Orthognathic (Jaw) Surgery
+S67 | Outpatient Surgical Procedures – Site of Service for Commercial Plans
+S68 | Panniculectomy Surgery
+S69 | Percutaneous Neuroablation for Pancreatic Cancer Pain, Severe Cancer Pain, and Trigeminal Neuralgia
+S70 | Percutaneous Patent Foramen Ovale (PFO) Closure
+S71 | Percutaneous Vertebroplasty and Kyphoplasty
+S72 | Plagiocephaly and Craniosynostosis Treatment - Cranial Orthotic
+S73 | Pneumatic Compression Devices
+S74 | Preimplantation Genetic Testing and Related Services
+S75 | Private Duty Nursing
+S76 | Prostate Surgeries and Interventions
+S77 | Proton Beam Therapy
+S78 | Radiation Therapy: Fractionation and Special Services
+S79 | Rhinoplasty and Other Nasal Surgeries
+S80 | Sacral Nerve Stimulation for Urinary and Fecal Indications
+S81 | Sacroiliac Joint Interventions
+S82 | Screening Colonoscopy – Site of Service
+S83 | Sinus Surgeries and Interventions
+S84 | Sleep Studies
+S85 | Spinal Fusion and Bone Healing Enhancement Products
+S86 | Spinal Fusion and Decompression
+S87 | Stereotactic Body Radiation Therapy and Stereotactic Radiosurgery
+S88 | Surgery of the Ankle
+S89 | Surgery of the Elbow
+S90 | Surgery of the Foot
+S91 | Surgery of the Hip
+S92 | Surgery of the Knee
+S93 | Surgery of the Shoulder
+S94 | Surgery of the Wrist or Thumb
+S95 | Surgical and Ablative Procedures for Venous Insufficiency and Varicose Veins
+S96 | Sympathetic Blockade
+S97 | Total Artificial Disc Replacement for the Spine
+S98 | Transarterial Radioembolization (TARE)/ Selective Internal Radiation Therapy (SIRT) for the Treatment of Malignant Cancers of the Liver
+S99 | Transcatheter Procedures for Heart Valve Conditions
+S100 | Treatment of Temporomandibular Joint Disorders
+S101 | Upper Extremity Prosthetic Devices
+S102 | Vagus and External Trigeminal Nerve Stimulation
+S103 | Vertebral Body Tethering for Scoliosis
+S104 | Video Electroencephalographic (VEEG) Monitoring and Recording
+S105 | Whole Exome and Whole Genome Sequencing

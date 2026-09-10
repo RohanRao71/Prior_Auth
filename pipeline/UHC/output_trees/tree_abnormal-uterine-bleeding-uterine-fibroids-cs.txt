@@ -1,0 +1,36 @@
+├── S0 | Abnormal Uterine Bleeding and Uterine Fibroids
+├── S1 | Application
+├── S2 | Coverage Rationale
+│   ├── S3 | Endometrial Ablation
+│   └── S4 | Levonorgestrel-Releasing Intrauterine Device
+├── S5 |  Instructions for Use
+│   └── S6 | Uterine Fibroids
+│       └── S7 | Click here to view the InterQual ®  criteria.
+├── S8 | Medical Records Documentation Used for Reviews
+├── S9 | Applicable Codes
+├── S10 | Description of Services
+│   ├── S11 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)
+│   ├── S12 | Uterine Artery Embolization (UAE)
+│   └── S13 | Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)
+├── S14 | Clinical Evidence
+│   ├── S15 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)
+│   ├── S16 | Uterine Artery Embolization (UAE)
+│   └── S17 | Magnetic Resonance-Guided Focused Ultrasound Ablation (MRgFUS)
+│       └── S18 | Clinical Practice Guidelines
+│           ├── S19 | American Association of Gynecologic Laparoscopists (AAGL)
+│           ├── S20 | American College of Obstetricians and Gynecologists (ACOG)
+│           │   ├── S21 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)
+│           │   ├── S22 | Magnetic Resonance Imaging-Guided Focused Ultrasound Ablation
+│           │   └── S23 | Uterine Artery Embolization (UAE)
+│           ├── S24 | American College of Radiology (ACR)
+│           ├── S25 | National Institute of Health and Care Excellence (NICE )
+│           └── S26 | Society of Interventional Radiology (SIR)
+├── S27 | U.S. Food and Drug Administration (FDA)
+│   ├── S28 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)
+│   ├── S29 | Uterine Artery Embolization (UAE)
+│   ├── S30 | Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)
+│   └── S31 | Laparoscopic Power Morcellation Warning
+│       └── S32 | Contraindications
+├── S33 | References
+└── S34 | Policy History/Revision Information
+    └── S35 | Instructions for Use

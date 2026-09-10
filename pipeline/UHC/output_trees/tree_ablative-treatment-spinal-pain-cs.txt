@@ -1,0 +1,24 @@
+├── S0 | Ablative Treatment for Spinal Pain
+├── S1 | Application
+├── S2 | Coverage Rationale
+├── S3 |  Instructions for Use
+├── S4 | Definitions
+├── S5 | Applicable Codes
+├── S6 | Description of Services
+├── S7 | Clinical Evidence
+│   ├── S8 | Pulsed Radiofrequency Ablation
+│   │   └── S9 | Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy
+│   ├── S10 | Cryoablation
+│   ├── S11 | Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints
+│   ├── S12 | Chemical Ablation
+│   ├── S13 | Laser Ablation
+│   └── S14 | Intraosseous Radiofrequency Ablation of the Basivertebral Nerve
+│       └── S15 | Clinical Practice Guidelines
+│           ├── S16 | American Society of Interventional Pain Physicians (ASIPP)
+│           ├── S17 | American Society of Regional Anesthesia (ASRA) Pain Medicine
+│           ├── S18 | National Institute for Health and Care Excellence (NICE)
+│           └── S19 | North American Spine Society (NASS)
+├── S20 | U.S. Food and Drug Administration (FDA)
+├── S21 | References
+└── S22 | Policy History/Revision Information
+    └── S23 | Instructions for Use

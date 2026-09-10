@@ -1,0 +1,80 @@
+├── S0 | Application
+├── S1 | Coverage Rationale
+│   └── S2 | UnitedHealthcare ®  Community Plan
+├── S3 | Bariatric Surgery
+│   └── S4 | A planned two-stage procedure is proven and medically necessary when all the following criteria are met:
+├── S5 | Medical Records Documentation Used for Reviews
+├── S6 | Definitions
+│   ├── S7 | Los Angeles Classification of Oesophagitis :
+│   └── S8 | Revisional Bariatric Surgery :
+├── S9 | Applicable Codes
+├── S10 | Description of Services
+│   ├── S11 | Obesity
+│   ├── S12 | Bariatric Surgery in the Adolescent Population
+│   ├── S13 | First-Line Treatments for Obesity
+│   ├── S14 | Bariatric Surgical Procedures
+│   │   ├── S15 | Roux-en-Y Bypass/Gastric Bypass
+│   │   ├── S16 | Laparoscopic Adjustable Gastric Banding
+│   │   ├── S17 | Vertical Sleeve Gastrectomy
+│   │   ├── S18 | Biliopancreatic Diversion With Duodenal Switch (Also Known as the Scopinaro Procedure)
+│   │   ├── S19 | Robotic-Assisted Surgery
+│   │   ├── S20 | Transoral Endoscopic Surgery
+│   │   ├── S21 | Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass
+│   │   ├── S22 | Implantable Gastric Stimulator
+│   │   ├── S23 | Vagus Nerve Blocking Neurostimulation Therapy
+│   │   ├── S24 | Intragastric Balloon
+│   │   ├── S25 | Laparoscopic Greater Curvature Plication (Also Known as Total Gastric Vertical Plication)
+│   │   ├── S26 | Bariatric Artery Embolization
+│   │   │   └── S27 | Gastrointestinal Liners
+│   │   └── S28 | Single-Anastomosis Duodenal Switch
+│   └── S29 | Revisional Surgery
+├── S30 | Clinical Evidence
+│   ├── S31 | Biliopancreatic Diversion/Biliopancreatic Diversion With Duodenal Switch
+│   ├── S32 | Gastric Bypass (Roux-en-Y; Gastrojejunal Anastomosis)
+│   ├── S33 | Robotic-Assisted Gastric Bypass Surgery
+│   ├── S34 | Laparoscopic Adjustable Gastric Banding
+│   ├── S35 | Sleeve Gastrectomy (Vertical Gastrectomy)
+│   ├── S36 | Revisional Surgery
+│   ├── S37 | Pediatric and Adolescent Bariatric Surgery
+│   ├── S38 | Bariatric Artery Embolization
+│   ├── S39 | Gastric Electrical Stimulator
+│   ├── S40 | Laparoscopic Greater Curvature Plication
+│   ├── S41 | Mini-Gastric Bypass/Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass
+│   ├── S42 | Silastic Ring Vertical Gastric Bypass
+│   ├── S43 | Single-Anastomosis Duodenal-Ileal Switch (SADI-S/SADI/SADS)
+│   ├── S44 | Transoral Endoscopic Surgery
+│   │   ├── S45 | Endoscopic Sleeve Gastroplasty (OverStitch)
+│   │   └── S46 | Gastrointestinal Liner (EndoBarrier)
+│   │       ├── S47 | Intragastric Balloon
+│   │       └── S48 | TransPyloric Shuttle Device
+│   └── S49 | Vagus Nerve Blocking
+│       └── S50 | Clinical Practice Guidelines American Diabetes Association (ADA)
+│           ├── S51 | American College of Gastroenterology (ACG)
+│           ├── S52 | American Gastroenterological Association (AGA)
+│           ├── S53 | American Society for Gastrointestinal Endoscopy (ASGE)
+│           ├── S54 | American Association of Clinical Endocrinologists (AACE)/The Obesity Society/American Society for Metabolic and Bariatric Surgery (ASMBS)
+│           ├── S55 | American Association of Clinical Endocrinologists (AACE)/American College of Endocrinology (ACE)
+│           ├── S56 | American Heart Association (AHA)/American College of Cardiology (ACC)/The Obesity Society
+│           ├── S57 | American Society for Metabolic and Bariatric Surgery (ASMBS)
+│           │   ├── S58 | Presurgical Evaluations
+│           │   ├── S59 | Nutritional Impact of Bariatric Surgery
+│           │   ├── S60 | Indications for Surgery
+│           │   ├── S61 | Specific Bariatric Procedures
+│           │   ├── S62 | Bariatric Surgery in Adolescents
+│           │   ├── S63 | Impact of Obesity and Obesity Treatment on Fertility and Fertility Therapy
+│           │   └── S64 | Revisional Bariatric Surgery
+│           ├── S65 | American Academy of Pediatrics (AAP)
+│           │   └── S66 | Furthermore, the following is stated:
+│           ├── S67 | American Society for Metabolic and Bariatric Surgery (ASMBS)/National Lipid Association (NLA)/Obesity Medicine Association (OMA)
+│           ├── S68 | Endocrine Society
+│           ├── S69 | International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)
+│           ├── S70 | Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)
+│           ├── S71 | Multidisciplinary Care Task Group
+│           ├── S72 | National Institute for Health and Care Excellence (NICE)
+│           ├── S73 | American Academy of Sleep Medicine (AASM)
+│           ├── S74 | Department of Veterans Affairs (VA)/Department of Defense (DOD)
+│           └── S75 | Thoracic Society
+├── S76 | U.S. Food and Drug Administration (FDA)
+├── S77 | References
+├── S78 | Policy History/Revision Information
+└── S79 | Instructions for Use

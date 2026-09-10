@@ -1,0 +1,12 @@
+  S1 | CMM-604: Posterior Cervical Fusion Table of Contents -> page 2
+    S2 | CMM-604.1: General Guidelines -> page 3
+    S4 | CMM-604.2: Osteotomy -> page 6
+    S6 | CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis -> page 9
+    S10 | CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis -> page 12
+    S14 | CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis -> page 16
+    S16 | CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis -> page 20
+    S18 | CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery -> page 22
+    S20 | CMM-604.8: Non-Indications -> page 26
+    S22 | Codes (CMM-604) -> page 28
+    S24 | Evidence Discussion (CMM-604) -> page 31
+    S26 | References (CMM-604) -> page 34

@@ -1,0 +1,37 @@
+#Cache and venv Folders 
+**/__pycache__/
+.vscode/
+venv/
+pypdf/
+temp_input/
+misc/
+
+#Environment variables
+*.env
+
+
+
+#csv files
+*.csv
+
+# Logs
+
+*.log
+logs/
+
+
+# Project-generated data
+
+chroma_db/
+cache/
+tmp/
+temp/
+
+# Large/generated files
+
+*.zip
+*.tar
+*.gz
+*.json
+
+
