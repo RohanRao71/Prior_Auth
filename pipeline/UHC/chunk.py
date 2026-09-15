@@ -61,14 +61,25 @@ for item in os.listdir(path):
             if chunk:
                 chunks.append(chunk)
             
+            new_chunks=[]
             for chunk_item in chunks:
+                if len(chunk_item)>MAX_SIZE:
+                    for i in range(0,len(chunk_item),MAX_SIZE):
+                        reduced_chunk=chunk_item[i:i+MAX_SIZE]
+                        new_chunks.append(reduced_chunk)
+                else:
+                    new_chunks.append(chunk_item)
+
+            for chunk_item in new_chunks:
                 section_lookup[section_id]["child_chunks"].append(f"C{counter}")
+
                 temp = {
                     "id":f"C{counter}",
                     "parent_section_id":section_id,
                     "path":section["path"],
                     "content":section_content+chunk_item
                 }
+
                 counter=counter+1
                 output.append(temp)
                 

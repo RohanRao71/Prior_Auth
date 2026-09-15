@@ -1,39 +1,73 @@
 import camelot
-import os
 import pandas as pd
 import json
-input_path = "/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/input"
-for item in os.listdir(input_path):
-    path = os.path.join(input_path,item)
-    tables = camelot.read_pdf(
-        path,
-        pages="all",
-        flavor="stream"
-    )
-    all_tables=[]
 
-    print(f"Found {len(tables)} tables for {item}")
+pdf_path = "/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/input/UHC_Master_Table.pdf"
 
-    for table in tables:
-        df = table.df
+tables = camelot.read_pdf(
+    pdf_path,
+    pages="1-32",
+    flavor="ml"
+)
 
-        all_tables.append({
+all_rows = []
+json_output = []
+
+for table_num, table in enumerate(tables, start=1):
+
+    df = table.df
+
+    # Remove completely empty rows
+    df = df.dropna(how="all")
+
+    # Convert DataFrame rows to dictionaries
+    for row_num, row in df.iterrows():
+
+        row_data = {
             "page": table.page,
-            "data": df.to_dict(orient="records")
+            "table": table_num,
+            "row": row_num,
+            "cells": row.tolist()
+        }
+
+        json_output.append(row_data)
+
+        # For CSV
+        all_rows.append({
+            "page": table.page,
+            "table": table_num,
+            "row": row_num,
+            **{
+                f"column_{i}": value
+                for i, value in enumerate(row.tolist())
+            }
         })
-    
-    output_path = f"/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/extracted_jsons/{item.split(".")[0]}.json"
-    print(output_path)
-    with open(output_path,"w") as f:
-        print(len(all_tables))
-        try:
-            json.dump(all_tables,f,indent=4)
-        except Exception as e:
-            print(e)
 
 
-'''combined = pd.concat(dfs, ignore_index=True)
+# -------------------------
+# Save CSV
+# -------------------------
 
-#combined.to_csv("/home/boston/Projects/PDF_structure/table_scripts/extracted_table.csv", index=False)
-combined.to_json("/home/boston/Projects/PDF_structure/table_scripts/extracted_table_ACDF.json", orient="records",indent=4)
-'''
+csv_df = pd.DataFrame(all_rows)
+
+csv_df.to_csv(
+    "/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/constructed_table/output.csv",
+    index=False
+)
+
+
+# -------------------------
+# Save JSON
+# -------------------------
+
+with open("extracted_table.json", "w", encoding="utf-8") as f:
+    json.dump(
+        json_output,
+        f,
+        indent=4,
+        ensure_ascii=False
+    )
+
+
+print(f"Extracted {len(tables)} tables")
+print(f"CSV rows: {len(all_rows)}")

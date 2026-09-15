@@ -7,10 +7,19 @@ load_dotenv()
 embedding_model_url=os.getenv("EMBEDDING_MODEL_URL")
 embedding_model_name=os.getenv("EMBEDDING_MODEL_NAME")
 
-client = OpenAI(
-    base_url = embedding_model_url,
-    api_key="ollama"
+use_llama_cpp=False
+
+if use_llama_cpp: 
+    client=OpenAI(
+    base_url="http://localhost:8080/v1",
+    api_key="dummy"
 )
+else:
+    client = OpenAI(
+        base_url = embedding_model_url,
+        api_key="ollama"
+    )
+
 
 input_path = "/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/chunked_jsons"
 
@@ -25,13 +34,18 @@ for item in os.listdir(input_path):
     new_chunks=[]
     counter=1
     print(f"Creating embeddings for {doc_name}")
+
     for item in chunks:
         content=item["content"]
         print(len(content))
-        response = client.embeddings.create(
-            model=embedding_model_name,
-            input = content
-        )
+        try:
+            response = client.embeddings.create(
+                model=embedding_model_name,
+                input = f"title: {doc_name} | text: {content}"
+            )
+        except Exception as e:
+            print(f"Embedding failed. Reason - {e}")
+            exit()
         embeddings=response.data[0].embedding
         item["embedding"]=embeddings
         new_chunks.append(item)
