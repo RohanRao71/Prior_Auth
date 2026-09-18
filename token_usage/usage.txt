@@ -1938,3 +1938,269 @@ call: 2
 
 Query token usage: 3940
  
+Query: What are the guidelines
+ 
+Call 1:
+input_tokens: 1206
+output_tokens: 348
+total_tokens: 1554
+output_token_details: {'reasoning': 328}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1331
+output_tokens: 1685
+total_tokens: 3016
+output_token_details: {'reasoning': 418}
+call: 2
+
+Query token usage: 4570
+ 
+Query: What are the guidelines for initial arthrodesis
+ 
+Call 1:
+input_tokens: 1212
+output_tokens: 463
+total_tokens: 1675
+output_token_details: {'reasoning': 443}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1338
+output_tokens: 1482
+total_tokens: 2820
+output_token_details: {'reasoning': 352}
+call: 2
+
+Query token usage: 4495
+ 
+Query: What are the laboratory management guidelines for this procedure
+ 
+Call 1:
+input_tokens: 1907
+output_tokens: 283
+total_tokens: 2190
+output_token_details: {'reasoning': 272}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2906
+output_tokens: 1001
+total_tokens: 3907
+output_token_details: {'reasoning': 422}
+call: 2
+
+Query token usage: 6097
+ 
+Query: What are the guidelines for repeating this procedure
+ 
+Call 1:
+input_tokens: 625
+output_tokens: 188
+total_tokens: 813
+output_token_details: {'reasoning': 177}
+call: 1
+
+Query: What are the rules for repeating this procedure
+ 
+Call 1:
+input_tokens: 625
+output_tokens: 288
+total_tokens: 913
+output_token_details: {'reasoning': 277}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2417
+output_tokens: 1827
+total_tokens: 4244
+output_token_details: {'reasoning': 698}
+call: 2
+
+Query token usage: 5157
+ 
+Query: What are the guidelines for performing this procedure to treat adjacent segment disease
+ 
+Call 1:
+input_tokens: 630
+output_tokens: 218
+total_tokens: 848
+output_token_details: {'reasoning': 207}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1780
+output_tokens: 1876
+total_tokens: 3656
+output_token_details: {'reasoning': 1036}
+call: 2
+
+Query token usage: 4504
+ 
+Query: What are the guidelines for performing this procedure to treat adjacent segment disease
+ 
+Call 1:
+input_tokens: 630
+output_tokens: 267
+total_tokens: 897
+output_token_details: {'reasoning': 256}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1782
+output_tokens: 1776
+total_tokens: 3558
+output_token_details: {'reasoning': 412}
+call: 2
+
+Query token usage: 4455
+ 
+Query: What are the guidelines for this procedure to treat adjacent segment disease
+ 
+Call 1:
+input_tokens: 629
+output_tokens: 178
+total_tokens: 807
+output_token_details: {'reasoning': 167}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2002
+output_tokens: 3072
+total_tokens: 5074
+output_token_details: {'reasoning': 1654}
+call: 2
+
+Query token usage: 5881
+ 
+Query: What are the guidelines for conducting this procedure to treat adjacent segment disease
+ 
+Call 1:
+input_tokens: 630
+output_tokens: 261
+total_tokens: 891
+output_token_details: {'reasoning': 250}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2003
+output_tokens: 3072
+total_tokens: 5075
+output_token_details: {'reasoning': 2039}
+call: 2
+
+Query token usage: 5966
+ 
+Query: What are the guidelines for repeating this procedure
+ 
+Call 1:
+input_tokens: 560
+output_tokens: 105
+total_tokens: 665
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 0}
+output_token_details: {'audio': 0, 'reasoning': 94}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2598
+output_tokens: 3990
+total_tokens: 6588
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2595}
+output_token_details: {'audio': 0, 'reasoning': 175}
+call: 2
+
+Query token usage: 7253
+ 
+Query: What are the guidelines for a repeat of this procedure
+ 
+Call 1:
+input_tokens: 564
+output_tokens: 98
+total_tokens: 662
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 0}
+output_token_details: {'audio': 0, 'reasoning': 87}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2571
+output_tokens: 3773
+total_tokens: 6344
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2568}
+output_token_details: {'audio': 0, 'reasoning': 351}
+call: 2
+
+Query token usage: 7006
+ 
+Query: What are the guidelines for a repeat of this procedure
+ 
+Call 1:
+input_tokens: 564
+output_tokens: 104
+total_tokens: 668
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 0}
+output_token_details: {'audio': 0, 'reasoning': 93}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2582
+output_tokens: 3872
+total_tokens: 6454
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2579}
+output_token_details: {'audio': 0, 'reasoning': 433}
+call: 2
+
+Query token usage: 7122
+ 
+Query: What are the guidelines for performing this for adjacent segment disease
+ 
+Call 1:
+input_tokens: 565
+output_tokens: 90
+total_tokens: 655
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 0}
+output_token_details: {'audio': 0, 'reasoning': 79}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1918
+output_tokens: 2543
+total_tokens: 4461
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1915}
+output_token_details: {'audio': 0, 'reasoning': 183}
+call: 2
+
+Query token usage: 5116
+ 
+Query: What are the guidelines for performing this procedure for adjacent segment disease
+ 
+Call 1:
+input_tokens: 566
+output_tokens: 92
+total_tokens: 658
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 0}
+output_token_details: {'audio': 0, 'reasoning': 81}
+call: 1
+
+ 
+Call 2:
+input_tokens: 1922
+output_tokens: 3044
+total_tokens: 4966
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1919}
+output_token_details: {'audio': 0, 'reasoning': 297}
+call: 2
+
+Query token usage: 5624
+ 

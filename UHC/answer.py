@@ -16,24 +16,29 @@ api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
 groq_model=os.getenv("GROQ_MODEL")
 groq_api_key=os.getenv("GROQ_API_KEY")
+openai_api_key = os.getenv("OPENAI_API_KEY")
 
-providers = ["Cigna","UHC"] 
-provider="UHC"
-curr_policy="ACDF"
+
 #data_path = f"/home/boston/Projects/PDF_structure/output_jsons/merged_jsons/merged_{curr_policy}.json"
 #tree_path=f"/home/boston/Projects/PDF_structure/output_trees/tree_{curr_policy}.txt"
-if provider=="UHC":
-    tree_path="/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
-    json_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
-    with open(tree_path,"r") as f:
-        tree=f.read()
-    with open(json_data_path,"r") as f:
-        data = json.load(f)
+
+tree_path="/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
+json_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
+cpt_map_path="/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/policy_docs/CPT_map.json"
+
+with open(cpt_map_path,"r") as f:
+    cpt_map = json.load(f)
+with open(tree_path,"r") as f:
+    tree=f.read()
+with open(json_data_path,"r") as f:
+    data = json.load(f)
 
 
 
 prompt_2='''Use the following structure tree - {}
-            to help answer the question - {}. You must output a list of
+            to help answer the question - {}. This is the procedure given by the user - {}.
+            This is the relevant policy - {}.
+            You must output a list of
             the exact section ids where the answer can be found. If leaf ids
             are required then output them as well.
             Output should look like this - 
@@ -51,11 +56,28 @@ prompt_2='''Use the following structure tree - {}
             Do not output anything else. If the question doesnt make sense
             given the context, tell the user so.'''
 
-prompt_3='''Use the context - {} to answer the question - {}. 
+prompt_3='''Use the context - {} to answer the question - {}. This is the procedure given by the user -  
+            This is additional medical policy context - {}.
+            This is the policy - {}. This is the procedure name - {}. This is the CPT code - {}.
             Answer the question using only the supplied policy context.
             Be complete but concise.
-            You need to list what documentation would be required 
-            for a prior auth request. Cite your source content briefly at each section.
+            You need to extract things such as medical necessity criterion,
+            AND/OR logic between criterion, thresholds in criterion (some kind of criteria which
+            can be represented with numbers and <,>,=. Like > 6 weeks), exceptions,
+            documentation required. 
+            The output should contain:
+            1. A list of medical necessity indications (Do not miss out on any)
+            2. A list of non-indications (If none are present, do not create any)
+            3. Important exceptions (If none are present, do not create any)
+            4. A list of documents required to be submitted for a prior authorization request based on context and medical necessity guidelines.
+               Each item stated in the documentation section must be accompanied by:
+               a. The corresponding medical necessity criterion
+               b. The specific condition/category the criterion comes under (Can be None if not applicable)
+               c. Logic (AND/OR logic for the criterion. If all of multiple conditions are required or some of multiple. Can be None)
+               d. Threshold (Any numerical threshold associated with the criterion for which the document is needed.
+                  Can be represented with numbers and <,>,=. Like > 6 weeks. Can be None.)
+               e. Exception/Exclusion (Any exception regarding the criterion. Can be None.)
+               f. Source (Briefly cite the source text relevant to the current criterion being discussed.)
             Do not repeat the question.
             Do not provide information not present in the context. 
                 
@@ -67,25 +89,47 @@ prompt_3='''Use the context - {} to answer the question - {}.
             
             The output must be a json in this format:
 
-            {{"Query":,
-            "Policy Name":,
-            "Documentation required":
+            {{"Query":"",
+            {{"Question":,
+              "CPT":,
+              "Procedure_name":}}
+            }},
+            "Payer":"UHC",
+            "Policy Name":"",
+            "Medical Necessity Criterion":
+            "Documentation required":[
                 {{"Document":,
-                  "Reason":
-                }}
+                  "Criterion":,
+                  "Condition/Indication":,
+                  "Logic":,
+                  "Threshold":,
+                  "Exception/Exclusion":,
+                }},
+                ]
             }}
 
             Make sure it can be rendered as a json in markdown.
         '''
 
-groq_llm = ChatGroq(
-    api_key=groq_api_key,model=groq_model
-)
 
-def main():
-    question = input("Ask a question: ")
-    if question == "q":
-        return 
+llm_provider = "openai"
+
+
+if llm_provider == "groq":
+    llm = ChatGroq(
+        api_key=groq_api_key,model=groq_model
+    )
+elif llm_provider=="openai":
+    llm = ChatOpenAI(
+        api_key=openai_api_key, model = openai_model
+    )
+
+def main(question,cpt_data,context):
+    #question = input("Ask a question: ")
+    cpt = cpt_data.get("CPT Code")
+    procedure=cpt_data.get("Description")
+    policy_name=cpt_data.get("source")
+
     token_usage_json="/home/boston/Projects/PDF_structure/UHC/token_usage/usage.json"
     token_usage_txt="/home/boston/Projects/PDF_structure/UHC/token_usage/usage.txt"
     try:
@@ -103,7 +147,7 @@ def main():
         "Call_2":{}
     }
     total_usage=0
-    response = groq_llm.invoke(prompt_2.format(tree,question))
+    response = llm.invoke(prompt_2.format(tree,question,procedure,policy_name))
     print(response.content)
     usage_metadata=response.usage_metadata
     usage_metadata["call"]=1
@@ -126,7 +170,7 @@ def main():
         context_str+="\n"
         context_str+="\n"
     
-    response_final = groq_llm.invoke(prompt_3.format(context_str,question))
+    response_final = llm.invoke(prompt_3.format(context_str,question,context,policy_name,procedure,cpt))
     #print(response_final.content)
     usage_metadata=response_final.usage_metadata
     usage_metadata["call"]=2
@@ -161,6 +205,6 @@ def main():
         md_output_file.write("\n\n")
         md_output_file.write(response_final.content)
         md_output_file.write("\n\n")
-
-main()
+    
+    return response_final.content
 

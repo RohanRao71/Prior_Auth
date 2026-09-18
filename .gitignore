@@ -35,3 +35,5 @@ temp/
 *.json
 
 
+UHC/output/groq_output.txt
+pipeline/output/groq_output.txt

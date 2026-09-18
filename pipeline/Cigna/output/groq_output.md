@@ -6917,3 +6917,1666 @@ S16
 }
 ```
 
+Query: What are the guidelines
+
+S13  
+S14  
+S15  
+S16
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for medical necessity of Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+    "Radiculopathy",
+    "Myelopathy"
+  ],
+  "Medical Necessity Criterion": [
+    "Procedure is medically necessary when performed for EITHER radiculopathy OR myelopathy AND ALL associated criteria for the chosen indication are met."
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Absence of unmanaged significant mental/behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorders).",
+    "Nicotine‑free status required: never‑smoker OR abstinent from all tobacco/nicotine products for ≥6 weeks with objective cotinine testing within normal range."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Symptoms",
+      "Criterion": "Radiculopathy – BOTH significant daily pain causing functional impairment AND unremitting radicular pain to shoulder/upper extremity resulting in disability; Myelopathy – ANY listed symptom (weakness, numbness, gait disturbance, bowel/bladder changes, frequent falls).",
+      "Condition/Indication": "Radiculopathy or Myelopathy",
+      "Logic": "AND for radiculopathy symptom pair; OR for myelopathy symptoms",
+      "Threshold": "Daily functional impairment; disability from radicular pain",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 Section – Radiculopathy / Myelopathy"
+    },
+    {
+      "Document": "Physical exam findings",
+      "Criterion": "Radiculopathy – ANY of dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, Spurling's maneuver, OR unremitting radicular pain without concordant objective findings; Myelopathy – ANY of grip‑and‑release test, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, tandem walking ataxia, inverted brachial radial reflex, increased tone/spasticity, clonus, myelopathic hand.",
+      "Condition/Indication": "Radiculopathy or Myelopathy",
+      "Logic": "ANY (OR) within each indication",
+      "Threshold": "Presence of at least one listed finding",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 Section – Radiculopathy / Myelopathy"
+    },
+    {
+      "Document": "Conservative therapy failure",
+      "Criterion": "Less than clinically meaningful improvement with at least TWO of: prescription‑strength analgesics/NSAIDs/steroids for ≥6 weeks, provider‑directed exercise program for ≥6 weeks, epidural steroid injection(s) or selective nerve root block(s) at the same level(s).",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND (must have ≥2 of the 3 listed therapies)",
+      "Threshold": "≥6 weeks of each therapy; failure defined as < meaningful improvement",
+      "Exception/Exclusion": "Unless contraindicated to a therapy",
+      "Source": "CMM-601.4 Section – Radiculopathy"
+    },
+    {
+      "Document": "Imaging",
+      "Criterion": "Plain cervical spine x‑rays (including flexion/extension lateral views) performed; MRI or CT demonstrating neural structure compression at the requested level(s) concordant with symptoms/exam and caused by herniated disc, synovial/arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+      "Condition/Indication": "Radiculopathy; also MRI/CT for Myelopathy showing cervical spinal cord compression or stenosis.",
+      "Logic": "AND (both plain films and advanced imaging required for radiculopathy; advanced imaging required for both indications)",
+      "Threshold": "Imaging must be at the level(s) to be fused",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 Section – Radiculopathy / Myelopathy"
+    },
+    {
+      "Document": "Mental/behavioral health status",
+      "Criterion": "No unmanaged significant mental or behavioral health disorder (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid or alcohol use disorder).",
+      "Condition/Indication": "Both radiculopathy and myelopathy",
+      "Logic": "AND (must be absent)",
+      "Threshold": "Documentation of stability or treatment of any existing disorder",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 Section – Radiculopathy"
+    },
+    {
+      "Document": "Nicotine‑free status",
+      "Criterion": "Never‑smoker OR abstinent from smoking, smokeless tobacco, and nicotine replacement therapy for ≥6 weeks prior to surgery, verified by objective cotinine testing (serum, urine, or saliva) within normal range.",
+      "Condition/Indication": "Both radiculopathy and myelopathy",
+      "Logic": "AND (must meet one of the two sub‑criteria)",
+      "Threshold": "≥6 weeks abstinence; documented test result",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 Section – Radiculopathy"
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for initial arthrodesis
+
+S13
+S14
+S15
+S16
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for initial arthrodesis (Anterior Cervical Discectomy and Fusion) for CPT 22554?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+    "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+    "Radiculopathy",
+    "Myelopathy"
+  ],
+  "Medical Necessity Indications": [
+    "Radiculopathy",
+    "Myelopathy"
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Patient must be nicotine‑free (never smoker or abstinent ≥6 weeks with documented cotinine test).",
+    "No unmanaged significant mental or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid or alcohol use disorder)."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Clinical history of radiculopathy or myelopathy",
+      "Criterion": "Symptoms",
+      "Condition/Indication": "Radiculopathy – daily significant pain, unremitting radicular pain to shoulder/upper extremity; Myelopathy – weakness, numbness, gait disturbance, bowel/bladder changes, frequent falls.",
+      "Logic": "AND (symptoms must be present)",
+      "Threshold": "Symptoms must be clinically significant and disabling",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 – Radiculopathy / Myelopathy sections"
+    },
+    {
+      "Document": "Physical examination findings",
+      "Criterion": "Objective findings",
+      "Condition/Indication": "Radiculopathy – any dermatomal sensory deficit, motor deficit, reflex change, shoulder abduction relief sign, Spurling's maneuver, or unremitting radicular pain without concordant exam; Myelopathy – grip‑and‑release test, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, tandem walking ataxia, inverted brachial radial reflex, increased tone/spasticity, clonus, myelopathic hand.",
+      "Logic": "OR within each indication (any one finding satisfies)",
+      "Threshold": "At least one listed finding",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 – Physical exam subsections"
+    },
+    {
+      "Document": "Failure of conservative therapy (minimum 2 modalities)",
+      "Criterion": "Conservative treatment trial",
+      "Condition/Indication": "Radiculopathy – at least two of: prescription‑strength analgesics/NSAIDs/steroids ≥6 weeks, provider‑directed PT/CH/OT ≥6 weeks, epidural steroid injection or selective nerve root block at the same level.",
+      "Logic": "AND (must have failed ≥2 modalities)",
+      "Threshold": "Two distinct therapies for ≥6 weeks each, unless contraindicated",
+      "Exception/Exclusion": "Contraindication to a modality exempts that requirement",
+      "Source": "CMM-601.4 – Conservative therapy paragraph"
+    },
+    {
+      "Document": "Imaging studies",
+      "Criterion": "Radiographic evidence",
+      "Condition/Indication": "Plain cervical X‑rays (including flexion/extension) and MRI/CT demonstrating neural structure compression at the operative level concordant with symptoms/exam.",
+      "Logic": "AND (both plain films and advanced imaging required)",
+      "Threshold": "Compression due to herniated disc, synovial/arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 – Imaging requirements"
+    },
+    {
+      "Document": "Nicotine use status",
+      "Criterion": "Smoking cessation",
+      "Condition/Indication": "Patient must be a never‑smoker or abstinent from all nicotine products ≥6 weeks.",
+      "Logic": "OR (never‑smoker OR documented abstinence)",
+      "Threshold": "Objective cotinine test within normal range",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.4 – Nicotine‑free documentation"
+    },
+    {
+      "Document": "Psychosocial/behavioral health assessment",
+      "Criterion": "Mental health screening",
+      "Condition/Indication": "Absence of unmanaged significant mental/behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorder).",
+      "Logic": "AND (no unmanaged disorder)",
+      "Threshold": "Disorder must be documented as managed or absent",
+      "Exception/Exclusion": "Managed disorders with documented treatment may be acceptable",
+      "Source": "CMM-601.4 – Mental health exclusion"
+    }
+  ]
+}
+```
+
+Query: What are the laboratory management guidelines for this procedure
+
+S112
+
+```json
+{
+  "Query": {
+    "Question": "What are the laboratory management guidelines for TruD MDS ASCVD (CPT 0617U)?",
+    "CPT": "0617U",
+    "Procedure_name": "TruD MDS ASCVD (Atherosclerotic Cardiovascular Disease) – gene expression risk assessment"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "Laboratory_Management",
+  "Referred Sections": [
+    "Genetic Testing by Multigene Panels"
+  ],
+  "Medical Necessity Indications": [
+    "The test is ordered when multiple genes are known to influence ASCVD risk and no single‑gene test captures the majority of actionable variants.",
+    "The clinical presentation (personal or family history) is highly suggestive of a genetically mediated ASCVD risk but does not point to a specific single‑gene target.",
+    "The ordering provider documents that the multigene panel will likely alter medical management (e.g., preventive therapy, intensified screening)."
+  ],
+  "Non-Indications": [
+    "Use of a broad, symptom‑based multigene panel when a narrower, condition‑specific panel exists.",
+    "Ordering more than one multigene panel for the same indication at the same time.",
+    "Billing >10 units of any combination of procedure codes for a single panel without a stated differential diagnosis.",
+    "Repeat germline testing of the same gene(s) within a lifetime unless a significant technical advancement justifies retesting."
+  ],
+  "Important criteria & exceptions": [
+    "Prior authorization is required for commercial payors.",
+    "Testing is considered medically necessary only once per lifetime for germline analysis, unless newer technology provides a clear advantage.",
+    "If the panel includes low‑penetrance or uncertain‑clinical‑utility genes, justification must explain expected impact on management.",
+    "Documentation must specify the exact genes included in the TruD MDS ASCVD panel and the laboratory performing the test."
+  ],
+  "Documentation required": {
+    "Document": "Medical necessity justification",
+    "Criterion": "Clinical and family history indicating elevated ASCVD risk that is likely polygenic",
+    "Condition/Indication": "Risk assessment for Atherosclerotic Cardiovascular Disease via gene expression profiling",
+    "Logic": "AND – must meet both clinical suspicion and need for multigene assessment",
+    "Threshold": "Presence of ≥1 first‑degree relative with premature ASCVD or documented personal risk factors not explained by conventional labs",
+    "Exception/Exclusion": "If a single‑gene test already covers the relevant risk variant, multigene panel is not indicated",
+    "Source": "Laboratory Management – Genetic Testing by Multigene Panels policy"
+  }
+}
+```
+
+Query: What are the rules for repeating this procedure
+
+S12
+
+```json
+{
+  "Query": {
+    "Question": "What are the rules for repeating this procedure?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+  ],
+  "Medical Necessity Indications": [
+    "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+    "Unremitting Neck Pain with Pseudoarthrosis",
+    "Radiculopathy with Pseudoarthrosis",
+    "Myelopathy with Pseudoarthrosis"
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Prior ACDF at the same level performed >6 months ago",
+    "Post‑operative imaging (performed ≥6 months after prior surgery) must demonstrate pseudoarthrosis or hardware malposition/failure",
+    "Symptoms must represent clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing)",
+    "Failure of conservative therapy: prescription‑strength analgesics/NSAIDs ± steroids AND a provider‑directed exercise program for ≥6 weeks (or, for radiculopathy, ≥2 of analgesics/PT, epidural steroid injection, or selective nerve root block) with < meaningful improvement",
+    "MRI/CT must be concordant with symptoms and show neural compression (herniated disc, cyst, stenosis, osteophytes) or cord compression as appropriate",
+    "Absence of unmanaged significant mental or behavioral health disorders (e.g., major depression, chronic pain syndrome, opioid use disorder)",
+    "Nicotine‑free status: either never‑smoker or abstinent from all nicotine products for ≥6 weeks prior to surgery, documented by objective cotinine testing"
+  ],
+  "Documentation required": [
+    {
+      "Document": "Post‑operative imaging (X‑ray, CT, or MRI) performed ≥6 months after the prior ACDF",
+      "Criterion": "Evidence of pseudoarthrosis or implant/structural graft failure",
+      "Condition/Indication": "All repeat ACDF indications",
+      "Logic": "AND",
+      "Threshold": "≥6 months post‑op",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.6"
+    },
+    {
+      "Document": "Clinical note documenting symptom severity and functional impairment",
+      "Criterion": "Daily pain or radicular/myelopathic symptoms causing functional limitation",
+      "Condition/Indication": "Unremitting neck pain, radiculopathy, or myelopathy with pseudoarthrosis",
+      "Logic": "AND",
+      "Threshold": "Clinically significant daily pain/disability",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.6"
+    },
+    {
+      "Document": "Physical examination findings consistent with the reported symptoms (e.g., dermatomal sensory loss, motor weakness, reflex changes, Hoffmann sign, gait disturbance)",
+      "Criterion": "Objective neurologic deficits correlating with imaging",
+      "Condition/Indication": "Radiculopathy or myelopathy with pseudoarthrosis",
+      "Logic": "AND",
+      "Threshold": "Presence of any listed exam finding",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.6"
+    },
+    {
+      "Document": "Record of failed conservative management (prescription analgesics/NSAIDs ± steroids for ≥6 weeks and PT program for ≥6 weeks, and/or epidural steroid injection/nerve root block where applicable)",
+      "Criterion": "Less than clinically meaningful improvement after the required therapy",
+      "Condition/Indication": "Unremitting neck pain, radiculopathy, or myelopathy with pseudoarthrosis",
+      "Logic": "AND",
+      "Threshold": "6‑week trial of each modality",
+      "Exception/Exclusion": "Unless contraindicated",
+      "Source": "CMM-601.6"
+    },
+    {
+      "Document": "Nicotine‑free verification (patient statement of never‑smoker status or cotinine test result within normal range)",
+      "Criterion": "No tobacco or nicotine use for ≥6 weeks prior to surgery",
+      "Condition/Indication": "All repeat ACDF indications",
+      "Logic": "AND",
+      "Threshold": "6‑week abstinence with objective testing if not a never‑smoker",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.6"
+    },
+    {
+      "Document": "Psychosocial assessment confirming absence of unmanaged significant mental/behavioral health disorders",
+      "Criterion": "No uncontrolled depression, chronic pain syndrome, secondary gain, opioid or alcohol use disorder",
+      "Condition/Indication": "All repeat ACDF indications",
+      "Logic": "AND",
+      "Threshold": "Documentation of stable/managed mental health status",
+      "Exception/Exclusion": "None",
+      "Source": "CMM-601.6"
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for performing this procedure to treat adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for performing this procedure to treat adjacent segment disease.",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    "Radiculopathy meeting all specified criteria",
+    "Myelopathy meeting all specified criteria"
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "≥6 months since prior cervical decompression or fusion at an adjacent level",
+    "Significant daily pain with functional impairment (e.g., inability to perform household chores, prolonged standing)",
+    "Unremitting radicular pain to shoulder girdle and/or upper extremity resulting in disability",
+    "Physical exam findings: dermatomal sensory deficit, motor deficit (biceps/triceps weakness), reflex changes, shoulder abduction relief sign, Spurling's maneuver, or radicular pain without concordant objective findings",
+    "Failure of ≥2 of the following conservative measures (unless contraindicated): 6 weeks of prescription‑strength analgesics/steroids/gabapentinoids/NSAIDs, 6 weeks of provider‑directed exercise program, epidural steroid injection or selective nerve root block at the same level",
+    "Plain cervical spine x‑rays (including flexion/extension lateral views) showing successful decompression and fusion at the prior operative level",
+    "MRI/CT demonstrating neural structure compression at the requested level caused by herniated disc, synovial/arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes, concordant with symptoms and exam",
+    "Absence of unmanaged significant mental/behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid or alcohol use disorder)",
+    "Nicotine‑free status: never smoker or abstinent from smoking/tobacco/nicotine replacement therapy ≥6 weeks prior to surgery, verified by objective cotinine testing (serum, urine, or saliva)",
+    "For Myelopathy: symptoms such as upper/lower extremity weakness, numbness, fine motor dysfunction, gait disturbance, new‑onset bowel/bladder dysfunction, or frequent falls; exam findings including grip‑release test, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, tandem walking ataxia, inverted brachial radial reflex, increased tone/spasticity, clonus, myelopathic hand; MRI/CT showing cervical spinal cord compression or stenosis concordant with clinical picture"
+  ],
+  "Documentation required": {
+    "Document": "Medical record review, plain cervical spine x‑rays (flexion/extension), MRI/CT of the cervical spine, records of conservative therapy (medication, PT/exercise, injections), objective cotinine test results, mental/behavioral health assessment",
+    "Criterion": "All criteria listed under Important criteria & exceptions",
+    "Condition/Indication": "Radiculopathy or Myelopathy due to adjacent segment disease",
+    "Logic": "AND across all required criteria; OR between radiculopathy and myelopathy pathways",
+    "Threshold": "≥6 months since prior surgery; ≥2 conservative therapies each for ≥6 weeks; nicotine abstinence ≥6 weeks; imaging findings concordant with symptoms",
+    "Exception/Exclusion": "Presence of unmanaged major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorder; active smoker without documented cotinine‑negative test",
+    "Source": "CMM-601.7: Adjacent Segment Disease (EviCore Guidelines V1.0.2026)"
+  }
+}
+```
+
+Query: What are the guidelines for performing this procedure to treat adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for performing an anterior cervical discectomy and fusion (CPT 22554) to treat adjacent segment disease?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "CMM-601: Anterior Cervical Discectomy and Fusion",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Radiculopathy",
+      "Criteria": [
+        "≥ 6 months since prior cervical decompression or fusion at an adjacent level",
+        "Daily pain causing functional impairment AND unremitting radicular pain to shoulder/upper extremity causing disability",
+        "Physical exam with any of: dermatomal sensory deficit, motor deficit (biceps/triceps), reflex changes, shoulder abduction relief sign, Spurling's maneuver, or radicular pain without concordant objective findings",
+        "Failure of ≥ 2 of the following (unless contraindicated): 6 weeks of prescription analgesics/NSAIDs/steroids/gabapentinoids, 6 weeks of provider‑directed exercise program, epidural steroid injection or selective nerve root block at the same level",
+        "Imaging: plain cervical X‑rays (including flexion/extension) showing successful prior fusion; MRI/CT demonstrating neural compression at the index level concordant with symptoms (herniated disc, cyst, stenosis, osteophytes)",
+        "No unmanaged significant mental/behavioral health disorder",
+        "Nicotine‑free status (never smoker or ≥ 6 weeks abstinent, documented by cotinine testing)"
+      ]
+    },
+    {
+      "Indication": "Myelopathy",
+      "Criteria": [
+        "Symptoms of upper/lower extremity weakness, numbness, pain, fine motor dysfunction, gait disturbance, new bowel/bladder dysfunction, or frequent falls",
+        "Physical exam with any of: grip‑and‑release weakness, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, tandem walking ataxia, inverted brachial radial reflex, increased tone/spasticity, clonus, myelopathic hand",
+        "MRI/CT showing cervical spinal cord compression or cervical spinal stenosis that correlates with clinical findings"
+      ]
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Time since prior surgery must be > 6 months",
+    "Conservative therapy must have been attempted and failed (≥ 2 modalities for ≥ 6 weeks each)",
+    "Imaging must demonstrate both prior successful fusion and new pathology at the adjacent level",
+    "Patients with unmanaged major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorder are excluded",
+    "Current smokers must have abstained ≥ 6 weeks with objective cotinine confirmation"
+  ],
+  "Documentation required": [
+    {
+      "Document": "Operative history",
+      "Criterion": "Time since prior cervical decompression/fusion",
+      "Condition/Indication": "Adjacent segment disease",
+      "Logic": "≥",
+      "Threshold": "6 months",
+      "Exception/Exclusion": "None",
+      "Source": "Medical record"
+    },
+    {
+      "Document": "Clinical notes detailing pain severity and functional impairment",
+      "Criterion": "Daily pain causing functional impairment",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "Clinically significant daily pain",
+      "Exception/Exclusion": "None",
+      "Source": "Provider progress notes"
+    },
+    {
+      "Document": "Physical examination findings",
+      "Criterion": "Neurologic deficits or positive provocative signs",
+      "Condition/Indication": "Radiculopathy or Myelopathy",
+      "Logic": "ANY",
+      "Threshold": "One of listed exam findings",
+      "Exception/Exclusion": "None",
+      "Source": "Exam documentation"
+    },
+    {
+      "Document": "Conservative treatment record",
+      "Criterion": "Failure of ≥ 2 non‑surgical modalities",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "6 weeks each",
+      "Exception/Exclusion": "Unless contraindicated",
+      "Source": "Therapy notes, pharmacy records, injection reports"
+    },
+    {
+      "Document": "Plain cervical spine X‑rays (including flexion/extension)",
+      "Criterion": "Successful prior fusion",
+      "Condition/Indication": "Adjacency verification",
+      "Logic": "AND",
+      "Threshold": "Documented solid fusion",
+      "Exception/Exclusion": "None",
+      "Source": "Radiology report"
+    },
+    {
+      "Document": "MRI or CT of cervical spine",
+      "Criterion": "Neural compression at requested level(s) concordant with symptoms",
+      "Condition/Indication": "Radiculopathy or Myelopathy",
+      "Logic": "AND",
+      "Threshold": "Presence of herniated disc, cyst, stenosis, osteophytes, or cord compression",
+      "Exception/Exclusion": "None",
+      "Source": "Radiology report"
+    },
+    {
+      "Document": "Mental/behavioral health assessment",
+      "Criterion": "Absence of unmanaged significant mental/behavioral health disorder",
+      "Condition/Indication": "All indications",
+      "Logic": "AND",
+      "Threshold": "No active major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorder",
+      "Exception/Exclusion": "Managed/treated conditions acceptable",
+      "Source": "Psychiatric/behavioral health notes"
+    },
+    {
+      "Document": "Nicotine use status",
+      "Criterion": "Nicotine‑free for ≥ 6 weeks or never smoker",
+      "Condition/Indication": "All indications",
+      "Logic": "AND",
+      "Threshold": "6 weeks abstinence",
+      "Exception/Exclusion": "Objective cotinine test required if former smoker",
+      "Source": "Cotinine lab result"
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for this procedure to treat adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for this procedure to treat adjacent segment disease?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    "Radiculopathy at an adjacent cervical level meeting all radiculopathy criteria",
+    "Myelopathy at an adjacent cervical level meeting all myelopathy criteria"
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Must be >6 months since prior cervical decompression or fusion at the adjacent level (radiculopathy only)",
+    "Failure of ≥2 conservative modalities (prescription analgesics, PT, epidural steroid injection) for ≥6 weeks each, unless contraindicated",
+    "Absence of unmanaged significant mental/behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorders)",
+    "Nicotine‑free status: never‑smoker or cessation ≥6 weeks verified by cotinine testing",
+    "Imaging must demonstrate successful prior fusion and neural compression at the index level concordant with symptoms"
+  ],
+  "Documentation required": [
+    {
+      "Document": "Prior cervical surgery date records",
+      "Criterion": "Greater than six (6) months since the prior cervical decompression or cervical fusion at an adjacent level",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "> 6 months",
+      "Exception/Exclusion": null,
+      "Source": "Greater than six (6) months since the prior cervical decompression or cervical fusion at an adjacent level"
+    },
+    {
+      "Document": "Clinical notes describing daily pain with functional impairment",
+      "Criterion": "Significant level of pain on a daily basis defined as clinically significant functional impairment",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Symptoms include BOTH of the following: significant level of pain on a daily basis defined as clinically significant functional impairment"
+    },
+    {
+      "Document": "Clinical notes describing unremitting radicular pain to shoulder girdle/upper extremity causing disability",
+      "Criterion": "Unremitting radicular pain to shoulder girdle and/or upper extremity resulting in disability",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Symptoms include BOTH of the following: ... unremitting radicular pain to shoulder girdle and/or upper extremity resulting in disability"
+    },
+    {
+      "Document": "Physical examination report showing any listed radiculopathy findings",
+      "Criterion": "Physical exam findings include ANY of the following: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective findings",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Physical exam findings include ANY of the following: dermatomal sensory deficit …"
+    },
+    {
+      "Document": "Records of conservative therapy (prescription analgesics, PT, epidural steroid injection) demonstrating ≥2 modalities each for ≥6 weeks",
+      "Criterion": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated): prescription strength analgesics, steroids, gabapentinoids, NSAIDs for six (6) weeks; provider‑directed exercise program for six (6) weeks; epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s)",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "≥2 modalities, each ≥ 6 weeks",
+      "Exception/Exclusion": "unless contraindicated",
+      "Source": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated): … for six (6) weeks"
+    },
+    {
+      "Document": "Plain cervical spine x‑rays (including flexion/extension) showing successful decompression and fusion at the prior operative level",
+      "Criterion": "Plain x‑rays of the cervical spine (including flexion/extension lateral views) and advanced diagnostic imaging show successful decompression and fusion at the previous operative level",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Plain x‑rays of the cervical spine … show successful decompression and fusion at the previous operative level"
+    },
+    {
+      "Document": "MRI/CT of the index level demonstrating neural structure compression (herniated disc, cyst, stenosis, osteophytes) concordant with symptoms",
+      "Criterion": "MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by any of the following: herniated disc(s), synovial cyst or arachnoid cyst, central/lateral/foraminal stenosis, osteophytes",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "MRI/CT shows neural structure compression at the requested level(s) … caused by ANY of the following: herniated disc(s) … osteophytes"
+    },
+    {
+      "Document": "Mental/behavioral health assessment confirming no unmanaged significant disorders",
+      "Criterion": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)"
+    },
+    {
+      "Document": "Nic
+
+Query: What are the guidelines for conducting this procedure to treat adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for conducting this procedure to treat adjacent segment disease?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    "Radiculopathy at an adjacent cervical level meeting all criteria listed under the Radiculopathy pathway.",
+    "Myelopathy at an adjacent cervical level meeting all criteria listed under the Myelopathy pathway."
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "Conservative therapy must have failed with at least two of three modalities (medication, PT, injection) unless contraindicated.",
+    "Patient must have no unmanaged significant mental or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid/alcohol use disorder).",
+    "Patient must be nicotine‑free (never‑smoker or abstinent ≥6 weeks) with objective cotinine verification."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Prior cervical surgery date documentation",
+      "Criterion": "Greater than six (6) months since the prior cervical decompression or cervical fusion at an adjacent level",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "> 6 months",
+      "Exception/Exclusion": null,
+      "Source": "Greater than six (6) months since the prior cervical decompression or cervical fusion at an adjacent level"
+    },
+    {
+      "Document": "Clinical notes describing daily functional pain and disabling radicular pain",
+      "Criterion": "Symptoms include BOTH significant daily pain causing functional impairment AND unremitting radicular pain to shoulder girdle/upper extremity resulting in disability",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Symptoms include BOTH of the following: significant level of pain on a daily basis defined as clinically significant functional impairment ...; unremitting radicular pain to shoulder girdle and/or upper extremity resulting in disability"
+    },
+    {
+      "Document": "Physical exam note showing any required finding",
+      "Criterion": "Physical exam findings include ANY of the listed radiculopathy findings (dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective findings)",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "OR",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "Physical exam findings include ANY of the following: dermatomal sensory deficit ... motor deficit (e.g., biceps, triceps weakness) ... reflex changes ... shoulder abduction relief sign ... nerve root tension sign (e.g., Spurling's maneuver) ... unremitting radicular pain to shoulder girdle and/or upper extremity without concordant objective physical exam findings"
+    },
+    {
+      "Document": "Records of conservative therapy (medications, PT, injections) showing at least two modalities for ≥6 weeks",
+      "Criterion": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated): prescription‑strength analgesics/steroids/gabapentinoids/NSAIDs for six (6) weeks; provider‑directed exercise program for six (6) weeks; epidural steroid injection(s) or selective nerve root block(s) at the same level(s)",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND",
+      "Threshold": "≥ 6 weeks",
+      "Exception/Exclusion": "unless contraindicated",
+      "Source": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated): prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks; provider-directed exercise program ... for six (6) weeks; epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery"
+    },
+    {
+      "Document": "Plain cervical spine x‑rays (including flexion/extension) and advanced imaging demonstrating successful prior decompression and fusion",
+      "Criterion": "Plain x‑rays of the cervical spine (including flexion/extension lateral views) and advanced diagnostic imaging show successful decompression and fusion at the previous operative level",
+      "Condition/Ind
+
+Query: What are the guidelines for repeating this procedure
+
+S12
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for repeating this procedure?",
+    "CPT": "22554",
+    "Procedure_name": "Arthrodesis, Anterior Interbody Technique, Including Minimal Discectomy To Prepare Interspace (Other Than For Decompression); Cervical Below C2"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Malposition or failure of implant, instrumentation, or structural bone graft",
+      "Criteria": [
+        "Post-operative imaging must show malposition or failure of the implant, instrumentation, or structural bone graft.",
+        "Examples include migration, pedicle screw breakage, pedicle screw loosening, dislodged hooks, rod breakage, rod bending, rod loosening, loss of curve correction, or decompensation."
+      ],
+      "Logic": "Repeat ACDF is medically necessary when this indication is present and the associated criterion is met."
+    },
+    {
+      "Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Criteria": [
+        "The prior ACDF at the same level occurred more than 6 months before the requested repeat procedure.",
+        "The individual has significant daily pain causing clinically significant functional impairment, such as inability to perform household chores or prolonged standing.",
+        "Post-operative physical examination findings are concordant with the individual's symptoms.",
+        "There has been less than clinically meaningful improvement with both prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks and a provider-directed exercise program for 6 weeks, unless contraindicated.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT findings are concordant with the individual's symptoms.",
+        "There is no unmanaged significant mental or behavioral health disorder.",
+        "Nicotine-free status is documented as either never-smoking or abstinence from smoking, smokeless tobacco, and/or nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing."
+      ],
+      "Logic": "All listed criteria must be met."
+    },
+    {
+      "Indication": "Radiculopathy with pseudoarthrosis",
+      "Criteria": [
+        "The prior ACDF at the same level occurred more than 6 months before the requested repeat procedure.",
+        "Symptoms include both significant daily pain causing clinically significant functional impairment and unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability.",
+        "Physical examination includes any of the following: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign such as Spurling's maneuver, or unremitting radicular pain to the shoulder girdle and/or upper extremity without concordant objective physical examination findings.",
+        "There has been less than clinically meaningful improvement with at least two of the following, unless contraindicated: prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks; a provider-directed exercise program for 6 weeks; or epidural steroid injection(s) or selective nerve root block(s) at the same level or levels as the requested surgery.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT shows concordant neural structure compression at the requested level or levels that is concordant with the symptoms and physical examination findings and is caused by retained or recurrent herniated disc material, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+        "There is no unmanaged significant mental or behavioral health disorder.",
+        "Nicotine-free status is documented as either never-smoking or abstinence from smoking, smokeless tobacco, and/or nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing."
+      ],
+      "Logic": "All listed criteria must be met; the physical examination findings are an ANY-of list, and at least two conservative treatment modalities are required.",
+      "Threshold": "More than 6 months since prior ACDF; conservative treatment for 6 weeks; imaging at least 6 months after prior fusion; at least 2 qualifying treatments."
+    },
+    {
+      "Indication": "Myelopathy with pseudoarthrosis",
+      "Criteria": [
+        "The prior ACDF at the same level occurred more than 6 months before the requested repeat procedure.",
+        "Symptoms include any of the following: upper or lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+        "Physical examination includes any of the following: grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, ataxia on tandem walking, inverted brachial radial reflex, increased muscle tone or spasticity, clonus, or myelopathic hand.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT findings are concordant with the individual's symptoms and physical examination findings and show cervical spinal cord compression or cervical spinal stenosis."
+      ],
+      "Logic": "All listed categories must be met; at least one qualifying symptom and at least one qualifying physical examination finding are required, and imaging must show either cervical spinal cord compression or cervical spinal stenosis.",
+      "Threshold": "More than 6 months since prior ACDF; imaging at least 6 months after prior fusion."
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "The policy addresses repeat ACDF at the same level.",
+    "Repeat ACDF is medically necessary for any of the four listed indications only when all associated criteria for the applicable indication are met.",
+    "For unremitting neck pain with pseudoarthrosis, both medication-based treatment and a provider-directed exercise program must generally have been tried for 6 weeks, unless contraindicated.",
+    "For radiculopathy with pseudoarthrosis, at least two of the three specified conservative treatment categories must generally have been tried, unless contraindicated.",
+    "Nicotine-free status may be established by never-smoking or by at least 6 weeks of abstinence before surgery with objective cotinine testing in the normal range for the applicable testing method and laboratory.",
+    "The unremitting neck pain, radiculopathy, and myelopathy pseudoarthrosis indications require imaging performed no less than 6 months after the prior cervical fusion.",
+    "The pseudoarthrosis indications require concordance among symptoms, physical examination findings, and applicable MRI or CT findings.",
+    "Unmanaged significant mental or behavioral health disorders, including major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, or alcohol use disorder, are exclusionary for the neck pain and radiculopathy pseudoarthrosis indications."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Operative history and prior ACDF records identifying the prior surgical level and date",
+      "Criterion": "The repeat procedure is at the same level and, for pseudoarthrosis indications, more than 6 months have elapsed since the prior ACDF.",
+      "Condition/Indication": "All repeat ACDF indications; specifically unremitting neck pain, radiculopathy, or myelopathy with pseudoarthrosis",
+      "Logic": "Required for the applicable indication.",
+      "Threshold": "> 6 months since prior ACDF at the same level",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Repeat ACDF at the Same Level; pseudoarthrosis criteria require greater than 6 months since prior ACDF."
+    },
+    {
+      "Document": "Post-operative imaging report showing implant, instrumentation, or structural bone graft malposition or failure",
+      "Criterion": "Imaging demonstrates malposition or failure, such as migration, hardware breakage or loosening, dislodged hooks, rod failure, loss of curve correction, or decompensation.",
+      "Condition/Indication": "Malposition or failure of implant/instrumentation or structural bone graft",
+      "Logic": "This indication requires the imaging finding.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative imaging must show evidence of malposition or failure."
+    },
+    {
+      "Document": "Clinical history documenting daily neck pain and functional impairment",
+      "Criterion": "Significant daily pain causes clinically significant functional impairment.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required in addition to all other criteria for this indication.",
+      "Threshold": "None stated; examples include inability to perform household chores or prolonged standing.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Unremitting neck pain with pseudoarthrosis."
+    },
+    {
+      "Document": "Post-operative physical examination report",
+      "Criterion": "Physical examination findings are concordant with the individual's symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative physical exam findings must be concordant."
+    },
+    {
+      "Document": "Treatment records for prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs, plus the provider-directed exercise program",
+      "Criterion": "Less than clinically meaningful improvement after both medication treatment and a provider-directed exercise program.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Both treatment categories are required unless contraindicated.",
+      "Threshold": "6 weeks of medication treatment and 6 weeks of provider-directed exercise.",
+      "Exception/Exclusion": "Either treatment may be omitted if contraindicated.",
+      "Source": "CMM-601.6: Conservative treatment requirements for unremitting neck pain with pseudoarthrosis."
+    },
+    {
+      "Document": "Post-operative imaging report demonstrating pseudoarthrosis",
+      "Criterion": "Imaging shows pseudoarthrosis at the requested level or levels.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "Imaging performed no less than 6 months after prior cervical fusion.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative imaging must show pseudoarthrosis."
+    },
+    {
+      "Document": "Post-operative MRI or CT report",
+      "Criterion": "MRI or CT findings are concordant with the individual's symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative MRI/CT findings must be concordant with symptoms."
+    },
+    {
+      "Document": "Clinical history and physical examination report documenting radiculopathy",
+      "Criterion": "Both significant daily function-limiting pain and unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability are present; examination documents at least one listed finding.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Both symptom categories are required; at least one qualifying examination finding is required.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "The policy permits unremitting radicular pain without concordant objective physical examination findings as one listed physical examination criterion.",
+      "Source": "CMM-601.6: Radiculopathy with pseudoarthrosis."
+    },
+    {
+      "Document": "Records of conservative treatment, including medications, provider-directed exercise, epidural steroid injection(s), and/or selective nerve root block(s)",
+      "Criterion": "Less than clinically meaningful improvement with qualifying conservative treatment.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "At least two of the three treatment categories are required unless contraindicated.",
+      "Threshold": "Medication treatment for 6 weeks; provider-directed exercise for 6 weeks; injections or selective nerve root blocks at the requested level or levels.",
+      "Exception/Exclusion": "Treatment may be omitted if contraindicated.",
+      "Source": "CMM-601.6: Radiculopathy with pseudoarthrosis conservative-treatment criteria."
+    },
+    {
+      "Document": "Post-operative imaging report demonstrating pseudoarthrosis",
+      "Criterion": "Imaging shows pseudoarthrosis at the requested level or levels.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "Imaging performed no less than 6 months after prior cervical fusion.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative imaging must show pseudoarthrosis."
+    },
+    {
+      "Document": "Post-operative MRI or CT report",
+      "Criterion": "Imaging shows concordant neural structure compression caused by retained or recurrent disc herniation, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Compression must be concordant with symptoms and physical examination findings.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: MRI/CT neural compression criteria for radiculopathy with pseudoarthrosis."
+    },
+    {
+      "Document": "Clinical history documenting myelopathic symptoms",
+      "Criterion": "At least one qualifying symptom is present, such as extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "At least one qualifying symptom is required.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Myelopathy with pseudoarthrosis symptom criteria."
+    },
+    {
+      "Document": "Physical examination report documenting myelopathic findings",
+      "Criterion": "At least one qualifying finding is present, including grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, tandem-walking ataxia, inverted brachial radial reflex, increased tone or spasticity, clonus, or myelopathic hand.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "At least one qualifying physical examination finding is required.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Myelopathy with pseudoarthrosis physical examination criteria."
+    },
+    {
+      "Document": "Post-operative imaging report demonstrating pseudoarthrosis",
+      "Criterion": "Imaging shows pseudoarthrosis at the requested level or levels.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "Imaging performed no less than 6 months after prior cervical fusion.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: Post-operative imaging must show pseudoarthrosis."
+    },
+    {
+      "Document": "Post-operative MRI or CT report",
+      "Criterion": "Imaging shows findings concordant with symptoms and physical examination findings and demonstrates cervical spinal cord compression or cervical spinal stenosis.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "Concordance is required; either cord compression or cervical spinal stenosis must be present.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "None stated.",
+      "Source": "CMM-601.6: MRI/CT criteria for myelopathy with pseudoarthrosis."
+    },
+    {
+      "Document": "Mental and behavioral health assessment or documentation",
+      "Criterion": "No unmanaged significant mental or behavioral health disorder is present.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Required for these indications.",
+      "Threshold": "None stated.",
+      "Exception/Exclusion": "Examples of exclusionary unmanaged disorders include major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, and alcohol use disorder.",
+      "Source": "CMM-601.6: Absence of unmanaged significant mental and behavioral health disorders."
+    },
+    {
+      "Document": "Nicotine-use history and, when applicable, objective cotinine test results",
+      "Criterion": "Documentation establishes nicotine-free status.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Either the individual is a never-smoker or has abstained from smoking, smokeless tobacco, and/or nicotine replacement therapy with objective testing.",
+      "Threshold": "At least 6 weeks before planned surgery; cotinine must be within the normal range for the testing method and laboratory.",
+      "Exception/Exclusion": "No cotinine testing is specified for an individual documented as a never-smoker.",
+      "Source": "CMM-601.6: Nicotine-free status requirements."
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for a repeat of this procedure
+
+S12
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for a repeat of this procedure?",
+    "CPT": "22548",
+    "Procedure_name": "Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis), with or without excision of odontoid process"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Malposition or failure of implant/instrumentation or structural bone graft",
+      "Criteria": [
+        "Post-operative imaging must show malposition or failure of the implant, instrumentation, or structural bone graft."
+      ],
+      "Examples": [
+        "Migration",
+        "Pedicle screw breakage",
+        "Pedicle screw loosening",
+        "Dislodged hooks",
+        "Rod breakage",
+        "Rod bending",
+        "Rod loosening",
+        "Loss of curve correction",
+        "Decompensation"
+      ],
+      "Logic": "Required indication; no additional criteria are specified in the policy."
+    },
+    {
+      "Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months since the prior ACDF at the same level.",
+        "Significant daily pain causing clinically significant functional impairment.",
+        "Post-operative physical examination findings are concordant with symptoms.",
+        "Less than clinically meaningful improvement with both prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks and a provider-directed exercise program for 6 weeks, unless contraindicated.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level.",
+        "Post-operative MRI or CT findings are concordant with symptoms.",
+        "No unmanaged significant mental or behavioral health disorders.",
+        "Nicotine-free status is documented."
+      ],
+      "Logic": "All listed criteria are required.",
+      "Thresholds": [
+        "> 6 months since prior ACDF",
+        "6 weeks of medication-based conservative treatment",
+        "6 weeks of provider-directed exercise",
+        "Imaging at least 6 months after prior fusion"
+      ]
+    },
+    {
+      "Indication": "Radiculopathy with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months since the prior ACDF at the same level.",
+        "Both significant daily pain causing clinically significant functional impairment and unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability.",
+        "Physical examination demonstrates at least one qualifying finding: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective physical examination findings.",
+        "Less than clinically meaningful improvement with at least 2 of the following, unless contraindicated: prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks; provider-directed exercise for 6 weeks; epidural steroid injection(s) or selective nerve root block(s) at the same level(s) as the requested surgery.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level.",
+        "Post-operative MRI or CT shows concordant neural structure compression caused by herniated disc material, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+        "No unmanaged significant mental or behavioral health disorders.",
+        "Nicotine-free status is documented."
+      ],
+      "Logic": "All category requirements are required; physical examination requires any one listed finding; conservative treatment requires at least 2 of 3 treatment categories.",
+      "Thresholds": [
+        "> 6 months since prior ACDF",
+        "6 weeks for medication-based treatment",
+        "6 weeks for provider-directed exercise",
+        "At least 6 months after prior fusion for imaging"
+      ]
+    },
+    {
+      "Indication": "Myelopathy with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months since the prior ACDF at the same level.",
+        "At least one symptom: upper or lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+        "At least one qualifying physical examination finding: grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, ataxia on tandem walking, inverted brachial radial reflex, increased muscle tone or spasticity, clonus, or myelopathic hand.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion shows pseudoarthrosis at the requested level.",
+        "Post-operative MRI or CT findings are concordant with symptoms and physical examination findings and show either cervical spinal cord compression or cervical spinal stenosis."
+      ],
+      "Logic": "All category requirements are required; symptoms require any one listed symptom and physical examination requires any one listed finding; imaging requires either cord compression or cervical stenosis."
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "The policy addresses repeat ACDF at the same level.",
+    "For the pseudoarthrosis indications, imaging must be performed no less than 6 months after the prior cervical fusion.",
+    "Conservative treatment requirements apply unless contraindicated.",
+    "Nicotine-free status may be documented by either never-smoking or abstinence from smoking, smokeless tobacco, and nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing within the normal range.",
+    "The policy requires absence of unmanaged significant mental or behavioral health disorders for the unremitting neck pain and radiculopathy indications."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Post-operative imaging report documenting implant, instrumentation, or structural bone graft malposition or failure.",
+      "Criterion": "Post-operative imaging shows evidence of malposition or failure.",
+      "Condition/Indication": "Malposition or failure of implant/instrumentation or structural bone graft",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 16: \"Post-operative imaging shows evidence of malposition or failure of the implant/instrumentation or structural bone graft.\""
+    },
+    {
+      "Document": "Operative history identifying the date and level of the prior ACDF.",
+      "Criterion": "More than 6 months have elapsed since the prior ACDF at the same level.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis; myelopathy with pseudoarthrosis",
+      "Logic": "AND with all other applicable criteria.",
+      "Threshold": "> 6 months",
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, pp. 16-18: \"Greater than six (6) months since the prior anterior cervical discectomy and fusion (ACDF) at the same level.\""
+    },
+    {
+      "Document": "Clinical history documenting significant daily pain and functional impairment.",
+      "Criterion": "Pain is clinically significant and impairs function, such as inability to perform household chores or prolonged standing.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Required; for radiculopathy, AND with unremitting disabling radicular pain.",
+      "Threshold": "Daily pain with clinically significant functional impairment",
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, pp. 16-17: \"significant level of pain on a daily basis defined as clinically significant functional impairment.\""
+    },
+    {
+      "Document": "Physical examination report documenting concordant findings.",
+      "Criterion": "Post-operative physical examination findings are concordant with symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "AND with all other criteria.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 16: \"Post-operative physical exam findings are concordant with the individual's symptoms.\""
+    },
+    {
+      "Document": "Treatment records for prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs, plus provider-directed exercise records.",
+      "Criterion": "Less than clinically meaningful improvement with both medication treatment and provider-directed exercise.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Both treatment categories required unless contraindicated.",
+      "Threshold": "6 weeks of medication treatment AND 6 weeks of provider-directed exercise",
+      "Exception/Exclusion": "Requirements do not apply when contraindicated.",
+      "Source": "CMM-601.6, p. 16: \"Less than clinically meaningful improvement with BOTH\" medication treatment and provider-directed exercise for 6 weeks."
+    },
+    {
+      "Document": "Post-operative imaging report showing pseudoarthrosis at the requested level.",
+      "Criterion": "Imaging demonstrates pseudoarthrosis at the requested level.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis; myelopathy with pseudoarthrosis",
+      "Logic": "AND with the applicable clinical and imaging criteria.",
+      "Threshold": "Imaging performed no less than 6 months after prior cervical fusion",
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, pp. 16-18: \"Post-operative imaging ... shows pseudoarthrosis at the requested level(s).\""
+    },
+    {
+      "Document": "MRI or CT report showing findings concordant with the patient's symptoms.",
+      "Criterion": "Post-operative MRI or CT findings are concordant with symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "AND with all other criteria.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 16: \"Post-operative MRI/CT findings are concordant with the individual's symptoms.\""
+    },
+    {
+      "Document": "Clinical history and examination documenting radicular pain, disability, and objective or qualifying examination findings.",
+      "Criterion": "Both significant daily pain with functional impairment and unremitting disabling radicular pain are present; examination shows at least one listed radiculopathy finding.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Both pain requirements required; any one qualifying physical examination finding is sufficient.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 17: radiculopathy symptoms and qualifying physical examination findings."
+    },
+    {
+      "Document": "Records of conservative treatment, including medications, provider-directed exercise, and/or epidural steroid injection or selective nerve root block.",
+      "Criterion": "Less than clinically meaningful improvement with at least 2 of 3 treatment categories.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "At least 2 of 3 required unless contraindicated.",
+      "Threshold": "6 weeks for medication treatment; 6 weeks for provider-directed exercise",
+      "Exception/Exclusion": "Treatment requirements do not apply when contraindicated; injections or nerve root blocks must be performed at the same level(s) as the requested surgery.",
+      "Source": "CMM-601.6, p. 17: \"Less than clinically meaningful improvement with at least TWO\" listed treatments."
+    },
+    {
+      "Document": "MRI or CT report showing concordant neural structure compression at the requested level.",
+      "Criterion": "Compression is caused by retained or recurrent disc herniation, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "AND with pseudoarthrosis and clinical concordance; any one listed cause is sufficient.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 17: post-operative MRI/CT must show concordant neural structure compression caused by a listed condition."
+    },
+    {
+      "Document": "Clinical history documenting myelopathic symptoms.",
+      "Criterion": "At least one qualifying symptom is present: extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "Any one listed symptom required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 18: listed myelopathy symptoms."
+    },
+    {
+      "Document": "Neurologic physical examination documenting at least one qualifying myelopathic finding.",
+      "Criterion": "At least one listed finding is present, including hyperreflexia, Hoffmann sign, Babinski sign, ataxia, spasticity, clonus, or myelopathic hand.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "Any one listed physical examination finding required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 18: listed myelopathic physical examination findings."
+    },
+    {
+      "Document": "MRI or CT report showing findings concordant with symptoms and examination and demonstrating cervical spinal cord compression or cervical spinal stenosis.",
+      "Criterion": "Imaging demonstrates concordant cord compression or stenosis.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "AND with pseudoarthrosis and clinical findings; either cord compression or cervical spinal stenosis is sufficient.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6, p. 18: imaging must show findings caused by either cervical spinal cord compression or cervical spinal stenosis."
+    },
+    {
+      "Document": "Behavioral health and medical record documentation addressing significant mental or behavioral health disorders.",
+      "Criterion": "Absence of unmanaged significant mental or behavioral health disorders, including major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, or alcohol use disorder.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": "The policy specifies absence of unmanaged disorders.",
+      "Source": "CMM-601.6, pp. 16-17: \"Absence of unmanaged significant mental and/or behavioral health disorders.\""
+    },
+    {
+      "Document": "Nicotine-use history and, when applicable, objective cotinine test results.",
+      "Criterion": "Documentation that the individual is nicotine-free.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Either never-smoker status OR qualifying abstinence with testing.",
+      "Threshold": "At least 6 weeks before planned surgery; cotinine testing within the normal range",
+      "Exception/Exclusion": "Acceptable documentation is either never-smoker status or abstinence from smoking, smokeless tobacco, and nicotine replacement therapy validated by serum, urinary, or saliva cotinine testing.",
+      "Source": "CMM-601.6, pp. 16-17: nicotine-free status requirements."
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for a repeat of this procedure
+
+S12
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for a repeat of this procedure?",
+    "CPT": "22548",
+    "Procedure_name": "Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis), with or without excision of odontoid process"
+  },
+  "Prior auth required": "AddOn",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Malposition or failure of implant/instrumentation or structural bone graft",
+      "Criteria": [
+        "Post-operative imaging must show evidence of malposition or failure of the implant, instrumentation, or structural bone graft.",
+        "Examples include migration, pedicle screw breakage or loosening, dislodged hooks, rod breakage, rod bending or loosening, loss of curve correction, or decompensation."
+      ],
+      "Logic": "Imaging evidence is required."
+    },
+    {
+      "Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months must have elapsed since the prior ACDF at the same level.",
+        "Daily significant pain must cause clinically significant functional impairment.",
+        "Post-operative physical examination findings must be concordant with the individual's symptoms.",
+        "There must be less than clinically meaningful improvement with both prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks and a provider-directed exercise program for 6 weeks, unless contraindicated.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion must show pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT findings must be concordant with the individual's symptoms.",
+        "There must be no unmanaged significant mental or behavioral health disorder.",
+        "Nicotine-free status must be documented either by never-smoking or by abstinence from smoking, smokeless tobacco, and nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing."
+      ],
+      "Logic": "All criteria are required."
+    },
+    {
+      "Indication": "Radiculopathy with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months must have elapsed since the prior ACDF at the same level.",
+        "Symptoms must include both significant daily pain causing clinically significant functional impairment and unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability.",
+        "Physical examination must show at least one listed finding: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective physical examination findings.",
+        "There must be less than clinically meaningful improvement with at least two of the following, unless contraindicated: prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs for 6 weeks; provider-directed exercise for 6 weeks; or epidural steroid injection(s) or selective nerve root block(s) at the requested level or levels.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion must show pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT must show concordant neural structure compression caused by retained or recurrent disc herniation, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+        "There must be no unmanaged significant mental or behavioral health disorder.",
+        "Nicotine-free status must be documented either by never-smoking or by abstinence from smoking, smokeless tobacco, and nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing."
+      ],
+      "Logic": "All listed category requirements are required; within the physical examination findings, at least one finding is required; within the treatment category, at least two treatments are required."
+    },
+    {
+      "Indication": "Myelopathy with pseudoarthrosis",
+      "Criteria": [
+        "More than 6 months must have elapsed since the prior ACDF at the same level.",
+        "Symptoms must include at least one of the following: upper or lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+        "Physical examination must show at least one myelopathic finding, including grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, ataxia on tandem walking, inverted brachial radial reflex, increased muscle tone or spasticity, clonus, or myelopathic hand.",
+        "Post-operative imaging performed at least 6 months after the prior cervical fusion must show pseudoarthrosis at the requested level or levels.",
+        "Post-operative MRI or CT findings must be concordant with the symptoms and physical examination findings and must show cervical spinal cord compression or cervical spinal stenosis."
+      ],
+      "Logic": "All category requirements are required; at least one symptom and at least one physical examination finding are required."
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "The guideline addresses repeat ACDF at the same level.",
+    "Repeat surgery is considered medically necessary when performed for any of the listed indications and all associated criteria for that indication are met.",
+    "The 6-month postoperative imaging requirement applies to pseudoarthrosis indications.",
+    "For unremitting neck pain with pseudoarthrosis, failure of both medication-based treatment and a provider-directed exercise program is required, unless contraindicated.",
+    "For radiculopathy with pseudoarthrosis, failure of at least two listed conservative treatments is required, unless contraindicated.",
+    "Nicotine-free status may be established by never-smoking or by at least 6 weeks of preoperative abstinence validated with objective cotinine testing.",
+    "The guideline requires absence of unmanaged significant mental or behavioral health disorders for the unremitting neck pain and radiculopathy indications."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Post-operative imaging report demonstrating implant, instrumentation, or structural bone graft malposition or failure.",
+      "Criterion": "Post-operative imaging shows evidence of malposition or failure.",
+      "Condition/Indication": "Malposition or failure of implant/instrumentation or structural bone graft",
+      "Logic": "Required for this indication.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Post-operative imaging shows evidence of malposition or failure of the implant/instrumentation or structural bone graft.\""
+    },
+    {
+      "Document": "Operative history documenting the date and level of the prior ACDF.",
+      "Criterion": "More than 6 months since the prior ACDF at the same level.",
+      "Condition/Indication": "Unremitting neck pain, radiculopathy, or myelopathy with pseudoarthrosis",
+      "Logic": "Required for all pseudoarthrosis indications.",
+      "Threshold": "> 6 months",
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Greater than six (6) months since the prior anterior cervical discectomy and fusion (ACDF) at the same level.\""
+    },
+    {
+      "Document": "Clinical history describing daily pain and the resulting functional impairment.",
+      "Criterion": "Significant daily pain causes clinically significant functional impairment.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Required for both indications.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"significant level of pain on a daily basis defined as clinically significant functional impairment.\""
+    },
+    {
+      "Document": "Post-operative physical examination report documenting findings concordant with symptoms.",
+      "Criterion": "Physical examination findings are concordant with symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Post-operative physical exam findings are concordant with the individual's symptoms.\""
+    },
+    {
+      "Document": "Treatment records for prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs, plus provider-directed exercise records.",
+      "Criterion": "Less than clinically meaningful improvement with both medication treatment and a provider-directed exercise program.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Both treatment categories are required.",
+      "Threshold": "6 weeks for medication treatment and 6 weeks for provider-directed exercise",
+      "Exception/Exclusion": "Treatment requirement does not apply when contraindicated.",
+      "Source": "CMM-601.6: \"Less than clinically meaningful improvement with BOTH... [medications] for six (6) weeks [and] provider-directed exercise program... for six (6) weeks.\""
+    },
+    {
+      "Document": "Post-operative imaging report showing pseudoarthrosis at the requested level or levels.",
+      "Criterion": "Imaging demonstrates pseudoarthrosis.",
+      "Condition/Indication": "Unremitting neck pain, radiculopathy, or myelopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": "Imaging performed no less than 6 months after the prior cervical fusion",
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Post-operative imaging (performed at no less than six (6) months after the prior cervical fusion) shows pseudoarthrosis at the requested level(s).\""
+    },
+    {
+      "Document": "Post-operative MRI or CT report demonstrating findings concordant with symptoms.",
+      "Criterion": "MRI or CT findings are concordant with symptoms.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Post-operative MRI/CT findings are concordant with the individual's symptoms.\""
+    },
+    {
+      "Document": "Clinical history and examination documenting radicular symptoms and disability.",
+      "Criterion": "Unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Required in addition to significant daily pain and functional impairment.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Symptoms include BOTH... significant level of pain on a daily basis... [and] unremitting radicular pain... resulting in disability.\""
+    },
+    {
+      "Document": "Neurologic examination report documenting at least one qualifying physical finding.",
+      "Criterion": "Physical examination demonstrates a qualifying neurologic or radicular finding.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "At least one listed finding is required.",
+      "Threshold": null,
+      "Exception/Exclusion": "Unremitting radicular pain without concordant objective findings is itself listed as an acceptable finding.",
+      "Source": "CMM-601.6: \"Physical exam findings include ANY of the following.\""
+    },
+    {
+      "Document": "Records of conservative treatment and/or injections.",
+      "Criterion": "Less than clinically meaningful improvement with at least two listed treatments.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "At least two of the three treatment categories are required.",
+      "Threshold": "6 weeks for medication treatment and provider-directed exercise",
+      "Exception/Exclusion": "Treatment requirement does not apply when contraindicated; injections must be performed at the same level or levels as the requested surgery.",
+      "Source": "CMM-601.6: \"Less than clinically meaningful improvement with at least TWO... [treatments].\""
+    },
+    {
+      "Document": "Post-operative MRI or CT report showing concordant neural structure compression.",
+      "Criterion": "Imaging demonstrates neural structure compression caused by disc herniation, cyst, stenosis, or osteophytes.",
+      "Condition/Indication": "Radiculopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": "Compression must be concordant with symptoms and physical examination findings.",
+      "Source": "CMM-601.6: \"Post-operative MRI/CT shows neural structure compression... caused by... herniated disc(s), synovial cyst or arachnoid cyst, central/lateral/foraminal stenosis, [or] osteophytes.\""
+    },
+    {
+      "Document": "Clinical history documenting qualifying myelopathic symptoms.",
+      "Criterion": "At least one qualifying myelopathic symptom is present.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "At least one symptom is required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Symptoms include ANY of the following.\""
+    },
+    {
+      "Document": "Neurologic examination documenting at least one qualifying myelopathic sign.",
+      "Criterion": "At least one qualifying myelopathic physical examination finding is present.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "At least one finding is required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Physical exam findings include ANY of the following.\""
+    },
+    {
+      "Document": "Post-operative MRI or CT report documenting concordant cervical cord compression or cervical spinal stenosis.",
+      "Criterion": "Imaging findings are concordant with symptoms and examination findings and show cervical spinal cord compression or cervical spinal stenosis.",
+      "Condition/Indication": "Myelopathy with pseudoarthrosis",
+      "Logic": "Required.",
+      "Threshold": null,
+      "Exception/Exclusion": null,
+      "Source": "CMM-601.6: \"Post-operative MRI/CT shows findings that are concordant... and that are caused by EITHER... cervical spinal cord compression [or] cervical spinal stenosis.\""
+    },
+    {
+      "Document": "Behavioral health and substance-use assessment or relevant clinical documentation.",
+      "Criterion": "Absence of unmanaged significant mental or behavioral health disorders.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Required for both indications.",
+      "Threshold": null,
+      "Exception/Exclusion": "Examples include major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, and alcohol use disorder.",
+      "Source": "CMM-601.6: \"Absence of unmanaged significant mental and/or behavioral health disorders.\""
+    },
+    {
+      "Document": "Nicotine-use history and, when applicable, objective cotinine test results.",
+      "Criterion": "Documentation of nicotine-free status.",
+      "Condition/Indication": "Unremitting neck pain with pseudoarthrosis; radiculopathy with pseudoarthrosis",
+      "Logic": "Either never-smoker status or documented abstinence with objective testing is required.",
+      "Threshold": "At least 6 weeks before planned surgery",
+      "Exception/Exclusion": "Abstinence must include smoking, smokeless tobacco, and nicotine replacement therapy; cotinine testing may be serum, urinary, or saliva and must be within the normal range for the testing method and laboratory.",
+      "Source": "CMM-601.6: \"Documentation of nicotine-free status with EITHER... individual is a never-smoker\" or at least 6 weeks of abstinence validated by objective cotinine testing."
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for performing this for adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for performing this for adjacent segment disease?",
+    "CPT": "22548",
+    "Procedure_name": "Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis), with or without excision of odontoid process"
+  },
+  "Prior auth required": "Yes",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Adjacent-segment radiculopathy",
+      "Requirements": [
+        "More than 6 months since the prior cervical decompression or cervical fusion at an adjacent level",
+        "Significant daily pain causing clinically significant functional impairment AND unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability",
+        "At least one qualifying physical examination finding: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective physical examination findings",
+        "Less than clinically meaningful improvement after at least two qualifying treatments, unless contraindicated: 6 weeks of prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs; 6 weeks of a provider-directed exercise program; or epidural steroid injection(s) or selective nerve root block(s) at the same level(s) as the requested surgery",
+        "Plain cervical spine x-rays, including flexion/extension lateral views, and advanced imaging demonstrate successful decompression and fusion at the previous operative level",
+        "MRI or CT demonstrates neural structure compression at the requested level(s), concordant with symptoms and examination findings, due to a herniated disc, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes",
+        "No unmanaged significant mental or behavioral health disorder",
+        "Nicotine-free status is documented"
+      ]
+    },
+    {
+      "Indication": "Adjacent-segment myelopathy",
+      "Requirements": [
+        "At least one symptom: upper or lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls",
+        "At least one qualifying physical examination finding: grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, ataxia on tandem walking, inverted brachial radial reflex, increased muscle tone or spasticity, clonus, or myelopathic hand",
+        "MRI or CT demonstrates findings concordant with the symptoms and physical examination findings, caused by cervical spinal cord compression or cervical spinal stenosis"
+      ]
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "The procedure is medically necessary for either adjacent-segment radiculopathy OR adjacent-segment myelopathy, provided all applicable criteria for the selected indication are met.",
+    "For radiculopathy, the prior cervical decompression or fusion at an adjacent level must have occurred more than 6 months before the requested surgery.",
+    "For radiculopathy, at least two conservative treatments must have produced less than clinically meaningful improvement, unless contraindicated.",
+    "Nicotine-free status may be established by being a never-smoker OR by abstaining from smoking, smokeless tobacco, and nicotine replacement therapy for at least 6 weeks before surgery, validated by objective cotinine testing.",
+    "The guideline requires absence of unmanaged significant mental or behavioral health disorders, including examples such as major depressive disorder, chronic pain syndrome, secondary gain, and opioid or alcohol use disorders."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Prior operative records and dates for the cervical decompression or fusion at the adjacent level",
+      "Criterion": "More than 6 months since the prior cervical decompression or cervical fusion at an adjacent level",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "AND with all other radiculopathy criteria",
+      "Threshold": "> 6 months",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Radiculopathy requires greater than six months since the prior cervical decompression or cervical fusion at an adjacent level."
+    },
+    {
+      "Document": "Clinical history describing daily pain, functional impairment, unremitting radicular pain, and disability",
+      "Criterion": "Significant daily pain causing clinically significant functional impairment AND unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Both symptom components required",
+      "Threshold": "No numerical duration specified",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Radiculopathy symptom criteria."
+    },
+    {
+      "Document": "Physical examination report",
+      "Criterion": "At least one qualifying finding: dermatomal sensory deficit, motor deficit, reflex changes, shoulder abduction relief sign, nerve root tension sign, or unremitting radicular pain without concordant objective findings",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "OR among listed examination findings; AND with other radiculopathy criteria",
+      "Threshold": "At least 1 finding",
+      "Exception/Exclusion": "Unremitting radicular pain without concordant objective physical examination findings is itself listed as an acceptable finding",
+      "Source": "CMM-601.7: Radiculopathy physical examination findings."
+    },
+    {
+      "Document": "Records of conservative treatment, including medication, exercise therapy, epidural steroid injection, or selective nerve root block",
+      "Criterion": "Less than clinically meaningful improvement after at least two qualifying treatments",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "At least 2 of the listed treatment categories; AND with other radiculopathy criteria",
+      "Threshold": "Medication treatment: 6 weeks; provider-directed exercise: 6 weeks; injections or nerve root blocks must be at the same level(s) as the requested surgery",
+      "Exception/Exclusion": "The two-treatment requirement does not apply when treatment is contraindicated",
+      "Source": "CMM-601.7: Radiculopathy conservative-treatment requirement."
+    },
+    {
+      "Document": "Cervical spine x-rays, including flexion/extension lateral views, and advanced imaging of the prior operative level",
+      "Criterion": "Successful decompression and fusion at the previous operative level",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Both plain x-rays and advanced diagnostic imaging required; AND with other radiculopathy criteria",
+      "Threshold": "None stated",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Plain x-rays and advanced diagnostic imaging must show successful decompression and fusion at the previous operative level."
+    },
+    {
+      "Document": "MRI and/or CT report and images, when applicable, showing the requested level(s), neural compression, and the causative pathology",
+      "Criterion": "Neural structure compression at the requested level(s), concordant with symptoms and physical examination findings, caused by a herniated disc, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Imaging must be concordant with symptoms and examination findings; causation may be any one of the listed pathologies",
+      "Threshold": "At the requested level(s)",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Radiculopathy MRI/CT requirement."
+    },
+    {
+      "Document": "Mental and behavioral health assessment or relevant clinical documentation",
+      "Criterion": "Absence of unmanaged significant mental or behavioral health disorders",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Required AND criterion",
+      "Threshold": "None stated",
+      "Exception/Exclusion": "Unmanaged significant disorders are excluded; examples include major depressive disorder, chronic pain syndrome, secondary gain, and opioid or alcohol use disorders",
+      "Source": "CMM-601.7: Absence of unmanaged significant mental and/or behavioral health disorders."
+    },
+    {
+      "Document": "Smoking and nicotine-use history plus cotinine test results when applicable",
+      "Criterion": "Documentation of nicotine-free status",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Either never-smoker OR required period of abstinence with objective testing",
+      "Threshold": "At least 6 weeks nicotine-free before planned surgery; cotinine must be within the normal range for the testing method and laboratory",
+      "Exception/Exclusion": "A never-smoker does not require the abstinence period or cotinine validation stated for current/former users",
+      "Source": "CMM-601.7: Nicotine-free status requirement."
+    },
+    {
+      "Document": "Clinical history documenting myelopathic symptoms",
+      "Criterion": "At least one symptom: upper/lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "OR among listed symptoms; AND with qualifying examination and imaging findings",
+      "Threshold": "At least 1 symptom",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Myelopathy symptom criteria."
+    },
+    {
+      "Document": "Neurologic physical examination report",
+      "Criterion": "At least one finding: grip-and-release abnormality, ataxic gait, hyperreflexia, Hoffmann sign, Babinski sign, ataxia on tandem walking, inverted brachial radial reflex, increased muscle tone or spasticity, clonus, or myelopathic hand",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "OR among listed examination findings; AND with qualifying symptoms and imaging",
+      "Threshold": "At least 1 finding",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Myelopathy physical examination findings."
+    },
+    {
+      "Document": "MRI and/or CT report and images",
+      "Criterion": "Imaging findings concordant with symptoms and physical examination findings and caused by cervical spinal cord compression or cervical spinal stenosis",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "Concordance with symptoms and examination required; either cord compression OR spinal stenosis may satisfy the causative imaging criterion",
+      "Threshold": "At the affected/requested cervical level(s), if specified by imaging",
+      "Exception/Exclusion": "None stated",
+      "Source": "CMM-601.7: Myelopathy MRI/CT requirement."
+    }
+  ]
+}
+```
+
+Query: What are the guidelines for performing this procedure for adjacent segment disease
+
+S14
+
+```json
+{
+  "Query": {
+    "Question": "What are the guidelines for performing this procedure for adjacent segment disease?",
+    "CPT": "22548",
+    "Procedure_name": "Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis), with or without excision of odontoid process"
+  },
+  "Prior auth required": "Unsure",
+  "Policy Name": "ACDF",
+  "Referred Sections": [
+    "CMM-601.7: Adjacent Segment Disease"
+  ],
+  "Medical Necessity Indications": [
+    {
+      "Indication": "Radiculopathy due to adjacent segment disease",
+      "Criteria": [
+        "The requested procedure must be performed more than 6 months after a prior cervical decompression or cervical fusion at an adjacent level.",
+        "Symptoms must include both significant daily pain causing clinically significant functional impairment and unremitting radicular pain to the shoulder girdle and/or upper extremity resulting in disability.",
+        "Physical examination must demonstrate at least one of the following: dermatomal sensory deficit; motor deficit; reflex changes; shoulder abduction relief sign; nerve root tension sign such as Spurling maneuver; or unremitting radicular pain to the shoulder girdle and/or upper extremity without concordant objective physical examination findings.",
+        "There must be less than clinically meaningful improvement with at least 2 of the following, unless contraindicated: 6 weeks of prescription-strength analgesics, steroids, gabapentinoids, and/or NSAIDs; 6 weeks of a provider-directed exercise program; or epidural steroid injection(s) or selective nerve root block(s) at the same level(s) as the requested surgery.",
+        "Plain cervical spine radiographs, including flexion/extension lateral views, and advanced diagnostic imaging must show successful decompression and fusion at the previous operative level.",
+        "MRI or CT must show neural structure compression at the requested level(s), concordant with symptoms and physical examination findings, caused by a herniated disc, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+        "There must be no unmanaged significant mental or behavioral health disorder.",
+        "Nicotine-free status must be documented."
+      ],
+      "Logic": "All applicable criteria are required. Within the physical examination criterion, any 1 finding is sufficient. Within the treatment criterion, at least 2 of 3 treatments are required unless contraindicated. Within the imaging-cause criterion, any 1 listed cause is sufficient. Nicotine-free status requires either never-smoking status or the specified abstinence and testing criteria.",
+      "Threshold": "Prior adjacent-level surgery >6 months before the requested procedure; medication and/or exercise treatment for 6 weeks; at least 2 conservative treatment modalities; nicotine abstinence for at least 6 weeks when applicable.",
+      "Exception/Exclusion": "The 2-treatment conservative-care requirement does not apply to treatments that are contraindicated. Nicotine-free status may be established by never-smoking status or by documented abstinence with objective cotinine testing.",
+      "Source": "CMM-601.7: Adjacent Segment Disease—Radiculopathy criteria."
+    },
+    {
+      "Indication": "Myelopathy due to adjacent segment disease",
+      "Criteria": [
+        "Symptoms must include at least one of the following: upper or lower extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+        "Physical examination must demonstrate at least one of the following: abnormal grip and release test; ataxic gait; hyperreflexia; Hoffmann sign; Babinski sign; ataxia on tandem walking; inverted brachial radial reflex; increased muscle tone or spasticity; clonus; or myelopathic hand.",
+        "MRI or CT must show findings concordant with the individual's symptoms and physical examination findings and caused by cervical spinal cord compression or cervical spinal stenosis."
+      ],
+      "Logic": "All 3 categories are required. Within the symptom, physical examination, and imaging categories, any 1 listed finding is sufficient. Imaging must show either cervical spinal cord compression or cervical spinal stenosis.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No additional exception or exclusion is specified in the supplied policy section.",
+      "Source": "CMM-601.7: Adjacent Segment Disease—Myelopathy criteria."
+    }
+  ],
+  "Non-Indications": [],
+  "Important criteria & exceptions": [
+    "The procedure is considered medically necessary for adjacent segment disease when either the radiculopathy pathway or the myelopathy pathway is satisfied with all associated criteria.",
+    "For radiculopathy, the prior adjacent-level cervical decompression or fusion must have occurred more than 6 months before the requested procedure.",
+    "For radiculopathy, significant daily pain and disabling unremitting radicular pain are both required.",
+    "For radiculopathy, at least 2 of the 3 specified conservative treatments must provide less than clinically meaningful improvement, unless a treatment is contraindicated.",
+    "For radiculopathy, imaging must demonstrate successful decompression and fusion at the previous operative level and concordant neural compression at the requested level.",
+    "For radiculopathy, nicotine-free status requires either never-smoking status or abstinence from smoking, smokeless tobacco, and/or nicotine replacement therapy for at least 6 weeks before surgery, validated by serum, urinary, or saliva cotinine testing within the laboratory's normal range.",
+    "For radiculopathy, unmanaged significant mental or behavioral health disorders, including major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, or alcohol use disorder, are exclusions.",
+    "For myelopathy, symptoms, physical examination findings, and concordant MRI/CT findings are all required.",
+    "No specific conservative-treatment, prior-surgery timing, mental-health, or nicotine criteria are separately listed under the myelopathy subsection in the supplied policy."
+  ],
+  "Documentation required": [
+    {
+      "Document": "Operative history and records identifying the prior cervical decompression or fusion and the requested adjacent level.",
+      "Criterion": "The requested procedure is performed more than 6 months after prior cervical decompression or cervical fusion at an adjacent level.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Required for the radiculopathy pathway.",
+      "Threshold": ">6 months since prior adjacent-level cervical decompression or fusion.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Radiculopathy—greater than six months since prior cervical decompression or fusion at an adjacent level."
+    },
+    {
+      "Document": "Clinical history documenting daily pain, functional impairment, and unremitting radicular pain to the shoulder girdle and/or upper extremity causing disability.",
+      "Criterion": "Symptoms include both significant daily pain with clinically significant functional impairment and unremitting disabling radicular pain.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Both symptom components are required.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Radiculopathy—symptom criteria."
+    },
+    {
+      "Document": "Detailed neurologic and musculoskeletal physical examination.",
+      "Criterion": "At least one qualifying physical examination finding is present.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Any 1 of the listed findings is sufficient.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "Unremitting radicular pain without concordant objective findings is itself a listed qualifying finding.",
+      "Source": "CMM-601.7: Radiculopathy—physical examination findings."
+    },
+    {
+      "Document": "Records of conservative treatment, including medication and/or exercise records and injection or nerve-root block reports, with response to treatment.",
+      "Criterion": "Less than clinically meaningful improvement after at least 2 specified treatments.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "At least 2 of 3 treatment categories are required unless contraindicated.",
+      "Threshold": "Prescription medications for 6 weeks; provider-directed exercise for 6 weeks; injections or selective nerve-root blocks at the requested level(s).",
+      "Exception/Exclusion": "Treatment categories that are contraindicated may be excluded from the requirement.",
+      "Source": "CMM-601.7: Radiculopathy—conservative treatment criteria."
+    },
+    {
+      "Document": "Plain cervical spine radiographs, including flexion/extension lateral views, and advanced imaging demonstrating the prior operative result.",
+      "Criterion": "Successful decompression and fusion at the previous operative level.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Required in addition to imaging of the requested level.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Radiculopathy—plain x-ray and advanced imaging criteria."
+    },
+    {
+      "Document": "MRI and/or CT reports and images showing concordant neural structure compression at the requested level(s).",
+      "Criterion": "Compression is concordant with symptoms and physical examination findings and is caused by a herniated disc, synovial or arachnoid cyst, central/lateral/foraminal stenosis, or osteophytes.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Concordance and at least 1 listed cause are required.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Radiculopathy—MRI/CT neural compression criteria."
+    },
+    {
+      "Document": "Documentation addressing mental and behavioral health conditions.",
+      "Criterion": "Absence of unmanaged significant mental or behavioral health disorders.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Required.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "Unmanaged significant disorders, including major depressive disorder, chronic pain syndrome, secondary gain, opioid use disorder, or alcohol use disorder, are excluded.",
+      "Source": "CMM-601.7: Radiculopathy—mental and behavioral health criterion."
+    },
+    {
+      "Document": "Smoking and nicotine-use history plus objective cotinine test results when abstinence is used to establish nicotine-free status.",
+      "Criterion": "Documentation of nicotine-free status.",
+      "Condition/Indication": "Radiculopathy",
+      "Logic": "Either never-smoker status or documented abstinence with objective testing is required.",
+      "Threshold": "At least 6 weeks without smoking, smokeless tobacco, and/or nicotine replacement therapy before planned surgery; serum, urinary, or saliva cotinine must be within the normal range for the testing method and laboratory.",
+      "Exception/Exclusion": "Objective cotinine testing is not needed when the individual is documented to be a never-smoker.",
+      "Source": "CMM-601.7: Radiculopathy—nicotine-free status criterion."
+    },
+    {
+      "Document": "Clinical history documenting qualifying myelopathic symptoms.",
+      "Criterion": "At least one qualifying symptom is present, including extremity weakness, numbness, or pain; fine motor dysfunction; gait disturbance; new-onset bowel or bladder dysfunction; or frequent falls.",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "Any 1 listed symptom is sufficient.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Myelopathy—symptom criteria."
+    },
+    {
+      "Document": "Detailed neurologic physical examination documenting qualifying myelopathic findings.",
+      "Criterion": "At least one qualifying physical examination finding is present.",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "Any 1 listed finding is sufficient.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Myelopathy—physical examination findings."
+    },
+    {
+      "Document": "MRI and/or CT reports and images demonstrating concordant cervical pathology.",
+      "Criterion": "Imaging findings are concordant with symptoms and physical examination findings and show cervical spinal cord compression or cervical spinal stenosis.",
+      "Condition/Indication": "Myelopathy",
+      "Logic": "Concordance is required, and either cervical spinal cord compression or cervical spinal stenosis must be present.",
+      "Threshold": "No numerical threshold specified.",
+      "Exception/Exclusion": "No exception specified.",
+      "Source": "CMM-601.7: Myelopathy—MRI/CT criteria."
+    }
+  ]
+}
+```
+

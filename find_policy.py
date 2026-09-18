@@ -3,7 +3,7 @@ import os
 import traceback
 from test_inference import answer_question
 
-docling_approach=True
+docling_approach=False
 
 if docling_approach:
     tree_path="/home/boston/Projects/PDF_structure/pipeline/Cigna/output_trees/tree_"
@@ -18,17 +18,10 @@ with open("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/Master_ta
 with open ("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/CPT_map.json","r") as f2:
     policy_map=json.load(f2)
 
+def main(cpt):
 
-
-question=" "
-
-while True:
-    
-    question = input("Enter the CPT code: ")
-    if question=="q":
-        break
     try:
-        retrieved_policies = policy_map[question]
+        retrieved_policies = policy_map[cpt]["programs"]
         if len(retrieved_policies)>1:
             policies = retrieved_policies[1:]
         else: policies=retrieved_policies
@@ -58,21 +51,36 @@ while True:
             sections= data ["sections"]
         except:
             print("The policy documents for the given procedure are not available yet.")
-            continue
+            return None
 
-        if question[0]=="+":
-            question=question[1:]
+        if cpt[0]=="+":
+            cpt=cpt[1:]
         try:
-            cpt_data = table_data[question]
-            procedure_name = table_data[question]["CPT Code Description"]
+            cpt_data = table_data.get(cpt,None)
+            if not cpt_data:
+                    cpt_data=policy_map.get(cpt,None)
+                    if cpt_data:
+                        print(f"Prior Authorization details not found for the CPT code. The relevant policy is {policy_name}")
+                        print(cpt_data)
+                        new_cpt_data={
+                            "Program":policy_name,
+                            "CPT Code":cpt_data["cpt"],
+                            "CPT Code Description":cpt_data["procedure"],
+                            "Commercial Prior Authorization Required?":"Unsure"
+                        }
+                    else:
+                        print("Not enough details about the given CPT in the system.")
+                        return None
+            else:
+                new_cpt_data=cpt_data
         except:
             print("The CPT code was not found in the master table.")
-            continue
+            return None
 
-        answer_question(structure_tree,cpt_data,blocks,sections,policy_name)
+        final_answer = answer_question(structure_tree,new_cpt_data,blocks,sections,policy_name)
             #print(structure_tree)
-
+        return final_answer
     except Exception as error:
         print(error)
-        traceback.print_exc()
+
 

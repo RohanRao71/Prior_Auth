@@ -1,15 +1,37 @@
-Mechanical Stretching 
-Devices
+Sacroiliac Joint 
+Interventions
 Medical notes documenting the following, when applicable: 
-  Current prescription from physician 
  
-Physician office notes that indicate all of the following: 
+Procedure being requested, for sacroiliac (SI) joint injection include whether initial or subsequent injection 
  
-The affected joint 
+Previous SI joint injection(s) and dates of injection(s) 
+  History and comorbid medical condition(s), including presence or absence of somatoform disorder or generalized pain 
+disorders 
+  Member’s symptoms including pain, location, severity and interference with activities of daily living (ADLs) 
  
-The date of injury/ surgery  
+Physical exam, including: 
  
-Previous treatments attempted 
+Specific location of tenderness 
  
-Treatment plan, including proposed duration of use
+Presence or absence of acute neurological deficits 
+ 
+Results of at least three tests: 
+ 
+Compression test
+Distraction test 
+ 
+Patrick’s (Fabere) test 
+ 
+Gaenslen’s test 
+ 
+Thigh thrust test  
+ 
+Sacral thrust test 
+  Reports of all recent imaging studies and applicable diagnostics 
+ 
+Treatments tried, failed, or contraindicated; include the dates, duration and reason for discontinuation 
+  Results of the fluoroscopically guided diagnostic intra-articular SIJ block(s) using local anesthetic (percent of pain reduction) 
+ 
+In addition to above, for subsequent SI joint injections, also include percentage of pain reduction following previous SI 
+joint injections
 

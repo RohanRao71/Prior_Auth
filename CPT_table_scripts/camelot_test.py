@@ -2,12 +2,12 @@ import camelot
 import pandas as pd
 import json
 
-pdf_path = "/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/input/UHC_Master_Table.pdf"
+pdf_path = "/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/input/Crosswalk_Table.pdf"
 
 tables = camelot.read_pdf(
     pdf_path,
-    pages="1-32",
-    flavor="ml"
+    pages="all",
+    flavor = "lattice"
 )
 
 all_rows = []
@@ -60,7 +60,7 @@ csv_df.to_csv(
 # Save JSON
 # -------------------------
 
-with open("extracted_table.json", "w", encoding="utf-8") as f:
+with open("/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/extracted_jsons/extracted_crosswalk_table.json", "w", encoding="utf-8") as f:
     json.dump(
         json_output,
         f,

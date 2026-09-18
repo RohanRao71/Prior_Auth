@@ -2,9 +2,7 @@ import json
 import os
 import re
 
-path = "/home/boston/Projects/PDF_structure/table_scripts/output_jsons"
-
-
+path = "/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/output_jsons"
 
 for item in os.listdir(path):
 
@@ -29,11 +27,11 @@ for item in os.listdir(path):
                 new_value2=value2[1:]
             else: new_value2=value2
             if new_value1 and new_value1.isdigit():
-                codes.append(value1)
+                codes.append((value1,value2))
             elif new_value1 and new_value1[0].isalpha() and new_value1[1:5].isdigit():
-                codes.append(value1)
+                codes.append((value1,value2))
             elif new_value1 and new_value1[-1].isalpha() and new_value1[0:4].isdigit():
-                codes.append(value1)
+                codes.append((value1,value2))
             if new_value2 and new_value2.isdigit():
                 codes.append(value2)
             elif new_value2 and new_value2[0].isalpha() and new_value2[1:5].isdigit():
@@ -42,10 +40,10 @@ for item in os.listdir(path):
                 codes.append(value2)
     print(codes)
 
-    with open(f"/home/boston/Projects/PDF_structure/output_jsons/merged_jsons/merged_{doc_name}.json","r") as f:
+    with open(f"/home/boston/Projects/PDF_structure/pipeline/Cigna/output_jsons/merged_jsons/merged_{doc_name}.json","r") as f:
         merged_data=json.load(f)
 
     merged_data["CPT_codes"]=codes
-    with open(f"/home/boston/Projects/PDF_structure/output_jsons/final_jsons/final_{doc_name}.json","w") as f:
+    with open(f"/home/boston/Projects/PDF_structure/pipeline/Cigna/output_jsons/final_jsons/final_{doc_name}.json","w") as f:
         json.dump(merged_data,f,indent=4)
             #codes.append(curr["1"])

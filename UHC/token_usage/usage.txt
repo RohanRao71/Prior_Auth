@@ -64,3 +64,125 @@ call: 2
 
 Query token usage: 2634
  
+Query: What documentation is required for bariatric surgery
+ 
+Call 1:
+input_tokens: 1702
+output_tokens: 195
+total_tokens: 1897
+output_token_details: {'reasoning': 184}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2825
+output_tokens: 1241
+total_tokens: 4066
+output_token_details: {'reasoning': 462}
+call: 2
+
+Query token usage: 5963
+ 
+Query: What are the guidelines for bariatric surgery
+ 
+Call 1:
+input_tokens: 1702
+output_tokens: 51
+total_tokens: 1753
+output_token_details: {'reasoning': 40}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2693
+output_tokens: 1869
+total_tokens: 4562
+output_token_details: {'reasoning': 439}
+call: 2
+
+Query token usage: 6315
+ 
+Query: What are the guidelines for ablative treatment for the spine
+ 
+Call 1:
+input_tokens: 1640
+output_tokens: 211
+total_tokens: 1851
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1637}
+output_token_details: {'audio': 0, 'reasoning': 200}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2275
+output_tokens: 2755
+total_tokens: 5030
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2272}
+output_token_details: {'audio': 0, 'reasoning': 509}
+call: 2
+
+Query token usage: 6881
+ 
+Query: What are the documents to be submitted for a prior auth request for apheresis
+ 
+Call 1:
+input_tokens: 1645
+output_tokens: 32
+total_tokens: 1677
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1642}
+output_token_details: {'audio': 0, 'reasoning': 21}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2992
+output_tokens: 2735
+total_tokens: 5727
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2989}
+output_token_details: {'audio': 0, 'reasoning': 927}
+call: 2
+
+Query token usage: 7404
+ 
+Query: When is this procedure medically necessary
+ 
+Call 1:
+input_tokens: 1693
+output_tokens: 82
+total_tokens: 1775
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1690}
+output_token_details: {'audio': 0, 'reasoning': 71}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2672
+output_tokens: 560
+total_tokens: 3232
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2669}
+output_token_details: {'audio': 0, 'reasoning': 291}
+call: 2
+
+Query token usage: 5007
+ 
+Query: When is this procedure medically necessary and what documentation must be submitted
+ 
+Call 1:
+input_tokens: 1699
+output_tokens: 85
+total_tokens: 1784
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 1696}
+output_token_details: {'audio': 0, 'reasoning': 74}
+call: 1
+
+ 
+Call 2:
+input_tokens: 2764
+output_tokens: 2051
+total_tokens: 4815
+input_token_details: {'audio': 0, 'cache_read': 0, 'cache_creation': 2761}
+output_token_details: {'audio': 0, 'reasoning': 470}
+call: 2
+
+Query token usage: 6599
+ 

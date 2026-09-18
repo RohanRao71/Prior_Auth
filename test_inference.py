@@ -13,11 +13,22 @@ api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
 groq_model=os.getenv("GROQ_MODEL")
 groq_api_key=os.getenv("GROQ_API_KEY")
+openai_api_key = os.getenv("OPENAI_API_KEY")
+llm_provider = "openai"
 
+
+if llm_provider == "groq":
+    llm = ChatGroq(
+        api_key=groq_api_key,model=groq_model
+    )
+elif llm_provider=="openai":
+    llm = ChatOpenAI(
+        api_key=openai_api_key, model = openai_model
+    )
 
 question_id=0
 
-docling_approach=True
+docling_approach=False
 
 prompt_2='''Use the following structure tree of the policy pdf -{}
             to help answer the question - {}. This is the procedure name given by the user - {}.
@@ -43,13 +54,23 @@ prompt_3='''Use the context - {} to answer the question - {}. This is the proced
             provided by the user - {}.
             Answer the question using only the supplied policy context.
             Be complete but concise.
-            Include:
-            1. Is prior authorization needed?
-            2. Medical-necessity indications
-            3. Non-indications
-            4. Important criteria and exceptions
-            Based on these guidelines, you need to list what documentation would be required 
-            for a prior auth request. Cite your source content briefly at each section.
+            You need to extract things such as medical necessity criterion,
+            AND/OR logic between criterion, thresholds in criterion (some kind of criteria which
+            can be represented with numbers and <,>,=. Like > 6 weeks), exceptions,
+            documentation required.
+            The output should contain:
+            1. A list of medical necessity indications (Do not miss out on any)
+            2. A list of non-indications (If none are present, do not create any)
+            3. Important exceptions (If none are present, do not create any)
+            4. A list of documents required to be submitted for a prior authorization request based on context and medical necessity guidelines.
+               Each item stated in the documentation section must be accompanied by:
+               a. The corresponding medical necessity criterion
+               b. The specific condition/category the criterion comes under (Can be None if not applicable)
+               c. Logic (AND/OR logic for the criterion. If all of multiple conditions are required or some of multiple. Can be None)
+               d. Threshold (Any numerical threshold associated with the criterion for which the document is needed.
+                  Can be represented with numbers and <,>,=. Like > 6 weeks. Can be None.)
+               e. Exception/Exclusion (Any exception regarding the criterion. Can be None.)
+               f. Source (Briefly cite the source text relevant to the current criterion being discussed.)
             Do not explain your reasoning.
             Do not repeat the question.
             Do not provide information not present in the context. 
@@ -67,30 +88,36 @@ prompt_3='''Use the context - {} to answer the question - {}. This is the proced
               "CPT":,
               "Procedure_name":}}
             }},
-            "Prior auth required":Yes/No/AddOn,
+            "Payer":"Cigna",
+            "Prior auth required":Yes/No/AddOn/Unsure,
             "Policy Name": {},
             "Referred Sections":{},
-            "Medical necessity indications":[{{"Guideline Category":,
-                                                "Required findings":[],
-                                                "Source":}},]
+            "Medical Necessity Indications":[],
             "Non-Indications":[],
             "Important criteria & exceptions":[],
-            "Documentation required":[]}}
+            "Documentation required":[
+                {{"Document":,
+                  "Criterion":,
+                  "Condition/Indication":,
+                  "Logic":,
+                  "Threshold":,
+                  "Exception/Exclusion":,
+                  "Source":,
+                }},]
+            }}
 
             Make sure it can be rendered as a json in markdown.
         '''
 
-groq_llm = ChatGroq(
-    api_key=groq_api_key,model=groq_model
-)
+
 
 def answer_question(context,cpt_data,blocks,sections,policy):
     #while True:
         #question = input("Ask a question: ")
         '''if question == "q":
             break'''
-        procedure = cpt_data["CPT Code Description"]
-        cpt_code = cpt_data["CPT Code"]
+        procedure = cpt_data.get("CPT Code Description",None)
+        cpt_code = cpt_data.get("CPT Code",None)
         question = input(f"Ask question about procedure - {procedure} ({cpt_code}): ")
         
         token_usage_json="/home/boston/Projects/PDF_structure/token_usage/usage.json"
@@ -106,8 +133,7 @@ def answer_question(context,cpt_data,blocks,sections,policy):
             "Call_2":{}
         }
         total_usage=0
-        response = groq_llm.invoke(prompt_2.format(context,question,procedure))
-        print(response.content)
+        response = llm.invoke(prompt_2.format(context,question,procedure))
         usage_metadata=response.usage_metadata
         usage_metadata["call"]=1
         token_output["Call_1"]=usage_metadata
@@ -181,7 +207,7 @@ def answer_question(context,cpt_data,blocks,sections,policy):
                     context_str+= content
                     context_str+="\n"
 
-        response_final = groq_llm.invoke(prompt_3.format(context_str,question,procedure,policy,selected_sections))
+        response_final = llm.invoke(prompt_3.format(context_str,question,procedure,policy,selected_sections))
         #print(response_final.content)
         usage_metadata=response_final.usage_metadata
         usage_metadata["call"]=2
@@ -217,5 +243,5 @@ def answer_question(context,cpt_data,blocks,sections,policy):
             md_output_file.write(response_final.content)
             md_output_file.write("\n\n")
         
-
+        return response_final.content
 
