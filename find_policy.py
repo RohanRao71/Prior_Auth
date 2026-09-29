@@ -18,40 +18,42 @@ with open("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/Master_ta
 with open ("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/CPT_map.json","r") as f2:
     policy_map=json.load(f2)
 
-def main(cpt):
+def main(input_details):
 
+    cpt=input_details.get("cpt")
     try:
-        retrieved_policies = policy_map[cpt]["programs"]
-        if len(retrieved_policies)>1:
-            policies = retrieved_policies[1:]
-        else: policies=retrieved_policies
-        for i in range(len(policies)):
-            if len(policies[i].split(" "))>1:
-                new_name = "_".join(policies[i].split(" "))
-                policies[i]=new_name
-        tree_file_paths=[f"{tree_path}{policy}.txt" for policy in policies]
+        retrieved_policies = policy_map.get(cpt).get("programs")
+        if retrieved_policies:
+            if len(retrieved_policies)>1:
+                policies = retrieved_policies[1:]
+            else: policies=retrieved_policies
+            for i in range(len(policies)):
+                if len(policies[i].split(" "))>1:
+                    new_name = "_".join(policies[i].split(" "))
+                    policies[i]=new_name
+            tree_file_paths=[f"{tree_path}{policy}.txt" for policy in policies]
 
-        tree_file_path = tree_file_paths[0]
-        print(tree_file_path)
-        data_file_paths=[f"{json_data_path}{policy}.json" for policy in policies]
-        data_file_path=data_file_paths[0]
-        print(data_file_path)
-        if docling_approach:
-            policy_name = data_file_path.split(".")[0].split("merged_")[-1]
-        else:
-            policy_name = data_file_path.split(".")[0].split("/")[-1]
-        
-        
-        try:
-            with open(tree_file_path,"r") as tree_file:
-                structure_tree = tree_file.read()
-            with open(data_file_path,"r") as data_file:
-                data = json.load(data_file)
-            blocks = data ["blocks"]
-            sections= data ["sections"]
-        except:
-            print("The policy documents for the given procedure are not available yet.")
-            return None
+            tree_file_path = tree_file_paths[0]
+            print(tree_file_path)
+            data_file_paths=[f"{json_data_path}{policy}.json" for policy in policies]
+            data_file_path=data_file_paths[0]
+            print(data_file_path)
+            if docling_approach:
+                policy_name = data_file_path.split(".")[0].split("merged_")[-1]
+            else:
+                policy_name = data_file_path.split(".")[0].split("/")[-1]
+
+            try:
+                with open(tree_file_path,"r") as tree_file:
+                    structure_tree = tree_file.read()
+                with open(data_file_path,"r") as data_file:
+                    data = json.load(data_file)
+                blocks = data ["blocks"]
+                sections= data ["sections"]
+            except:
+                print("The policy documents for the given procedure are not available yet.")
+                traceback.print_exc()
+                return None
 
         if cpt[0]=="+":
             cpt=cpt[1:]
@@ -75,12 +77,17 @@ def main(cpt):
                 new_cpt_data=cpt_data
         except:
             print("The CPT code was not found in the master table.")
+            traceback.print_exc()
             return None
 
-        final_answer = answer_question(structure_tree,new_cpt_data,blocks,sections,policy_name)
+        final_answer = answer_question(input_details,structure_tree,new_cpt_data,blocks,sections,policy_name)
             #print(structure_tree)
-        return final_answer
+        return {
+            "policy":policy_name,
+            "output_message":final_answer["output_message"]
+        }
     except Exception as error:
         print(error)
+        traceback.print_exc()
 
 

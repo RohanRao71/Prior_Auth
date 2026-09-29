@@ -1,0 +1,36 @@
+Case ID,Document ID,Document Type,File Name,Contains Evidence For
+C1,DOC001,Physician Note,C1_physician.pdf,"1, 6, 7, 8, 18, 19"
+C1,DOC002,Specialist Note,C1_specialist.pdf,"1, 2, 5, 6, 7, 18"
+C1,DOC003,Imaging Report,C1_mri.pdf,"5, 14, 20"
+C1,DOC004,Imaging Report,C1_xray.pdf,13
+C1,DOC005,Physical Therapy Note,C1_pt.pdf,"9, 11"
+C1,DOC006,Medication History,C1_medications.pdf,"9, 10"
+C1,DOC007,Procedure History,C1_procedure_history.pdf,"9, 12"
+C1,DOC008,Laboratory Report,C1_laboratory.pdf,17
+C1,DOC009,Behavioral Health Screening,C1_behavioral_health.pdf,15
+C1,DOC010,Smoking/Nicotine History,C1_nicotine_history.pdf,16
+C1,DOC011,Operative Plan,C1_operative_plan.pdf,"1, 6"
+C1,DOC012,Neurological Assessment,C1_neurological_assessment.pdf,"8, 18, 19"
+C2,DOC001,Physician Note,C2_physician.pdf,"6, 7, 8"
+C2,DOC002,Specialist Spine Surgery Note,C2_specialist.pdf,"1, 6"
+C2,DOC003,MRI Report,C2_mri.pdf,"5, 14, 20"
+C2,DOC004,Physical Therapy Note,C2_pt.pdf,"9, 11"
+C2,DOC005,Medication History,C2_medications.pdf,"9, 10"
+C2,DOC006,Procedure History,C2_procedure_history.pdf
+C2,DOC007,Cervical X-Ray Report,C2_xray.pdf,13
+C2,DOC008,Laboratory Report,C2_laboratory.pdf,17
+C2,DOC009,Behavioral Health and Nicotine Screening,C2_behavioral_nicotine.pdf,"15, 16"
+C3,DOC001,Physician Note,C3_physician.pdf,"1, 6, 8"
+C3,DOC002,Specialist Spine Surgery Note,C3_specialist.pdf,"1, 6"
+C3,DOC003,MRI Report,C3_mri.pdf,"5, 14, 20"
+C3,DOC004,Physical Therapy Note,C3_pt.pdf,"9, 11"
+C3,DOC005,Medication History,C3_medications.pdf,"9, 10"
+C3,DOC006,Procedure History,C3_procedure_history.pdf,12
+C3,DOC007,Behavioral/Nicotine Screening,C3_screening.pdf,"15, 16"
+C4,DOC001,Physician Note,C4_physician.pdf,"7, 8, 14"
+C4,DOC002,CT Report,C4_ct.pdf,14
+C4,DOC003,Specialist Spine Surgery Note,C4_specialist.pdf,"1, 5, 6, 7"
+C4,DOC004,Physical Therapy Note,C4_pt.pdf,"9, 11"
+C4,DOC005,Medication History,C4_medications.pdf,"9, 10"
+C4,DOC006,Procedure History,C4_procedure_history.pdf,12
+C4,DOC007,Behavioral/Nicotine Screening,C4_screening.pdf,"15, 16"

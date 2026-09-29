@@ -6,6 +6,7 @@ from rank_bm25 import BM25Okapi
 from langchain_community.retrievers import BM25Retriever
 import numpy as np
 from sentence_transformers import CrossEncoder,SentenceTransformer
+import json
 
 load_dotenv()
 embedding_model_url=os.getenv("EMBEDDING_MODEL_URL")
@@ -29,6 +30,10 @@ else:
         api_key="ollama"
     )
 
+cpt_map_path="/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/policy_docs/CPT_map.json"
+
+with open(cpt_map_path,"r") as f:
+    cpt_map = json.load(f)
 
 CHROMA_DATA_PATH="/home/boston/Projects/PDF_structure/pipeline/UHC/chroma_db/"
 COLLECTION_NAME="UHC_docs"
@@ -50,9 +55,18 @@ all_metadatas=all_data["metadatas"]
 
 #query="What are the medical necessity guidelines for bariatric surgery"
 
-def answer(query,procedure,policy):
+def answer(input_details):
+
+    cpt = input_details.get("cpt")
+    cpt_data=cpt_map.get(cpt,None)
+    procedure = cpt_data.get("Description",None)
+    policy_name = cpt_data.get("source",None)   
+
+    query = input(f"Ask a question about the procedure {procedure}: ")
+
+    input_details["question"]=query
     #BM25 retrieval
-    query = query +" " + procedure + " " + policy
+    query = query +" " + procedure + " " + policy_name
     tokenized_query = query.lower().split(" ")
     corpus = [doc.lower().split(" ") for doc in all_documents]
     bm25 = BM25Okapi(corpus=corpus)
@@ -161,5 +175,8 @@ def answer(query,procedure,policy):
             context_str+="\n"
             counter=counter+1
         f.write("\n")
-    return context_str
-
+    return {
+        "input_details":input_details,
+        "cpt_data":cpt_data,
+        "context":context_str
+    }

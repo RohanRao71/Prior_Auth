@@ -29,7 +29,16 @@ elif provider=="openai":
 while True:
 
     payer = input("Enter payer (UHC or Cigna): ")
-
+    if payer=="q":
+        exit()
+    cpt=input("Enter cpt code: ")
+    condition=input("Enter condition: ")
+    input_details = {
+            "Payer":payer,
+            "CPT":cpt,
+            "Condition":condition
+        }
+    
     if payer == "UHC":
         doc_tree_path = "/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
         doc_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
@@ -45,27 +54,23 @@ while True:
         with open(doc_data_path,"r") as f:
             doc_data=json.load(f)
 
-        cpt=input("Enter cpt code: ")
-        cpt_data=cpt_map.get(cpt,None)
-        procedure = cpt_data.get("Description",None)
-        policy = cpt_data.get("source",None)
+        reranking_output = llm_reranking.answer(input_details=input_details)
+        context=reranking_output.get("context")
+        cpt_data=reranking_output.get("cpt_data")
+        updated_input_details=reranking_output.get("input_details")
 
-        query = input(f"Ask a question about the procedure {procedure}: ")
-
-        context = llm_reranking.answer(query,procedure,policy)
-
-        final_answer = answer.main(question=query,cpt_data=cpt_data,context=context)
+        final_answer = answer.main(input_details=updated_input_details,cpt_data=cpt_data,context=context)
 
         with open("/home/boston/Projects/PDF_structure/output/output.md", "a") as f:
             f.write(final_answer)
 
     elif payer =="Cigna":
-        cpt = input("Enter a cpt code: ")
-        final_answer=find_policy.main(cpt)
+
+        final_answer=find_policy.main(input_details)
 
         if final_answer:
             with open("/home/boston/Projects/PDF_structure/output/output.md", "a") as f:
-                f.write(final_answer)
+                f.write(final_answer["output_message"])
                 f.write("\n\n")
 
     elif payer=="q":

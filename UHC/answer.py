@@ -89,31 +89,33 @@ prompt_3='''Use the context - {} to answer the question - {}. This is the proced
             
             The output must be a json in this format:
 
-            {{"Query":"",
+            {{"Query":
             {{"Question":,
               "CPT":,
               "Procedure_name":}}
             }},
             "Payer":"UHC",
-            "Policy Name":"",
-            "Medical Necessity Criterion":
-            "Documentation required":[
-                {{"Document":,
+            "Prior auth required":Yes/No/AddOn/Unsure,
+            "Policy Name": ,
+            "Medical Necessity Criteria":[
+                {{"Criterion ID":,
                   "Criterion":,
                   "Condition/Indication":,
                   "Logic":,
                   "Threshold":,
                   "Exception/Exclusion":,
-                }},
-                ]
+                  "Document required":,
+                  "Source text":,
+                }}
+            ],
+            "Non-Indications":[],
+            "Important criteria & exceptions":[],
             }}
 
             Make sure it can be rendered as a json in markdown.
         '''
 
-
-llm_provider = "openai"
-
+llm_provider = "groq"
 
 if llm_provider == "groq":
     llm = ChatGroq(
@@ -124,10 +126,11 @@ elif llm_provider=="openai":
         api_key=openai_api_key, model = openai_model
     )
 
-def main(question,cpt_data,context):
+def main(input_details,cpt_data,context):
     #question = input("Ask a question: ")
-    cpt = cpt_data.get("CPT Code")
-    procedure=cpt_data.get("Description")
+    cpt=cpt_data.get("cpt")
+    question=input_details.get("question")
+    procedure=cpt_data.get("procedure")
     policy_name=cpt_data.get("source")
 
     token_usage_json="/home/boston/Projects/PDF_structure/UHC/token_usage/usage.json"

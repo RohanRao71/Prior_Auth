@@ -1,0 +1,4345 @@
+[
+    [
+        "63081",
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Complete cervical corpectomy with fusion is documented for qualifying cervical vertebral-body pathology.",
+            "patient": {
+                "patient_id": "TC-001",
+                "demographics": {
+                    "age": 62,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical vertebral-body pathology at C5 with severe vertebral-body collapse and neural compression",
+                "symptoms": [
+                    {
+                        "symptom": "Severe neck pain",
+                        "symptom_duration": "8 months"
+                    },
+                    {
+                        "symptom": "Right arm pain",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Right hand weakness",
+                        "symptom_duration": "3 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Severe C5 vertebral-body collapse",
+                    "Right upper-extremity weakness",
+                    "Neural compression at C5"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "10 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "MRI demonstrates severe C5 vertebral-body collapse with neural compression"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "No significant abnormality"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical epidural steroid injection",
+                        "level": "C5-C6",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "C5 vertebral-body pathology requires corpectomy",
+                    "Complete C5 corpectomy with cervical fusion recommended"
+                ],
+                "clinical_history": [
+                    "Progressive cervical symptoms despite conservative treatment",
+                    "No history of cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Spine surgeon consultation",
+                    "Operative plan documenting complete C5 corpectomy",
+                    "Operative plan documenting cervical fusion"
+                ]
+            },
+            "case_id": "C1"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The planned partial corpectomy removes approximately 40% of the vertebral body, below the policy threshold of at least 50%.",
+            "patient": {
+                "patient_id": "TC-002",
+                "demographics": {
+                    "age": 55,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical vertebral-body pathology at C6",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Left arm pain",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "C6 vertebral-body abnormality",
+                    "Left C6 sensory deficit"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "MRI demonstrates C6 vertebral-body pathology"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "Within normal limits"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Partial C6 corpectomy recommended",
+                    "Planned resection is approximately 40% of the vertebral body"
+                ],
+                "clinical_history": [
+                    "No prior cervical surgery"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "Surgeon consultation",
+                    "Operative plan documenting 40% vertebral-body removal and fusion"
+                ]
+            },
+            "case_id": "C2"
+        },
+        {
+            "test_case_type": "Information Missing",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Extent of partial corpectomy",
+                "Whether at least 50% of the vertebral body will be removed"
+            ],
+            "expected_exception": null,
+            "notes": "The diagnosis and planned procedure are documented, but the extent of vertebral-body removal is not documented. Missing information must not be treated as NOT MET.",
+            "patient": {
+                "patient_id": "TC-003",
+                "demographics": {
+                    "age": 59,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical vertebral-body pathology at C5",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Right arm numbness",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "C5 vertebral-body abnormality",
+                    "Right upper-extremity sensory deficit"
+                ],
+                "previous_treatments": [
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "7 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "MRI demonstrates C5 vertebral-body pathology"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "Within normal limits"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical epidural steroid injection",
+                        "level": "C5-C6",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Partial C5 corpectomy with cervical fusion recommended"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "Surgeon consultation"
+                ]
+            },
+            "case_id": "C3"
+        },
+        {
+            "test_case_type": "Wrong Condition / Non-qualifying Procedure",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The planned procedure is osteophyte resection alone. The policy does not qualify osteophyte resection alone as a corpectomy indication.",
+            "patient": {
+                "patient_id": "TC-004",
+                "demographics": {
+                    "age": 67,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical foraminal stenosis caused by osteophyte",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain",
+                        "symptom_duration": "18 months"
+                    },
+                    {
+                        "symptom": "Left arm pain",
+                        "symptom_duration": "9 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Left C6 sensory deficit",
+                    "Positive nerve-root tension sign"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAIDs"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "12 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "10 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "NSAID"
+                ],
+                "imaging": [
+                    "CT demonstrates cervical osteophyte causing foraminal narrowing"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Selective nerve-root block",
+                        "level": "C5-C6",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Osteophyte resection planned",
+                    "No vertebral-body corpectomy planned"
+                ],
+                "clinical_history": [
+                    "No cervical infection, trauma, or tumor"
+                ],
+                "supporting_documents": [
+                    "CT cervical spine report",
+                    "Surgeon consultation",
+                    "Operative plan"
+                ]
+            },
+            "case_id": "C4"
+        },
+        {
+            "test_case_type": "Boundary Condition - Exactly at Threshold",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The operative documentation specifies exactly 50% vertebral-body removal. This meets a threshold defined as at least 50%.",
+            "patient": {
+                "patient_id": "TC-005",
+                "demographics": {
+                    "age": 61,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical vertebral-body pathology at C6",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain",
+                        "symptom_duration": "9 months"
+                    },
+                    {
+                        "symptom": "Right arm pain",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "C6 vertebral-body destruction",
+                    "Right C7 sensory deficit"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "10 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "MRI demonstrates C6 vertebral-body pathology"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "Within normal limits"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical epidural steroid injection",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Partial C6 corpectomy required",
+                    "Exactly 50% of the C6 vertebral body will be removed",
+                    "Cervical fusion will be performed"
+                ],
+                "clinical_history": [
+                    "No prior cervical surgery"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "Operative documentation specifying 50% vertebral-body removal",
+                    "Fusion operative plan"
+                ]
+            },
+            "case_id": "C5"
+        },
+        {
+            "test_case_type": "Boundary Condition - Just Below Threshold",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The operative documentation specifies 49% vertebral-body removal, which is below the 50% threshold.",
+            "patient": {
+                "patient_id": "TC-006",
+                "demographics": {
+                    "age": 61,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical vertebral-body pathology at C6",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain",
+                        "symptom_duration": "9 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "C6 vertebral-body pathology"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "10 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "NSAID therapy",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "MRI demonstrates C6 vertebral-body pathology"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Selective nerve-root block",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Partial C6 corpectomy planned",
+                    "49% of the vertebral body will be removed",
+                    "Cervical fusion planned"
+                ],
+                "clinical_history": [],
+                "supporting_documents": [
+                    "MRI report",
+                    "Operative documentation specifying 49% removal"
+                ]
+            },
+            "case_id": "C6"
+        },
+        {
+            "test_case_type": "Exception / Alternative Indication",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Infection indication",
+            "notes": "The patient has cervical vertebral infection with vertebral-body destruction. Infection is an independent policy indication for corpectomy.",
+            "patient": {
+                "patient_id": "TC-007",
+                "demographics": {
+                    "age": 70,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical vertebral osteomyelitis with vertebral-body destruction",
+                "symptoms": [
+                    {
+                        "symptom": "Severe neck pain",
+                        "symptom_duration": "5 weeks"
+                    },
+                    {
+                        "symptom": "Fever",
+                        "symptom_duration": "3 weeks"
+                    }
+                ],
+                "clinical_findings": [
+                    "Cervical vertebral-body destruction",
+                    "Localized cervical tenderness"
+                ],
+                "previous_treatments": [
+                    "Intravenous antibiotic therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Antibiotic therapy",
+                        "duration": "4 weeks",
+                        "response": "Persistent infection"
+                    }
+                ],
+                "medications": [
+                    "Intravenous antibiotics"
+                ],
+                "imaging": [
+                    "MRI demonstrates cervical vertebral osteomyelitis with vertebral-body destruction"
+                ],
+                "labs": [
+                    {
+                        "test": "Blood cultures",
+                        "result": "Positive for bacterial growth"
+                    },
+                    {
+                        "test": "CRP",
+                        "result": "Elevated"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "CT-guided biopsy",
+                        "level": "C5-C6",
+                        "response": "Culture positive"
+                    }
+                ],
+                "physician_assessment": [
+                    "Corpectomy indicated due to cervical vertebral infection and vertebral-body destruction"
+                ],
+                "clinical_history": [
+                    "Persistent infection despite antibiotic therapy"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "Positive culture report",
+                    "Infectious disease consultation",
+                    "Spine surgeon assessment"
+                ]
+            },
+            "case_id": "C7"
+        },
+        {
+            "test_case_type": "Exception / Alternative Indication",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Trauma indication",
+            "notes": "The patient has an unstable traumatic cervical vertebral-body fracture. Trauma is an independent policy indication for corpectomy.",
+            "patient": {
+                "patient_id": "TC-008",
+                "demographics": {
+                    "age": 44,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Traumatic cervical vertebral-body fracture",
+                "symptoms": [
+                    {
+                        "symptom": "Severe neck pain",
+                        "symptom_duration": "2 days"
+                    },
+                    {
+                        "symptom": "Bilateral hand numbness",
+                        "symptom_duration": "2 days"
+                    }
+                ],
+                "clinical_findings": [
+                    "Unstable cervical vertebral-body fracture",
+                    "Bilateral hand sensory changes"
+                ],
+                "previous_treatments": [
+                    "Cervical immobilization"
+                ],
+                "conservative_treatments": [],
+                "medications": [
+                    "Prescription analgesic"
+                ],
+                "imaging": [
+                    "CT demonstrates unstable cervical vertebral-body fracture",
+                    "MRI demonstrates associated neural compression"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "Within normal limits"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical immobilization",
+                        "response": "Persistent neurologic symptoms"
+                    }
+                ],
+                "physician_assessment": [
+                    "Corpectomy required for traumatic cervical vertebral-body injury"
+                ],
+                "clinical_history": [
+                    "Motor vehicle collision 2 days before presentation",
+                    "No prior cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "Trauma evaluation",
+                    "CT report",
+                    "MRI report",
+                    "Spine surgeon assessment"
+                ]
+            },
+            "case_id": "C8"
+        },
+        {
+            "test_case_type": "All Criteria Met - Radiculopathy Pathway",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The case satisfies the radiculopathy pathway, including qualifying symptoms and examination findings, multiple conservative-treatment categories, imaging concordance, smoking/nicotine requirements, and supporting documentation.",
+            "patient": {
+                "patient_id": "TC-009",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical radiculopathy at C6-C7",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck and right arm pain causing clinically significant functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting right arm radicular pain extending to the hand",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Right C7 dermatomal sensory deficit",
+                    "Reduced right triceps reflex",
+                    "Positive nerve-root tension sign"
+                ],
+                "previous_treatments": [
+                    "Prescription NSAID therapy for 8 weeks",
+                    "Provider-directed exercise program for 8 weeks",
+                    "Selective nerve-root block at C6-C7"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Selective nerve-root block",
+                        "duration": "1 procedure",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "medications": [
+                    {
+                        "medication": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "imaging": [
+                    "Flexion/extension cervical X-rays performed",
+                    "MRI demonstrates right C7 nerve-root compression at C6-C7 due to foraminal stenosis"
+                ],
+                "labs": [
+                    {
+                        "test": "Serum cotinine",
+                        "result": "Within normal laboratory reference range"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Selective cervical nerve-root block",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Cervical radiculopathy with significant daily pain and functional impairment",
+                    "MRI findings are concordant with symptoms and physical examination",
+                    "Surgical decompression is recommended"
+                ],
+                "clinical_history": [
+                    "Never-smoker",
+                    "No unmanaged significant mental or behavioral health disorder",
+                    "No prior cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "Spine surgeon consultation",
+                    "Physical examination report",
+                    "MRI report",
+                    "Flexion/extension X-ray report",
+                    "Medication records",
+                    "Exercise-program records",
+                    "Selective nerve-root block procedure report",
+                    "Cotinine laboratory report"
+                ]
+            },
+            "case_id": "C9"
+        },
+        {
+            "test_case_type": "One Criterion Not Met - Radiculopathy",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Only one qualifying conservative-treatment category is documented. The policy requires at least two qualifying conservative-treatment categories.",
+            "patient": {
+                "patient_id": "TC-010",
+                "demographics": {
+                    "age": 48,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical radiculopathy at C5-C6",
+                "symptoms": [
+                    {
+                        "symptom": "Daily left arm pain causing functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting left arm radicular pain",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Left C6 dermatomal sensory deficit",
+                    "Positive nerve-root tension sign"
+                ],
+                "previous_treatments": [
+                    "Prescription NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    {
+                        "medication": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "imaging": [
+                    "Flexion/extension cervical X-rays performed",
+                    "MRI demonstrates concordant left C6 nerve-root compression"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Within normal laboratory range"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Cervical radiculopathy with functional impairment",
+                    "Imaging is concordant with symptoms and examination"
+                ],
+                "clinical_history": [
+                    "Never-smoker",
+                    "No unmanaged significant mental or behavioral health disorder"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "X-ray report",
+                    "Physical examination report",
+                    "Medication records",
+                    "Cotinine report"
+                ]
+            },
+            "case_id": "C10"
+        },
+        {
+            "test_case_type": "Missing Document",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "MRI or CT report documenting the level, cause, and concordance of neural compression"
+            ],
+            "expected_exception": null,
+            "notes": "The clinical presentation may satisfy the radiculopathy requirements, but the required MRI/CT report is absent. The patient's report that an MRI was performed is not a substitute for the required supporting documentation.",
+            "patient": {
+                "patient_id": "TC-011",
+                "demographics": {
+                    "age": 57,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Daily right arm pain causing functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting right arm radicular pain",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Right C7 dermatomal sensory deficit",
+                    "Reduced right triceps reflex"
+                ],
+                "previous_treatments": [
+                    "Prescription NSAID",
+                    "Provider-directed exercise program"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "Patient reports that an MRI showed cervical compression",
+                    "Actual MRI/CT report unavailable",
+                    "Flexion/extension X-rays documented"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Within normal range"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical epidural steroid injection",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Clinical presentation consistent with right C7 radiculopathy"
+                ],
+                "clinical_history": [
+                    "Never-smoker",
+                    "No unmanaged significant mental or behavioral health disorder"
+                ],
+                "supporting_documents": [
+                    "Physical examination note",
+                    "X-ray report",
+                    "Medication records",
+                    "Exercise-program documentation",
+                    "Physician consultation",
+                    "MRI report not submitted"
+                ]
+            },
+            "case_id": "C11"
+        },
+        {
+            "test_case_type": "All Criteria Met - Myelopathy Pathway",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The case satisfies the myelopathy pathway with qualifying symptoms, qualifying physical-examination findings, and concordant MRI evidence of cervical spinal cord compression/stenosis.",
+            "patient": {
+                "patient_id": "TC-012",
+                "demographics": {
+                    "age": 68,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical myelopathy due to cervical spinal cord compression",
+                "symptoms": [
+                    {
+                        "symptom": "Progressive hand weakness",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Fine motor dysfunction",
+                        "symptom_duration": "4 months"
+                    },
+                    {
+                        "symptom": "Gait disturbance",
+                        "symptom_duration": "3 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive Hoffmann sign",
+                    "Hyperreflexia",
+                    "Ataxic gait",
+                    "Increased muscle tone in lower extremities"
+                ],
+                "previous_treatments": [
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "8 weeks",
+                        "response": "No meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Analgesic as needed"
+                ],
+                "imaging": [
+                    "MRI demonstrates cervical spinal cord compression at C5-C6",
+                    "MRI demonstrates cervical spinal stenosis",
+                    "Imaging findings are concordant with symptoms and examination"
+                ],
+                "labs": [
+                    {
+                        "test": "CBC",
+                        "result": "Within normal limits"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Cervical myelopathy caused by cervical spinal cord compression",
+                    "Progressive neurologic dysfunction warrants surgical decompression"
+                ],
+                "clinical_history": [
+                    "Progressive loss of hand dexterity",
+                    "Progressive gait disturbance"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Neurologic examination",
+                    "Spine surgeon assessment"
+                ]
+            },
+            "case_id": "C12"
+        },
+        {
+            "test_case_type": "Conflicting Evidence",
+            "expected_overall_result": "CONFLICT/REVIEW",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The surgeon documents nicotine abstinence, while another clinical record documents recent nicotine use and the cotinine test is elevated. The conflicting evidence should be reviewed rather than automatically resolving the criterion.",
+            "patient": {
+                "patient_id": "TC-013",
+                "demographics": {
+                    "age": 50,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Daily left arm pain causing functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting left arm radicular pain",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Left C7 dermatomal sensory deficit",
+                    "Positive nerve-root tension sign"
+                ],
+                "previous_treatments": [
+                    "Prescription NSAID",
+                    "Provider-directed exercise program"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise",
+                        "duration": "8 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription NSAID"
+                ],
+                "imaging": [
+                    "Flexion/extension cervical X-rays performed",
+                    "MRI demonstrates concordant C6-C7 foraminal stenosis"
+                ],
+                "labs": [
+                    {
+                        "test": "Serum cotinine",
+                        "result": "Above normal laboratory reference range"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Selective nerve-root block",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Cervical radiculopathy",
+                    "Patient reports complete nicotine abstinence for 8 weeks"
+                ],
+                "clinical_history": [
+                    "Surgical consultation states no tobacco or nicotine use for 8 weeks",
+                    "Prior primary-care record documents recent nicotine use"
+                ],
+                "supporting_documents": [
+                    "Spine surgeon consultation stating 8 weeks abstinence",
+                    "Primary-care note documenting recent nicotine use",
+                    "Serum cotinine laboratory report showing elevated result",
+                    "MRI report",
+                    "X-ray report"
+                ]
+            },
+            "case_id": "C13"
+        },
+        {
+            "test_case_type": "Boundary Condition - Exactly 6 Weeks",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The medication and provider-directed exercise categories are each documented for exactly 6 weeks, meeting the policy's 6-week duration threshold.",
+            "patient": {
+                "patient_id": "TC-014",
+                "demographics": {
+                    "age": 46,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Cervical radiculopathy at C5-C6",
+                "symptoms": [
+                    {
+                        "symptom": "Daily right arm pain causing functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting right upper-extremity radicular pain",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Right C6 dermatomal sensory deficit",
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Prescription NSAID therapy for exactly 6 weeks",
+                    "Provider-directed exercise program for exactly 6 weeks"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "Exactly 6 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "Exactly 6 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    {
+                        "medication": "Prescription NSAID",
+                        "duration": "Exactly 6 weeks",
+                        "response": "Inadequate improvement"
+                    }
+                ],
+                "imaging": [
+                    "Flexion/extension cervical X-rays performed",
+                    "MRI demonstrates concordant right C6 nerve-root compression from foraminal stenosis"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Within normal laboratory reference range"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Selective cervical nerve-root block",
+                        "level": "C5-C6",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Cervical radiculopathy with significant daily pain and functional impairment",
+                    "Imaging findings are concordant with symptoms and physical examination",
+                    "Surgical decompression recommended"
+                ],
+                "clinical_history": [
+                    "Never-smoker",
+                    "No unmanaged significant mental or behavioral health disorder"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "Flexion/extension X-ray report",
+                    "Physical examination documentation",
+                    "Medication record documenting exactly 6 weeks",
+                    "Provider-directed exercise documentation documenting exactly 6 weeks",
+                    "Selective nerve-root block procedure report",
+                    "Cotinine laboratory report",
+                    "Spine surgeon assessment"
+                ]
+            },
+            "case_id": "C14"
+        }
+    ],
+    [
+        "22220",
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fixed cervical kyphotic deformity pathway (Criteria 21, 23) \u2014 fusion alone deemed insufficient to correct fixed deformity; anterior osteotomy/VCR planned.",
+            "patient": {
+                "patient_id": "TC-101",
+                "demographics": {
+                    "age": 54,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Fixed cervical kyphotic deformity, C4-C6, chin-on-chest posture",
+                "symptoms": [
+                    {
+                        "symptom": "Inability to maintain horizontal gaze",
+                        "symptom_duration": "14 months"
+                    },
+                    {
+                        "symptom": "Chronic neck and upper back pain",
+                        "symptom_duration": "18 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Rigid kyphotic deformity, non-reducible on flexion/extension imaging",
+                    "Chin-on-chest posture limiting forward gaze"
+                ],
+                "previous_treatments": [
+                    "Cervical collar bracing",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "12 weeks",
+                        "response": "No correction of fixed deformity"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs as needed"
+                ],
+                "imaging": [
+                    "Flexion/extension cervical X-ray confirms fixed, non-reducible kyphosis C4-C6",
+                    "CT cervical spine confirms rigid ankylosis precluding correction by fusion alone"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not applicable - never smoker"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Fixed cervical kyphotic deformity confirmed on imaging",
+                    "Correction cannot be achieved by cervical fusion alone; anterior osteotomy/VCR recommended"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Flexion/extension X-ray report",
+                    "CT cervical spine report",
+                    "Spine surgeon operative plan documenting anterior osteotomy/VCR"
+                ]
+            },
+            "case_id": "C15"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Adjacent segment disease with radiculopathy pathway (Criteria 24-34) \u2014 never-smoker satisfies Criterion 34 alternative, so Criterion 35 (cotinine) is not applicable.",
+            "patient": {
+                "patient_id": "TC-102",
+                "demographics": {
+                    "age": 58,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 ACDF",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with significant functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder and forearm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished right biceps reflex",
+                    "Positive nerve root tension sign on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy",
+                    "Cervical epidural steroid injection"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Cervical epidural steroid injection at C6-C7",
+                        "duration": "Single injection, 4 weeks prior",
+                        "response": "Temporary relief only"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion and decompression at C5-C6 (prior operative level)",
+                    "MRI cervical spine shows C6-C7 foraminal stenosis with osteophyte causing nerve root compression, concordant with symptoms and exam"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not applicable - never smoker"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C5-C6",
+                        "level": "C5-C6",
+                        "response": "Resolved index-level symptoms; performed 14 months ago"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental or behavioral health disorders",
+                    "Adjacent segment disease at C6-C7 confirmed, anterior osteotomy indicated"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 ACDF 14 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Flexion/extension X-ray report",
+                    "CT cervical spine report",
+                    "Operative note from prior ACDF",
+                    "Injection procedure note",
+                    "Psychiatric/behavioral health screening note"
+                ]
+            },
+            "case_id": "C16"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Adjacent segment disease with myelopathy pathway (Criteria 36-38).",
+            "patient": {
+                "patient_id": "TC-103",
+                "demographics": {
+                    "age": 63,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C5-C6 with cervical myelopathy, prior C4-C5 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Progressive gait disturbance",
+                        "symptom_duration": "4 months"
+                    },
+                    {
+                        "symptom": "Fine motor dysfunction of hands (difficulty buttoning shirt)",
+                        "symptom_duration": "3 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Hyperreflexia in bilateral lower extremities",
+                    "Positive Hoffmann sign bilaterally",
+                    "Positive myelopathic hand sign"
+                ],
+                "previous_treatments": [],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "MRI cervical spine shows spinal cord compression at C5-C6 with cord signal change, concordant with symptoms and exam"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Anterior cervical fusion C4-C5",
+                        "level": "C4-C5",
+                        "response": "Performed 2 years ago, prior symptoms resolved"
+                    }
+                ],
+                "physician_assessment": [
+                    "Progressive cervical myelopathy at adjacent level C5-C6 confirmed",
+                    "Surgical decompression/osteotomy recommended given progressive myelopathy"
+                ],
+                "clinical_history": [
+                    "Prior C4-C5 fusion 2 years ago",
+                    "No history of falls prior to recent onset"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Neurology consultation note documenting myelopathic findings",
+                    "Prior operative report C4-C5 fusion"
+                ]
+            },
+            "case_id": "C17"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criterion 27 \u2014 only ONE conservative treatment category (NSAIDs) attempted, not the required two; no contraindication documented for skipping additional treatments.",
+            "patient": {
+                "patient_id": "TC-104",
+                "demographics": {
+                    "age": 49,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with left upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "4 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm",
+                        "symptom_duration": "4 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on left"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "6 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 6 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 disc herniation causing nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "No documented contraindication to physical therapy or injection",
+                    "Only pharmacologic treatment attempted to date"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 10 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "X-ray/CT report",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C18"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criteria 34/35 \u2014 patient is a current smoker with no abstinence period and no cotinine testing; all other radiculopathy criteria otherwise satisfied.",
+            "patient": {
+                "patient_id": "TC-105",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 foraminal stenosis, concordant with symptoms"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not tested"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Patient reports smoking one pack per day, ongoing, no attempt to quit"
+                ],
+                "clinical_history": [
+                    "Current smoker, 20-year history",
+                    "Prior C5-C6 fusion 9 months ago"
+                ],
+                "supporting_documents": [
+                    "MRI report",
+                    "X-ray/CT report",
+                    "Social history note documenting active smoking"
+                ]
+            },
+            "case_id": "C19"
+        },
+        {
+            "test_case_type": "Information Missing",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "MRI/CT imaging of requested level (Criterion 32)"
+            ],
+            "expected_exception": null,
+            "notes": "Clinical symptoms and conservative treatment criteria appear satisfied, but no MRI/CT documentation is available to confirm neural compression at the requested level. Missing data should be flagged as UNKNOWN, not treated as failing the criterion.",
+            "patient": {
+                "patient_id": "TC-106",
+                "demographics": {
+                    "age": 55,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Suspected adjacent segment disease at C6-C7 with left upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on left"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Clinical picture consistent with adjacent segment radiculopathy; imaging pending/not on file"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 11 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Medication record",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C20"
+        },
+        {
+            "test_case_type": "Wrong Condition",
+            "expected_overall_result": "NOT APPLICABLE",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Patient's condition (lumbar spinal stenosis requiring lumbar decompression) does not correspond to CPT 22220 (cervical anterior osteotomy) or any indication in this policy. Policy criteria are not applicable to this case.",
+            "patient": {
+                "patient_id": "TC-107",
+                "demographics": {
+                    "age": 67,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Lumbar spinal stenosis at L4-L5 with neurogenic claudication",
+                "symptoms": [
+                    {
+                        "symptom": "Bilateral leg pain with walking",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Low back pain",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished sensation in bilateral lower legs"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAIDs"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "10 weeks",
+                        "response": "Minimal improvement"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs"
+                ],
+                "imaging": [
+                    "MRI lumbar spine shows L4-L5 central canal stenosis"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Lumbar decompression recommended for L4-L5 stenosis"
+                ],
+                "clinical_history": [
+                    "No cervical spine pathology",
+                    "No prior spine surgery"
+                ],
+                "supporting_documents": [
+                    "MRI lumbar spine report"
+                ]
+            },
+            "case_id": "C21"
+        },
+        {
+            "test_case_type": "Boundary Condition (at threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 24 requires 'greater than 6 months' since prior fusion/decompression at the adjacent level. This patient is exactly 6 months post-op, which does not exceed the threshold, so the criterion fails despite all other elements being met.",
+            "patient": {
+                "patient_id": "TC-108",
+                "demographics": {
+                    "age": 56,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 disc herniation, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Prior C5-C6 fusion performed exactly 6 months ago per surgical date on record"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion, surgery date exactly 6 months prior to current evaluation",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with surgery date",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C22"
+        },
+        {
+            "test_case_type": "Boundary Condition (just below threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 24: prior fusion was 5 months, 3 weeks ago (below 6 months), so this criterion fails.",
+            "patient": {
+                "patient_id": "TC-109",
+                "demographics": {
+                    "age": 56,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 disc herniation, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Prior C5-C6 fusion performed 5 months, 3 weeks prior to current evaluation per surgical date on record"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion, surgery date 5 months and 3 weeks prior to current evaluation",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with surgery date",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C23"
+        },
+        {
+            "test_case_type": "Boundary Condition (just above threshold)",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 24: prior fusion was 6 months and 3 days ago, exceeding the 'greater than 6 months' threshold; all other criteria satisfied.",
+            "patient": {
+                "patient_id": "TC-110",
+                "demographics": {
+                    "age": 56,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 disc herniation, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Prior C5-C6 fusion performed 6 months and 3 days prior to current evaluation per surgical date on record"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion, surgery date 6 months and 3 days prior to current evaluation",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with surgery date",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C24"
+        },
+        {
+            "test_case_type": "Exception",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Criterion 26 exception: unremitting radicular pain accepted without concordant objective physical exam findings",
+            "notes": "Patient has unremitting radicular pain but a normal physical exam (no sensory/motor/reflex deficits). The policy explicitly allows this presentation as a qualifying finding under Criterion 26's stated exception.",
+            "patient": {
+                "patient_id": "TC-111",
+                "demographics": {
+                    "age": 47,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right forearm causing disability",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Normal sensory exam",
+                    "Normal motor strength",
+                    "Symmetric reflexes",
+                    "No nerve root tension sign elicited"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 foraminal narrowing with osteophyte, concordant with pain distribution"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Physical exam unremarkable but unremitting radicular pain pattern strongly suggests C6-C7 radiculopathy",
+                    "Exam findings not concordant, but pain pattern qualifies per policy exception"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 10 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Physical exam note",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C25"
+        },
+        {
+            "test_case_type": "Exception",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Criterion 27/28 exception: NSAID trial excluded due to documented contraindication (active peptic ulcer disease); two other treatment categories completed instead",
+            "notes": "Patient has a documented contraindication to NSAIDs. Per policy, this treatment category may be excluded when contraindicated, provided at least two other qualifying conservative treatment categories are completed.",
+            "patient": {
+                "patient_id": "TC-112",
+                "demographics": {
+                    "age": 61,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "Cervical epidural steroid injection"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Cervical epidural steroid injection at C6-C7",
+                        "duration": "Single injection, 6 weeks prior",
+                        "response": "Temporary relief only"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs contraindicated due to active peptic ulcer disease; not trialed"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI shows C6-C7 foraminal stenosis, concordant with symptoms"
+                ],
+                "labs": [
+                    {
+                        "test": "Endoscopy",
+                        "result": "Active gastric ulcer confirmed 2 months ago"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical epidural steroid injection",
+                        "level": "C6-C7",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "NSAID therapy contraindicated due to active peptic ulcer disease; alternative conservative treatments completed"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 9 months ago",
+                    "Never smoker",
+                    "History of active peptic ulcer disease"
+                ],
+                "supporting_documents": [
+                    "Endoscopy report",
+                    "Injection procedure note",
+                    "Physical therapy notes",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C26"
+        },
+        {
+            "test_case_type": "Conflicting Evidence",
+            "expected_overall_result": "CONFLICT/REVIEW",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The MRI report states no significant nerve root compression at C6-C7, but the surgeon's clinical note attributes the patient's radiculopathy to C6-C7 foraminal stenosis. This discrepancy between imaging and clinical documentation for Criterion 32 requires manual review before a determination can be made.",
+            "patient": {
+                "patient_id": "TC-113",
+                "demographics": {
+                    "age": 50,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C5-C6",
+                    "MRI radiology report: 'No significant nerve root compression identified at C6-C7'"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Surgeon's clinical note: 'C6-C7 foraminal stenosis is the clear cause of patient's radicular symptoms, contrary to radiology impression'"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 10 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI radiology report",
+                    "Surgeon consultation note",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C27"
+        },
+        {
+            "test_case_type": "Missing Document",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "MRI/CT report document (imaging was performed and referenced but the actual report is not on file)"
+            ],
+            "expected_exception": null,
+            "notes": "Distinct from TC-106: here the imaging study was actually performed and is referenced in the physician's note as showing qualifying findings, but the source MRI/CT report itself was not submitted, so Criterion 32 cannot be independently verified.",
+            "patient": {
+                "patient_id": "TC-114",
+                "demographics": {
+                    "age": 53,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C6-C7 with left upper extremity radiculopathy, prior C5-C6 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on left"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Physician note references 'MRI performed last month showing C6-C7 disc herniation' but report not attached"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Clinical exam and history consistent with C6-C7 radiculopathy; MRI referenced but report unavailable for review"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 fusion 9 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Flexion/extension X-ray report",
+                    "Physical therapy notes",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C28"
+        }
+    ],
+    [
+        "22551",
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Urgent/emergent pathway (Criterion 39) \u2014 usual non-urgent criteria (X-ray, non-surgical management, mental health screening, smoking cessation) not required per Criteria 56-59",
+            "notes": "Central cord syndrome qualifies under the urgent/emergent pathway; standard conservative-treatment and lifestyle criteria are waived.",
+            "patient": {
+                "patient_id": "TC-201",
+                "demographics": {
+                    "age": 68,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Central cord syndrome following fall, cervical spinal cord compression at C5-C6",
+                "symptoms": [
+                    {
+                        "symptom": "Bilateral upper extremity weakness, greater than lower extremity",
+                        "symptom_duration": "6 hours"
+                    },
+                    {
+                        "symptom": "Loss of hand dexterity",
+                        "symptom_duration": "6 hours"
+                    }
+                ],
+                "clinical_findings": [
+                    "Disproportionate upper extremity motor weakness compared to lower extremities",
+                    "Hyperreflexia in lower extremities",
+                    "Sensory changes in upper extremities"
+                ],
+                "previous_treatments": [],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "MRI cervical spine shows cord signal change and compression at C5-C6 consistent with central cord syndrome"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Central cord syndrome confirmed clinically and on imaging following fall",
+                    "Emergent surgical decompression and fusion indicated"
+                ],
+                "clinical_history": [
+                    "Fall from standing height 6 hours prior to presentation",
+                    "No prior cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "Emergency department note",
+                    "MRI cervical spine report",
+                    "Neurosurgery consultation note"
+                ]
+            },
+            "case_id": "C29"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Repeat ACDF for radiculopathy with pseudoarthrosis pathway (Criteria 70-77) \u2014 all elements satisfied.",
+            "patient": {
+                "patient_id": "TC-202",
+                "demographics": {
+                    "age": 51,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C5-C6 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with significant functional impairment",
+                        "symptom_duration": "8 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder girdle and forearm",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished right biceps reflex",
+                    "Positive nerve root tension sign on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative flexion/extension X-ray (obtained 9 months post-op) shows pseudoarthrosis at C5-C6",
+                    "Post-operative MRI/CT (obtained 9 months post-op) shows recurrent right-sided foraminal compression from osteophyte, concordant with symptoms and exam"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not applicable - never smoker"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C5-C6",
+                        "level": "C5-C6",
+                        "response": "Initial relief, symptoms recurred at 6 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental or behavioral health disorders",
+                    "Pseudoarthrosis at C5-C6 confirmed with recurrent radiculopathy; revision ACDF recommended"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 ACDF 9 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative X-ray report",
+                    "Post-operative MRI/CT report",
+                    "Behavioral health screening note",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C30"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Repeat ACDF for myelopathy with pseudoarthrosis pathway (Criteria 78-84) \u2014 all elements satisfied.",
+            "patient": {
+                "patient_id": "TC-203",
+                "demographics": {
+                    "age": 64,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent cervical myelopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Progressive gait disturbance",
+                        "symptom_duration": "3 months"
+                    },
+                    {
+                        "symptom": "New fine motor dysfunction of hands",
+                        "symptom_duration": "2 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Hyperreflexia bilaterally",
+                    "Positive Hoffmann sign",
+                    "Ataxic gait"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7"
+                ],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "Post-operative imaging (obtained 8 months post-op) shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT (obtained 8 months post-op) shows recurrent cervical spinal cord compression, concordant with symptoms and exam"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Initial symptom resolution, recurrence at 7 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental or behavioral health disorders",
+                    "Pseudoarthrosis with recurrent myelopathy at C6-C7 confirmed; revision surgery indicated"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF 8 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report",
+                    "Neurology consultation note",
+                    "Behavioral health screening note"
+                ]
+            },
+            "case_id": "C31"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criterion 65 \u2014 only provider-directed exercise attempted; prescription-strength medication trial not completed, and no contraindication documented.",
+            "patient": {
+                "patient_id": "TC-204",
+                "demographics": {
+                    "age": 47,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C5-C6 with unremitting neck pain, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with clinically significant functional impairment",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with reported pain location"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C5-C6",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "No prescription-strength medication trial documented"
+                ],
+                "imaging": [
+                    "Post-operative imaging (obtained 7 months post-op) shows pseudoarthrosis at C5-C6",
+                    "Post-operative MRI/CT concordant with pain symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C5-C6",
+                        "level": "C5-C6",
+                        "response": "Persistent pain since surgery"
+                    }
+                ],
+                "physician_assessment": [
+                    "No documented contraindication to medication trial; only exercise therapy attempted"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 ACDF 7 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative imaging report",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C32"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criterion 76 \u2014 unmanaged chronic pain syndrome with documented secondary gain (active disability litigation), not addressed prior to surgical evaluation.",
+            "patient": {
+                "patient_id": "TC-205",
+                "demographics": {
+                    "age": 45,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent left upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "9 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm",
+                        "symptom_duration": "9 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on left"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging (obtained 10 months post-op) shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Partial relief, recurrence"
+                    }
+                ],
+                "physician_assessment": [
+                    "Patient has unmanaged chronic pain syndrome with active workers' compensation litigation and secondary gain concerns, not addressed by pain psychology"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF 10 months ago",
+                    "Active disability claim",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report",
+                    "Psychosocial assessment note"
+                ]
+            },
+            "case_id": "C33"
+        },
+        {
+            "test_case_type": "Information Missing",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Post-operative MRI/CT imaging showing pseudoarthrosis and neural compression at requested level (Criteria 74-75)"
+            ],
+            "expected_exception": null,
+            "notes": "Clinical symptoms, conservative treatment, and behavioral/smoking criteria appear satisfied, but no post-operative imaging is on file to confirm pseudoarthrosis or compression. Should be flagged UNKNOWN, not NOT MET.",
+            "patient": {
+                "patient_id": "TC-206",
+                "demographics": {
+                    "age": 55,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Suspected pseudoarthrosis at C5-C6 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "8 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C5-C6",
+                        "level": "C5-C6",
+                        "response": "Initial relief, recurrence at 6 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Clinical picture consistent with recurrent radiculopathy at C5-C6; imaging ordered but results not yet available"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 ACDF 8 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Medication record",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C34"
+        },
+        {
+            "test_case_type": "Wrong Condition / Non-Indication",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Patient's condition (cervical degenerative disc disease without radiculopathy or myelopathy) is explicitly listed as a non-indication under Criterion 87.",
+            "patient": {
+                "patient_id": "TC-207",
+                "demographics": {
+                    "age": 44,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Cervical degenerative disc disease at C5-C6, no radiculopathy or myelopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Chronic axial neck pain without radiation",
+                        "symptom_duration": "12 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Normal motor and sensory exam",
+                    "No reflex abnormalities",
+                    "No myelopathic signs"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAIDs"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "10 weeks",
+                        "response": "Mild improvement"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs as needed"
+                ],
+                "imaging": [
+                    "MRI shows mild C5-C6 disc desiccation without nerve root or cord compression"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Degenerative disc disease without radiculopathy or myelopathy; patient requesting surgery for axial pain alone"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C35"
+        },
+        {
+            "test_case_type": "Boundary Condition (at threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 70 requires 'greater than 6 months' since prior ACDF at the same level. Patient is exactly 6 months post-op, which does not exceed the threshold.",
+            "patient": {
+                "patient_id": "TC-208",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Surgery performed exactly 6 months ago per operative date on record"
+                    }
+                ],
+                "physician_assessment": [
+                    "Prior ACDF performed exactly 6 months prior to current evaluation"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF, surgery date exactly 6 months prior",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with date",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report"
+                ]
+            },
+            "case_id": "C36"
+        },
+        {
+            "test_case_type": "Boundary Condition (just below threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 70: prior ACDF was 5 months, 3 weeks ago (below 6 months), so this criterion fails despite all other elements being present.",
+            "patient": {
+                "patient_id": "TC-209",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Surgery performed 5 months, 3 weeks ago per operative date on record"
+                    }
+                ],
+                "physician_assessment": [
+                    "Prior ACDF performed 5 months and 3 weeks prior to current evaluation"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF, surgery date 5 months, 3 weeks prior",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with date",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report"
+                ]
+            },
+            "case_id": "C37"
+        },
+        {
+            "test_case_type": "Boundary Condition (just above threshold)",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 70: prior ACDF was 6 months and 3 days ago, exceeding the 'greater than 6 months' threshold; imaging also obtained at \u22656 months post-fusion per Criterion 74. All other criteria satisfied.",
+            "patient": {
+                "patient_id": "TC-210",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging (obtained at 6 months and 3 days post-fusion) shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Surgery performed 6 months and 3 days ago per operative date on record"
+                    }
+                ],
+                "physician_assessment": [
+                    "Prior ACDF performed 6 months and 3 days prior to current evaluation; no unmanaged mental/behavioral health disorders"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF, surgery date 6 months, 3 days prior",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with date",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report",
+                    "Behavioral health screening note"
+                ]
+            },
+            "case_id": "C38"
+        },
+        {
+            "test_case_type": "Exception",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Criteria 56-59 exception: confirmed urgent/emergent traumatic fracture with neural compression bypasses the usual X-ray, non-surgical management, mental health, and smoking-cessation requirements",
+            "notes": "Acute unstable traumatic fracture-dislocation with cord compression qualifies for the urgent/emergent pathway (Criterion 40); none of the standard non-urgent workup requirements apply.",
+            "patient": {
+                "patient_id": "TC-211",
+                "demographics": {
+                    "age": 34,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Acute unstable traumatic fracture-dislocation at C6-C7 following motor vehicle collision, with neural compression",
+                "symptoms": [
+                    {
+                        "symptom": "Acute neck pain and bilateral arm weakness following collision",
+                        "symptom_duration": "3 hours"
+                    }
+                ],
+                "clinical_findings": [
+                    "Motor strength 2/5 bilateral upper extremities",
+                    "Absent reflexes below level of injury"
+                ],
+                "previous_treatments": [],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "CT cervical spine shows unstable fracture-dislocation at C6-C7 with cord compression"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Acute unstable traumatic fracture-dislocation with cord compression confirmed",
+                    "Emergent surgical stabilization and decompression indicated; current smoking status and mental health history not clinically relevant to urgency of surgery"
+                ],
+                "clinical_history": [
+                    "Motor vehicle collision 3 hours prior to presentation",
+                    "Current smoker (not relevant to urgent pathway)"
+                ],
+                "supporting_documents": [
+                    "Trauma team note",
+                    "CT cervical spine report",
+                    "Neurosurgery emergent consultation note"
+                ]
+            },
+            "case_id": "C39"
+        },
+        {
+            "test_case_type": "Exception",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Instability pathway exception: translation >3.5mm on flexion/extension X-ray (Criterion 49) independently qualifies without requiring the conservative-treatment criteria used in the pseudoarthrosis pathways",
+            "notes": "Non-traumatic atlantoaxial instability due to rheumatoid arthritis with objective radiographic instability exceeding the 3.5mm translation threshold.",
+            "patient": {
+                "patient_id": "TC-212",
+                "demographics": {
+                    "age": 59,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Non-traumatic atlantoaxial (C1-C2) instability due to rheumatoid arthritis",
+                "symptoms": [
+                    {
+                        "symptom": "Neck pain with occipital headaches and intermittent hand numbness",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive Lhermitte's sign with neck flexion",
+                    "Mild hyperreflexia in upper extremities"
+                ],
+                "previous_treatments": [
+                    "Rheumatology management of RA"
+                ],
+                "conservative_treatments": [],
+                "medications": [
+                    "Disease-modifying antirheumatic drug therapy"
+                ],
+                "imaging": [
+                    "Dynamic flexion/extension X-rays show atlantodental interval translation of 5.2 mm, consistent with atlantoaxial instability"
+                ],
+                "labs": [
+                    {
+                        "test": "Rheumatoid factor",
+                        "result": "Positive"
+                    }
+                ],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Atlantoaxial instability due to longstanding rheumatoid arthritis confirmed with translation exceeding 3.5 mm threshold; surgical stabilization indicated"
+                ],
+                "clinical_history": [
+                    "20-year history of rheumatoid arthritis",
+                    "No prior cervical spine surgery"
+                ],
+                "supporting_documents": [
+                    "Dynamic flexion/extension X-ray report",
+                    "Rheumatology consultation note"
+                ]
+            },
+            "case_id": "C40"
+        },
+        {
+            "test_case_type": "Conflicting Evidence",
+            "expected_overall_result": "CONFLICT/REVIEW",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "The post-operative imaging report states the prior fusion is solid with no evidence of pseudoarthrosis, while the surgeon's clinical note asserts pseudoarthrosis is present at C5-C6 based on intraoperative planning. This conflict on Criteria 74/75 requires manual review.",
+            "patient": {
+                "patient_id": "TC-213",
+                "demographics": {
+                    "age": 50,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Suspected pseudoarthrosis at C5-C6 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "9 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm",
+                        "symptom_duration": "9 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative CT radiology report (9 months post-op): 'Solid arthrodesis at C5-C6, no evidence of pseudoarthrosis'",
+                    "MRI shows possible right-sided foraminal narrowing"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C5-C6",
+                        "level": "C5-C6",
+                        "response": "Initial relief, recurrence at 7 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Surgeon's note: 'Clinical presentation and intraoperative findings are consistent with pseudoarthrosis at C5-C6, contrary to radiology report'"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 ACDF 9 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Post-operative CT report",
+                    "MRI report",
+                    "Surgeon consultation note"
+                ]
+            },
+            "case_id": "C41"
+        },
+        {
+            "test_case_type": "Missing Document",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Post-operative imaging report document confirming pseudoarthrosis (study referenced clinically but source report not on file)"
+            ],
+            "expected_exception": null,
+            "notes": "Distinct from TC-206: here the post-operative imaging was actually performed and is referenced by the physician as showing pseudoarthrosis, but the source imaging report itself was not submitted, so Criteria 74/75 cannot be independently verified.",
+            "patient": {
+                "patient_id": "TC-214",
+                "demographics": {
+                    "age": 49,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent left upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "8 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on left"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Physician note references 'post-op CT performed last month confirming pseudoarthrosis at C6-C7' but report not attached to file"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Initial relief, recurrence at 7 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Clinical exam and history consistent with recurrent radiculopathy due to pseudoarthrosis; imaging referenced but report unavailable for review"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF 8 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Physical therapy notes",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C42"
+        }
+    ],
+    [
+        "22554",
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Failed implant pathway (Criterion 89) \u2014 mechanical implant failure alone qualifies for conversion to fusion; this is an alternate qualifying indication (OR) independent of the pain/radiculopathy/myelopathy pathways.",
+            "patient": {
+                "patient_id": "TC-301",
+                "demographics": {
+                    "age": 46,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C5-C6 with implant subsidence",
+                "symptoms": [
+                    {
+                        "symptom": "New onset neck pain and clicking sensation",
+                        "symptom_duration": "6 weeks"
+                    }
+                ],
+                "clinical_findings": [
+                    "Palpable prominence at prior surgical site",
+                    "No neurologic deficits"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty at C5-C6"
+                ],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "Post-operative CT shows implant subsidence into the C6 vertebral body with loss of disc height"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Initial relief; new pain with implant subsidence at 4 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Implant subsidence confirmed radiographically; conversion to anterior fusion recommended"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 4 months ago",
+                    "No prior cervical fusion"
+                ],
+                "supporting_documents": [
+                    "Post-operative CT report",
+                    "Prior operative report",
+                    "Spine surgeon consultation note"
+                ]
+            },
+            "case_id": "C43"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Unremitting Neck Pain following failed cervical disc arthroplasty pathway (Criteria 90-97) \u2014 all elements satisfied.",
+            "patient": {
+                "patient_id": "TC-302",
+                "demographics": {
+                    "age": 53,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C6-C7 with unremitting axial neck pain",
+                "symptoms": [
+                    {
+                        "symptom": "Daily severe neck pain limiting household chores and prolonged standing",
+                        "symptom_duration": "9 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with axial neck pain, no radicular signs"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows abnormal motion segment at C6-C7 concordant with reported pain"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not applicable - never smoker"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C6-C7",
+                        "response": "Symptoms persisted, worsened over time"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental/behavioral health disorders",
+                    "Failed arthroplasty confirmed; conversion to fusion recommended"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 disc arthroplasty 9 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Medication record",
+                    "Physical therapy notes",
+                    "Behavioral health screening note"
+                ]
+            },
+            "case_id": "C44"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Radiculopathy following failed cervical disc arthroplasty pathway (Criteria 98-105) \u2014 all elements satisfied.",
+            "patient": {
+                "patient_id": "TC-303",
+                "demographics": {
+                    "age": 49,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C5-C6 with recurrent right upper extremity radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder resulting in disability",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on right",
+                    "Diminished biceps reflex"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C5-C6",
+                    "NSAID therapy",
+                    "Cervical epidural steroid injection"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Epidural steroid injection at C5-C6",
+                        "duration": "Single injection, 5 weeks prior",
+                        "response": "Temporary relief only"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows osteophyte causing right C5-C6 foraminal compression, concordant with symptoms and exam"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Initial relief, recurrence with radicular symptoms at 5 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental/behavioral health disorders",
+                    "Failed arthroplasty with radiculopathy confirmed; conversion to fusion recommended"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 7 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Injection procedure note",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C45"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Myelopathy following failed cervical disc arthroplasty pathway (Criteria 106-109) \u2014 all elements satisfied.",
+            "patient": {
+                "patient_id": "TC-304",
+                "demographics": {
+                    "age": 60,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C6-C7 with new cervical myelopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Progressive gait disturbance",
+                        "symptom_duration": "3 months"
+                    },
+                    {
+                        "symptom": "Fine motor dysfunction of hands",
+                        "symptom_duration": "2 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Hyperreflexia bilaterally",
+                    "Positive Hoffmann sign",
+                    "Increased muscle tone in lower extremities"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C6-C7"
+                ],
+                "conservative_treatments": [],
+                "medications": [],
+                "imaging": [
+                    "Post-operative MRI/CT shows heterotopic ossification causing cervical spinal cord compression at C6-C7, concordant with symptoms and exam"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C6-C7",
+                        "response": "Initial relief, new myelopathic symptoms at 8 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Failed arthroplasty with new myelopathy confirmed; conversion to fusion recommended"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 disc arthroplasty 8 months ago",
+                    "No prior cervical fusion"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Neurology consultation note"
+                ]
+            },
+            "case_id": "C46"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criterion 102 \u2014 only ONE conservative treatment (NSAID) attempted for radiculopathy pathway; requires at least two, and no contraindication is documented.",
+            "patient": {
+                "patient_id": "TC-305",
+                "demographics": {
+                    "age": 44,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C5-C6 with recurrent left upper extremity radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm resulting in disability",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on left"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C5-C6",
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows left-sided C5-C6 disc herniation causing nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Initial relief, recurrence with radicular symptoms at 4 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "No documented contraindication to physical therapy or injection; only medication trial completed"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 6 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Medication record"
+                ]
+            },
+            "case_id": "C47"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criterion 96 \u2014 unmanaged chronic pain syndrome with active secondary gain concerns not addressed, under the Unremitting Neck Pain pathway; all other elements otherwise satisfied.",
+            "patient": {
+                "patient_id": "TC-306",
+                "demographics": {
+                    "age": 41,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C6-C7 with unremitting axial neck pain",
+                "symptoms": [
+                    {
+                        "symptom": "Daily severe neck pain limiting activities",
+                        "symptom_duration": "10 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with reported pain"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows abnormal motion segment at C6-C7, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C6-C7",
+                        "response": "Symptoms persisted"
+                    }
+                ],
+                "physician_assessment": [
+                    "Patient has unmanaged chronic pain syndrome with active disability litigation and secondary gain concerns, not addressed by pain psychology"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 disc arthroplasty 10 months ago",
+                    "Active workers' compensation claim",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Psychosocial assessment note"
+                ]
+            },
+            "case_id": "C48"
+        },
+        {
+            "test_case_type": "Information Missing",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Post-operative MRI/CT documenting neural compression at requested level (Criterion 103)"
+            ],
+            "expected_exception": null,
+            "notes": "Symptoms, physical exam, and conservative-treatment criteria for the radiculopathy pathway appear satisfied, but no post-operative imaging is on file to confirm structural compression. Should be flagged UNKNOWN, not treated as failing.",
+            "patient": {
+                "patient_id": "TC-307",
+                "demographics": {
+                    "age": 48,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Suspected failed cervical disc arthroplasty at C5-C6 with recurrent right upper extremity radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm resulting in disability",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Initial relief, recurrence at 5 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Clinical picture consistent with recurrent radiculopathy; MRI ordered but not yet resulted"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 7 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Medication record",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C49"
+        },
+        {
+            "test_case_type": "Wrong Condition",
+            "expected_overall_result": "NOT APPLICABLE",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Patient's condition (primary cervical stenosis with no prior disc arthroplasty) does not correspond to any indication under CPT 22554, which requires a prior failed cervical disc arthroplasty at the same level.",
+            "patient": {
+                "patient_id": "TC-308",
+                "demographics": {
+                    "age": 57,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Primary cervical spinal stenosis at C5-C6, no prior cervical spine surgery",
+                "symptoms": [
+                    {
+                        "symptom": "Progressive neck pain and stiffness",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Mildly reduced cervical range of motion",
+                    "No neurologic deficits"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAIDs"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "8 weeks",
+                        "response": "Mild improvement"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs as needed"
+                ],
+                "imaging": [
+                    "MRI shows mild C5-C6 central canal narrowing without cord or nerve root compression"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "No prior cervical disc arthroplasty or fusion; primary degenerative changes only"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C50"
+        },
+        {
+            "test_case_type": "Boundary Condition (at threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Criterion 90 requires 'greater than 6 months' since the prior cervical disc arthroplasty. Patient is exactly 6 months post-op, which does not exceed the threshold, so this criterion fails despite all other Unremitting Neck Pain elements being met.",
+            "patient": {
+                "patient_id": "TC-309",
+                "demographics": {
+                    "age": 52,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C6-C7 with unremitting axial neck pain",
+                "symptoms": [
+                    {
+                        "symptom": "Daily severe neck pain limiting activities",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with reported pain"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows abnormal motion segment at C6-C7, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C6-C7",
+                        "response": "Performed exactly 6 months ago per operative date on record"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental/behavioral health disorders",
+                    "Prior arthroplasty performed exactly 6 months prior to evaluation"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 disc arthroplasty, surgery date exactly 6 months prior",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with date",
+                    "Post-operative MRI/CT report",
+                    "Behavioral health screening note"
+                ]
+            },
+            "case_id": "C51"
+        },
+        {
+            "test_case_type": "Exception",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": "Criterion 97 exception: never-smoker status satisfies the nicotine-free requirement directly, so the 6-week abstinence period and objective cotinine testing (the alternative pathway) are not required.",
+            "notes": "Patient has never smoked, so the never-smoker pathway under Criterion 97 is used instead of the abstinence/cotinine-testing pathway; all other Unremitting Neck Pain criteria are met.",
+            "patient": {
+                "patient_id": "TC-310",
+                "demographics": {
+                    "age": 50,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C5-C6 with unremitting axial neck pain",
+                "symptoms": [
+                    {
+                        "symptom": "Daily severe neck pain limiting prolonged standing",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with reported pain"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows abnormal motion segment at C5-C6, concordant with symptoms"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not tested - not required, patient is a lifelong never-smoker"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Symptoms persisted"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental/behavioral health disorders",
+                    "Patient confirmed lifelong never-smoker"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 8 months ago",
+                    "Lifelong never-smoker, documented in social history"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Social history documentation of never-smoker status"
+                ]
+            },
+            "case_id": "C52"
+        }
+    ],
+    [
+        "63075",
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Initial Primary ACDF pathway (Criteria 110-112) \u2014 discectomy performed with fusion, and underlying initial-primary ACDF criteria (analogous to CMM-601.4: radiculopathy with concordant imaging and failed conservative care) are satisfied.",
+            "patient": {
+                "patient_id": "TC-401",
+                "demographics": {
+                    "age": 45,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Primary cervical disc herniation at C5-C6 with right upper extremity radiculopathy, no prior cervical spine surgery",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right forearm resulting in disability",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on right",
+                    "Diminished biceps reflex"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "MRI shows C5-C6 disc herniation causing right nerve root compression, concordant with symptoms and exam"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Initial primary ACDF criteria met; anterior discectomy planned with cervical fusion given iatrogenic instability risk of discectomy alone"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Medication record",
+                    "Physical therapy notes",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C53"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Repeat ACDF at Same Level pathway (Criteria 110-111, 113) \u2014 discectomy performed with fusion, and underlying repeat-ACDF criteria (analogous to CMM-601.6: pseudoarthrosis with recurrent radiculopathy) are satisfied.",
+            "patient": {
+                "patient_id": "TC-402",
+                "demographics": {
+                    "age": 51,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent left upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "8 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm resulting in disability",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on left"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging (9 months post-op) shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Initial relief, recurrence at 7 months"
+                    }
+                ],
+                "physician_assessment": [
+                    "Repeat ACDF criteria met; revision discectomy planned with cervical fusion"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF 9 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C54"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Adjacent Segment Disease pathway (Criteria 110-111, 114) \u2014 discectomy performed with fusion, and underlying adjacent-segment-disease criteria (analogous to CMM-601.7) are satisfied.",
+            "patient": {
+                "patient_id": "TC-403",
+                "demographics": {
+                    "age": 59,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C5-C6 with right upper extremity radiculopathy, prior C6-C7 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder resulting in disability",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Prior fusion C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C6-C7",
+                    "MRI shows C5-C6 foraminal stenosis causing nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical fusion C6-C7",
+                        "level": "C6-C7",
+                        "response": "Resolved index-level symptoms; performed 11 months ago"
+                    }
+                ],
+                "physician_assessment": [
+                    "Adjacent segment disease criteria met; discectomy at C5-C6 planned with fusion"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 fusion 11 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "MRI report",
+                    "X-ray/CT report",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C55"
+        },
+        {
+            "test_case_type": "All Criteria Met",
+            "expected_overall_result": "MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "ACDF Following Failed Cervical Disc Arthroplasty pathway (Criteria 110-111, 115) \u2014 discectomy performed with fusion, and underlying failed-arthroplasty criteria (analogous to CMM-601.8) are satisfied.",
+            "patient": {
+                "patient_id": "TC-404",
+                "demographics": {
+                    "age": 47,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Failed cervical disc arthroplasty at C5-C6 with unremitting axial neck pain",
+                "symptoms": [
+                    {
+                        "symptom": "Daily severe neck pain limiting household chores",
+                        "symptom_duration": "8 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Post-operative exam findings concordant with reported pain"
+                ],
+                "previous_treatments": [
+                    "Cervical disc arthroplasty C5-C6",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative MRI/CT shows abnormal motion segment at C5-C6, concordant with symptoms"
+                ],
+                "labs": [
+                    {
+                        "test": "Cotinine",
+                        "result": "Not applicable - never smoker"
+                    }
+                ],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical disc arthroplasty",
+                        "level": "C5-C6",
+                        "response": "Symptoms persisted"
+                    }
+                ],
+                "physician_assessment": [
+                    "No unmanaged mental/behavioral health disorders",
+                    "Failed arthroplasty criteria met; conversion discectomy planned with fusion"
+                ],
+                "clinical_history": [
+                    "Prior C5-C6 disc arthroplasty 8 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "Post-operative MRI/CT report",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C56"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Fails Criteria 110/111 \u2014 the operative plan explicitly documents a stand-alone anterior discectomy WITHOUT concurrent fusion, which the policy states is not medically necessary regardless of the underlying indication.",
+            "patient": {
+                "patient_id": "TC-405",
+                "demographics": {
+                    "age": 40,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Primary cervical disc herniation at C5-C6 with right upper extremity radiculopathy, no prior cervical spine surgery",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right forearm resulting in disability",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "MRI shows C5-C6 disc herniation causing right nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Surgeon plans stand-alone anterior cervical discectomy without instrumented fusion at patient's request to preserve motion"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Medication record",
+                    "Operative plan documenting discectomy WITHOUT fusion"
+                ]
+            },
+            "case_id": "C57"
+        },
+        {
+            "test_case_type": "One Criterion Not Met",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Discectomy is planned with fusion (Criteria 110-111 satisfied), but the Initial Primary ACDF pathway's underlying criterion (Criterion 112, i.e., inherited CMM-601.4 conservative-treatment requirement) fails because only one conservative treatment was attempted.",
+            "patient": {
+                "patient_id": "TC-406",
+                "demographics": {
+                    "age": 38,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Primary cervical disc herniation at C6-C7 with left upper extremity radiculopathy, no prior cervical spine surgery",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "5 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to left arm resulting in disability",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished triceps reflex on left"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "6 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 6 weeks"
+                ],
+                "imaging": [
+                    "MRI shows C6-C7 disc herniation causing left nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "No documented contraindication to physical therapy or injection; only medication trial completed to date"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Medication record",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C58"
+        },
+        {
+            "test_case_type": "Information Missing",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Operative plan/documentation confirming whether cervical fusion will accompany the discectomy (Criteria 110-111)"
+            ],
+            "expected_exception": null,
+            "notes": "Underlying radiculopathy criteria appear satisfied, but the operative planning documentation does not specify whether fusion will be performed alongside the discectomy, so the core requirement of this CPT (fusion must accompany discectomy) cannot be verified.",
+            "patient": {
+                "patient_id": "TC-407",
+                "demographics": {
+                    "age": 43,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Primary cervical disc herniation at C5-C6 with right upper extremity radiculopathy, no prior cervical spine surgery",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right forearm resulting in disability",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive nerve root tension sign on right"
+                ],
+                "previous_treatments": [
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "MRI shows C5-C6 disc herniation causing right nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [],
+                "physician_assessment": [
+                    "Surgery scheduled for C5-C6 anterior discectomy; operative plan does not specify whether instrumented fusion will be performed"
+                ],
+                "clinical_history": [
+                    "No prior cervical spine surgery",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "MRI cervical spine report",
+                    "Medication record",
+                    "Physical therapy notes"
+                ]
+            },
+            "case_id": "C59"
+        },
+        {
+            "test_case_type": "Wrong Condition",
+            "expected_overall_result": "NOT APPLICABLE",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Patient's condition (lumbar disc herniation requiring lumbar discectomy) does not correspond to CPT 63075 (cervical anterior discectomy) or any pathway in this policy.",
+            "patient": {
+                "patient_id": "TC-408",
+                "demographics": {
+                    "age": 39,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Lumbar disc herniation at L5-S1 with left leg radiculopathy",
+                "symptoms": [
+                    {
+                        "symptom": "Unremitting left leg pain in an S1 distribution",
+                        "symptom_duration": "5 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive straight leg raise on left",
+                    "Diminished ankle reflex"
+                ],
+                "previous_treatments": [
+                    "Physical therapy",
+                    "NSAIDs",
+                    "Epidural steroid injection"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Physical therapy",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "NSAIDs"
+                ],
+                "imaging": [
+                    "MRI lumbar spine shows L5-S1 disc herniation with S1 nerve root compression"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Lumbar epidural steroid injection",
+                        "level": "L5-S1",
+                        "response": "Temporary relief"
+                    }
+                ],
+                "physician_assessment": [
+                    "Lumbar microdiscectomy recommended for L5-S1 herniation"
+                ],
+                "clinical_history": [
+                    "No cervical spine pathology",
+                    "No prior spine surgery"
+                ],
+                "supporting_documents": [
+                    "MRI lumbar spine report"
+                ]
+            },
+            "case_id": "C60"
+        },
+        {
+            "test_case_type": "Boundary Condition (at threshold)",
+            "expected_overall_result": "NOT MET",
+            "expected_missing_info": [],
+            "expected_exception": null,
+            "notes": "Discectomy-with-fusion requirement (Criteria 110-111) is satisfied, but under the Repeat ACDF pathway, the inherited '>6 months since prior ACDF at same level' criterion (from CMM-601.6) is exactly at 6 months, which does not exceed the threshold.",
+            "patient": {
+                "patient_id": "TC-409",
+                "demographics": {
+                    "age": 54,
+                    "sex": "Male"
+                },
+                "diagnosis/condition": "Pseudoarthrosis at C6-C7 with recurrent right upper extremity radiculopathy, prior ACDF at same level",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "6 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right arm resulting in disability",
+                        "symptom_duration": "6 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Diminished biceps reflex on right"
+                ],
+                "previous_treatments": [
+                    "Prior ACDF C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Post-operative imaging shows pseudoarthrosis at C6-C7",
+                    "Post-operative MRI/CT shows recurrent nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "ACDF C6-C7",
+                        "level": "C6-C7",
+                        "response": "Surgery performed exactly 6 months ago per operative date on record"
+                    }
+                ],
+                "physician_assessment": [
+                    "Prior ACDF performed exactly 6 months prior to current evaluation"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 ACDF, surgery date exactly 6 months prior",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report with date",
+                    "Post-operative imaging report",
+                    "Post-operative MRI/CT report",
+                    "Operative plan documenting discectomy with fusion"
+                ]
+            },
+            "case_id": "C61"
+        },
+        {
+            "test_case_type": "Missing Document",
+            "expected_overall_result": "UNKNOWN",
+            "expected_missing_info": [
+                "Operative plan/consent document explicitly confirming fusion will accompany the discectomy (referenced clinically but not attached)"
+            ],
+            "expected_exception": null,
+            "notes": "The surgeon's note states fusion will be performed alongside the discectomy and the underlying adjacent-segment-disease criteria appear satisfied, but the actual operative plan/consent document confirming this was not submitted, so Criteria 110-111 cannot be independently verified.",
+            "patient": {
+                "patient_id": "TC-410",
+                "demographics": {
+                    "age": 56,
+                    "sex": "Female"
+                },
+                "diagnosis/condition": "Adjacent segment disease at C5-C6 with right upper extremity radiculopathy, prior C6-C7 fusion",
+                "symptoms": [
+                    {
+                        "symptom": "Daily neck pain with functional impairment",
+                        "symptom_duration": "7 months"
+                    },
+                    {
+                        "symptom": "Unremitting radicular pain to right shoulder resulting in disability",
+                        "symptom_duration": "7 months"
+                    }
+                ],
+                "clinical_findings": [
+                    "Positive shoulder abduction relief sign"
+                ],
+                "previous_treatments": [
+                    "Prior fusion C6-C7",
+                    "NSAID therapy",
+                    "Physical therapy"
+                ],
+                "conservative_treatments": [
+                    {
+                        "treatment": "Prescription NSAID",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    },
+                    {
+                        "treatment": "Provider-directed exercise program",
+                        "duration": "8 weeks",
+                        "response": "Less than clinically meaningful improvement"
+                    }
+                ],
+                "medications": [
+                    "Prescription-strength NSAID for 8 weeks"
+                ],
+                "imaging": [
+                    "Flexion/extension X-ray and CT confirm successful fusion at C6-C7",
+                    "MRI shows C5-C6 foraminal stenosis causing nerve root compression, concordant with symptoms"
+                ],
+                "labs": [],
+                "previous_procedures": [
+                    {
+                        "procedure": "Cervical fusion C6-C7",
+                        "level": "C6-C7",
+                        "response": "Resolved index-level symptoms; performed 10 months ago"
+                    }
+                ],
+                "physician_assessment": [
+                    "Clinic note states discectomy at C5-C6 will be performed with instrumented fusion, but signed operative plan/consent not yet uploaded to chart"
+                ],
+                "clinical_history": [
+                    "Prior C6-C7 fusion 10 months ago",
+                    "Never smoker"
+                ],
+                "supporting_documents": [
+                    "Prior operative report",
+                    "MRI report",
+                    "X-ray/CT report"
+                ]
+            },
+            "case_id": "C62"
+        }
+    ]
+]

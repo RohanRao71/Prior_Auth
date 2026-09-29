@@ -1,0 +1,25 @@
+{
+    "patient_id":"",
+    "demographics":
+        {
+            "age":"",
+            "sex":""
+        },
+    "diagnosis/condition":"",
+    "symptoms":[
+        {
+            "symptom":"",
+            "symptom_duration":""
+        },
+    ],
+    "clinical_findings":[],
+    "previous_treatments":[],
+    "conservative_treatments":[],
+    "medications":[],
+    "imaging":[],
+    "labs":[],
+    "previous_procedures":[],
+    "physician_assessment":[],
+    "clinical_history":[],
+    "supporting_documents":[]
+}
