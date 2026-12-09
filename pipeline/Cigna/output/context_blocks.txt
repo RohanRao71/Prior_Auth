@@ -1,169 +1,194 @@
-{'Program': 'ACDF', 'CPT Code': '22548', 'CPT Code Description': 'Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis),\nwith or without excision of odontoid process', 'Commercial Prior Authorization Required?': 'Unsure'}
-Comprehensive Musculoskeletal Management Guidelines
-V1.0.2026
-
-CMM-601.7: Adjacent
-
-Segment Disease
-
-Guideline
-Page
-
-CMM-601.7: Adjacent Segment Disease...................................................................... 20
-
-CMM-601: Anterior Cervical Discectomy and Fusion
-
-©2026 EviCore by EVERNORTH 
-Page 19 of 39
-730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 
-www.EviCore.com
-These guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.
-
-Comprehensive Musculoskeletal Management Guidelines
-V1.0.2026
-
-CMM-601.7: Adjacent Segment Disease
-
-CMM.SP.IN.601.7
-
-v1.0.2026
-
-Anterior cervical discectomy and fusion (ACDF) for a degenerative spinal segment
-adjacent to a previous decompression or fusion procedure is considered medically
-necessary when performed for EITHER of the following conditions when ALL of the
-associated criteria have been met:
-
-Radiculopathy
-•
-Greater than six (6) months since the prior cervical decompression or cervical fusion
-at an adjacent level
-•
-Symptoms include BOTH of the following:
-◦
-significant level of pain on a daily basis defined as clinically significant functional
-impairment (e.g., inability to perform household chores, prolonged standing, etc.)
-◦
-unremitting radicular pain to shoulder girdle and/or upper extremity resulting in
-disability
-•
-Physical exam findings include ANY of the following:
-◦
-dermatomal sensory deficit
-◦
-motor deficit (e.g., biceps, triceps weakness)
-◦
-reflex changes
-◦
-shoulder abduction relief sign
-◦
-nerve root tension sign (e.g., Spurling's maneuver)
-◦
-unremitting radicular pain to shoulder girdle and/or upper extremity without
-concordant objective physical exam findings
-•
-Less than clinically meaningful improvement with at least TWO of the following
-(unless contraindicated):
-◦
-prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal
-anti-inflammatory drugs (NSAIDs) for six (6) weeks
-◦
-provider-directed exercise program (prescribed by a physical therapist, chiropractic
-provider, osteopathic or allopathic physician) for six (6) weeks
-◦
-epidural steroid injection(s) or selective nerve root block(s) performed at the same
-level(s) as the requested surgery
-•
-Plain x-rays of the cervical spine (including flexion/extension lateral views) and
-advanced diagnostic imaging show successful decompression and fusion at the
-previous operative level
-•
-MRI/CT shows neural structure compression at the requested level(s) that is
-concordant with the individual's symptoms and physical exam findings and that is
-caused by ANY of the following:
-
-CMM-601: Anterior Cervical Discectomy and Fusion
-
-©2026 EviCore by EVERNORTH 
-Page 20 of 39
-730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 
-www.EviCore.com
-These guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.
-
-Comprehensive Musculoskeletal Management Guidelines
-V1.0.2026
-
-◦
-herniated disc(s) (retained disc material or a recurrent disc herniation)
-◦
-synovial cyst or arachnoid cyst
-◦
-central/lateral/foraminal stenosis
-◦
-osteophytes
-•
-Absence of unmanaged significant mental and/or behavioral health disorders (e.g.,
-major depressive disorder, chronic pain syndrome, secondary gain, opioid and
-alcohol use disorders)
-•
-Documentation of nicotine-free status with EITHER of the following:
-◦
-individual is a never-smoker
-◦
-individual has refrained from smoking, use of smokeless tobacco products, and/
-or nicotine replacement therapy for at least six (6) weeks prior to planned surgery
-validated by objective cotinine testing methods (serum, urinary, or saliva) verified
-as within the normal range for the testing method and lab at which the test was
-performed
-
-Myelopathy
-•
-Symptoms include ANY of the following:
-◦
-upper/lower extremity weakness, numbness, or pain
-◦
-fine motor dysfunction (buttoning, handwriting, clumsiness of hands)
-◦
-gait disturbance
-◦
-new-onset bowel or bladder dysfunction
-◦
-frequent falls
-•
-Physical exam findings include ANY of the following:
-◦
-grip and release test
-◦
-ataxic gait
-◦
-hyperreflexia
-◦
-Hoffmann sign
-◦
-Babinski sign
-◦
-tandem walking test demonstrating ataxia
-◦
-inverted brachial radial reflex
-◦
-increased muscle tone or spasticity
-◦
-clonus
-◦
-myelopathic hand
-•
-MRI/CT shows findings that are concordant with the individual's symptoms and
-physical exam findings and that are caused by EITHER of the following:
-
-◦
-cervical spinal cord compression
-◦
-cervical spinal stenosis
-
-CMM-601: Anterior Cervical Discectomy and Fusion
-
-©2026 EviCore by EVERNORTH 
-Page 21 of 39
-730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 
-www.EviCore.com
-These guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.
+Include the following: 
+  Date of Service  
+  Ordering physician’s name and phone number  
+ 
+Physician including reason for requested transport method 
+ 
+Any additional equipment or personnel needed for transport 
+  Member’s diagnosis and chief complaint 
+  Member’s current condition including: 
+  Comorbidities 
+  Current functional limitations 
+ 
+Description of members inpatient stay and progress if applicable
+Where member is traveling from including facility name, contact name and phone number 
+  Where member is traveling to including facility name, contact name and phone number 
+  Mileage for transport including air mileage and land mileage for transport
+{'Program': 'ambulance-services-cs', 'CPT Code': 'T2007', 'CPT Code Description': 'Transportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour \nincrements', 'Commercial Prior Authorization Required?': 'Unsure'}
+Applicable Codes
+The following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all
+inclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered
+health service. Benefit coverage for health services is determined by federal, state, or contractual requirements and
+applicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to
+reimbursement or guarantee claim payment. Other policies and guidelines may apply.
+Modifier
+Location
+Ambulance Modifiers
+Ambulance claims are billed with two of the following modifiers. The first modifier indicates the place of origin, and the
+second modifier indicates the destination. *Exception: QL must be billed in place of the origin/destination combination.
+D
+Diagnostic or therapeutic site other than p or H when these are used as origin codes
+E
+Residential, domiciliary, custodial facility (other than 1819 facility)
+G
+Hospital-based ESRD facility
+H
+Hospital
+I
+Site of transfer (e.g., airport or helicopter pad) between modes of ambulance transport
+J
+Freestanding ESRD facility
+N
+Skilled nursing facility
+P
+Physician’s office
+   QL*
+Patient pronounced dead after ambulance called
+R
+Residence
+S
+Scene of accident or acute event
+X
+Intermediate stop at physician’s office on way to hospital (destination code only)
+Note: Modifier X can only be used as a destination code in the second position of a modifier.
+HCPCS Code
+Description
+Air Ambulance (Also refer to Air Ambulance Revenue Code 0545 below)
+A0430
+Ambulance service, conventional air services, transport, one way (fixed wing)
+A0431
+Ambulance service, conventional air services, transport, one way (rotary wing)
+A0435
+Fixed wing air mileage, per statute mile
+A0436
+Rotary wing air mileage, per statute mile
+S9960
+Ambulance service, conventional air services, nonemergency transport, one way (fixed wing)
+S9961
+Ambulance service, conventional air service, nonemergency transport, one way (rotary wing)
+T2007
+Transportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour
+increments
+Ground/Other Ambulance
+A0140
+Nonemergency transport and air travel (private or commercial) intra- or interstate
+A0225
+Ambulance service, neonatal transport, base rate, emergency transport, one way
+A0380
+BLS mileage (per mile)
+A0382
+BLS routine disposable supplies
+A0384
+BLS specialized service disposable supplies; defibrillation (used by ALS ambulances and BLS
+ambulances in jurisdictions where defibrillation is permitted in BLS ambulances)
+A0390
+ALS milage (per mile)
+Ambulance Services
+Page 4 of 12
+UnitedHealthcare Community Plan Medical Policy
+Effective 06/01/2026
+Proprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.
+HCPCS Code
+Description
+Ground/Other Ambulance
+A0392
+ALS specialized service disposable supplies; defibrillation (to be used only in jurisdictions where
+defibrillation cannot be performed in BLS ambulances)
+A0394
+ALS specialized service disposable supplies; IV drug therapy
+A0396
+ALS specialized service disposable supplies; esophageal intubation
+A0398
+ALS routine disposable supplies
+A0420
+Ambulance waiting time (ALS or BLS), one-half (1/2) hour increments
+A0422
+Ambulance (ALS or BLS) oxygen and oxygen supplies, life sustaining situation
+A0424
+Extra ambulance attendant, ground (ALS or BLS) or air (fixed or rotary winged); (requires medical
+review)
+A0425
+Ground mileage, per statute mile
+A0426
+Ambulance service, advanced life support, nonemergency transport, level 1 (ALS 1)
+A0427
+Ambulance service, advanced life support, emergency transport, level 1
+(ALS 1 emergency)
+A0428
+Ambulance service, basic life support, nonemergency transport (BLS)
+A0429
+Ambulance service, basic life support, emergency transport (BLS, emergency)
+A0432
+Paramedic intercept (PI), rural area, transport furnished by a volunteer ambulance company which
+is prohibited by state law from billing third-party payers
+A0433
+Advanced life support, level 2 (ALS 2)
+A0434
+Specialty care transport (SCT)
+A0998
+Ambulance response and treatment, no transport
+S0207
+Paramedic intercept, nonhospital based ALS service (nonvoluntary), nontransport
+S0208
+Paramedic intercept, hospital-based ALS service (nonvoluntary), nontransport
+Revenue Code
+Description
+0540
+Ambulance-General Classification
+0541
+Ambulance-Supplies
+0542
+Ambulance-Medical Transport
+0543
+Ambulance-Heart Mobile
+0544
+Ambulance-Oxygen
+0545
+Ambulance-Air Ambulance
+0546
+Ambulance-Neonatal Ambulance Services
+0547
+Ambulance-Pharmacy
+0548
+Ambulance-EKG Transmission
+0549
+Ambulance-Other Ambulance
+Description of Services
+Ambulance services are required when it is the only safe way to transport a member to the nearest hospital or other care
+facility due to the nature or severity of the injury or illness. Services may be provided via ground, air, or water. The mode
+of transportation is determined by the appropriate authorities (e.g., first responders, Emergency department physician).
+Benefit Considerations
+Refer to the federal, state, and contractual requirements for information regarding coverage, limitations, and exclusions
+that may supersede those listed below.
+Ambulance Services
+Page 5 of 12
+UnitedHealthcare Community Plan Medical Policy
+Effective 06/01/2026
+Proprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.
+Non-Emergency Ambulance (Ground and Air)
+Coverage includes non-Emergency ambulance transportation by a licensed ambulance service (either ground or Air
+Ambulance, as UnitedHealthcare determines appropriate) between facilities only when the transport meets one of the
+following:
+From an out-of-network hospital to the closest network hospital when Covered Health Care Services are required
+To the closest network hospital or facility that provides the required Covered Health Care Services that were not
+available at the original hospital or facility
+From a Short-Term Acute Care Facility to the closest network Long-Term Acute Care Facility (LTAC), network
+inpatient rehabilitation facility, or other network Sub-Acute Facility where the required Covered Health Care Services
+can be delivered
+Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air)
+Ground Ambulance
+Prior authorization is required for non-Emergency Air Ambulance transport.
+Coverage Limitations and Exclusions
+The following services are not eligible for coverage:
+Ambulance services from providers that are not properly licensed to be performing the ambulance services rendered
+Air Ambulance transportation that does not meet the covered indications in the Air Ambulance criteria listed above
+Ambulance transportation when other mode of transportation is appropriate; except as indicated under the Coverage
+Rationale section above, ambulance services when transportation by other means would not endanger the member’s
+health are not covered.
+Ambulance transportation for member convenience or other miscellaneous reasons for member and/or family;
+examples include but are not limited to:
+o
+Member wants to be at a certain hospital or facility for personal/preference reasons
+o
+Member is going for a routine service and is medically able to use another mode of transportation
 

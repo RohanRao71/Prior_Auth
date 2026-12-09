@@ -30,7 +30,7 @@ else:
         api_key="ollama"
     )
 
-cpt_map_path="/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/policy_docs/CPT_map.json"
+cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
 
 with open(cpt_map_path,"r") as f:
     cpt_map = json.load(f)

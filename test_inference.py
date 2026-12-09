@@ -18,7 +18,7 @@ groq_api_key=os.getenv("GROQ_API_KEY")
 openai_api_key = os.getenv("OPENAI_API_KEY")
 llm_provider = "openai"
 
-evaluate_criteria=True
+EVALUATE_CRITERIA=False
 
 if llm_provider == "groq":
     llm = ChatGroq(
@@ -29,6 +29,7 @@ elif llm_provider=="openai":
     llm = ChatOpenAI(
         api_key=openai_api_key, model = openai_model
     )
+TESTING=False
 
 prompt_1 = '''You are a medical expert who has a lot of experience with medical policy documents.
             You have to use input provided to you to understand what kind of information is important
@@ -45,7 +46,9 @@ prompt_1 = '''You are a medical expert who has a lot of experience with medical 
             S2
             and so on.
             If there are two consecutive sections with the same name,
-            include both section ids. Include any relevant subsection ids as well.'''
+            include both section ids. Include any relevant subsection ids as well.
+            You may or may not be given a suggestion on sections to include. If not given,
+            just proceed as normal. If given, you must include the section(s).'''
 
 prompt_2= '''You are a prior authorization expert. You know how to read medical policy guidelines
             and based on user input, extract useful and relevant medical guidelines
@@ -108,7 +111,8 @@ prompt_2= '''You are a prior authorization expert. You know how to read medical 
 
             Make sure it can be parsed properly as a json from the string.'''
 
-prompt_3 = '''You are an expert at submission of prior authorization requests. You will be given two things:
+prompt_3 = '''You are a medical provider familiar with prior authorization and medical necessity
+              guidelines. You will be given two things:
               1. patient data including diagnosis/condition,cpt,procedure,
                  symptoms, physician notes, lab/exam findings and more 
               2. medical necessity criteria and guidelines for the procedure under a certain medical policy
@@ -151,8 +155,26 @@ prompt_3 = '''You are an expert at submission of prior authorization requests. Y
             "CONFLICT/REVIEW" (if there is conflicting evidence) and finally "NOT APPLICABLE" if the procedure is
             not applicable given the condition.
             Do not make up anything if unsure.
+            Remember that it is better to allow an unclear case to proceed to prior authorization,i.e, conclude
+            that they have met the criteria than to reject them or label them as unknown 
+            as the procedure might be necessary and the insurance company can just reject the request
+            if it does not meet the criteria. It is a lot worse to accidentally reject 
+            (label as NOT MET or UNKNOWN) a patient who meets the criteria than to accept
+            one who does not.
             Return final output such that the json can be parsed from the string.'''
 
+prompt_4 = """You are an expert at reviewing and navigating medical policy documents. You will be given
+              some medical guidelines for a certain policy/section as well as some patient data and your goal is
+              to determine if the guidelines point to other sections or if they are complete. Your output will
+              be fed to an agent which navigates the table of contents of a medicaly policy document to find the 
+              right sections to go to given patient data. Your output must be structured in this form:
+              
+              {{
+              "complete":"YES/NO",
+              "agent_suggestion":"(Let agent know which section to include.)"}}
+
+              Make sure it is a string that can be parsed as a json.
+              """
 
 agent1 = create_agent(
 model=llm,
@@ -167,6 +189,11 @@ agent3=create_agent(
     system_prompt=prompt_3
 )
 
+agent4=create_agent(
+    model=llm,
+    system_prompt=prompt_4
+)
+
 question_id=0
 
 docling_approach=False
@@ -175,52 +202,21 @@ docling_approach=False
 input_1='''This is the structure tree -{}.
             This is the procedure name given by the user - {}.
             This is the condition given by the user - {}.
+            This is the suggestion - {}.
             '''
 
 input_2='''These are the context blocks - {}. This is the procedure name
             provided by the user - {}. This is the user's condition - {}. This is the policy name - {}.
             The sections visited are - {}.'''
 
-input_3='''This is the patient data - {}. These are the medical guidelines - {}.'''
+input_3='''This is the patient data - {}. These are the medical guidelines - {}. This is the patient 
+            documentation - {}.'''
 
+input_4="These are the medical policy guidelines: {}. This is the patient_data - {}."
 
-def answer_question(input_details,context,cpt_data,blocks,sections,policy):
-
-
-        procedure = cpt_data.get("CPT Code Description",None)
-        cpt_code = cpt_data.get("CPT Code",None)
-        condition=input_details.get("condition")
-        #question = input(f"Ask question about procedure - {procedure} ({cpt_code}) for condition {condition}: ")
-        question =f"{procedure} {condition}"
-        token_usage_json="/home/boston/Projects/PDF_structure/token_usage/usage.json"
-        token_usage_txt="/home/boston/Projects/PDF_structure/token_usage/usage.txt"
-        with open(token_usage_json,"r") as f:
-            token_usage_data=json.load(f)
-
-        section_lookup = {section["id"]:section for section in sections}
-        blocks_lookup = {block["id"]:block for block in blocks}
-        token_output={
-            "Query":question,
-            "Call_1":{},
-            "Call_2":{}
-        }
-        total_usage=0
-        response = agent1.invoke({"messages":[{"role":"user","content":input_1.format(context,procedure,condition)}]})
-        usage_metadata=response.get("messages")[1].usage_metadata
-        usage_metadata["call"]=1
-        token_output["Call_1"]=usage_metadata
-        total_usage = total_usage+usage_metadata["total_tokens"]
-        with open(token_usage_txt,"a") as file:
-            file.write(f"Query: {question}\n \nCall 1:\n")
-            for item in usage_metadata:
-                file.write(f"{item}: {usage_metadata[item]}\n")
-            file.write("\n")
-        section_ids=response.get("messages")[1].content
-        print(section_ids)
-        selected_blocks=[]
-        context_str=""
-        
-        if docling_approach:
+def get_sections(docling_approach,section_ids,section_lookup,selected_blocks,cpt_data,blocks_lookup):
+    context_str=""
+    if docling_approach:
             if len(section_ids.splitlines())==1:
                 selected_section=section_ids.splitlines()[0].strip()
                 def find_child_blocks(selected_section):
@@ -243,6 +239,7 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
                     section_id=section_id.strip()
                     selected_section = section_lookup[section_id]
                     retrieved_blocks = selected_section["child_blocks"]
+                    page_lookup={block.get("page") for block in retrieved_blocks}
                     selected_blocks.append(section_lookup[section_id]["source_blocks"][0])
                     selected_blocks.extend(retrieved_blocks)
                 #print(selected_blocks)
@@ -262,76 +259,168 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
                     context_str+= content
                 context_str+="\n"
        
-        else:
-            for section_id in section_ids.splitlines():
-                section_id=section_id.strip()
-                selected_section = section_lookup[section_id]
-                retrieved_blocks = selected_section["child_blocks"]
-                selected_blocks.extend(retrieved_blocks)
-            selected_sections = [section_lookup[section.strip()]["title"] for section in section_ids.splitlines()]
+    else:
+        for section_id in section_ids.splitlines():
+            section_id=section_id.strip()
+            selected_section = section_lookup[section_id]
+            retrieved_blocks = selected_section["child_blocks"]
+            selected_blocks.extend(retrieved_blocks)
+        selected_sections = [section_lookup[section.strip()]["title"] for section in section_ids.splitlines()]
 
-            context_str+=str(cpt_data)
+        context_str+=str(cpt_data)
+        context_str+="\n"
+        for item in selected_blocks:
+                content=blocks_lookup[item.strip()]["content"]
+            #print(len(blocks_lookup[item]["text"]))
+                context_str+= content
+                context_str+="\n"
+        return {"context":context_str,
+                "selected_sections":selected_sections}
+    
+
+
+def answer_question(input_details,context,cpt_data,blocks,sections,policy):
+        
+        procedure = cpt_data.get("procedure",None)
+        cpt=cpt_data.get("cpt")
+        condition=input_details.get("Condition")
+        patient_documentation=input_details.get("patient_documentation")
+        patient_data=input_details.get("patient_data")
+        if not patient_data:
+            patient_data={
+                "cpt":cpt,
+                "procedure":procedure,
+                "condition":condition
+            }
+        #question = input(f"Ask question about procedure - {procedure} ({cpt_code}) for condition {condition}: ")
+        question =f"{procedure} {condition}"
+        section_lookup = {section["id"]:section for section in sections}
+        blocks_lookup = {block["id"]:block for block in blocks}
+        token_usage_details=[]
+        token_output={
+            "Query":question,
+            "Call_1":{},
+            "Call_2":{}
+        }
+        suggestion=""
+        total_usage=0
+        doc_list_data = input_details.get("documents_list")
+        context_str=""
+        if doc_list_data.get("exists"):
+            print("Doc_list")
+            doc_data = doc_list_data.get("data")
+            doc_tree = doc_list_data.get("tree")
+            doc_response = agent1.invoke({"messages":[{"role":"user","content":input_1.format(doc_tree,procedure,condition,suggestion)}]})
+            print(procedure,condition)
+            print(doc_response.get("messages")[1].content)
+            usage_metadata = doc_response.get("messages")[1].usage_metadata
+            token_usage_details.append(usage_metadata)
+            section_ids=doc_response.get("messages")[1].content
+            doc_lookup = {service["id"]:service for service in doc_data}
+            section_id = section_ids.splitlines()[0]
+            selected_section = doc_lookup.get(section_id)
+            context_str+=selected_section.get("Requirements")
             context_str+="\n"
-            for item in selected_blocks:
-                    content=blocks_lookup[item.strip()]["content"]
-                #print(len(blocks_lookup[item]["text"]))
-                    context_str+= content
-                    context_str+="\n"
+
+        response = agent1.invoke({"messages":[{"role":"user","content":input_1.format(context,procedure,condition,suggestion)}]})
+        usage_metadata=response.get("messages")[1].usage_metadata
+        token_usage_details.append(usage_metadata)
+        usage_metadata["call"]=1
+        token_output["Call_1"]=usage_metadata
+        total_usage = total_usage+usage_metadata["total_tokens"]
+        section_ids=response.get("messages")[1].content
+        print(section_ids)
+        selected_blocks=[]
+        found_sections = get_sections(docling_approach=docling_approach,section_ids=section_ids,section_lookup=section_lookup,
+                                   selected_blocks=selected_blocks,cpt_data=cpt_data,blocks_lookup=blocks_lookup)
+        temp_context_str=found_sections.get("context")
+        selected_sections = found_sections.get("selected_sections")
+        
+        response_complete=agent4.invoke({"messages":[{"role":"user","content":input_4.format(temp_context_str,patient_data)}]})
+        output_complete = response_complete.get("messages")[1].content
+        usage_metadata = response_complete.get("messages")[1].usage_metadata
+        token_usage_details.append(usage_metadata)
+        output_dict=json.loads(output_complete)
+        print(output_dict)
+        if output_dict.get("complete")=="YES":
+            context_str+=temp_context_str
+            context_str+="\n"
+            pass
+        else:
+            suggestion=output_dict.get("agent_suggestion")
+            response = agent1.invoke({"messages":[{"role":"user","content":input_1.format(context,procedure,condition,suggestion)}]})
+            usage_metadata = response.get("messages")[1].usage_metadata
+            token_usage_details.append(usage_metadata)
+            section_ids=response.get("messages")[1].content
+            print(section_ids)
+            selected_blocks=[]
+            found_sections = get_sections(docling_approach=docling_approach,section_ids=section_ids,section_lookup=section_lookup,
+                                        selected_blocks=selected_blocks,cpt_data=cpt_data,blocks_lookup=blocks_lookup)
+            context_str+=found_sections.get("context")
+            context_str+="\n"
+            selected_sections = found_sections.get("selected_sections")
+
         try:
             response_final = agent2.invoke({"messages":[{"role":"user","content":input_2.format(context_str,procedure,condition,policy,selected_sections)}]})
             usage_metadata=response_final.get("messages")[1].usage_metadata
+            token_usage_details.append(usage_metadata)
             usage_metadata["call"]=2
             token_output["Call_2"]=usage_metadata
             total_usage = total_usage+usage_metadata["total_tokens"]
             token_output["Query_usage"]=total_usage
-            token_usage_data.append(token_output)
             final_content=response_final.get("messages")[1].content
-            with open(token_usage_json,"w") as file:
-                json.dump(token_usage_data,file,indent=4)
-            with open(token_usage_txt,"a") as file:
-                file.write(" \n")
-                file.write(f"Call 2:\n")
-                for item in usage_metadata:
-                    file.write(f"{item}: {usage_metadata[item]}\n")
-                file.write("\n")
-                file.write(f"Query token usage: {total_usage}\n")
-                file.write(" \n")
-            with open("/home/boston/Projects/PDF_structure/pipeline/Cigna/output/context_blocks.txt","w") as f:
+
+            with open("/home/boston/Projects/PDF_structure/output/context_blocks.txt","w") as f:
                 f.write(context_str)
             
-            with open("/home/boston/Projects/PDF_structure/pipeline/output/groq_output.txt","a") as output_file:
+            with open("/home/boston/Projects/PDF_structure/output/intermediate_output.md","a") as output_file:
+                output_file.write("Query: ")
+                output_file.write(question)
+                output_file.write("\n\n")
+                output_file.write(section_ids)
+                output_file.write("\n\n")
                 output_file.write(final_content)
-
-            with open('/home/boston/Projects/PDF_structure/pipeline/Cigna/output/groq_output.md','a') as md_output_file:
-                md_output_file.write("Query: ")
-                md_output_file.write(question)
-                md_output_file.write("\n\n")
-                md_output_file.write(section_ids)
-                md_output_file.write("\n\n")
-                md_output_file.write(final_content)
-                md_output_file.write("\n\n")
-            
-            if evaluate_criteria:
-                patient_data=input_details.get("patient_data")
+                output_file.write("\n\n")
+            with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","r") as f:
+                        try:
+                            data = json.load(f)
+                        except:
+                            data=[]
+            if EVALUATE_CRITERIA:
                 try:
-                    response_check=agent3.invoke({"messages":[{"role":"user","content":input_3.format(patient_data,final_content)}]})
+                    response_check=agent3.invoke({"messages":[{"role":"user","content":input_3.format(patient_data,final_content,patient_documentation)}]})
                     usage_metadata=response_check.get("messages")[1].usage_metadata
+                    token_usage_details.append(usage_metadata)
                     usage_metadata["call"]=3
                     token_output["Call_3"]=usage_metadata
                     total_usage = total_usage+usage_metadata["total_tokens"]
-                    token_output["Query_usage"]=total_usage
-                    token_usage_data.append(token_output)
+
                     final_content=response_check.get("messages")[1].content
-                    with open(token_usage_json,"w") as file:
-                        json.dump(token_usage_data,file,indent=4)
-                    with open(token_usage_txt,"a") as file:
-                        file.write(" \n")
-                        file.write(f"Call 3:\n")
-                        for item in usage_metadata:
-                            file.write(f"{item}: {usage_metadata[item]}\n")
-                        file.write("\n")
-                        file.write(f"Query token usage: {total_usage}\n")
-                        file.write(" \n")
+
+                    with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","a") as f:
+                        output_usage=[]
+                        curr_call={}
+                        token_count=0
+                        call=1
+                        calls=[]
+                        for item in token_usage_details:
+                            curr_call={
+                                "call_no":call,
+                                "details":item
+                            }
+                            calls.append(curr_call)
+                            call+=1
+                            token_count+=item.get("total_tokens")
+
+                        output_usage.append({
+                            "query":cpt,
+                            "call_details":calls,
+                            "query_token_usage":token_count
+                        })
+
+                        data.append(output_usage)
+                        json.dump(data,f,indent = 4)
+
                     return {
                         "output_message":final_content
                     }
@@ -340,6 +429,29 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
                     final_output_dict = json.dumps(output_dict)
                     return {"output_message":final_output_dict}
             else:
+                with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","w") as f:
+                        output_usage=[]
+                        curr_call={}
+                        token_count=0
+                        call=1
+                        calls=[]
+                        for item in token_usage_details:
+                            curr_call={
+                                "call_no":call,
+                                "details":item
+                            }
+                            calls.append(curr_call)
+                            call+=1
+                            token_count+=item.get("total_tokens")
+
+                        output_usage.append({
+                            "query":cpt,
+                            "call_details":calls,
+                            "query_token_usage":token_count
+                        })
+
+                        data.append(output_usage)
+                        json.dump(data,f,indent = 4)
                 return {
                         "output_message":final_content
                     }

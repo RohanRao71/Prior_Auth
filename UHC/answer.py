@@ -24,7 +24,7 @@ openai_api_key = os.getenv("OPENAI_API_KEY")
 
 tree_path="/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
 json_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
-cpt_map_path="/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/policy_docs/CPT_map.json"
+cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
 
 with open(cpt_map_path,"r") as f:
     cpt_map = json.load(f)

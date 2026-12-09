@@ -1,0 +1,89 @@
+  S1 | Table of Contents -> page 3
+  S2 | Clinical Use Guidelines -> page 6
+    S3 | Confirmatory Genetic Testing -> page 7
+    S6 | Experimental, Investigational, or Unproven Laboratory Testing -> page 9
+    S9 | Genetic Testing for Cancer Susceptibility and Hereditary Cancer Syndromes -> page 35
+    S12 | Genetic Testing for Carrier Status -> page 38
+    S14 | Genetic Testing for Known Familial Mutations -> page 41
+    S17 | Genetic Testing for Non-Medical Purposes -> page 44
+    S19 | Genetic Testing for Prenatal Screening and Diagnostic Testing -> page 46
+    S22 | Genetic Testing for Variants of Uncertain Clinical Significance -> page 49
+    S25 | Genetic Testing for the Screening, Diagnosis, and Monitoring of Cancer -> page 53
+    S27 | Genetic Testing to Diagnose Non-Cancer Conditions -> page 56
+    S29 | Genetic Testing to Predict Disease Risk -> page 60
+    S32 | Genetic Testing by Multigene Panels -> page 64
+    S38 | Hereditary (Germline) Testing After Tumor (Somatic) Testing -> page 70
+    S44 | Medically Necessary Laboratory Testing -> page 84
+    S48 | Pharmacogenomic Testing for Drug Toxicity and Response -> page 88
+    S53 | Preimplantation Genetic Testing -> page 102
+  S57 | Test Specific Guidelines -> page 109
+    S58 | APOE Variant Analysis for Alzheimer Disease Testing -> page 110
+    S64 | Alpha-1 Antitrypsin Deficiency Testing -> page 115
+    S70 | Amyotrophic Lateral Sclerosis (ALS) Genetic Testing -> page 121
+    S77 | Angelman Syndrome Genetic Testing -> page 131
+    S83 | Hereditary Ataxia Genetic Testing -> page 141
+    S90 | Autism, Intellectual Disability, and Developmental Delay Genetic Testing -> page 162
+    S97 | BRCA Analysis -> page 177
+    S104 | Breast Cancer Index for Breast Cancer Prognosis -> page 191
+    S110 | CADASIL Genetic Testing -> page 199
+    S116 | CHARGE Syndrome and CHD7 Disorder Genetic Testing -> page 208
+    S122 | Cardiomyopathy and Arrhythmia Genetic Testing -> page 217
+    S129 | Carrier Screening Panels, Including Targeted, Pan-Ethnic, Universal, and Expanded -> page 252
+    S136 | Charcot-Marie-Tooth Neuropathy Genetic Testing -> page 258
+    S143 | Chromosomal Microarray Testing For Developmental Disorders (Prenatal and Postnatal) -> page 268
+    S150 | Chromosomal Microarray for Solid Tumors -> page 280
+    S156 | Cystic Fibrosis Genetic Testing -> page 287
+    S162 | Decipher Prostate Genomic Classifier -> page 299
+    S168 | DecisionDx Uveal Melanoma -> page 307
+    S174 | DermTech Melanoma Test -> page 313
+    S180 | Duchenne and Becker Muscular Dystrophy Genetic Testing -> page 319
+    S186 | Early Onset Familial Alzheimer Disease Genetic Testing -> page 327
+    S193 | Epilepsy Genetic Testing -> page 336
+    S200 | Exome Sequencing -> page 350
+    S207 | Facioscapulohumeral Muscular Dystrophy Genetic Testing -> page 363
+    S213 | Familial Adenomatous Polyposis Genetic Testing -> page 372
+    S219 | Familial Hypercholesterolemia Genetic Testing -> page 381
+    S225 | Familial Malignant Melanoma Genetic Testing -> page 394
+    S231 | Genome Sequencing -> page 402
+    S238 | Genomic Prostate Score -> page 415
+    S244 | Hereditary Connective Tissue and Thoracic Aortic Disease Genetic Testing -> page 423
+    S251 | HFE Hemochromatosis Genetic Testing -> page 463
+    S257 | Hereditary Cancer Syndrome Multigene Panels -> page 471
+    S264 | Hereditary Pancreatitis Genetic Testing -> page 486
+    S271 | Human Platelet and Red Blood Cell Antigen Genotyping -> page 498
+    S278 | Inherited Bone Marrow Failure Syndrome (IBMFS) Testing -> page 516
+    S285 | Inflammatory Bowel Disease Biomarker Testing -> page 536
+    S292 | Legius Syndrome Genetic Testing -> page 559
+    S298 | Limb-Girdle Muscular Dystrophy Genetic Testing -> page 565
+    S305 | Liquid Biopsy Testing -> page 576
+    S312 | Lynch Syndrome Genetic Testing -> page 594
+    S319 | Multi-Cancer Early Detection Screening -> page 608
+    S325 | Multiple Endocrine Neoplasia Type 1 Genetic Testing -> page 613
+    S331 | Multiple Endocrine Neoplasia Type 2 Genetic Testing -> page 622
+    S337 | Maturity-Onset Diabetes of the Young Genetic Testing -> page 631
+    S344 | MUTYH-Associated Polyposis Genetic Testing -> page 645
+    S350 | Mitochondrial Disorders Genetic Testing -> page 654
+    S357 | Neurofibromatosis Type 1 Genetic Testing -> page 673
+    S363 | Non-Invasive Prenatal Screening -> page 683
+    S370 | Nonsyndromic Hearing Loss and Deafness Genetic Testing -> page 699
+    S377 | Noonan Spectrum Disorder Genetic Testing -> page 711
+    S384 | PALB2 Genetic Testing for Cancer Risk -> page 728
+    S390 | PCA3 Testing for Prostate Cancer -> page 736
+    S396 | PTEN Hamartoma Tumor Syndromes Genetic Testing -> page 740
+    S402 | Polymerase Gamma (POLG) Related Disorders Genetic Testing -> page 752
+    S408 | Peutz-Jeghers Syndrome Genetic Testing -> page 765
+    S414 | Prader-Willi Syndrome Genetic Testing -> page 775
+    S420 | Primary Ciliary Dyskinesia Genetic Testing -> page 783
+    S427 | Prolaris -> page 793
+    S433 | Somatic Mutation Testing -> page 800
+    S440 | Spinal Muscular Atrophy Genetic Testing -> page 820
+    S446 | Tissue of Origin Testing for Cancer of Unknown Primary -> page 833
+    S452 | Von Hippel-Lindau Disease Genetic Testing -> page 838
+    S458 | Li-Fraumeni Syndrome Genetic Testing -> page 847
+  S464 | Administrative Guidelines -> page 854
+    S465 | Date of Service and Authorization Period Effective Date -> page 855
+    S468 | Laboratory Billing and Reimbursement -> page 857
+    S473 | Medical Necessity Review Information Requirements -> page 867
+    S475 | Special Circumstances Influencing Coverage Determinations -> page 869
+    S478 | Unique Test Identifiers for Non-Specific Procedure Codes -> page 882
+    S481 | Glossary -> page 886

@@ -1,0 +1,22 @@
+  S1 | Application -> page 1
+  S2 | Coverage Rationale -> page 1
+  S3 | Medical Records Documentation Used for Reviews -> page 2
+  S4 | Definitions -> page 2
+  S5 | Applicable Codes -> page 4
+  S6 | Description of Services -> page 5
+  S7 | Benefit Considerations -> page 5
+    S8 | Non-Emergency Ambulance (Ground and Air) -> page 6
+    S9 | Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) -> page 6
+      S10 | Ground Ambulance -> page 6
+      S11 | Air Ambulance -> page 6
+    S12 | Coverage Limitations and Exclusions -> page 6
+  S13 | Clinical Evidence -> page 6
+    S14 | Clinical Practice Guidelines -> page 9
+      S15 | National Expert Panel on Field Triage -> page 9
+      S16 | National Association of EMS Physicians (NAEMSP)/American Academy of Pediatrics (AAP)/American College of Surgeons Committee on Trauma (ACS COT)/Emergency Medical Services for Children Innovation and Improvement Center (EIIC)/Emergency Nurses Associati... -> page 10
+      S17 | National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA) -> page 10
+      S18 | Air Medical Physician Association (AMPA) -> page 11
+  S19 | U.S. Food and Drug Administration (FDA) -> page 11
+  S20 | References -> page 11
+  S21 | Policy History/Revision Information -> page 12
+  S22 | Instructions for Use -> page 12

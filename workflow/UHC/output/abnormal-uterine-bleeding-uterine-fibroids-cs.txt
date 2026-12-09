@@ -1,0 +1,32 @@
+  S1 | Application -> page 1
+  S2 | Coverage Rationale -> page 1
+    S3 | Endometrial Ablation -> page 1
+    S4 | Levonorgestrel-Releasing Intrauterine Device -> page 1
+    S5 | Uterine Fibroids -> page 2
+  S6 | Medical Records Documentation Used for Reviews -> page 2
+  S7 | Applicable Codes -> page 2
+  S8 | Description of Services -> page 2
+    S9 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD) -> page 3
+    S10 | Uterine Artery Embolization (UAE) -> page 3
+    S11 | Magnetic Resonance-Guided Focused Ultrasound (MRgFUS) -> page 3
+  S12 | Clinical Evidence -> page 3
+    S13 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD) -> page 3
+    S14 | Uterine Artery Embolization (UAE) -> page 6
+    S15 | Magnetic Resonance-Guided Focused Ultrasound Ablation (MRgFUS) -> page 7
+      S16 | Clinical Practice Guidelines -> page 9
+        S17 | American Association of Gynecologic Laparoscopists (AAGL) -> page 9
+        S18 | American College of Obstetricians and Gynecologists (ACOG) -> page 10
+          S19 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD) -> page 10
+          S20 | Magnetic Resonance Imaging-Guided Focused Ultrasound Ablation -> page 10
+          S21 | Uterine Artery Embolization (UAE) -> page 10
+        S22 | American College of Radiology (ACR) -> page 10
+        S23 | National Institute of Health and Care Excellence (NICE) -> page 11
+        S24 | Society of Interventional Radiology (SIR) -> page 12
+  S25 | U.S. Food and Drug Administration (FDA) -> page 12
+    S26 | Levonorgestrel-Releasing Intrauterine Device (LNG-IUD) -> page 12
+    S27 | Uterine Artery Embolization (UAE) -> page 12
+    S28 | Magnetic Resonance-Guided Focused Ultrasound (MRgFUS) -> page 12
+    S29 | Laparoscopic Power Morcellation Warning -> page 12
+  S30 | References -> page 13
+  S31 | Policy History/Revision Information -> page 15
+  S32 | Instructions for Use -> page 15

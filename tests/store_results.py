@@ -5,6 +5,11 @@ import pandas as pd
 input_path_results = "/home/boston/Projects/PDF_structure/tests/jsons/output.json"
 input_path_cases="/home/boston/Projects/PDF_structure/tests/jsons/test_cases.json"
 
+RUN_NO=4
+RANGE="62*(RUN_NO-1):(62*RUN_NO)-1"
+dir_path=f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}"
+os.makedirs(dir_path,exist_ok=True)
+
 with open(input_path_results,"r") as f:
     results=json.load(f)
 
@@ -15,7 +20,7 @@ test_case_lookup={tc.get("case_id"): tc for i in test_cases for tc in i[1:]}
 
 columns = ["case_id","payer","cpt","condition","test_case_type","expected_result","system_result"]
 rows=[]
-for result in results:
+for result in results[184:]:
     case_id = result.get("case_id")
     test_case_data=test_case_lookup.get(case_id)
     payer="Cigna"
@@ -32,12 +37,12 @@ for result in results:
 
 df = pd.DataFrame(data=rows,columns=columns)
 
-df.to_csv("/home/boston/Projects/PDF_structure/tests/csvs/case_level_results.csv")
+df.to_csv(f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/case_level_results.csv")
 
 criterion_rows=[]
 criterion_columns = ["case_id","criterion_id","criterion","ground_truth","system_result","evidence","policy_citation","notes"]
 
-for result in results:
+for result in results[184:]:
     case_id = result.get("case_id")
     policy_name = result.get("Policy Name")
     print(case_id)
@@ -58,5 +63,5 @@ for result in results:
     
 df_criterion=pd.DataFrame(data=criterion_rows,columns=criterion_columns)
 
-df_criterion.to_csv("/home/boston/Projects/PDF_structure/tests/csvs/criterion_level_results.csv")
+df_criterion.to_csv(f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/criterion_level_results.csv")
         

@@ -1,0 +1,13 @@
+  S1 | CMM-609: Lumbar Fusion (Arthrodesis) Table of Contents -> page 2
+    S2 | CMM-609.1: General Guidelines -> page 3
+    S4 | CMM-609.2: Osteotomy -> page 6
+    S6 | CMM-609.3: Pediatric Spinal Deformity -> page 9
+    S8 | CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) -> page 11
+    S10 | CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression -> page 16
+    S12 | CMM-609.6: Adjacent Segment Disease -> page 21
+    S14 | CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery -> page 23
+    S16 | CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level -> page 25
+    S18 | CMM-609.9: Non-Indications -> page 28
+    S20 | Codes (CMM-609) -> page 31
+    S22 | Evidence Discussion (CMM-609) -> page 37
+    S24 | References (CMM-609) -> page 39

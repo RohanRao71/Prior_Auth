@@ -2,7 +2,6 @@ from openai import OpenAI
 from dotenv import load_dotenv
 import os
 import json 
-import chromadb
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 

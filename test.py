@@ -7,6 +7,7 @@ from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 from UHC import answer
 import find_policy
+import pymupdf
 
 api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
@@ -30,23 +31,55 @@ with open(input_path,"r") as f:
     test_data = json.load(f)
 
 output_path_md = "/home/boston/Projects/PDF_structure/tests/output.md"
-output_path_json="/home/boston/Projects/PDF_structure/tests/jsons/output.json"
-'''with open(output_path_json,"w") as f:
-    json.dump([],f)'''
+output_path_json="/home/boston/Projects/PDF_structure/tests/jsons/output_latest.json"
+with open(output_path_json,"w") as f:
+    json.dump([],f)
+synthetic_docs_path="/home/boston/Projects/PDF_structure/tests/synthetic_docs"
+cases=[]
+synthetic_guide={}
+for item in os.listdir(synthetic_docs_path):
+    full_path = os.path.join(synthetic_docs_path,item)
+    doc=pymupdf.open(full_path)
+    doc_content=""
+    for page in doc:
+        text=page.get_text()
+        doc_content+="\n"
+        doc_content+=text
+        doc_content+="\n"
+    if item[2]=="_":
+        case_id = item[:2]
+    else:
+        case_id=item[:3]
+    if case_id not in cases:
+        cases.append(case_id)
+        synthetic_guide[case_id]=doc_content
+    else:
+        synthetic_guide[case_id]+="\n"
+        synthetic_guide[case_id]+=doc_content
+        synthetic_guide[case_id]+="\n"
+
+with open("/home/boston/Projects/PDF_structure/tests/documentation_lookup.json","w") as f:
+    json.dump(synthetic_guide,f,indent=4)
 
 for cpt in test_data:
     cpt_code=cpt[0]
     print(cpt_code)
     for test_case in cpt[1:]:
         case_id = test_case.get("case_id")
+        if not synthetic_guide.get(case_id):
+            print("Docs not found")
+            continue
+        print(case_id)
+        patient_documentation=synthetic_guide.get(case_id)
         payer = "Cigna"
         condition=test_case.get("patient").get("diagnosis/condition")
-
+        patient_data=test_case.get("patient")
         input_details = {
             "cpt":cpt_code,
             "payer":"Cigna",
             "condition":condition,
-            "patient_data":test_case.get("patient")
+            "patient_data":patient_data,
+            "patient_documentation":patient_documentation
         }
         input_details["patient_data"]["notes"] = test_case.get("notes")
 
@@ -54,7 +87,7 @@ for cpt in test_data:
             doc_tree_path = "/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
             doc_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
 
-            cpt_map_path="/home/boston/Projects/PDF_structure/CPT_table_scripts/UHC/policy_docs/CPT_map.json"
+            cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
 
             with open(cpt_map_path,"r") as f:
                 cpt_map = json.load(f)

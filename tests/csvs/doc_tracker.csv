@@ -34,3 +34,338 @@ C4,DOC004,Physical Therapy Note,C4_pt.pdf,"9, 11"
 C4,DOC005,Medication History,C4_medications.pdf,"9, 10"
 C4,DOC006,Procedure History,C4_procedure_history.pdf,12
 C4,DOC007,Behavioral/Nicotine Screening,C4_screening.pdf,"15, 16"
+C5,DOC001,Physician Note,C5_physician.pdf,"1, 6, 7, 8, 18, 19"
+C5,DOC002,Specialist Note,C5_specialist.pdf,"1, 5, 6, 7, 18"
+C5,DOC003,Imaging Report,C5_mri.pdf,"5, 14, 20"
+C5,DOC004,Imaging Report,C5_xray.pdf,13
+C5,DOC005,Physical Therapy Note,C5_pt.pdf,"9, 11"
+C5,DOC006,Medication History,C5_medications.pdf,"9, 10"
+C5,DOC007,Procedure History,C5_procedure_history.pdf,"9, 12"
+C5,DOC008,Laboratory Report,C5_laboratory.pdf,17
+C5,DOC009,Behavioral Health Screening,C5_behavioral_health.pdf,15
+C5,DOC010,Smoking/Nicotine History,C5_nicotine_history.pdf,16
+C5,DOC011,Operative Plan,C5_operative_plan.pdf,"1, 6"
+C5,DOC012,Neurological Assessment,C5_neurological_assessment.pdf,"8, 18, 19"
+C6,DOC001,Physician Note,C6_physician.pdf,"1, 6, 7"
+C6,DOC002,Specialist Note,C6_specialist.pdf,"1, 6"
+C6,DOC003,Imaging Report,C6_mri.pdf,"5, 14, 20"
+C6,DOC004,Physical Therapy Note,C6_pt.pdf,"9, 11"
+C6,DOC005,Medication History,C6_medications.pdf,"9, 10"
+C6,DOC006,Procedure History,C6_procedure_history.pdf,12
+C6,DOC007,Imaging Report,C6_xray.pdf,13
+C6,DOC008,Laboratory Report,C6_laboratory.pdf
+C6,DOC009,Behavioral/Nicotine Screening,C6_screening.pdf,"15, 16"
+C6,DOC010,Operative Plan,C6_operative_plan.pdf,"1, 6"
+C7,DOC001,Physician Note,C7_physician.pdf,"2, 6"
+C7,DOC002,Specialist Note,C7_specialist.pdf,"2, 6"
+C7,DOC003,Imaging Report,C7_mri.pdf,"2, 5"
+C7,DOC004,Laboratory Report,C7_laboratory.pdf,2
+C7,DOC005,Infectious Disease Consultation,C7_infectious_disease.pdf,2
+C7,DOC006,Procedure History,C7_procedure_history.pdf,2
+C7,DOC007,Medication/Antibiotic History,C7_antibiotic_history.pdf,2
+C7,DOC008,Operative Plan,C7_operative_plan.pdf,"2, 6"
+C8,DOC001,Physician Note,C8_physician.pdf,"1, 3, 6"
+C8,DOC002,Trauma Evaluation,C8_trauma_evaluation.pdf,"3, 5"
+C8,DOC003,CT Report,C8_ct.pdf,"3, 5"
+C8,DOC004,MRI Report,C8_mri.pdf,5
+C8,DOC005,Specialist Spine Surgery Note,C8_specialist.pdf,"1, 3, 5, 6"
+C8,DOC006,Laboratory Report,C8_laboratory.pdf
+C8,DOC007,Procedure History,C8_procedure_history.pdf
+C8,DOC008,Operative Plan,C8_operative_plan.pdf,"1, 3, 6"
+C9,DOC001,Physician Note,C9_physician.pdf,"7, 8, 9, 10, 11, 12, 14"
+C9,DOC002,Specialist Spine Surgery Note,C9_specialist.pdf,"7, 8, 9, 10, 11, 12, 14, 15, 16"
+C9,DOC003,MRI Report,C9_mri.pdf,"14, 20"
+C9,DOC004,Cervical X-Ray Report,C9_xray.pdf,13
+C9,DOC005,Physical Therapy Note,C9_pt.pdf,"9, 11"
+C9,DOC006,Medication History,C9_medications.pdf,"9, 10"
+C9,DOC007,Procedure History,C9_procedure_history.pdf,12
+C9,DOC008,Laboratory Report,C9_laboratory.pdf,17
+C9,DOC009,Behavioral Health and Nicotine Screening,C9_behavioral_nicotine.pdf,"15, 16"
+C10,DOC001,Physician Note,C10_physician.pdf,"7, 8, 9, 13, 14"
+C10,DOC002,Specialist Spine Surgery Note,C10_specialist.pdf,"7, 8, 9, 14, 15, 16"
+C10,DOC003,MRI Report,C10_mri.pdf,"14, 20"
+C10,DOC004,Cervical X-Ray Report,C10_xray.pdf,13
+C10,DOC005,Physical Therapy Note,C10_pt.pdf,"9, 11"
+C10,DOC006,Medication History,C10_medications.pdf,"9, 10"
+C10,DOC007,Laboratory Report,C10_laboratory.pdf,17
+C10,DOC008,Behavioral Health and Nicotine Screening,C10_behavioral_nicotine.pdf,"15, 16"
+C11,DOC001,Physician Note,TC011_physician.pdf,"7, 8, 9, 11, 12"
+C11,DOC002,Specialist Spine Surgery Note,TC011_specialist.pdf,"7, 8, 9, 11"
+C11,DOC003,Cervical X-Ray Report,TC011_xray.pdf,13
+C11,DOC004,Physical Therapy Note,TC011_pt.pdf,"9, 11"
+C11,DOC005,Medication History,TC011_medications.pdf,"9, 10"
+C11,DOC006,Procedure History,TC011_procedure_history.pdf,12
+C11,DOC007,Laboratory Report,TC011_laboratory.pdf,17
+C11,DOC008,Behavioral Health and Nicotine Screening,TC011_behavioral_nicotine.pdf,"15, 16"
+C12,DOC001,Physician Note,TC012_physician.pdf,"18, 19, 20"
+C12,DOC002,Specialist Spine Surgery Note,TC012_specialist.pdf,"18, 19, 20"
+C12,DOC003,MRI Report,TC012_mri.pdf,20
+C12,DOC004,Neurological Assessment,TC012_neurological_assessment.pdf,"18, 19"
+C12,DOC005,Laboratory Report,TC012_laboratory.pdf
+C13,DOC001,Physician Note,TC013_physician.pdf,"7, 8, 9, 11, 13, 14, 16"
+C13,DOC002,Specialist Spine Surgery Note,TC013_specialist.pdf,"7, 8, 9, 14, 16"
+C13,DOC003,Primary Care Note,TC013_primary_care.pdf,16
+C13,DOC004,Laboratory Report,TC013_cotinine.pdf,17
+C13,DOC005,MRI Report,TC013_mri.pdf,14
+C13,DOC006,Cervical X-Ray Report,TC013_xray.pdf,13
+C13,DOC007,Procedure History,TC013_procedure_history.pdf,12
+C14,DOC001,Physician Note,C14_physician.pdf,"7, 8, 9, 10, 11, 12, 13, 14"
+C14,DOC002,Specialist Spine Surgery Note,C14_specialist.pdf,"7, 8, 9, 13, 14, 15, 16"
+C14,DOC003,Imaging Report,C14_mri.pdf,14
+C14,DOC004,Imaging Report,C14_xray.pdf,13
+C14,DOC005,Physical Therapy Note,C14_pt.pdf,"9, 11"
+C14,DOC006,Medication History,C14_medications.pdf,"9, 10"
+C14,DOC007,Procedure History,C14_procedure_history.pdf,12
+C14,DOC008,Laboratory Report,C14_laboratory.pdf,17
+C14,DOC009,Behavioral Health and Nicotine Screening,C14_behavioral_nicotine.pdf,"15, 16"
+C15,DOC001,Physician Note,C15_physician.pdf,"21, 23"
+C15,DOC002,Specialist Spine Surgery Note,C15_specialist.pdf,"21, 23"
+C15,DOC003,Imaging Report,C15_xray.pdf,"21, 23"
+C15,DOC004,CT Report,C15_ct.pdf,"21, 23"
+C15,DOC005,Operative Plan,C15_operative_plan.pdf,"21, 23"
+C15,DOC006,Physical Therapy Note,C15_physical_therapy.pdf,21
+C15,DOC007,Laboratory Report,C15_laboratory.pdf
+C16,DOC001,Physician Note,C16_physician.pdf,"24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34"
+C16,DOC002,Specialist Spine Surgery Note,C16_specialist.pdf,"24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34"
+C16,DOC003,MRI Report,C16_mri.pdf,"28, 29, 30"
+C16,DOC004,Cervical X-Ray Report,C16_xray.pdf,"24, 25"
+C16,DOC005,CT Report,C16_ct.pdf,"24, 25"
+C16,DOC006,Prior Operative Note,C16_prior_acdf.pdf,24
+C16,DOC007,Injection Procedure Note,C16_injection.pdf,27
+C16,DOC008,Behavioral Health Screening,C16_behavioral_health.pdf,34
+C17,DOC001,Physician Note,C17_physician.pdf,"36, 37, 38"
+C17,DOC002,Neurology Consultation,C17_neurology.pdf,"36, 37"
+C17,DOC003,MRI Report,C17_mri.pdf,38
+C17,DOC004,Prior Operative Report,C17_prior_fusion.pdf,36
+C17,DOC005,Neurological Assessment,C17_neurological_assessment.pdf,"36, 37"
+C18,DOC001,Physician Note,C18_physician.pdf,"21, 22, 23, 27"
+C18,DOC002,Specialist Spine Surgery Note,C18_specialist.pdf,"21, 22, 23, 27"
+C18,DOC003,MRI Report,C18_mri.pdf,23
+C18,DOC004,X-Ray and CT Report,C18_xray_ct.pdf,"21, 22"
+C18,DOC005,Medication History,C18_medications.pdf,27
+C18,DOC006,Physical Therapy / Conservative Care Review,C18_conservative_care.pdf,27
+C19,DOC001,Physician Note,C19_physician.pdf,"21, 22, 23, 27, 34, 35"
+C19,DOC002,Specialist Spine Surgery Note,C19_specialist.pdf,"21, 22, 23, 27, 34, 35"
+C19,DOC003,MRI Report,C19_mri.pdf,23
+C19,DOC004,X-Ray and CT Report,C19_xray_ct.pdf,"21, 22"
+C19,DOC005,Conservative Treatment Records,C19_conservative_treatment.pdf,27
+C19,DOC006,Smoking and Nicotine History,C19_nicotine_history.pdf,"34, 35"
+C19,DOC007,Laboratory Report,C19_laboratory.pdf,35
+C20,DOC001,Physician Note,C20_physician.pdf,"24, 25, 26, 27, 28, 29, 33, 34"
+C20,DOC002,Physical Therapy Note,C20_pt_notes.pdf,"25, 27, 29"
+C20,DOC003,Medication Record,C20_medication_record.pdf,"27, 28"
+C21,DOC004,Physician Note,C21_physician.pdf,N/A
+C21,DOC005,Imaging Report,C21_mri.pdf,N/A
+C21,DOC006,Physical Therapy Note,C21_pt_notes.pdf,N/A
+C22,DOC007,Physician Note,C22_physician.pdf,"24, 25, 26, 27, 28, 29, 31, 32, 33, 34"
+C22,DOC008,Operative Report,C22_operative_report.pdf,24
+C22,DOC009,Imaging Report,C22_mri.pdf,32
+C22,DOC010,Imaging Report,C22_xray_ct.pdf,31
+C22,DOC011,Physical Therapy Note,C22_pt_notes.pdf,"25, 27, 29"
+C22,DOC012,Medication Record,C22_medication_record.pdf,"27, 28"
+C23,DOC013,Physician Note,C23_physician.pdf,"24, 25, 26, 27, 28, 29, 31, 32, 33, 34"
+C23,DOC014,Operative Report,C23_operative_report.pdf,24
+C23,DOC015,Imaging Report,C23_mri.pdf,32
+C23,DOC016,Imaging Report,C23_xray_ct.pdf,31
+C23,DOC017,Physical Therapy Note,C23_pt_notes.pdf,"25, 27, 29"
+C23,DOC018,Medication Record,C23_medication_record.pdf,"27, 28"
+C24,DOC019,Physician Note,C24_physician.pdf,"24, 25, 26, 27, 28, 29, 31, 32, 33, 34"
+C24,DOC020,Operative Report,C24_operative_report.pdf,24
+C24,DOC021,Imaging Report,C24_mri.pdf,32
+C24,DOC022,Imaging Report,C24_xray_ct.pdf,31
+C24,DOC023,Physical Therapy Note,C24_pt_notes.pdf,"25, 27, 29"
+C24,DOC024,Medication Record,C24_medication_record.pdf,"27, 28"
+C25,DOC025,Physician Note,C25_physician.pdf,"24, 25, 26, 27, 28, 29, 31, 32, 33, 34"
+C25,DOC026,Imaging Report,C25_mri.pdf,32
+C25,DOC027,Imaging Report,C25_xray_ct.pdf,31
+C25,DOC028,Physical Therapy Note,C25_pt_notes.pdf,"25, 27, 29"
+C25,DOC029,Medication Record,C25_medication_record.pdf,"27, 28"
+C26,DOC030,Physician Note,C26_physician.pdf,"24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34"
+C26,DOC031,Endoscopy Report,C26_endoscopy.pdf,"27, 28"
+C26,DOC032,Procedure Note,C26_injection_note.pdf,"27, 30"
+C26,DOC033,Physical Therapy Note,C26_pt_notes.pdf,"25, 27, 29"
+C26,DOC034,Imaging Report,C26_mri.pdf,32
+C26,DOC035,Imaging Report,C26_xray_ct.pdf,31
+C27,DOC036,Physician Note,C27_physician.pdf,"24, 25, 26, 27, 28, 29, 31, 32, 33, 34"
+C27,DOC037,Imaging Report,C27_mri.pdf,32
+C27,DOC038,Imaging Report,C27_xray_ct.pdf,31
+C27,DOC039,Physical Therapy Note,C27_pt_notes.pdf,"25, 27, 29"
+C27,DOC040,Medication Record,C27_medication_record.pdf,"27, 28"
+C28,DOC041,Physician Note,C28_physician.pdf,"24, 25, 26, 27, 28, 29, 32, 33, 34"
+C28,DOC042,Imaging Report,C28_xray.pdf,31
+C28,DOC043,Physical Therapy Note,C28_pt_notes.pdf,"25, 27, 29"
+C28,DOC044,Medication Record,C28_medication_record.pdf,"27, 28"
+C29,DOC045,Emergency Department Note,C29_ed_note.pdf,"39, 41"
+C29,DOC046,Imaging Report,C29_mri.pdf,42
+C29,DOC047,Neurosurgery Consult Note,C29_neurosurgery_consult.pdf,"39, 41, 42"
+C30,DOC048,Physician Note,C30_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C30,DOC049,Operative Report,C30_operative_report.pdf,70
+C30,DOC050,Imaging Report,C30_xray.pdf,74
+C30,DOC051,Imaging Report,C30_mri_ct.pdf,75
+C30,DOC052,Behavioral Health Note,C30_behavioral_health.pdf,76
+C30,DOC053,Medication Record,C30_medication_record.pdf,73
+C30,DOC054,Physical Therapy Note,C30_pt_notes.pdf,"71, 73"
+C31,DOC055,Physician Note,C31_physician.pdf,"78, 79, 80, 81, 82, 83, 84"
+C31,DOC056,Operative Report,C31_operative_report.pdf,78
+C31,DOC057,Imaging Report,C31_imaging.pdf,81
+C31,DOC058,Imaging Report,C31_mri_ct.pdf,82
+C31,DOC059,Neurology Consult Note,C31_neurology.pdf,"79, 80"
+C31,DOC060,Behavioral Health Note,C31_behavioral_health.pdf,83
+C32,DOC061,Physician Note,C32_physician.pdf,"62, 63, 64, 65, 68, 69"
+C32,DOC062,Operative Report,C32_operative_report.pdf,62
+C32,DOC063,Imaging Report,C32_imaging.pdf,"66, 67"
+C32,DOC064,Physical Therapy Note,C32_pt_notes.pdf,"63, 65"
+C33,DOC065,Physician Note,C33_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C33,DOC066,Operative Report,C33_operative_report.pdf,70
+C33,DOC067,Imaging Report,C33_imaging.pdf,74
+C33,DOC068,Imaging Report,C33_mri_ct.pdf,75
+C33,DOC069,Psychosocial Assessment Note,C33_psychosocial.pdf,76
+C33,DOC070,Medication Record,C33_medication_record.pdf,73
+C33,DOC071,Physical Therapy Note,C33_pt_notes.pdf,"71, 73"
+C34,DOC072,Physician Note,C34_physician.pdf,"70, 71, 72, 73, 76, 77"
+C34,DOC073,Operative Report,C34_operative_report.pdf,70
+C34,DOC074,Medication Record,C34_medication_record.pdf,73
+C34,DOC075,Physical Therapy Note,C34_pt_notes.pdf,"71, 73"
+C35,DOC076,Physician Note,C35_physician.pdf,87
+C35,DOC077,Imaging Report,C35_mri.pdf,87
+C35,DOC078,Physical Therapy Note,C35_pt_notes.pdf,87
+C36,DOC079,Physician Note,C36_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C36,DOC080,Operative Report,C36_operative_report.pdf,70
+C36,DOC081,Imaging Report,C36_imaging.pdf,74
+C36,DOC082,Imaging Report,C36_mri_ct.pdf,75
+C36,DOC083,Medication Record,C36_medication_record.pdf,73
+C36,DOC084,Physical Therapy Note,C36_pt_notes.pdf,"71, 73"
+C37,DOC085,Physician Note,C37_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C37,DOC086,Operative Report,C37_operative_report.pdf,70
+C37,DOC087,Imaging Report,C37_imaging.pdf,74
+C37,DOC088,Imaging Report,C37_mri_ct.pdf,75
+C37,DOC089,Medication Record,C37_medication_record.pdf,73
+C37,DOC090,Physical Therapy Note,C37_pt_notes.pdf,"71, 73"
+C38,DOC091,Physician Note,C38_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C38,DOC092,Operative Report,C38_operative_report.pdf,70
+C38,DOC093,Imaging Report,C38_imaging.pdf,74
+C38,DOC094,Imaging Report,C38_mri_ct.pdf,75
+C38,DOC095,Behavioral Health Note,C38_behavioral_health.pdf,76
+C38,DOC096,Medication Record,C38_medication_record.pdf,73
+C38,DOC097,Physical Therapy Note,C38_pt_notes.pdf,"71, 73"
+C39,DOC098,Trauma Team Note,C39_trauma_note.pdf,"39, 40, 44"
+C39,DOC099,Imaging Report,C39_ct.pdf,40
+C39,DOC100,Neurosurgery Consult Note,C39_neurosurgery_consult.pdf,"39, 40, 44"
+C40,DOC101,Physician Note,C40_physician.pdf,"48, 49"
+C40,DOC102,Imaging Report,C40_xray.pdf,"48, 49"
+C40,DOC103,Rheumatology Consult Note,C40_rheumatology.pdf,48
+C41,DOC104,Physician Note,C41_physician.pdf,"70, 71, 72, 73, 74, 75, 76, 77"
+C41,DOC105,Imaging Report,C41_ct.pdf,74
+C41,DOC106,Imaging Report,C41_mri.pdf,75
+C41,DOC107,Physical Therapy Note,C41_pt_notes.pdf,"71, 73"
+C41,DOC108,Medication Record,C41_medication_record.pdf,73
+C42,DOC109,Physician Note,C42_physician.pdf,"70, 71, 72, 73, 74, 76, 77"
+C42,DOC110,Operative Report,C42_operative_report.pdf,70
+C42,DOC111,Physical Therapy Note,C42_pt_notes.pdf,"71, 73"
+C42,DOC112,Medication Record,C42_medication_record.pdf,73
+C43,DOC113,Physician Note,C43_physician.pdf,89
+C43,DOC114,Imaging Report,C43_ct.pdf,89
+C43,DOC115,Operative Report,C43_operative_report.pdf,"90, 98, 106"
+C44
+C44
+C44
+C44
+C44
+C44
+C45
+C45
+C45
+C45
+C45
+C46
+C46
+C46
+C46
+C47,DOC001,Physician Note,C47_Physician_Note.pdf,"89,90,91,98,99,100,101,102,104,105"
+C47,DOC002,Spine Specialist Note,C47_Spine_Specialist_Note.pdf,"92,101,104,89"
+C47,DOC003,Prior Operative Report,C47_Prior_Operative_Report.pdf,"90,98,106"
+C47,DOC004,Post-operative MRI CT Report,C47_Post-operative_MRI_CT_Report.pdf,"95,103,109"
+C47,DOC005,Physical Therapy Exercise Note,C47_Physical_Therapy_Exercise_Note.pdf,"94,102"
+C47,DOC006,Medication Record,C47_Medication_Record.pdf,"93,102"
+C47,DOC007,Psychosocial Behavioral Health Note,C47_Psychosocial_Behavioral_Health_Note.pdf,"96,104"
+C48,DOC001,Physician Note,C48_Physician_Note.pdf,"90,91,92,96,97"
+C48,DOC002,Spine Specialist Note,C48_Spine_Specialist_Note.pdf,"92,96,97"
+C48,DOC003,Prior Operative Report,C48_Prior_Operative_Report.pdf,"90,98,106"
+C48,DOC004,Post-operative MRI CT Report,C48_Post-operative_MRI_CT_Report.pdf,"95,103"
+C48,DOC005,Physical Therapy Exercise Note,C48_Physical_Therapy_Exercise_Note.pdf,"94,102"
+C48,DOC006,Medication Record,C48_Medication_Record.pdf,"93,102"
+C48,DOC007,Psychosocial Behavioral Health Note,C48_Psychosocial_Behavioral_Health_Note.pdf,"96,104"
+C49,DOC001,Physician Note,C49_Physician_Note.pdf,"90,91,92,98,99,100,101,102,104,105"
+C49,DOC002,Spine Specialist Note,C49_Spine_Specialist_Note.pdf,"92,101,104"
+C49,DOC003,Prior Operative Report,C49_Prior_Operative_Report.pdf,"90,98,106"
+C49,DOC005,Physical Therapy Exercise Note,C49_Physical_Therapy_Exercise_Note.pdf,"94,102"
+C49,DOC006,Medication Record,C49_Medication_Record.pdf,"93,102"
+C49,DOC007,Psychosocial Behavioral Health Note,C49_Psychosocial_Behavioral_Health_Note.pdf,"96,104"
+C50,DOC001,MRI/CT Report,C50_MRI_cervical_spine.pdf,"2,3,4,6"
+C50,DOC002,Physical Therapy Notes,C50_physical_therapy_notes.pdf,"5,8"
+C50,DOC003,Physician Assessment,C50_physician_assessment.pdf,"1,7,9"
+C51,DOC001,Prior Operative Report,C51_prior_operative_report.pdf,"1,2"
+C51,DOC002,Post-operative MRI/CT Report,C51_postoperative_MRI_CT_report.pdf,"4,7"
+C51,DOC003,Behavioral Health Screening,C51_behavioral_health_screening.pdf,8
+C51,DOC004,Conservative Treatment Records,C51_conservative_treatment_records.pdf,"5,6"
+C51,DOC005,Physician Assessment,C51_physician_assessment.pdf,"3,8,9"
+C52,DOC001,Prior Operative Report,C52_prior_operative_report.pdf,"1,2"
+C52,DOC002,Post-operative MRI/CT Report,C52_postoperative_MRI_CT_report.pdf,"4,7"
+C52,DOC003,Social History,C52_social_history_never_smoker.pdf,9
+C52,DOC004,Conservative Treatment Records,C52_conservative_treatment_records.pdf,"5,6"
+C52,DOC005,Behavioral Health Screening,C52_behavioral_health_screening.pdf,8
+C52,DOC006,Physician Assessment,C52_physician_assessment.pdf,"3,8,9"
+C53,DOC001,Physician Note,C53_physician.pdf,"110, 111, 112, 19, 20, 21"
+C53,DOC002,Specialist Note,C53_specialist.pdf,"112, 19, 20, 21"
+C53,DOC003,MRI Report,C53_mri.pdf,"112, 19"
+C53,DOC004,Medication Record,C53_medications.pdf,20
+C53,DOC005,Physical Therapy Notes,C53_physical_therapy.pdf,20
+C53,DOC006,Operative Plan,C53_operative_plan.pdf,"110, 111"
+C54,DOC001,Physician Note,C54_physician.pdf,"110, 111, 113, 19, 20, 21"
+C54,DOC002,Specialist Note,C54_specialist.pdf,"113, 19, 20, 21"
+C54,DOC003,Prior Operative Report,C54_prior_operative.pdf,113
+C54,DOC004,Post-operative Imaging Report,C54_postop_imaging.pdf,113
+C54,DOC005,Post-operative MRI/CT Report,C54_postop_mri_ct.pdf,"113, 19"
+C54,DOC006,Medication Record,C54_medications.pdf,20
+C54,DOC007,Physical Therapy Notes,C54_physical_therapy.pdf,20
+C54,DOC008,Operative Plan,C54_operative_plan.pdf,"110, 111"
+C55,DOC001,Physician Note,C55_physician.pdf,"110, 111, 114, 19, 20, 21"
+C55,DOC002,Specialist Note,C55_specialist.pdf,"114, 19, 20, 21"
+C55,DOC003,Prior Operative Report,C55_prior_operative.pdf,114
+C55,DOC004,MRI Report,C55_mri.pdf,"114, 19"
+C55,DOC005,X-ray/CT Report,C55_xray_ct.pdf,114
+C55,DOC006,Medication Record,C55_medications.pdf,20
+C55,DOC007,Physical Therapy Notes,C55_physical_therapy.pdf,20
+C55,DOC008,Operative Plan,C55_operative_plan.pdf,"110, 111"
+C56,DOC001,Physician Note,C56_physician_note.pdf,"110, 111, 115"
+C56,DOC002,Specialist Note,C56_specialist_note.pdf,115
+C56,DOC003,Prior Operative Report,C56_prior_operative_report.pdf,115
+C56,DOC004,Post-operative MRI/CT Report,C56_post-operative_mri_ct_report.pdf,115
+C56,DOC005,Operative Plan,C56_operative_plan.pdf,"110, 111"
+C57,DOC001,Physician Note,C57_physician_note.pdf,"110, 111"
+C57,DOC002,MRI Report,C57_mri_report.pdf,112
+C57,DOC003,Medication Record,C57_medication_record.pdf,112
+C57,DOC004,Physical Therapy Notes,C57_physical_therapy_notes.pdf,112
+C57,DOC005,Operative Plan,C57_operative_plan.pdf,"110, 111"
+C58,DOC001,Physician Note,C58_physician_note.pdf,112
+C58,DOC002,MRI Report,C58_mri_report.pdf,112
+C58,DOC003,Medication Record,C58_medication_record.pdf,112
+C58,DOC004,Operative Plan,C58_operative_plan.pdf,"110, 111"
+C58,DOC005,Physical Therapy Notes,C58_physical_therapy_notes.pdf,112
+C58,DOC006,Injection Record,C58_injection_record.pdf,112
+C59,DOC001,Physician Note,C59_physician.pdf,"110, 111, 112"
+C59,DOC002,MRI Report,C59_MRI.pdf,112
+C59,DOC003,Medication Record,C59_medication.pdf,112
+C59,DOC004,Physical Therapy Note,C59_PT.pdf,112
+C60,DOC001,Physician Note,C60_physician.pdf,"110, 111, 112, 113, 114, 115"
+C60,DOC002,MRI Report,C60_lumbar_MRI.pdf,"110, 111, 112, 113, 114, 115"
+C60,DOC003,Procedure Record,C60_epidural.pdf,"112, 113, 114, 115"
+C61,DOC001,Physician Note,C61_physician.pdf,"110, 111, 113"
+C61,DOC002,Prior Operative Report,C61_prior_op.pdf,113
+C61,DOC003,Post-operative Imaging Report,C61_imaging.pdf,113
+C61,DOC004,MRI/CT Report,C61_MRI_CT.pdf,113
+C61,DOC005,Operative Plan,C61_oper_plan.pdf,"110, 111, 113"
+C62,DOC001,Physician Note,C62_physician.pdf,"110, 111, 114"
+C62,DOC002,Prior Operative Report,C62_prior_op.pdf,114
+C62,DOC003,MRI Report,C62_MRI.pdf,114
+C62,DOC004,X-ray and CT Report,C62_Xray_CT.pdf,114

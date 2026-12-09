@@ -1,0 +1,55 @@
+PDF STRUCTURE TREE
+================================================================================
+
+  S1 | Application -> page 1
+  S2 | Coverage Rationale -> page 1
+  S3 | Medical Records Documentation Used for Reviews -> page 4
+  S4 | Applicable Codes -> page 4
+  S5 | Description of Services -> page 5
+  S6 | Clinical Evidence -> page 6
+    S7 | Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment -> page 6
+    S8 | Acute Liver Failure -> page 6
+    S9 | Cryoglobulinemia, Second Line Therapy -> page 7
+    S10 | Desensitization for Kidney Transplants -> page 7
+    S11 | Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia -> page 8
+    S12 | Hypertriglyceridemic Pancreatitis -> page 9
+    S13 | Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption -> page 9
+    S14 | Inflammatory Bowel Disease (IBD) -> page 9
+    S15 | Myasthenia Gravis, Acute -> page 11
+    S16 | Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy -> page 11
+    S17 | Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy -> page 12
+    S18 | Pediatric ABO-Incompatible Heart Transplantation -> page 12
+    S19 | Pediatric Autoimmune Neuropsychiatric Disorders Including Pediatric Acute-Onset Neuropsychiatric Disorders Associated With Streptococcus (PANDAS) and Pediatric Acute-Onset Neuropsychiatric Syndrome (PANS) -> page 12
+    S20 | Rheumatoid Arthritis -> page 13
+    S21 | Sickle Cell Disease -> page 14
+      S22 | Acute Chest Syndrome -> page 14
+      S23 | Individuals Requiring Chronic Transfusion -> page 14
+      S24 | Stroke Prophylaxis -> page 15
+    S25 | Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis -> page 15
+    S26 | Alzheimer’s Disease (Mild or Moderate) -> page 16
+    S27 | Focal Segmental Glomerulosclerosis (FSGS) -> page 16
+    S28 | Idiopathic Inflammatory Myopathies -> page 16
+    S29 | Immune Thrombocytopenia (ITP) -> page 17
+    S30 | Pemphigus Vulgaris -> page 17
+    S31 | Post Transfusion Purpura (PTP) -> page 18
+    S32 | Sepsis With Multiorgan Failure -> page 18
+    S33 | Stiff-Person Syndrome -> page 18
+    S34 | Sydenham’s Chorea -> page 19
+    S35 | Toxic Epidermal Necrolysis (TEN) -> page 19
+    S36 | Vasculitis -> page 20
+      S37 | Kawasaki Disease -> page 20
+      S38 | Clinical Practice Guidelines -> page 20
+        S39 | American Academy of Pediatrics (AAP) -> page 20
+        S40 | American Academy of Neurology (AAN) -> page 20
+        S41 | American Society for Apheresis (ASFA) -> page 21
+        S42 | American Society of Hematology (ASH) -> page 21
+        S43 | The ASH published a clinical guideline for the prevention, diagnosis, and treatment of cerebrovascular disease in children and adults with sickle cell disease that includes the following as strong recommendations (DeBaun et al. 2020): -> page 21
+        S44 | The ASH guideline also includes the following conditional recommendations: -> page 21
+        S45 | European Atherosclerosis Society (EAS) -> page 22
+        S46 | National Comprehensive Cancer Network (NCCN) -> page 22
+        S47 | National Institute for Health and Care Excellence (NICE) -> page 23
+        S48 | National Institute of Neurological Disorders and Stroke (NINDS) -> page 23
+  S49 | U.S. Food and Drug Administration (FDA) -> page 23
+  S50 | References -> page 23
+  S51 | Policy History/Revision Information -> page 27
+  S52 | Instructions for Use -> page 27

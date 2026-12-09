@@ -9,18 +9,32 @@ if docling_approach:
     tree_path="/home/boston/Projects/PDF_structure/pipeline/Cigna/output_trees/tree_"
     json_data_path="/home/boston/Projects/PDF_structure/pipeline/Cigna/output_jsons/merged_jsons/merged_"
 else:
-    tree_path="/home/boston/Projects/PDF_structure/pymupdf/Cigna/output/"
-    json_data_path="/home/boston/Projects/PDF_structure/pymupdf/Cigna/jsons/"
+    tree_path="/home/boston/Projects/PDF_structure/outline_approach/Cigna/output/"
+    json_data_path="/home/boston/Projects/PDF_structure/outline_approach/Cigna/jsons/"
 
-with open("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/Master_table.json","r") as f1:
-    table_data = json.load(f1)
-
-with open ("/home/boston/Projects/PDF_structure/CPT_table_scripts/Cigna/CPT_map.json","r") as f2:
-    policy_map=json.load(f2)
 
 def main(input_details):
+    
+    payer = input_details.get("Payer")
 
-    cpt=input_details.get("cpt")
+    tree_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/output"
+    json_data_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+
+    try:
+        with open(f"/home/boston/Projects/PDF_structure/workflow/{payer}/Master_table.json","r") as f:
+            table_data = json.load(f)
+    except:
+        table_data=None
+
+    try:
+        with open (f"/home/boston/Projects/PDF_structure/workflow/{payer}/CPT_map.json","r") as f:
+            policy_map=json.load(f)
+    except:
+        print("No policy map found")
+        policy_map=None
+
+    cpt=input_details.get("CPT")
+    procedure = policy_map.get(cpt).get("procedure")
     try:
         retrieved_policies = policy_map.get(cpt).get("programs")
         if retrieved_policies:
@@ -31,11 +45,11 @@ def main(input_details):
                 if len(policies[i].split(" "))>1:
                     new_name = "_".join(policies[i].split(" "))
                     policies[i]=new_name
-            tree_file_paths=[f"{tree_path}{policy}.txt" for policy in policies]
+            tree_file_paths=[f"{tree_path}/{policy}.txt" for policy in policies]
 
             tree_file_path = tree_file_paths[0]
             print(tree_file_path)
-            data_file_paths=[f"{json_data_path}{policy}.json" for policy in policies]
+            data_file_paths=[f"{json_data_path}/{policy}.json" for policy in policies]
             data_file_path=data_file_paths[0]
             print(data_file_path)
             if docling_approach:
@@ -58,30 +72,37 @@ def main(input_details):
         if cpt[0]=="+":
             cpt=cpt[1:]
         try:
-            cpt_data = table_data.get(cpt,None)
-            if not cpt_data:
-                    cpt_data=policy_map.get(cpt,None)
-                    if cpt_data:
-                        print(f"Prior Authorization details not found for the CPT code. The relevant policy is {policy_name}")
-                        print(cpt_data)
-                        new_cpt_data={
-                            "Program":policy_name,
-                            "CPT Code":cpt_data["cpt"],
-                            "CPT Code Description":cpt_data["procedure"],
-                            "Commercial Prior Authorization Required?":"Unsure"
-                        }
-                    else:
-                        print("Not enough details about the given CPT in the system.")
-                        return None
+            if table_data:
+                cpt_data = table_data.get(cpt,None)
+                if not cpt_data:
+                        cpt_data=policy_map.get(cpt,None)
+                        if cpt_data:
+                            print(f"Prior Authorization details not found for the CPT code. The relevant policy is {policy_name}")
+                            new_cpt_data={
+                                "program":policy_name,
+                                "cpt":cpt_data["cpt"],
+                                "procedure":cpt_data["procedure"],
+                                "pa_requirement":"Unsure"
+                            }
+                        else:
+                            print("Not enough details about the given CPT in the system.")
+                            return None
+                else:
+                    new_cpt_data=cpt_data
             else:
-                new_cpt_data=cpt_data
+                new_cpt_data={
+                                "program":policy_name,
+                                "cpt":cpt,
+                                "procedure":procedure,
+                                "pa_requirement":"Unsure"
+                            }
         except:
             print("The CPT code was not found in the master table.")
             traceback.print_exc()
             return None
 
         final_answer = answer_question(input_details,structure_tree,new_cpt_data,blocks,sections,policy_name)
-            #print(structure_tree)
+
         return {
             "policy":policy_name,
             "output_message":final_answer["output_message"]
