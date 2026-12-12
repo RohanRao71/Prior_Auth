@@ -6,6 +6,8 @@ from dotenv import load_dotenv
 from rank_bm25 import BM25Okapi
 from langchain_community.retrievers import BM25Retriever
 import numpy as np
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 load_dotenv()
 embedding_model_url=os.getenv("EMBEDDING_MODEL_URL")
@@ -18,10 +20,11 @@ client = OpenAI(
     api_key="ollama"
 )
 
-CHROMA_DATA_PATH="/home/boston/Projects/PDF_structure/pipeline/UHC/chroma_db/"
+CHROMA_DATA_PATH=f"{BASE_DIR}/pipeline/UHC/chroma_db/"
 COLLECTION_NAME="UHC_docs"
 
-output_files_path="/home/boston/Projects/PDF_structure/pipeline/UHC/output_files/context_blocks.md"
+output_files_path=f"{BASE_DIR}/pipeline/UHC/output_files/context_blocks.md"
+os.makedirs(os.path.dirname(output_files_path),exist_ok=True)
 
 chroma_client=chromadb.PersistentClient(path=CHROMA_DATA_PATH)
 
@@ -66,7 +69,7 @@ print(selected_ids)
 #result = reranker.invoke(query_tokens)
 #print(len(result))
 
-with open(output_files_path,"w") as f:
+with open(output_files_path, "w", encoding="utf-8") as f:
     f.write("\n")
     f.write(f"# {question}\n")
     f.write("\n")
@@ -84,5 +87,5 @@ with open(output_files_path,"w") as f:
     f.write("\n")
 
 '''
-with open(output_files_path,"a") as f:
+with open(output_files_path, "a", encoding="utf-8") as f:
     f.write()'''

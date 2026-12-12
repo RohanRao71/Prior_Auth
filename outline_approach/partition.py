@@ -1,14 +1,16 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 
 def main(payer):
-    input_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+    input_path=f"{BASE_DIR}/workflow/{payer}/jsons"
     os.makedirs(input_path,exist_ok=True)
 
     for item in os.listdir(input_path):
         full_path = os.path.join(input_path,item)
-        with open(full_path,"r") as f:
+        with open(full_path, "r", encoding="utf-8") as f:
             data = json.load(f)
 
         doc_name = data.get("document").get("filename")
@@ -54,5 +56,5 @@ def main(payer):
         #data["map"]=blocks_dict
     # print(sections)
         data["sections"]=new_sections
-        with open(full_path,"w") as f:
+        with open(full_path, "w", encoding="utf-8") as f:
             data = json.dump(data,f,indent=4)

@@ -7,6 +7,8 @@ from langchain_community.retrievers import BM25Retriever
 import numpy as np
 from sentence_transformers import CrossEncoder,SentenceTransformer
 import json
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 load_dotenv()
 embedding_model_url=os.getenv("EMBEDDING_MODEL_URL")
@@ -30,15 +32,16 @@ else:
         api_key="ollama"
     )
 
-cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
+cpt_map_path=f"{BASE_DIR}/table_scripts/UHC/policy_docs/CPT_map.json"
 
-with open(cpt_map_path,"r") as f:
+with open(cpt_map_path, "r", encoding="utf-8") as f:
     cpt_map = json.load(f)
 
-CHROMA_DATA_PATH="/home/boston/Projects/PDF_structure/pipeline/UHC/chroma_db/"
+CHROMA_DATA_PATH=f"{BASE_DIR}/pipeline/UHC/chroma_db/"
 COLLECTION_NAME="UHC_docs"
 
-output_files_path="/home/boston/Projects/PDF_structure/pipeline/UHC/output_files/context_blocks.md"
+output_files_path=f"{BASE_DIR}/pipeline/UHC/output_files/context_blocks.md"
+os.makedirs(os.path.dirname(output_files_path),exist_ok=True)
 
 chroma_client=chromadb.PersistentClient(path=CHROMA_DATA_PATH)
 
@@ -57,7 +60,7 @@ all_metadatas=all_data["metadatas"]
 
 def answer(input_details):
 
-    cpt = input_details.get("cpt")
+    cpt = input_details.get("CPT", input_details.get("cpt"))
     cpt_data=cpt_map.get(cpt,None)
     procedure = cpt_data.get("Description",None)
     policy_name = cpt_data.get("source",None)   
@@ -156,7 +159,7 @@ def answer(input_details):
 
     context_str=""
 
-    with open(output_files_path,"w") as f:
+    with open(output_files_path, "w", encoding="utf-8") as f:
         f.write("\n")
         f.write(f"## {query}\n")
         f.write("\n")

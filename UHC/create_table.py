@@ -2,11 +2,12 @@ import json
 from pathlib import Path
 import os
 import shutil
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 def main(payer):
 
     base_path = Path(
-        f"/home/boston/Projects/PDF_structure/workflow/{payer}"
+        f"{BASE_DIR}/workflow/{payer}"
     )
 
     input_path = base_path / "table_files" / "output_jsons"

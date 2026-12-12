@@ -2,9 +2,10 @@ import pymupdf
 import json
 from pathlib import Path
 import os
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 
-OUTPUT_PATH = "/home/boston/Projects/PDF_structure/workflow"
+OUTPUT_PATH = f"{BASE_DIR}/workflow"
 
 
 

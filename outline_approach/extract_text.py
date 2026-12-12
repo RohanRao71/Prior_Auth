@@ -1,13 +1,15 @@
 import pymupdf
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 def main(input_path,payer):
     
-    json_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+    json_path=f"{BASE_DIR}/workflow/{payer}/jsons"
     os.makedirs(json_path,exist_ok=True)
 
-    doc_name=input_path.split(".")[0].split("/")[-1]
+    doc_name=Path(input_path).name.split(".")[0]
 
     doc = pymupdf.open(input_path)
     print(doc_name)
@@ -36,9 +38,9 @@ def main(input_path,payer):
 
     final={"document":{"filename":doc_name},"blocks":blocks} 
 
-    with open(f"{json_path}/{doc_name}.json","w") as file:
+    with open(f"{json_path}/{doc_name}.json", "w", encoding="utf-8") as file:
         json.dump(final,file,indent=4)
     '''
-    with open("/home/boston/Projects/PDF_structure/pymupdf/ACDF.txt","a") as f:
+    with open(f"{BASE_DIR}/pymupdf/ACDF.txt", "a", encoding="utf-8") as f:
         f.write(text)
         f.write("\n\n\n")'''

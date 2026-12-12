@@ -1,10 +1,13 @@
 import os
 import json
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[3].as_posix()  # project root
 
 
 def main():
-    input_path = "/home/boston/Projects/PDF_structure/input"
-    output_path = "/home/boston/Projects/PDF_structure/output_jsons/merged_jsons"
+    input_path = f"{BASE_DIR}/input"
+    output_path = f"{BASE_DIR}/output_jsons/merged_jsons"
+    os.makedirs(f"{BASE_DIR}/output_jsons/final_jsons",exist_ok=True)
     CPT_dict={}
     counter=1
 
@@ -26,12 +29,12 @@ def main():
 
     for path_id in range(len(input_paths)):
         
-        with open(input_paths[path_id],"r") as f:
+        with open(input_paths[path_id], "r", encoding="utf-8") as f:
             input_data=json.load(f)
-        with open(output_paths[path_id],"r") as f:
+        with open(output_paths[path_id], "r", encoding="utf-8") as f:
             output_data = json.load(f)
 
-        id_name = input_paths[path_id].split(".")[0].split("/")[-1].split("data_")[-1]
+        id_name = Path(input_paths[path_id]).name.split(".")[0].split("data_")[-1]
         tables = input_data["tables"]
         CPT_codes=[]
         for i in range(len(tables)):
@@ -58,7 +61,7 @@ def main():
 
         output_data["CPT_codes"]=CPT_codes
 
-        with open(f"/home/boston/Projects/PDF_structure/output_jsons/final_jsons/final_{id_name}.json","w") as f:
+        with open(f"{BASE_DIR}/output_jsons/final_jsons/final_{id_name}.json", "w", encoding="utf-8") as f:
             json.dump(output_data,f,indent=4)
 
 if __name__=="__main__":

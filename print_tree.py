@@ -1,5 +1,7 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 
 def print_tree(section_lookup,parent_id=None, prefix="", file=None,concise=False):
@@ -42,11 +44,11 @@ def print_tree(section_lookup,parent_id=None, prefix="", file=None,concise=False
         )
 
 
-input_path = "/home/boston/Projects/PDF_structure/output_jsons/mapped_sections"
-output_path = "/home/boston/Projects/PDF_structure/output_trees"
+input_path = f"{BASE_DIR}/output_jsons/mapped_sections"
+output_path = f"{BASE_DIR}/output_trees"
 
 payer_companies=["UHC","Cigna"]
-path = "/home/boston/Projects/PDF_structure/pipeline"
+path = f"{BASE_DIR}/pipeline"
 output_paths=[f"{path}/{i}/output_trees" for i in payer_companies]
 input_paths=[f"{path}/{i}/output_jsons/merged_jsons" for i in payer_companies]
 

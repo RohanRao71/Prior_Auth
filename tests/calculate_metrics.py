@@ -4,6 +4,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import seaborn as sns
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 
 RUN_NO=4
@@ -13,7 +15,7 @@ for i in range(RUN_NO):
     curr_run=i+1
     
     print("Current run - ",curr_run)
-    dir_path=f"/home/boston/Projects/PDF_structure/tests/csv_results/run{curr_run}"
+    dir_path=f"{BASE_DIR}/tests/csv_results/run{curr_run}"
     os.makedirs(dir_path,exist_ok=True)
 
     df = pd.read_csv(f"{dir_path}/case_level_results.csv")
@@ -43,7 +45,7 @@ for i in range(RUN_NO):
 
     class_report=classification_report(ground_truth_list,predicted_list,target_names=class_names)
 
-    with open(f'{dir_path}/classification_report.txt', 'w') as f:
+    with open(f'{dir_path}/classification_report.txt', 'w', encoding="utf-8") as f:
         f.write(class_report)
 
     cm = confusion_matrix(ground_truth_list,predicted_list)
@@ -60,7 +62,7 @@ for i in range(RUN_NO):
     continue
     #Criteria level metrics
 
-    df_criteria=pd.read_csv(f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/criterion_level_results.csv")
+    df_criteria=pd.read_csv(f"{BASE_DIR}/tests/csv_results/run{RUN_NO}/criterion_level_results.csv")
     ground_truth_rows=[]
     for item in df_criteria.loc[:,"ground_truth"]:
         if item == 'NOT APPLICABLE':
@@ -109,4 +111,4 @@ for i in range(RUN_NO):
     plt.xlabel('Predicted Labels')
     plt.ylabel('True Labels')
     plt.title('Confusion Matrix')
-    plt.savefig(f'/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/confusion_matrix_criterion.png', dpi=300, bbox_inches='tight')
+    plt.savefig(f'{BASE_DIR}/tests/csv_results/run{RUN_NO}/confusion_matrix_criterion.png', dpi=300, bbox_inches='tight')

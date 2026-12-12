@@ -1,10 +1,12 @@
 import json 
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 def main():
-    #path="/home/boston/Projects/PDF_structure/output_jsons/units_jsons"
+    #path=f"{BASE_DIR}/output_jsons/units_jsons"
     payer_companies=["UHC","Cigna"]
-    path = "/home/boston/Projects/PDF_structure/pipeline"
+    path = f"{BASE_DIR}/pipeline"
     output_paths=[f"{path}/{i}/output_jsons/units_jsons" for i in payer_companies]
     input_paths=[f"{path}/{i}/output_jsons/units_jsons" for i in payer_companies]
     for id in range(len(input_paths)):
@@ -12,7 +14,7 @@ def main():
         for item in os.listdir(input_path):
             full_path = os.path.join(input_path,item)
 
-            with open(full_path,"r") as file:
+            with open(full_path, "r", encoding="utf-8") as file:
                 data = json.load(file)
 
             sections=data["sections"]
@@ -39,7 +41,7 @@ def main():
 
             data["sections"] = final_sections
 
-            with open(full_path,"w") as f:
+            with open(full_path, "w", encoding="utf-8") as f:
                 json.dump(data,f,indent=4)
         
         

@@ -5,6 +5,8 @@ import json
 import chromadb
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 docling_approach=True
 
@@ -19,18 +21,18 @@ groq_api_key=os.getenv("GROQ_API_KEY")
 openai_api_key = os.getenv("OPENAI_API_KEY")
 
 
-#data_path = f"/home/boston/Projects/PDF_structure/output_jsons/merged_jsons/merged_{curr_policy}.json"
-#tree_path=f"/home/boston/Projects/PDF_structure/output_trees/tree_{curr_policy}.txt"
+#data_path = f"{BASE_DIR}/output_jsons/merged_jsons/merged_{curr_policy}.json"
+#tree_path=f"{BASE_DIR}/output_trees/tree_{curr_policy}.txt"
 
-tree_path="/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
-json_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
-cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
+tree_path=f"{BASE_DIR}/UHC/procedure_directory/Documentation_requirements_UHC.txt"
+json_data_path=f"{BASE_DIR}/UHC/output_table_json/Documentation_requirements_UHC.json"
+cpt_map_path=f"{BASE_DIR}/table_scripts/UHC/policy_docs/CPT_map.json"
 
-with open(cpt_map_path,"r") as f:
+with open(cpt_map_path, "r", encoding="utf-8") as f:
     cpt_map = json.load(f)
-with open(tree_path,"r") as f:
+with open(tree_path, "r", encoding="utf-8") as f:
     tree=f.read()
-with open(json_data_path,"r") as f:
+with open(json_data_path, "r", encoding="utf-8") as f:
     data = json.load(f)
 
 
@@ -133,15 +135,17 @@ def main(input_details,cpt_data,context):
     procedure=cpt_data.get("procedure")
     policy_name=cpt_data.get("source")
 
-    token_usage_json="/home/boston/Projects/PDF_structure/UHC/token_usage/usage.json"
-    token_usage_txt="/home/boston/Projects/PDF_structure/UHC/token_usage/usage.txt"
+    token_usage_json=f"{BASE_DIR}/UHC/token_usage/usage.json"
+    token_usage_txt=f"{BASE_DIR}/UHC/token_usage/usage.txt"
+    os.makedirs(f"{BASE_DIR}/UHC/token_usage",exist_ok=True)
+    os.makedirs(f"{BASE_DIR}/UHC/output",exist_ok=True)
     try:
-        with open(token_usage_json,"r") as f:
+        with open(token_usage_json, "r", encoding="utf-8") as f:
             token_usage_data=json.load(f)
     except:
-        with open(token_usage_json,"w") as f:
+        with open(token_usage_json, "w", encoding="utf-8") as f:
             json.dump([],f)
-        with open(token_usage_json,"r") as f:
+        with open(token_usage_json, "r", encoding="utf-8") as f:
             token_usage_data=json.load(f)
 
     token_output={
@@ -157,7 +161,7 @@ def main(input_details,cpt_data,context):
     token_output["Call_1"]=usage_metadata
     total_usage = total_usage+usage_metadata["total_tokens"]
     print(token_output)
-    with open(token_usage_txt,"a") as file:
+    with open(token_usage_txt, "a", encoding="utf-8") as file:
         file.write(f"Query: {question}\n \nCall 1:\n")
         for item in usage_metadata:
             file.write(f"{item}: {usage_metadata[item]}\n")
@@ -183,9 +187,9 @@ def main(input_details,cpt_data,context):
     print(token_output)
     token_usage_data.append(token_output)
 
-    with open(token_usage_json,"w") as file:
+    with open(token_usage_json, "w", encoding="utf-8") as file:
         json.dump(token_usage_data,file,indent=4)
-    with open(token_usage_txt,"a") as file:
+    with open(token_usage_txt, "a", encoding="utf-8") as file:
         file.write(" \n")
         file.write(f"Call 2:\n")
         for item in usage_metadata:
@@ -194,13 +198,13 @@ def main(input_details,cpt_data,context):
         file.write(f"Query token usage: {total_usage}\n")
         file.write(" \n")
 
-    with open("/home/boston/Projects/PDF_structure/UHC/output/context_blocks.txt","w") as f:
+    with open(f"{BASE_DIR}/UHC/output/context_blocks.txt", "w", encoding="utf-8") as f:
         f.write(context_str)
 
-    with open("/home/boston/Projects/PDF_structure/UHC/output/groq_output.txt","a") as output_file:
+    with open(f"{BASE_DIR}/UHC/output/groq_output.txt", "a", encoding="utf-8") as output_file:
         output_file.write(response_final.content)
 
-    with open('/home/boston/Projects/PDF_structure/UHC/output/groq_output.md','a') as md_output_file:
+    with open(f'{BASE_DIR}/UHC/output/groq_output.md', 'a', encoding="utf-8") as md_output_file:
         md_output_file.write("Query: ")
         md_output_file.write(question)
         md_output_file.write("\n\n")

@@ -1,8 +1,10 @@
 import pandas as pd
 import json
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 def main(payer):
-    with open(f"/home/boston/Projects/PDF_structure/workflow/{payer}/table_files/extracted_master_table/extracted_table.json","r") as f:
+    with open(f"{BASE_DIR}/workflow/{payer}/table_files/extracted_master_table/extracted_table.json", "r", encoding="utf-8") as f:
         data=json.load(f)
 
     
@@ -24,7 +26,7 @@ def main(payer):
 
     final_output={item["cpt"]:item for item in output}
 
-    with open(f"/home/boston/Projects/PDF_structure/workflow/{payer}/Master_table.json","w") as f:
+    with open(f"{BASE_DIR}/workflow/{payer}/Master_table.json", "w", encoding="utf-8") as f:
         json.dump(final_output,f,indent = 4)
 
 

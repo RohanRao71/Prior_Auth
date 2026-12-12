@@ -2,13 +2,16 @@ import json
 import os
 import camelot
 import pandas as pd
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[3].as_posix()  # project root
 
-input_path = "/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/input_pdfs"
-output_path = "/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/extracted_tables"
+input_path = f"{BASE_DIR}/table_scripts/UHC/policy_docs/input_pdfs"
+output_path = f"{BASE_DIR}/table_scripts/UHC/policy_docs/extracted_tables"
+os.makedirs(output_path,exist_ok=True)
 
 for item in os.listdir(input_path):
     pdf_path = os.path.join(input_path,item)
-    doc_name = item.split(".")[0].split("/")[-1]
+    doc_name = Path(item).name.split(".")[0]
     print(doc_name)
 
     tables = camelot.read_pdf(

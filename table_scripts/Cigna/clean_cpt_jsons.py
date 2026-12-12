@@ -1,10 +1,12 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 def main(payer):
 
-    path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/table_files/output_jsons"
-    input_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+    path = f"{BASE_DIR}/workflow/{payer}/table_files/output_jsons"
+    input_path = f"{BASE_DIR}/workflow/{payer}/jsons"
     os.makedirs(path,exist_ok=True)
 
     for item in os.listdir(path):
@@ -12,9 +14,9 @@ def main(payer):
         codes=[]
 
         full_path = os.path.join(path,item)
-        doc_name=item.split(".")[0].split("/")[-1]
+        doc_name=Path(item).name.split(".")[0]
 
-        with open(full_path,"r") as f:
+        with open(full_path, "r", encoding="utf-8") as f:
             data = json.load(f)
 
         for page in data:
@@ -43,9 +45,9 @@ def main(payer):
                     codes.append(value2)
         print(codes)
 
-        with open(f"{input_path}/{doc_name}.json","r") as f:
+        with open(f"{input_path}/{doc_name}.json", "r", encoding="utf-8") as f:
             json_data=json.load(f)
 
         json_data["CPT_codes"]=codes
-        with open(f"{input_path}/{doc_name}.json","w") as f:
+        with open(f"{input_path}/{doc_name}.json", "w", encoding="utf-8") as f:
             json.dump(json_data,f,indent=4)

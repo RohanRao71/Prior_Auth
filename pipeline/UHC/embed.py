@@ -2,6 +2,8 @@ import json
 import os
 from openai import OpenAI
 from dotenv import load_dotenv
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 load_dotenv()
 embedding_model_url=os.getenv("EMBEDDING_MODEL_URL")
@@ -21,13 +23,15 @@ else:
     )
 
 
-input_path = "/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/chunked_jsons"
+input_path = f"{BASE_DIR}/pipeline/UHC/output_jsons/chunked_jsons"
+os.makedirs(f"{BASE_DIR}/pipeline/UHC/output_jsons/embedded_jsons",exist_ok=True)
+os.makedirs(f"{BASE_DIR}/pipeline/UHC/output_jsons/merged_jsons",exist_ok=True)
 
 
 for item in os.listdir(input_path):
     full_path = os.path.join(input_path,item)
-    doc_name = full_path.split(".")[0].split('/')[-1].split("chunked_")[-1]
-    with open(full_path,"r") as f:
+    doc_name = Path(full_path).name.split(".")[0].split("chunked_")[-1]
+    with open(full_path, "r", encoding="utf-8") as f:
         data = json.load(f)
     
     chunks = data["chunks"]
@@ -54,9 +58,9 @@ for item in os.listdir(input_path):
         
     print(("\n"))
     data["chunks"]=new_chunks
-    output_path_1=f"/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/embedded_jsons/embedded_{doc_name}.json"
-    output_path_2 = f"/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/merged_jsons/merged_{doc_name}.json"
-    with open(output_path_1,"w") as f:
+    output_path_1=f"{BASE_DIR}/pipeline/UHC/output_jsons/embedded_jsons/embedded_{doc_name}.json"
+    output_path_2 = f"{BASE_DIR}/pipeline/UHC/output_jsons/merged_jsons/merged_{doc_name}.json"
+    with open(output_path_1, "w", encoding="utf-8") as f:
         json.dump(data,f,indent=2)
-    with open(output_path_2,"w") as f:
+    with open(output_path_2, "w", encoding="utf-8") as f:
         json.dump(data,f,indent=2)

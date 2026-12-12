@@ -1,7 +1,9 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
-with open("/home/boston/Projects/PDF_structure/table_scripts/UHC/extracted_jsons/extracted_crosswalk_table.json","r") as f:
+with open(f"{BASE_DIR}/table_scripts/UHC/extracted_jsons/extracted_crosswalk_table.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 output={}
@@ -22,6 +24,7 @@ for item in data:
         temp=dict(zip(column_headers,curr_row))
         output[temp[column_headers[0]]]=temp
 
-with open("/home/boston/Projects/PDF_structure/table_scripts/UHC/constructed_table/Crosswalk.json","w") as f:
+os.makedirs(f"{BASE_DIR}/table_scripts/UHC/constructed_table",exist_ok=True)
+with open(f"{BASE_DIR}/table_scripts/UHC/constructed_table/Crosswalk.json", "w", encoding="utf-8") as f:
     json.dump(output,f,indent=4)
         

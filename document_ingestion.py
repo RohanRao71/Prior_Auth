@@ -5,10 +5,12 @@ from table_scripts.UHC.policy_docs import extract_cpts
 from table_scripts.UHC import extract_table,process_table
 from table_scripts import table_extraction
 from UHC import create_table
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 payers=["Cigna","UHC"]
 
-input_path="/home/boston/Projects/PDF_structure/input_docs"
+input_path=f"{BASE_DIR}/input_docs"
 
 for payer in payers:
     os.makedirs(f"{input_path}/{payer}",exist_ok=True)

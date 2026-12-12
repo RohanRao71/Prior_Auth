@@ -6,6 +6,7 @@ from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 import find_policy
 from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
@@ -42,33 +43,12 @@ while True:
             "Condition":condition
         }
     
-    is_doc_list = False
-    doc_tree_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/doc_list/procedure_directory"
-    dir_path = Path(doc_tree_path)
-    if dir_path.is_dir():
-        doc_data_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/doc_list/json"
-        if dir_path.is_dir():
-            is_doc_list=True
+    input_details["documents_list"]=find_policy.load_documents_list(payer)
 
-    if is_doc_list:
-        for item in os.listdir(doc_tree_path):
-            curr_path = os.path.join(doc_tree_path,item)
-            with open(curr_path,"r") as f:
-                doc_tree=f.read()
-        for item in os.listdir(doc_data_path):
-            curr_path = os.path.join(doc_data_path,item)
-            with open(curr_path,"r") as f:
-                doc_data=json.load(f)
-        input_details["documents_list"]={
-            "exists":True,
-            "tree":doc_tree,
-            "data":doc_data}
-    else:
-        input_details["documents_list"]={"exists":False}
-    
     final_answer=find_policy.main(input_details)
     if final_answer:
-            with open("/home/boston/Projects/PDF_structure/output/output.md", "a") as f:
+            os.makedirs(f"{BASE_DIR}/output",exist_ok=True)
+            with open(f"{BASE_DIR}/output/output.md", "a", encoding="utf-8") as f:
                 f.write(final_answer["output_message"])
                 f.write("\n\n")
 

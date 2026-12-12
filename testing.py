@@ -4,6 +4,8 @@ import os
 import json 
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 docling_approach=False
 
@@ -21,36 +23,36 @@ provider = "openai"
 insurance_companies = ["Cigna","UHC"] 
 insurance_company="Cigna"
 curr_policy="ACDF"
-#data_path = f"/home/boston/Projects/PDF_structure/output_jsons/merged_jsons/merged_{curr_policy}.json"
-#tree_path=f"/home/boston/Projects/PDF_structure/output_trees/tree_{curr_policy}.txt"
+#data_path = f"{BASE_DIR}/output_jsons/merged_jsons/merged_{curr_policy}.json"
+#tree_path=f"{BASE_DIR}/output_trees/tree_{curr_policy}.txt"
 
 if docling_approach:
 
     if insurance_company=="UHC":
-        tree_path=f"/home/boston/Projects/PDF_structure/pipeline/UHC/output_trees/tree_{curr_policy}.txt"
-        json_data_path=f"/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/merged_jsons/merged_{curr_policy}.json"
-        with open(tree_path,"r") as f:
+        tree_path=f"{BASE_DIR}/pipeline/UHC/output_trees/tree_{curr_policy}.txt"
+        json_data_path=f"{BASE_DIR}/pipeline/UHC/output_jsons/merged_jsons/merged_{curr_policy}.json"
+        with open(tree_path, "r", encoding="utf-8") as f:
             tree=f.read()
-        with open(json_data_path,"r") as f:
+        with open(json_data_path, "r", encoding="utf-8") as f:
             data = json.load(f)
 
     else:
-        tree_path="/home/boston/Projects/PDF_structure/pipeline/Cigna/output_trees"
-        json_data_path="/home/boston/Projects/PDF_structure/pipeline/Cigna/output_jsons/merged_jsons"
+        tree_path=f"{BASE_DIR}/pipeline/Cigna/output_trees"
+        json_data_path=f"{BASE_DIR}/pipeline/Cigna/output_jsons/merged_jsons"
 
-        with open(f"{json_data_path}/merged_{curr_policy}.json","r") as f:
+        with open(f"{json_data_path}/merged_{curr_policy}.json", "r", encoding="utf-8") as f:
             data = json.load(f)
-        with open(f"{tree_path}/tree_{curr_policy}.txt","r") as f:
+        with open(f"{tree_path}/tree_{curr_policy}.txt", "r", encoding="utf-8") as f:
             tree= f.read()
 
     
 else:
-    tree_path="/home/boston/Projects/PDF_structure/pymupdf/Cigna/output"
-    json_data_path="/home/boston/Projects/PDF_structure/pymupdf/Cigna/jsons"
+    tree_path=f"{BASE_DIR}/pymupdf/Cigna/output"
+    json_data_path=f"{BASE_DIR}/pymupdf/Cigna/jsons"
 
-    with open(f"{json_data_path}/{curr_policy}.json","r") as f:
+    with open(f"{json_data_path}/{curr_policy}.json", "r", encoding="utf-8") as f:
         data = json.load(f)
-    with open(f"{tree_path}/{curr_policy}.txt","r") as f:
+    with open(f"{tree_path}/{curr_policy}.txt", "r", encoding="utf-8") as f:
         tree= f.read()
 
 
@@ -121,10 +123,15 @@ def main():
     question = input("Ask a question: ")
     if question == "q":
         return 
-    token_usage_json="/home/boston/Projects/PDF_structure/token_usage/usage.json"
-    token_usage_txt="/home/boston/Projects/PDF_structure/token_usage/usage.txt"
-    with open(token_usage_json,"r") as f:
-        token_usage_data=json.load(f)
+    token_usage_json=f"{BASE_DIR}/token_usage/usage.json"
+    token_usage_txt=f"{BASE_DIR}/token_usage/usage.txt"
+    os.makedirs(f"{BASE_DIR}/token_usage",exist_ok=True)
+    os.makedirs(f"{BASE_DIR}/pipeline/output",exist_ok=True)
+    try:
+        with open(token_usage_json, "r", encoding="utf-8") as f:
+            token_usage_data=json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        token_usage_data=[]
     sections=data["sections"]
     blocks=data["blocks"]
     section_lookup = {section["id"]:section for section in sections}
@@ -142,7 +149,7 @@ def main():
     token_output["Call_1"]=usage_metadata
     total_usage = total_usage+usage_metadata["total_tokens"]
     print(token_output)
-    with open(token_usage_txt,"a") as file:
+    with open(token_usage_txt, "a", encoding="utf-8") as file:
         file.write(f"Query: {question}\n \nCall 1:\n")
         for item in usage_metadata:
             file.write(f"{item}: {usage_metadata[item]}\n")
@@ -217,9 +224,9 @@ def main():
     print(token_output)
     token_usage_data.append(token_output)
 
-    with open(token_usage_json,"w") as file:
+    with open(token_usage_json, "w", encoding="utf-8") as file:
         json.dump(token_usage_data,file,indent=4)
-    with open(token_usage_txt,"a") as file:
+    with open(token_usage_txt, "a", encoding="utf-8") as file:
         file.write(" \n")
         file.write(f"Call 2:\n")
         for item in usage_metadata:
@@ -228,13 +235,13 @@ def main():
         file.write(f"Query token usage: {total_usage}\n")
         file.write(" \n")
 
-    with open("/home/boston/Projects/PDF_structure/pipeline/output/context_blocks.txt","w") as f:
+    with open(f"{BASE_DIR}/pipeline/output/context_blocks.txt", "w", encoding="utf-8") as f:
         f.write(context_str)
 
-    with open("/home/boston/Projects/PDF_structure/pipeline/output/groq_output.txt","a") as output_file:
+    with open(f"{BASE_DIR}/pipeline/output/groq_output.txt", "a", encoding="utf-8") as output_file:
         output_file.write(response_final.content)
 
-    with open('/home/boston/Projects/PDF_structure/pipeline/output/groq_output.md','a') as md_output_file:
+    with open(f'{BASE_DIR}/pipeline/output/groq_output.md', 'a', encoding="utf-8") as md_output_file:
         md_output_file.write("Query: ")
         md_output_file.write(question)
         md_output_file.write("\n\n")

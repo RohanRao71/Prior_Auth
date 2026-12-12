@@ -1,8 +1,10 @@
 import json
 import os
 import pandas as pd
-input_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/constructed_table/output.json"
-with open(input_path,"r") as f:
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
+input_path=f"{BASE_DIR}/table_scripts/UHC/constructed_table/output.json"
+with open(input_path, "r", encoding="utf-8") as f:
     data = json.load(f)
 
 all_rows=[]
@@ -56,4 +58,4 @@ print(len(final_rows[0]))
 
 df = pd.DataFrame(data=final_rows,columns=column_headers)
 
-df.to_csv("/home/boston/Projects/PDF_structure/table_scripts/UHC/constructed_table/table.csv",index=False)
+df.to_csv(f"{BASE_DIR}/table_scripts/UHC/constructed_table/table.csv",index=False)

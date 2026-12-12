@@ -1,14 +1,17 @@
 import json
 import os
 import re
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
-path = "/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/merged_jsons"
+path = f"{BASE_DIR}/pipeline/UHC/output_jsons/merged_jsons"
+os.makedirs(f"{BASE_DIR}/pipeline/UHC/output_jsons/chunked_jsons",exist_ok=True)
 
 for item in os.listdir(path):
     full_path = os.path.join(path,item)
-    doc_name = full_path.split(".")[0].split("/merged_")[-1]
+    doc_name = Path(full_path).name.split(".")[0].split("merged_")[-1]
     print(doc_name)
-    with open(full_path,"r") as f:
+    with open(full_path, "r", encoding="utf-8") as f:
         data=json.load(f)
 
     blocks=data["blocks"]
@@ -87,11 +90,11 @@ for item in os.listdir(path):
             continue
 
     print(len(output))
-    output_path = f"/home/boston/Projects/PDF_structure/pipeline/UHC/output_jsons/chunked_jsons/chunked_{doc_name}.json"
+    output_path = f"{BASE_DIR}/pipeline/UHC/output_jsons/chunked_jsons/chunked_{doc_name}.json"
     new_sections = [section_lookup[section_id] for section_id in section_lookup]
     data["chunks"]=output
     data["sections"] = new_sections
-    with open(output_path,"w") as f:
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump(data,f,indent=4)
                 
                     

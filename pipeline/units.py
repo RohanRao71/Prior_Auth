@@ -1,13 +1,15 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 
 def main():
     
-    '''blocks_input_path = "/home/boston/Projects/PDF_structure/output_jsons/mapped_blocks"
-    sections_input_path="/home/boston/Projects/PDF_structure/output_jsons/mapped_sections"'''
+    '''blocks_input_path = f"{BASE_DIR}/output_jsons/mapped_blocks"
+    sections_input_path=f"{BASE_DIR}/output_jsons/mapped_sections"'''
     payer_companies=["UHC","Cigna"]
-    path = "/home/boston/Projects/PDF_structure/pipeline"
+    path = f"{BASE_DIR}/pipeline"
 
     blocks_input_paths=[f"{path}/{i}/output_jsons/mapped_blocks" for i in payer_companies]
     sections_input_paths=[f"{path}/{i}/output_jsons/mapped_sections" for i in payer_companies]
@@ -35,12 +37,12 @@ def main():
         print(block_file_paths)
 
         for i in range(len(block_file_paths)):
-            with open(block_file_paths[i],"r") as f:
+            with open(block_file_paths[i], "r", encoding="utf-8") as f:
                 block_data=json.load(f)
-            with open(section_file_paths[i],"r") as f:
+            with open(section_file_paths[i], "r", encoding="utf-8") as f:
                 section_data=json.load(f)
             
-            id_name= section_file_paths[i].split(".")[0].split("/")[-1].split("sections_")[-1]
+            id_name= Path(section_file_paths[i]).name.split(".")[0].split("sections_")[-1]
             print(id_name)
             blocks=block_data["blocks"]
             sections=section_data["sections"]
@@ -69,7 +71,7 @@ def main():
             for sec_id in section_lookup:
                 final_sections.append(section_lookup[sec_id])
             section_data["sections"] = final_sections
-            with open(f"{output_paths[id]}/units_{id_name}.json","w") as output_file:
+            with open(f"{output_paths[id]}/units_{id_name}.json", "w", encoding="utf-8") as output_file:
                 json.dump(section_data,output_file,indent=4)
 
 if __name__=="__main__":

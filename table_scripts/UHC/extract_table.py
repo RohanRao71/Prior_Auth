@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from reducto import Reducto
 from dotenv import load_dotenv
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 load_dotenv()
 
@@ -14,7 +15,7 @@ client = Reducto(
 
 def main(payer,input_path):
 
-    pdf_path = Path("/home/boston/Projects/PDF_structure/table_scripts/UHC/input/UHC_Master_Table.pdf")
+    pdf_path = Path(f"{BASE_DIR}/table_scripts/UHC/input/UHC_Master_Table.pdf")
 
     schema = {
         "type": "object",
@@ -172,7 +173,8 @@ def main(payer,input_path):
     output = response.model_dump(mode="json")
 
     # Save the response
-    output_path = Path(f"/home/boston/Projects/PDF_structure/workflow/{payer}/table_files/extracted_master_table/extracted_table.json")
+    output_path = Path(f"{BASE_DIR}/workflow/{payer}/table_files/extracted_master_table/extracted_table.json")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
 
     with output_path.open("w", encoding="utf-8") as f:
         json.dump(

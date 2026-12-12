@@ -1,12 +1,14 @@
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 def main(payer):
 
-    cpt_map_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/CPT_map.json"
-    master_table_path = f"/home/boston/Projects/PDF_structure/workflow/{payer}/Master_table.json"
+    cpt_map_path = f"{BASE_DIR}/workflow/{payer}/CPT_map.json"
+    master_table_path = f"{BASE_DIR}/workflow/{payer}/Master_table.json"
     
-    with open(master_table_path,"r") as file:
+    with open(master_table_path, "r", encoding="utf-8") as file:
         data = json.load(file)
 
     code_map={}
@@ -38,13 +40,13 @@ def main(payer):
         last_program =program
 
 
-    with open(cpt_map_path,"w") as file:
+    with open(cpt_map_path, "w", encoding="utf-8") as file:
         json.dump(code_map,file,indent=4)
 
 
-    input_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+    input_path=f"{BASE_DIR}/workflow/{payer}/jsons"
 
-    with open(cpt_map_path,"r") as file:
+    with open(cpt_map_path, "r", encoding="utf-8") as file:
         master_map=json.load(file)
 
     code_mapping={}
@@ -52,8 +54,8 @@ def main(payer):
         code_mapping[code_i]=master_map[code_i]
     for f in os.listdir(input_path):
         full_path=os.path.join(input_path,f)
-        doc_name = f.split(".")[0].split("/")[-1]
-        with open(full_path,"r") as f:
+        doc_name = Path(f).name.split(".")[0]
+        with open(full_path, "r", encoding="utf-8") as f:
             data=json.load(f)
         if len(data["CPT_codes"])==0:
             continue
@@ -76,5 +78,5 @@ def main(payer):
     for code in code_mapping:
         master_map[code]=code_mapping[code]
 
-    with open(cpt_map_path,"w") as file:
+    with open(cpt_map_path, "w", encoding="utf-8") as file:
         json.dump(master_map,file,indent=4)

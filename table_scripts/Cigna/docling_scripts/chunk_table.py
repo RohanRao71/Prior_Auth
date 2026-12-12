@@ -2,6 +2,8 @@ import os
 from langchain_community.document_loaders import DirectoryLoader, TextLoader
 from langchain_text_splitters import MarkdownHeaderTextSplitter,CharacterTextSplitter,RecursiveCharacterTextSplitter
 import json
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[3].as_posix()  # project root
 
 use_rec_splitter=False
 
@@ -65,5 +67,5 @@ for i in range(len(split_results)):
 for i in output_dict:
     output_dict[i]["page_content"]=split_results[int(i)]
 
-with open("/home/boston/Projects/PDF_structure/table_scripts/chunked_table.json","w") as json_file:
+with open(f"{BASE_DIR}/table_scripts/chunked_table.json", "w", encoding="utf-8") as json_file:
     json.dump(output_dict,json_file,indent=4)

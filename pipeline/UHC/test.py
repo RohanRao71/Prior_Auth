@@ -4,6 +4,8 @@ from dotenv import load_dotenv
 import numpy as np
 from openai import OpenAI
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[2].as_posix()  # project root
 
 load_dotenv()
 
@@ -12,7 +14,7 @@ embedding_model_name=os.getenv("EMBEDDING_MODEL_NAME")
 
 co = cohere.ClientV2()
 
-CHROMA_DATA_PATH="/home/boston/Projects/PDF_structure/pipeline/UHC/chroma_db/"
+CHROMA_DATA_PATH=f"{BASE_DIR}/pipeline/UHC/chroma_db/"
 COLLECTION_NAME="UHC_docs"
 
 use_llama_cpp=True

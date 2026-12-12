@@ -6,6 +6,8 @@ import chromadb
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 from langchain.agents import create_agent
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 load_dotenv()
 
@@ -304,7 +306,7 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
         }
         suggestion=""
         total_usage=0
-        doc_list_data = input_details.get("documents_list")
+        doc_list_data = input_details.get("documents_list") or {"exists":False}
         context_str=""
         if doc_list_data.get("exists"):
             print("Doc_list")
@@ -370,10 +372,13 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
             token_output["Query_usage"]=total_usage
             final_content=response_final.get("messages")[1].content
 
-            with open("/home/boston/Projects/PDF_structure/output/context_blocks.txt","w") as f:
+            os.makedirs(f"{BASE_DIR}/output",exist_ok=True)
+            os.makedirs(f"{BASE_DIR}/token_usage",exist_ok=True)
+
+            with open(f"{BASE_DIR}/output/context_blocks.txt", "w", encoding="utf-8") as f:
                 f.write(context_str)
             
-            with open("/home/boston/Projects/PDF_structure/output/intermediate_output.md","a") as output_file:
+            with open(f"{BASE_DIR}/output/intermediate_output.md", "a", encoding="utf-8") as output_file:
                 output_file.write("Query: ")
                 output_file.write(question)
                 output_file.write("\n\n")
@@ -381,11 +386,11 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
                 output_file.write("\n\n")
                 output_file.write(final_content)
                 output_file.write("\n\n")
-            with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","r") as f:
-                        try:
-                            data = json.load(f)
-                        except:
-                            data=[]
+            try:
+                with open(f"{BASE_DIR}/token_usage/usage.json", "r", encoding="utf-8") as f:
+                    data = json.load(f)
+            except (FileNotFoundError, json.JSONDecodeError):
+                data=[]
             if EVALUATE_CRITERIA:
                 try:
                     response_check=agent3.invoke({"messages":[{"role":"user","content":input_3.format(patient_data,final_content,patient_documentation)}]})
@@ -397,7 +402,7 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
 
                     final_content=response_check.get("messages")[1].content
 
-                    with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","a") as f:
+                    with open(f"{BASE_DIR}/token_usage/usage.json", "w", encoding="utf-8") as f:
                         output_usage=[]
                         curr_call={}
                         token_count=0
@@ -429,7 +434,7 @@ def answer_question(input_details,context,cpt_data,blocks,sections,policy):
                     final_output_dict = json.dumps(output_dict)
                     return {"output_message":final_output_dict}
             else:
-                with open("/home/boston/Projects/PDF_structure/token_usage/usage.json","w") as f:
+                with open(f"{BASE_DIR}/token_usage/usage.json", "w", encoding="utf-8") as f:
                         output_usage=[]
                         curr_call={}
                         token_count=0

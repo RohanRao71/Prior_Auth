@@ -1,15 +1,17 @@
 import pymupdf
 import json
 import os
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
 def main(input_path,payer):
     
-    output_tree_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/output"
+    output_tree_path=f"{BASE_DIR}/workflow/{payer}/output"
     os.makedirs(output_tree_path,exist_ok=True)
-    json_path=f"/home/boston/Projects/PDF_structure/workflow/{payer}/jsons"
+    json_path=f"{BASE_DIR}/workflow/{payer}/jsons"
     os.makedirs(json_path,exist_ok=True)
 
-    doc_name=input_path.split(".")[0].split("/")[-1]
+    doc_name=Path(input_path).name.split(".")[0]
 
     full_path = f"{json_path}/{doc_name}.json"
 
@@ -44,7 +46,7 @@ def main(input_path,payer):
     counter=0
     sections=[]
 
-    with open(f"{output_tree_path}/{doc_name}.txt","w") as f:
+    with open(f"{output_tree_path}/{doc_name}.txt", "w", encoding="utf-8") as f:
 
         for t in toc:
             level = t[0]  
@@ -111,7 +113,7 @@ def main(input_path,payer):
     new_sections=[section_lookup[section] for section in section_lookup]
 
     data["sections"]=new_sections
-    with open(full_path,"w") as f:
+    with open(full_path, "w", encoding="utf-8") as f:
         json.dump(data,f,indent=4)
 
 

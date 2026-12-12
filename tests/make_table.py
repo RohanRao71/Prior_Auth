@@ -1,12 +1,14 @@
 import json
 import pandas as pd
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
-input_path = "/home/boston/Projects/PDF_structure/tests/test_cases.json"
+input_path = f"{BASE_DIR}/tests/test_cases.json"
 
-with open(input_path,"r") as f:
+with open(input_path, "r", encoding="utf-8") as f:
     data = json.load(f)
 
-df = pd.read_csv("/home/boston/Projects/PDF_structure/tests/Policy_Ground_Truth.csv")
+df = pd.read_csv(f"{BASE_DIR}/tests/Policy_Ground_Truth.csv")
 cpt_details={}
 for item in df["CPT"].unique():
     cpt=str(item.item())
@@ -44,7 +46,7 @@ print(len(rows))
 
 df_final = pd.DataFrame(data=rows,columns=columns)
 
-df_final.to_csv("/home/boston/Projects/PDF_structure/tests/Synthetic_Test_Cases.csv")
+df_final.to_csv(f"{BASE_DIR}/tests/Synthetic_Test_Cases.csv")
 
 criteria_details={}
 
@@ -96,5 +98,5 @@ for item in data:
 
 df_criteria = pd.DataFrame(data=criteria_rows,columns=criteria_columns)
 
-df_criteria.to_csv("/home/boston/Projects/PDF_structure/tests/criterion_level_table.csv")
+df_criteria.to_csv(f"{BASE_DIR}/tests/criterion_level_table.csv")
 

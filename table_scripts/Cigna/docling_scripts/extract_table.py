@@ -1,7 +1,9 @@
 import pandas as pd
 import json
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[3].as_posix()  # project root
 
-with open("/home/boston/Projects/PDF_structure/Master_table_md/table.md", "r") as file:
+with open(f"{BASE_DIR}/Master_table_md/table.md", "r", encoding="utf-8") as file:
     data=file.read()
 
 lines = data.splitlines()
@@ -50,6 +52,6 @@ for row in range(len(rows)):
     output_dict[str(row)]=temp
 print(output_dict["3"])
 
-with open("/home/boston/Projects/PDF_structure/table_scripts/extracted_table_json.json","w") as json_file:
+with open(f"{BASE_DIR}/table_scripts/extracted_table_json.json", "w", encoding="utf-8") as json_file:
     json.dump(output_dict,json_file,indent=4)
 

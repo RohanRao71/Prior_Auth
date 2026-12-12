@@ -8,6 +8,8 @@ from langchain_groq import ChatGroq
 from UHC import answer
 import find_policy
 import pymupdf
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
@@ -26,15 +28,16 @@ elif provider=="openai":
         api_key=openai_api_key, model = openai_model
     )
 
-input_path = "/home/boston/Projects/PDF_structure/tests/jsons/test_cases.json"
-with open(input_path,"r") as f:
+input_path = f"{BASE_DIR}/tests/jsons/test_cases.json"
+with open(input_path, "r", encoding="utf-8") as f:
     test_data = json.load(f)
 
-output_path_md = "/home/boston/Projects/PDF_structure/tests/output.md"
-output_path_json="/home/boston/Projects/PDF_structure/tests/jsons/output_latest.json"
-with open(output_path_json,"w") as f:
+output_path_md = f"{BASE_DIR}/tests/output.md"
+output_path_json=f"{BASE_DIR}/tests/jsons/output_latest.json"
+os.makedirs(f"{BASE_DIR}/tests/jsons",exist_ok=True)
+with open(output_path_json, "w", encoding="utf-8") as f:
     json.dump([],f)
-synthetic_docs_path="/home/boston/Projects/PDF_structure/tests/synthetic_docs"
+synthetic_docs_path=f"{BASE_DIR}/tests/synthetic_docs"
 cases=[]
 synthetic_guide={}
 for item in os.listdir(synthetic_docs_path):
@@ -58,7 +61,7 @@ for item in os.listdir(synthetic_docs_path):
         synthetic_guide[case_id]+=doc_content
         synthetic_guide[case_id]+="\n"
 
-with open("/home/boston/Projects/PDF_structure/tests/documentation_lookup.json","w") as f:
+with open(f"{BASE_DIR}/tests/documentation_lookup.json", "w", encoding="utf-8") as f:
     json.dump(synthetic_guide,f,indent=4)
 
 for cpt in test_data:
@@ -75,27 +78,28 @@ for cpt in test_data:
         condition=test_case.get("patient").get("diagnosis/condition")
         patient_data=test_case.get("patient")
         input_details = {
-            "cpt":cpt_code,
-            "payer":"Cigna",
-            "condition":condition,
+            "CPT":cpt_code,
+            "Payer":payer,
+            "Condition":condition,
             "patient_data":patient_data,
-            "patient_documentation":patient_documentation
+            "patient_documentation":patient_documentation,
+            "documents_list":find_policy.load_documents_list(payer)
         }
         input_details["patient_data"]["notes"] = test_case.get("notes")
 
         if payer == "UHC":
-            doc_tree_path = "/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
-            doc_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
+            doc_tree_path = f"{BASE_DIR}/UHC/procedure_directory/Documentation_requirements_UHC.txt"
+            doc_data_path=f"{BASE_DIR}/UHC/output_table_json/Documentation_requirements_UHC.json"
 
-            cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
+            cpt_map_path=f"{BASE_DIR}/table_scripts/UHC/policy_docs/CPT_map.json"
 
-            with open(cpt_map_path,"r") as f:
+            with open(cpt_map_path, "r", encoding="utf-8") as f:
                 cpt_map = json.load(f)
 
-            with open(doc_tree_path,"r") as f:
+            with open(doc_tree_path, "r", encoding="utf-8") as f:
                 doc_tree=f.read()
 
-            with open(doc_data_path,"r") as f:
+            with open(doc_data_path, "r", encoding="utf-8") as f:
                 doc_data=json.load(f)
 
             reranking_output = llm_reranking.answer(input_details=input_details)
@@ -105,7 +109,7 @@ for cpt in test_data:
 
             final_answer = answer.main(input_details=updated_input_details,cpt_data=cpt_data,context=context)
 
-            with open(output_path_md, "a") as f:
+            with open(output_path_md, "a", encoding="utf-8") as f:
                 f.write(final_answer)
                 f.write("\n\n")
 
@@ -114,15 +118,15 @@ for cpt in test_data:
             final_answer=find_policy.main(input_details)
 
             if final_answer:
-                with open(output_path_md, "a") as f:
+                with open(output_path_md, "a", encoding="utf-8") as f:
                     f.write(final_answer["output_message"])
                     f.write("\n\n")
                 output_dict = json.loads(final_answer["output_message"])
                 output_dict["case_id"]=case_id
-                with open(output_path_json,"r") as f:
+                with open(output_path_json, "r", encoding="utf-8") as f:
                     output_list=json.load(f)
                 output_list.append(output_dict)
-                with open(output_path_json,"w") as f:
+                with open(output_path_json, "w", encoding="utf-8") as f:
                     json.dump(output_list,f,indent=4)
         
         elif payer=="q":

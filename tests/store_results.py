@@ -1,19 +1,21 @@
 import json
 import os
 import pandas as pd
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1].as_posix()  # project root
 
-input_path_results = "/home/boston/Projects/PDF_structure/tests/jsons/output.json"
-input_path_cases="/home/boston/Projects/PDF_structure/tests/jsons/test_cases.json"
+input_path_results = f"{BASE_DIR}/tests/jsons/output.json"
+input_path_cases=f"{BASE_DIR}/tests/jsons/test_cases.json"
 
 RUN_NO=4
 RANGE="62*(RUN_NO-1):(62*RUN_NO)-1"
-dir_path=f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}"
+dir_path=f"{BASE_DIR}/tests/csv_results/run{RUN_NO}"
 os.makedirs(dir_path,exist_ok=True)
 
-with open(input_path_results,"r") as f:
+with open(input_path_results, "r", encoding="utf-8") as f:
     results=json.load(f)
 
-with open(input_path_cases,"r") as f:
+with open(input_path_cases, "r", encoding="utf-8") as f:
     test_cases=json.load(f)
 
 test_case_lookup={tc.get("case_id"): tc for i in test_cases for tc in i[1:]}
@@ -37,7 +39,7 @@ for result in results[184:]:
 
 df = pd.DataFrame(data=rows,columns=columns)
 
-df.to_csv(f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/case_level_results.csv")
+df.to_csv(f"{BASE_DIR}/tests/csv_results/run{RUN_NO}/case_level_results.csv")
 
 criterion_rows=[]
 criterion_columns = ["case_id","criterion_id","criterion","ground_truth","system_result","evidence","policy_citation","notes"]
@@ -63,5 +65,5 @@ for result in results[184:]:
     
 df_criterion=pd.DataFrame(data=criterion_rows,columns=criterion_columns)
 
-df_criterion.to_csv(f"/home/boston/Projects/PDF_structure/tests/csv_results/run{RUN_NO}/criterion_level_results.csv")
+df_criterion.to_csv(f"{BASE_DIR}/tests/csv_results/run{RUN_NO}/criterion_level_results.csv")
         

@@ -7,6 +7,8 @@ from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 from UHC import answer
 import find_policy
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[0].as_posix()  # project root
 
 api_key = os.getenv("OPENAI_API_KEY")
 openai_model = os.getenv("OPENAI_MODEL")
@@ -39,19 +41,20 @@ while True:
             "Condition":condition
         }
     
+    os.makedirs(f"{BASE_DIR}/output",exist_ok=True)
     if payer == "UHC":
-        doc_tree_path = "/home/boston/Projects/PDF_structure/UHC/procedure_directory/Documentation_requirements_UHC.txt"
-        doc_data_path="/home/boston/Projects/PDF_structure/UHC/output_table_json/Documentation_requirements_UHC.json"
+        doc_tree_path = f"{BASE_DIR}/UHC/procedure_directory/Documentation_requirements_UHC.txt"
+        doc_data_path=f"{BASE_DIR}/UHC/output_table_json/Documentation_requirements_UHC.json"
 
-        cpt_map_path="/home/boston/Projects/PDF_structure/table_scripts/UHC/policy_docs/CPT_map.json"
+        cpt_map_path=f"{BASE_DIR}/table_scripts/UHC/policy_docs/CPT_map.json"
 
-        with open(cpt_map_path,"r") as f:
+        with open(cpt_map_path, "r", encoding="utf-8") as f:
             cpt_map = json.load(f)
 
-        with open(doc_tree_path,"r") as f:
+        with open(doc_tree_path, "r", encoding="utf-8") as f:
             doc_tree=f.read()
 
-        with open(doc_data_path,"r") as f:
+        with open(doc_data_path, "r", encoding="utf-8") as f:
             doc_data=json.load(f)
 
         reranking_output = llm_reranking.answer(input_details=input_details)
@@ -61,7 +64,7 @@ while True:
 
         final_answer = answer.main(input_details=updated_input_details,cpt_data=cpt_data,context=context)
 
-        with open("/home/boston/Projects/PDF_structure/output/output.md", "a") as f:
+        with open(f"{BASE_DIR}/output/output.md", "a", encoding="utf-8") as f:
             f.write(final_answer)
 
     elif payer =="Cigna":
@@ -69,7 +72,7 @@ while True:
         final_answer=find_policy.main(input_details)
 
         if final_answer:
-            with open("/home/boston/Projects/PDF_structure/output/output.md", "a") as f:
+            with open(f"{BASE_DIR}/output/output.md", "a", encoding="utf-8") as f:
                 f.write(final_answer["output_message"])
                 f.write("\n\n")
 
