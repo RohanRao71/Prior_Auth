@@ -1,0 +1,249 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "ablative-treatment-spinal-pain-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Ablative Treatment for Spinal Pain",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "\uf0dc Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b17"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b20"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b30"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Pulsed Radiofrequency Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b31"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy",
+            "level": 3,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Cryoablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b45"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b50"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "Chemical Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b58"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Laser Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b61"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b64"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "American Society of Interventional Pain Physicians (ASIPP)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b80"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "American Society of Regional Anesthesia (ASRA) Pain Medicine",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b88"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "North American Spine Society (NASS)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b101"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b106"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b112"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b163"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b164"
+            ],
+            "visible": true
+        }
+    ]
+}

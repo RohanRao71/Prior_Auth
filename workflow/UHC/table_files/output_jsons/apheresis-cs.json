@@ -1,0 +1,151 @@
+[
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "Related Community Plan Policy"
+            },
+            {
+                "0": "Prolotherapy and Platelet Rich Plasma Therapies \n•"
+            },
+            {
+                "0": ""
+            },
+            {
+                "0": "C\nommercial Policy"
+            },
+            {
+                "0": "Apheresis \n•"
+            }
+        ]
+    },
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "State",
+                "1": "Policy/Guideline"
+            },
+            {
+                "0": "Idaho",
+                "1": "Apheresis (for Idaho Only)"
+            },
+            {
+                "0": "Indiana",
+                "1": "None"
+            },
+            {
+                "0": "Kansas",
+                "1": "Apheresis (for Kansas Only)"
+            },
+            {
+                "0": "Kentucky",
+                "1": "Apheresis (for Kentucky Only)"
+            },
+            {
+                "0": "Nebraska",
+                "1": "Apheresis (for Nebraska Only)"
+            },
+            {
+                "0": "New Jersey",
+                "1": "Apheresis (for New Jersey Only)"
+            },
+            {
+                "0": "New Mexico",
+                "1": "Apheresis (for New Mexico Only)"
+            },
+            {
+                "0": "North Carolina",
+                "1": "Apheresis (for North Carolina Only)"
+            },
+            {
+                "0": "Ohio",
+                "1": "Apheresis (for Ohio Only)"
+            },
+            {
+                "0": "Pennsylvania",
+                "1": "Apheresis (for Pennsylvania Only)"
+            },
+            {
+                "0": "Tennessee",
+                "1": "Apheresis (for Tennessee Only)"
+            }
+        ]
+    },
+    {
+        "page": 4,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "0342T",
+                "1": "Therapeutic apheresis with selective HDL delipidation and plasma reinfusion"
+            }
+        ]
+    },
+    {
+        "page": 5,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "36511",
+                "1": "Therapeutic apheresis; for white blood cells"
+            },
+            {
+                "0": "36512",
+                "1": "Therapeutic apheresis; for red blood cells"
+            },
+            {
+                "0": "36513",
+                "1": "Therapeutic apheresis; for platelets"
+            },
+            {
+                "0": "36514",
+                "1": "Therapeutic apheresis; for plasma pheresis"
+            },
+            {
+                "0": "36516",
+                "1": "Therapeutic apheresis; with extracorporeal immunoadsorption, selective adsorption or selective \nfiltration and plasma reinfusion"
+            },
+            {
+                "0": "36522",
+                "1": "Photopheresis, extracorporeal"
+            }
+        ]
+    },
+    {
+        "page": 5,
+        "data": [
+            {
+                "0": "HCPCS Code",
+                "1": "Description"
+            },
+            {
+                "0": "S2120",
+                "1": "Low density lipoprotein (LDL) apheresis using heparin-induced extracorporeal LDL precipitation"
+            }
+        ]
+    },
+    {
+        "page": 27,
+        "data": [
+            {
+                "0": "Date",
+                "1": "Summary of Changes"
+            },
+            {
+                "0": "04/01/2026",
+                "1": "Template Update \n \nRemoved content/language pertaining to the state of Louisiana"
+            },
+            {
+                "0": "12/01/2025",
+                "1": "Coverage Rationale \n \nReplaced language indicating “therapeutic apheresis including plasma exchange \n(plasmapheresis) or photopheresis is unproven and not medically necessary for treating or \nmanaging the [listed] conditions/diagnoses” with “therapeutic apheresis including plasma \nexchange (plasmapheresis) or photopheresis is unproven and not medically necessary for \ntreating or managing any other conditions/diagnoses [not listed in the policy as proven and \nmedically necessary]” \nSupporting Information \n \nUpdated Clinical Evidence, FDA, and References sections to reflect the most current \ninformation \n \nArchived previous policy version CS004.Q"
+            }
+        ]
+    }
+]

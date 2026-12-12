@@ -1,0 +1,102 @@
+[
+    {
+        "page": 15,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCodes (CMM-606)\nCMM.SP.PC.606\nv1.0.2026\nThe inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\nPage 15 of 23\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": "CMM-606: Lumbar Microdiscectomy"
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "62380",
+                "2": "Endoscopic decompression of spinal cord, nerve root(s), including\nlaminotomy, partial facetectomy, foraminotomy, discectomy and/or excision\nof herniated intervertebral disc, 1 interspace, lumbar",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63030",
+                "2": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; 1 interspace, lumbar",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63035",
+                "2": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; each additional interspace, cervical or lumbar (List\nseparately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63042",
+                "2": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; lumbar",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63044",
+                "2": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; each additional lumbar\ninterspace (List separately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63056",
+                "2": "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; lumbar\n(including transfacet, or lateral extraforaminal approach) (e.g. far lateral\nherniated intervertebral disc)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 16,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCMM-606: Lumbar Microdiscectomy\nPage 16 of 23\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63057",
+                "2": "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; each\nadditional segment, thoracic or lumbar (List separately in addition to code\nfor primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "S2350",
+                "2": "Diskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, single interspace",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+S2351",
+                "2": "Diskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, each additional interspace (list\nseparately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    }
+]

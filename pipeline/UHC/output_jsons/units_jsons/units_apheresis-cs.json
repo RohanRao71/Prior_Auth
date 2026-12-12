@@ -1,0 +1,1654 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "apheresis-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application",
+            "child_blocks": [
+                "b5"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S1",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale",
+            "child_blocks": [
+                "b7",
+                "b8",
+                "b9",
+                "b10",
+                "b11",
+                "b12",
+                "b13",
+                "b14",
+                "b15"
+            ],
+            "child_sections": [
+                "S2"
+            ]
+        },
+        {
+            "id": "S2",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S2"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "UnitedHealthcare \u00ae  Community Plan"
+            ],
+            "path": "Coverage Rationale > UnitedHealthcare \u00ae  Community Plan",
+            "child_blocks": [
+                "b17",
+                "b18",
+                "b19"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S3",
+            "title": "Apheresis",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b20"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Apheresis"
+            ],
+            "path": "Apheresis",
+            "child_blocks": [
+                "b21",
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26",
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40",
+                "b41",
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63",
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72",
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81",
+                "b82",
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90",
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97",
+                "b98",
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131",
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147",
+                "b148",
+                "b149",
+                "b150",
+                "b151",
+                "b152",
+                "b153",
+                "b154",
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S4",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b161"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S4"
+            ],
+            "path_list": [
+                "Medical Records Documentation Used for Reviews"
+            ],
+            "path": "Medical Records Documentation Used for Reviews",
+            "child_blocks": [
+                "b162"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S5",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b163"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes",
+            "child_blocks": [
+                "b164"
+            ],
+            "child_sections": [
+                "S6",
+                "S7"
+            ]
+        },
+        {
+            "id": "S6",
+            "title": "CPT Code",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b165"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5",
+                "S6"
+            ],
+            "path_list": [
+                "Applicable Codes",
+                "CPT Code"
+            ],
+            "path": "Applicable Codes > CPT Code",
+            "child_blocks": [],
+            "child_sections": []
+        },
+        {
+            "id": "S7",
+            "title": "Description",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b166"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5",
+                "S7"
+            ],
+            "path_list": [
+                "Applicable Codes",
+                "Description"
+            ],
+            "path": "Applicable Codes > Description",
+            "child_blocks": [
+                "b167",
+                "b168"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S8",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b169"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S8"
+            ],
+            "path_list": [
+                "Description of Services"
+            ],
+            "path": "Description of Services",
+            "child_blocks": [
+                "b170",
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175",
+                "b176",
+                "b177",
+                "b178",
+                "b179",
+                "b180",
+                "b181",
+                "b182",
+                "b183",
+                "b184",
+                "b185",
+                "b186",
+                "b187"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S9",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b188"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence",
+            "child_blocks": [],
+            "child_sections": [
+                "S10",
+                "S11",
+                "S13",
+                "S14",
+                "S15",
+                "S16",
+                "S17",
+                "S19",
+                "S20",
+                "S21",
+                "S22",
+                "S27",
+                "S29",
+                "S30",
+                "S31",
+                "S33",
+                "S36",
+                "S37"
+            ]
+        },
+        {
+            "id": "S10",
+            "title": "Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment",
+            "level": 3,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b189"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment"
+            ],
+            "path": "Clinical Evidence > Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment",
+            "child_blocks": [
+                "b190"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S11",
+            "title": "Acute Liver Failure",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b191"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Acute Liver Failure"
+            ],
+            "path": "Clinical Evidence > Acute Liver Failure",
+            "child_blocks": [
+                "b192"
+            ],
+            "child_sections": [
+                "S12"
+            ]
+        },
+        {
+            "id": "S12",
+            "title": "Cryoglobulinemia, Second Line Therapy",
+            "level": 3,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b193"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11",
+                "S12"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Acute Liver Failure",
+                "Cryoglobulinemia, Second Line Therapy"
+            ],
+            "path": "Clinical Evidence > Acute Liver Failure > Cryoglobulinemia, Second Line Therapy",
+            "child_blocks": [
+                "b194"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S13",
+            "title": "Desensitization for Kidney Transplants",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b195"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S13"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Desensitization for Kidney Transplants"
+            ],
+            "path": "Clinical Evidence > Desensitization for Kidney Transplants",
+            "child_blocks": [
+                "b196",
+                "b197",
+                "b198",
+                "b199",
+                "b200"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S14",
+            "title": "Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b201"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia"
+            ],
+            "path": "Clinical Evidence > Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia",
+            "child_blocks": [
+                "b202",
+                "b203"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S15",
+            "title": "Hypertriglyceridemic Pancreatitis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b204"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Hypertriglyceridemic Pancreatitis"
+            ],
+            "path": "Clinical Evidence > Hypertriglyceridemic Pancreatitis",
+            "child_blocks": [
+                "b205",
+                "b206"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S16",
+            "title": "Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b207"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S16"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption"
+            ],
+            "path": "Clinical Evidence > Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption",
+            "child_blocks": [
+                "b208"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S17",
+            "title": "Inflammatory Bowel Disease (IBD)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b209"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S17"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Inflammatory Bowel Disease (IBD)"
+            ],
+            "path": "Clinical Evidence > Inflammatory Bowel Disease (IBD)",
+            "child_blocks": [
+                "b210",
+                "b211",
+                "b212",
+                "b213",
+                "b214"
+            ],
+            "child_sections": [
+                "S18"
+            ]
+        },
+        {
+            "id": "S18",
+            "title": "Myasthenia Gravis, Acute",
+            "level": 3,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b215"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S17",
+                "S18"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Inflammatory Bowel Disease (IBD)",
+                "Myasthenia Gravis, Acute"
+            ],
+            "path": "Clinical Evidence > Inflammatory Bowel Disease (IBD) > Myasthenia Gravis, Acute",
+            "child_blocks": [
+                "b216"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S19",
+            "title": "Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b217"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S19"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy"
+            ],
+            "path": "Clinical Evidence > Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy",
+            "child_blocks": [
+                "b218",
+                "b219",
+                "b220",
+                "b221"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S20",
+            "title": "Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b222"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S20"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy"
+            ],
+            "path": "Clinical Evidence > Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy",
+            "child_blocks": [
+                "b223"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S21",
+            "title": "Pediatric ABO-Incompatible Heart Transplantation",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b224"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S21"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Pediatric ABO-Incompatible Heart Transplantation"
+            ],
+            "path": "Clinical Evidence > Pediatric ABO-Incompatible Heart Transplantation",
+            "child_blocks": [
+                "b225",
+                "b226",
+                "b227",
+                "b228",
+                "b229",
+                "b230"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S22",
+            "title": "Rheumatoid Arthritis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b231"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S22"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Rheumatoid Arthritis"
+            ],
+            "path": "Clinical Evidence > Rheumatoid Arthritis",
+            "child_blocks": [
+                "b232",
+                "b233",
+                "b234"
+            ],
+            "child_sections": [
+                "S23",
+                "S24",
+                "S25",
+                "S26"
+            ]
+        },
+        {
+            "id": "S23",
+            "title": "Sickle Cell Disease",
+            "level": 4,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b235"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S22",
+                "S23"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Rheumatoid Arthritis",
+                "Sickle Cell Disease"
+            ],
+            "path": "Clinical Evidence > Rheumatoid Arthritis > Sickle Cell Disease",
+            "child_blocks": [],
+            "child_sections": []
+        },
+        {
+            "id": "S24",
+            "title": "Acute Chest Syndrome",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b236"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S22",
+                "S24"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Rheumatoid Arthritis",
+                "Acute Chest Syndrome"
+            ],
+            "path": "Clinical Evidence > Rheumatoid Arthritis > Acute Chest Syndrome",
+            "child_blocks": [
+                "b237"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S25",
+            "title": "Individuals Requiring Chronic Transfusion",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b238"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S22",
+                "S25"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Rheumatoid Arthritis",
+                "Individuals Requiring Chronic Transfusion"
+            ],
+            "path": "Clinical Evidence > Rheumatoid Arthritis > Individuals Requiring Chronic Transfusion",
+            "child_blocks": [
+                "b239",
+                "b240",
+                "b241",
+                "b242",
+                "b243",
+                "b244",
+                "b245"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S26",
+            "title": "Stroke Prophylaxis",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b246"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S22",
+                "S26"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Rheumatoid Arthritis",
+                "Stroke Prophylaxis"
+            ],
+            "path": "Clinical Evidence > Rheumatoid Arthritis > Stroke Prophylaxis",
+            "child_blocks": [
+                "b247"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S27",
+            "title": "Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b248"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S27"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis"
+            ],
+            "path": "Clinical Evidence > Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis",
+            "child_blocks": [
+                "b249",
+                "b250",
+                "b251"
+            ],
+            "child_sections": [
+                "S28"
+            ]
+        },
+        {
+            "id": "S28",
+            "title": "Alzheimer's Disease ( Mild or Moderate)",
+            "level": 3,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b252"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S27",
+                "S28"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis",
+                "Alzheimer's Disease ( Mild or Moderate)"
+            ],
+            "path": "Clinical Evidence > Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis > Alzheimer's Disease ( Mild or Moderate)",
+            "child_blocks": [
+                "b253",
+                "b254"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S29",
+            "title": "Focal Segmental Glomerulosclerosis (FSGS)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b255"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S29"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Focal Segmental Glomerulosclerosis (FSGS)"
+            ],
+            "path": "Clinical Evidence > Focal Segmental Glomerulosclerosis (FSGS)",
+            "child_blocks": [
+                "b256",
+                "b257"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S30",
+            "title": "Idiopathic Inflammatory Myopathies",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b258"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S30"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Idiopathic Inflammatory Myopathies"
+            ],
+            "path": "Clinical Evidence > Idiopathic Inflammatory Myopathies",
+            "child_blocks": [
+                "b259",
+                "b260",
+                "b261"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S31",
+            "title": "Immune Thrombocytopenia (ITP)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b262"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S31"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Immune Thrombocytopenia (ITP)"
+            ],
+            "path": "Clinical Evidence > Immune Thrombocytopenia (ITP)",
+            "child_blocks": [
+                "b263",
+                "b264"
+            ],
+            "child_sections": [
+                "S32"
+            ]
+        },
+        {
+            "id": "S32",
+            "title": "Pemphigus Vulgaris",
+            "level": 3,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b265"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S31",
+                "S32"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Immune Thrombocytopenia (ITP)",
+                "Pemphigus Vulgaris"
+            ],
+            "path": "Clinical Evidence > Immune Thrombocytopenia (ITP) > Pemphigus Vulgaris",
+            "child_blocks": [
+                "b266",
+                "b267"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S33",
+            "title": "Post Transfusion Purpura (PTP)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b268"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S33"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Post Transfusion Purpura (PTP)"
+            ],
+            "path": "Clinical Evidence > Post Transfusion Purpura (PTP)",
+            "child_blocks": [
+                "b269",
+                "b270"
+            ],
+            "child_sections": [
+                "S34",
+                "S35"
+            ]
+        },
+        {
+            "id": "S34",
+            "title": "Sepsis With Multiorgan Failure",
+            "level": 3,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b271"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S33",
+                "S34"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Post Transfusion Purpura (PTP)",
+                "Sepsis With Multiorgan Failure"
+            ],
+            "path": "Clinical Evidence > Post Transfusion Purpura (PTP) > Sepsis With Multiorgan Failure",
+            "child_blocks": [
+                "b272",
+                "b273"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S35",
+            "title": "Stiff-Person Syndrome",
+            "level": 3,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b274"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S33",
+                "S35"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Post Transfusion Purpura (PTP)",
+                "Stiff-Person Syndrome"
+            ],
+            "path": "Clinical Evidence > Post Transfusion Purpura (PTP) > Stiff-Person Syndrome",
+            "child_blocks": [
+                "b275",
+                "b276",
+                "b277"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S36",
+            "title": "Sydenham's Chorea",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b278"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S36"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Sydenham's Chorea"
+            ],
+            "path": "Clinical Evidence > Sydenham's Chorea",
+            "child_blocks": [
+                "b279",
+                "b280"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S37",
+            "title": "Toxic Epidermal Necrolysis (TEN)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b281"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN)",
+            "child_blocks": [
+                "b282",
+                "b283",
+                "b284"
+            ],
+            "child_sections": [
+                "S38",
+                "S39"
+            ]
+        },
+        {
+            "id": "S38",
+            "title": "Vasculitis Kawasaki Disease",
+            "level": 4,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b285"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S38"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Vasculitis Kawasaki Disease"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Vasculitis Kawasaki Disease",
+            "child_blocks": [
+                "b286",
+                "b287"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S39",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b288"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines",
+            "child_blocks": [],
+            "child_sections": [
+                "S40",
+                "S41",
+                "S42",
+                "S44",
+                "S45",
+                "S46",
+                "S47",
+                "S48"
+            ]
+        },
+        {
+            "id": "S40",
+            "title": "American Academy of Pediatrics (AAP)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b289"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S40"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "American Academy of Pediatrics (AAP)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > American Academy of Pediatrics (AAP)",
+            "child_blocks": [
+                "b290",
+                "b291"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S41",
+            "title": "American Academy of Neurology (AAN)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b292"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S41"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "American Academy of Neurology (AAN)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > American Academy of Neurology (AAN)",
+            "child_blocks": [
+                "b293",
+                "b294"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S42",
+            "title": "American Society for Apheresis (ASFA)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b295"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S42"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "American Society for Apheresis (ASFA)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > American Society for Apheresis (ASFA)",
+            "child_blocks": [
+                "b296",
+                "b297",
+                "b298",
+                "b299",
+                "b300",
+                "b301",
+                "b302",
+                "b303",
+                "b304",
+                "b305",
+                "b306",
+                "b307",
+                "b308"
+            ],
+            "child_sections": [
+                "S43"
+            ]
+        },
+        {
+            "id": "S43",
+            "title": "Regarding sickle cell disease, ASFA states:",
+            "level": 6,
+            "parent_id": "S42",
+            "source_blocks": [
+                "b309"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S42",
+                "S43"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "American Society for Apheresis (ASFA)",
+                "Regarding sickle cell disease, ASFA states:"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > American Society for Apheresis (ASFA) > Regarding sickle cell disease, ASFA states:",
+            "child_blocks": [
+                "b310",
+                "b311",
+                "b312",
+                "b313"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S44",
+            "title": "American Society of Hematology (ASH)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b314"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S44"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "American Society of Hematology (ASH)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > American Society of Hematology (ASH)",
+            "child_blocks": [
+                "b315",
+                "b316",
+                "b317",
+                "b318",
+                "b319",
+                "b320",
+                "b321",
+                "b322",
+                "b323",
+                "b324",
+                "b325",
+                "b326",
+                "b327",
+                "b328",
+                "b329",
+                "b330",
+                "b331",
+                "b332",
+                "b333",
+                "b334",
+                "b335",
+                "b336",
+                "b337",
+                "b338",
+                "b339"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S45",
+            "title": "European Atherosclerosis Society (EAS)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b340"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S45"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "European Atherosclerosis Society (EAS)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > European Atherosclerosis Society (EAS)",
+            "child_blocks": [
+                "b341"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S46",
+            "title": "National Comprehensive Cancer Network (NCCN)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b342"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S46"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "National Comprehensive Cancer Network (NCCN)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > National Comprehensive Cancer Network (NCCN)",
+            "child_blocks": [
+                "b343",
+                "b344"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S47",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b345"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S47"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "National Institute for Health and Care Excellence (NICE)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > National Institute for Health and Care Excellence (NICE)",
+            "child_blocks": [
+                "b346",
+                "b347",
+                "b348",
+                "b349",
+                "b350",
+                "b351"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S48",
+            "title": "National Institute of Neurological Disorders and Stroke (NINDS)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S37",
+                "S39",
+                "S48"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Toxic Epidermal Necrolysis (TEN)",
+                "Clinical Practice Guidelines",
+                "National Institute of Neurological Disorders and Stroke (NINDS)"
+            ],
+            "path": "Clinical Evidence > Toxic Epidermal Necrolysis (TEN) > Clinical Practice Guidelines > National Institute of Neurological Disorders and Stroke (NINDS)",
+            "child_blocks": [
+                "b353"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S49",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b354"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S49"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "child_blocks": [
+                "b355",
+                "b356",
+                "b357",
+                "b358",
+                "b359",
+                "b360"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S50",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S50"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References",
+            "child_blocks": [
+                "b362",
+                "b363",
+                "b364",
+                "b365",
+                "b366",
+                "b367",
+                "b368",
+                "b369",
+                "b370",
+                "b371",
+                "b372",
+                "b373",
+                "b374",
+                "b375",
+                "b376",
+                "b377",
+                "b378",
+                "b379",
+                "b380",
+                "b381",
+                "b382",
+                "b383",
+                "b384",
+                "b385",
+                "b386",
+                "b387",
+                "b388",
+                "b389",
+                "b390",
+                "b391",
+                "b392",
+                "b393",
+                "b394",
+                "b395",
+                "b396",
+                "b397",
+                "b398",
+                "b399",
+                "b400",
+                "b401",
+                "b402",
+                "b403",
+                "b404",
+                "b405",
+                "b406",
+                "b407",
+                "b408",
+                "b409",
+                "b410",
+                "b411",
+                "b412",
+                "b413",
+                "b414",
+                "b415",
+                "b416",
+                "b417",
+                "b418",
+                "b419",
+                "b420",
+                "b421",
+                "b422",
+                "b423",
+                "b424",
+                "b425",
+                "b426",
+                "b427",
+                "b428",
+                "b429",
+                "b430",
+                "b431",
+                "b432",
+                "b433",
+                "b434",
+                "b435",
+                "b436",
+                "b437",
+                "b438",
+                "b439",
+                "b440",
+                "b441"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S51",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b442"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S51"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information",
+            "child_blocks": [],
+            "child_sections": []
+        },
+        {
+            "id": "S52",
+            "title": "Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b443"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S52"
+            ],
+            "path_list": [
+                "Instructions for Use"
+            ],
+            "path": "Instructions for Use",
+            "child_blocks": [
+                "b444",
+                "b445",
+                "b446"
+            ],
+            "child_sections": []
+        }
+    ]
+}

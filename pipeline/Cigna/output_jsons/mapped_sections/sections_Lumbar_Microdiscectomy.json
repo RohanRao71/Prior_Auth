@@ -1,0 +1,793 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Lumbar_Microdiscectomy.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)"
+        },
+        {
+            "id": "S1",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S1"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+                "Effective Date: August 04, 2026"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy) > Effective Date: August 04, 2026"
+        },
+        {
+            "id": "S2",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S2"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+                "Instructions for use"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy) > Instructions for use"
+        },
+        {
+            "id": "S3",
+            "title": "Table of Contents",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Table of Contents"
+            ],
+            "path": "Table of Contents"
+        },
+        {
+            "id": "S4",
+            "title": "Guideline",
+            "level": 6,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Guideline"
+            ],
+            "path": "Table of Contents > Guideline"
+        },
+        {
+            "id": "S5",
+            "title": "CMM-606.1: General Guidelines",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b17"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines"
+        },
+        {
+            "id": "S6",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b18"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S6"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > Guideline Page"
+        },
+        {
+            "id": "S7",
+            "title": "General Guidelines.......................................................................................................... 4",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b19"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S7"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "General Guidelines.......................................................................................................... 4"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > General Guidelines.......................................................................................................... 4"
+        },
+        {
+            "id": "S8",
+            "title": "Application of Guideline",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b20"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S8"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "Application of Guideline"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > Application of Guideline"
+        },
+        {
+            "id": "S9",
+            "title": "Urgent/Emergent Indications/Conditions",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S9"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "Urgent/Emergent Indications/Conditions"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > Urgent/Emergent Indications/Conditions"
+        },
+        {
+            "id": "S10",
+            "title": "General Guidelines",
+            "level": 3,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b41"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S10"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > General Guidelines"
+        },
+        {
+            "id": "S11",
+            "title": "Credentialed Spine Surgeon Required",
+            "level": 5,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b43"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S10",
+                "S11"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "General Guidelines",
+                "Credentialed Spine Surgeon Required"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > General Guidelines > Credentialed Spine Surgeon Required"
+        },
+        {
+            "id": "S12",
+            "title": "Health Equity Considerations",
+            "level": 5,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b45"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5",
+                "S10",
+                "S12"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.1: General Guidelines",
+                "General Guidelines",
+                "Health Equity Considerations"
+            ],
+            "path": "Table of Contents > CMM-606.1: General Guidelines > General Guidelines > Health Equity Considerations"
+        },
+        {
+            "id": "S13",
+            "title": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b51"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S13"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)"
+            ],
+            "path": "Table of Contents > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)"
+        },
+        {
+            "id": "S14",
+            "title": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 3,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b52"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S13",
+                "S14"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)"
+            ],
+            "path": "Table of Contents > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy) > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)"
+        },
+        {
+            "id": "S15",
+            "title": "Neurogenic Claudication",
+            "level": 5,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b56"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S13",
+                "S14",
+                "S15"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+                "Neurogenic Claudication"
+            ],
+            "path": "Table of Contents > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy) > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy) > Neurogenic Claudication"
+        },
+        {
+            "id": "S16",
+            "title": "Radiculopathy",
+            "level": 5,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S13",
+                "S14",
+                "S16"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+                "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+                "Radiculopathy"
+            ],
+            "path": "Table of Contents > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy) > CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy) > Radiculopathy"
+        },
+        {
+            "id": "S17",
+            "title": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b96"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S17"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level"
+            ],
+            "path": "Table of Contents > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level"
+        },
+        {
+            "id": "S18",
+            "title": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 3,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b106"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S17",
+                "S18"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level"
+            ],
+            "path": "Table of Contents > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level"
+        },
+        {
+            "id": "S19",
+            "title": "Neurogenic Claudication",
+            "level": 5,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b110"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S17",
+                "S18",
+                "S19"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+                "Neurogenic Claudication"
+            ],
+            "path": "Table of Contents > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level > Neurogenic Claudication"
+        },
+        {
+            "id": "S20",
+            "title": "Radiculopathy",
+            "level": 5,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b127"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S17",
+                "S18",
+                "S20"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+                "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+                "Radiculopathy"
+            ],
+            "path": "Table of Contents > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level > CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level > Radiculopathy"
+        },
+        {
+            "id": "S21",
+            "title": "CMM-606.4: Non-Indications",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b150"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications"
+        },
+        {
+            "id": "S22",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S21",
+            "source_blocks": [
+                "b151"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21",
+                "S22"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications > Guideline Page"
+        },
+        {
+            "id": "S23",
+            "title": "CMM-606.4: Non-Indications......................................................................................... 13",
+            "level": 6,
+            "parent_id": "S21",
+            "source_blocks": [
+                "b152"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21",
+                "S23"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications",
+                "CMM-606.4: Non-Indications......................................................................................... 13"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications > CMM-606.4: Non-Indications......................................................................................... 13"
+        },
+        {
+            "id": "S24",
+            "title": "Not Medically Necessary",
+            "level": 5,
+            "parent_id": "S21",
+            "source_blocks": [
+                "b153"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21",
+                "S24"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S25",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 5,
+            "parent_id": "S21",
+            "source_blocks": [
+                "b161"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21",
+                "S25"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications",
+                "Experimental, Investigational, or Unproven (EIU)"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications > Experimental, Investigational, or Unproven (EIU)"
+        },
+        {
+            "id": "S26",
+            "title": "CMM-606.4: Non-Indications",
+            "level": 3,
+            "parent_id": "S21",
+            "source_blocks": [
+                "b165"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S21",
+                "S26"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-606.4: Non-Indications",
+                "CMM-606.4: Non-Indications"
+            ],
+            "path": "Table of Contents > CMM-606.4: Non-Indications > CMM-606.4: Non-Indications"
+        },
+        {
+            "id": "S27",
+            "title": "Codes (CMM-606)",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b167"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S27"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Codes (CMM-606)"
+            ],
+            "path": "Table of Contents > Codes (CMM-606)"
+        },
+        {
+            "id": "S28",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b168"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S27",
+                "S28"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Codes (CMM-606)",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > Codes (CMM-606) > Guideline Page"
+        },
+        {
+            "id": "S29",
+            "title": "Codes (CMM-606)",
+            "level": 3,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S27",
+                "S29"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Codes (CMM-606)",
+                "Codes (CMM-606)"
+            ],
+            "path": "Table of Contents > Codes (CMM-606) > Codes (CMM-606)"
+        },
+        {
+            "id": "S30",
+            "title": "Evidence Discussion (CMM-606)",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b220"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S30"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Evidence Discussion (CMM-606)"
+            ],
+            "path": "Table of Contents > Evidence Discussion (CMM-606)"
+        },
+        {
+            "id": "S31",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b221"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Evidence Discussion (CMM-606)",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > Evidence Discussion (CMM-606) > Guideline Page"
+        },
+        {
+            "id": "S32",
+            "title": "Evidence Discussion (CMM-606)",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b224"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S30",
+                "S32"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Evidence Discussion (CMM-606)",
+                "Evidence Discussion (CMM-606)"
+            ],
+            "path": "Table of Contents > Evidence Discussion (CMM-606) > Evidence Discussion (CMM-606)"
+        },
+        {
+            "id": "S33",
+            "title": "Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+            "level": 5,
+            "parent_id": "S32",
+            "source_blocks": [
+                "b226"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S30",
+                "S32",
+                "S33"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "Evidence Discussion (CMM-606)",
+                "Evidence Discussion (CMM-606)",
+                "Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)"
+            ],
+            "path": "Table of Contents > Evidence Discussion (CMM-606) > Evidence Discussion (CMM-606) > Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)"
+        },
+        {
+            "id": "S34",
+            "title": "References (CMM-606)",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b234"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S34"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "References (CMM-606)"
+            ],
+            "path": "Table of Contents > References (CMM-606)"
+        },
+        {
+            "id": "S35",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S34",
+            "source_blocks": [
+                "b235"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S34",
+                "S35"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "References (CMM-606)",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > References (CMM-606) > Guideline Page"
+        },
+        {
+            "id": "S36",
+            "title": "References (CMM-606)................................................................................................. 20",
+            "level": 6,
+            "parent_id": "S34",
+            "source_blocks": [
+                "b236"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S34",
+                "S36"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "References (CMM-606)",
+                "References (CMM-606)................................................................................................. 20"
+            ],
+            "path": "Table of Contents > References (CMM-606) > References (CMM-606)................................................................................................. 20"
+        },
+        {
+            "id": "S37",
+            "title": "References (CMM-606)",
+            "level": 3,
+            "parent_id": "S34",
+            "source_blocks": [
+                "b237"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S34",
+                "S37"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "References (CMM-606)",
+                "References (CMM-606)"
+            ],
+            "path": "Table of Contents > References (CMM-606) > References (CMM-606)"
+        }
+    ]
+}

@@ -1,0 +1,1668 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_ACDF.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion",
+            "child_blocks": [],
+            "child_sections": [
+                "S1",
+                "S2"
+            ]
+        },
+        {
+            "id": "S1",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S1"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion",
+                "Effective Date: August 04, 2026"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion > Effective Date: August 04, 2026",
+            "child_blocks": [],
+            "child_sections": []
+        },
+        {
+            "id": "S2",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S2"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion",
+                "Instructions for use"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-601: Anterior Cervical Discectomy and Fusion > Instructions for use",
+            "child_blocks": [
+                "b3"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S3",
+            "title": "Table of Contents",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Table of Contents"
+            ],
+            "path": "Table of Contents",
+            "child_blocks": [],
+            "child_sections": [
+                "S4",
+                "S9",
+                "S11"
+            ]
+        },
+        {
+            "id": "S4",
+            "title": "CMM-601.1: General Guidelines",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.1: General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-601.1: General Guidelines",
+            "child_blocks": [
+                "b6",
+                "b7",
+                "b8",
+                "b9",
+                "b10",
+                "b11",
+                "b12",
+                "b13"
+            ],
+            "child_sections": [
+                "S5",
+                "S6",
+                "S7"
+            ]
+        },
+        {
+            "id": "S5",
+            "title": "Application of Guideline",
+            "level": 5,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S5"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.1: General Guidelines",
+                "Application of Guideline"
+            ],
+            "path": "Table of Contents > CMM-601.1: General Guidelines > Application of Guideline",
+            "child_blocks": [
+                "b15",
+                "b16"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S6",
+            "title": "Urgent/Emergent Indications/Conditions",
+            "level": 5,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b17"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S6"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.1: General Guidelines",
+                "Urgent/Emergent Indications/Conditions"
+            ],
+            "path": "Table of Contents > CMM-601.1: General Guidelines > Urgent/Emergent Indications/Conditions",
+            "child_blocks": [
+                "b18",
+                "b19",
+                "b20",
+                "b21",
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26",
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S7",
+            "title": "General Guidelines",
+            "level": 3,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S7"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.1: General Guidelines",
+                "General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-601.1: General Guidelines > General Guidelines",
+            "child_blocks": [
+                "b41",
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50"
+            ],
+            "child_sections": [
+                "S8"
+            ]
+        },
+        {
+            "id": "S8",
+            "title": "Health Equity Considerations",
+            "level": 5,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b51"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S7",
+                "S8"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.1: General Guidelines",
+                "General Guidelines",
+                "Health Equity Considerations"
+            ],
+            "path": "Table of Contents > CMM-601.1: General Guidelines > General Guidelines > Health Equity Considerations",
+            "child_blocks": [
+                "b52",
+                "b53",
+                "b54"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S9",
+            "title": "CMM-601.2: Osteotomy",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b55"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S9"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.2: Osteotomy"
+            ],
+            "path": "Table of Contents > CMM-601.2: Osteotomy",
+            "child_blocks": [
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62"
+            ],
+            "child_sections": [
+                "S10"
+            ]
+        },
+        {
+            "id": "S10",
+            "title": "Anterior Osteotomy or Vertebral Column Resection",
+            "level": 3,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b63"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.2: Osteotomy",
+                "Anterior Osteotomy or Vertebral Column Resection"
+            ],
+            "path": "Table of Contents > CMM-601.2: Osteotomy > Anterior Osteotomy or Vertebral Column Resection",
+            "child_blocks": [
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S11",
+            "title": "CMM-601.3: Anterior Cervical Discectomy",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.3: Anterior Cervical Discectomy"
+            ],
+            "path": "Table of Contents > CMM-601.3: Anterior Cervical Discectomy",
+            "child_blocks": [
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81"
+            ],
+            "child_sections": [
+                "S12"
+            ]
+        },
+        {
+            "id": "S12",
+            "title": "CMM-601.3: Anterior Cervical Discectomy",
+            "level": 3,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b82"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S12"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-601.3: Anterior Cervical Discectomy",
+                "CMM-601.3: Anterior Cervical Discectomy"
+            ],
+            "path": "Table of Contents > CMM-601.3: Anterior Cervical Discectomy > CMM-601.3: Anterior Cervical Discectomy",
+            "child_blocks": [
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90",
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S13",
+            "title": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "child_blocks": [],
+            "child_sections": [
+                "S14",
+                "S18"
+            ]
+        },
+        {
+            "id": "S14",
+            "title": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b98"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "child_blocks": [
+                "b99",
+                "b100",
+                "b101"
+            ],
+            "child_sections": [
+                "S15",
+                "S16",
+                "S17"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "Radiculopathy",
+            "level": 5,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b102"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14",
+                "S15"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "Radiculopathy"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > Radiculopathy",
+            "child_blocks": [
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S16",
+            "title": "Myelopathy",
+            "level": 5,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b129"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14",
+                "S16"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "Myelopathy"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > Myelopathy",
+            "child_blocks": [
+                "b130",
+                "b131",
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147",
+                "b148",
+                "b149",
+                "b150",
+                "b151"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S17",
+            "title": "CMM-601.5: Anterior Cervical Corpectomy",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b152"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14",
+                "S17"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.5: Anterior Cervical Corpectomy"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.5: Anterior Cervical Corpectomy",
+            "child_blocks": [
+                "b153",
+                "b154",
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160",
+                "b161"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S18",
+            "title": "CMM-601.5: Anterior Cervical Corpectomy",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b162"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S18"
+            ],
+            "path_list": [
+                "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+                "CMM-601.5: Anterior Cervical Corpectomy"
+            ],
+            "path": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF) > CMM-601.5: Anterior Cervical Corpectomy",
+            "child_blocks": [
+                "b163",
+                "b164",
+                "b165",
+                "b166",
+                "b167",
+                "b168",
+                "b169",
+                "b170",
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175",
+                "b176",
+                "b177",
+                "b178"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S19",
+            "title": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b179"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "child_blocks": [
+                "b180",
+                "b181",
+                "b182",
+                "b183"
+            ],
+            "child_sections": [
+                "S20"
+            ]
+        },
+        {
+            "id": "S20",
+            "title": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "level": 2,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b184"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19",
+                "S20"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "child_blocks": [
+                "b185",
+                "b186",
+                "b187"
+            ],
+            "child_sections": [
+                "S21",
+                "S22",
+                "S23",
+                "S24"
+            ]
+        },
+        {
+            "id": "S21",
+            "title": "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b188"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19",
+                "S20",
+                "S21"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+            "child_blocks": [
+                "b189"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S22",
+            "title": "Unremitting Neck Pain with Pseudoarthrosis",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b190"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19",
+                "S20",
+                "S22"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "Unremitting Neck Pain with Pseudoarthrosis"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > Unremitting Neck Pain with Pseudoarthrosis",
+            "child_blocks": [
+                "b191",
+                "b192",
+                "b193",
+                "b194",
+                "b195",
+                "b196",
+                "b197",
+                "b198",
+                "b199",
+                "b200",
+                "b201",
+                "b202",
+                "b203"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S23",
+            "title": "Radiculopathy with Pseudoarthrosis",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b204"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19",
+                "S20",
+                "S23"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "Radiculopathy with Pseudoarthrosis"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > Radiculopathy with Pseudoarthrosis",
+            "child_blocks": [
+                "b205",
+                "b206",
+                "b207",
+                "b208",
+                "b209",
+                "b210",
+                "b211",
+                "b212",
+                "b213",
+                "b214",
+                "b215",
+                "b216",
+                "b217",
+                "b218",
+                "b219",
+                "b220",
+                "b221",
+                "b222",
+                "b223",
+                "b224",
+                "b225",
+                "b226",
+                "b227",
+                "b228",
+                "b229"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S24",
+            "title": "Myelopathy with Pseudoarthrosis",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b230"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S19",
+                "S20",
+                "S24"
+            ],
+            "path_list": [
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+                "Myelopathy with Pseudoarthrosis"
+            ],
+            "path": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level > Myelopathy with Pseudoarthrosis",
+            "child_blocks": [
+                "b231",
+                "b232",
+                "b233",
+                "b234",
+                "b235",
+                "b236",
+                "b237",
+                "b238",
+                "b239",
+                "b240",
+                "b241",
+                "b242",
+                "b243",
+                "b244",
+                "b245",
+                "b246",
+                "b247",
+                "b248",
+                "b249",
+                "b250",
+                "b251",
+                "b252",
+                "b253",
+                "b254"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S25",
+            "title": "CMM-601.7: Adjacent Segment Disease",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b255"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S25"
+            ],
+            "path_list": [
+                "CMM-601.7: Adjacent Segment Disease"
+            ],
+            "path": "CMM-601.7: Adjacent Segment Disease",
+            "child_blocks": [
+                "b256",
+                "b257",
+                "b258",
+                "b259",
+                "b260",
+                "b261",
+                "b262",
+                "b263",
+                "b264"
+            ],
+            "child_sections": [
+                "S26"
+            ]
+        },
+        {
+            "id": "S26",
+            "title": "CMM-601.7: Adjacent Segment Disease",
+            "level": 2,
+            "parent_id": "S25",
+            "source_blocks": [
+                "b265"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S25",
+                "S26"
+            ],
+            "path_list": [
+                "CMM-601.7: Adjacent Segment Disease",
+                "CMM-601.7: Adjacent Segment Disease"
+            ],
+            "path": "CMM-601.7: Adjacent Segment Disease > CMM-601.7: Adjacent Segment Disease",
+            "child_blocks": [
+                "b266",
+                "b267"
+            ],
+            "child_sections": [
+                "S27",
+                "S28"
+            ]
+        },
+        {
+            "id": "S27",
+            "title": "Radiculopathy",
+            "level": 5,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b268"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S25",
+                "S26",
+                "S27"
+            ],
+            "path_list": [
+                "CMM-601.7: Adjacent Segment Disease",
+                "CMM-601.7: Adjacent Segment Disease",
+                "Radiculopathy"
+            ],
+            "path": "CMM-601.7: Adjacent Segment Disease > CMM-601.7: Adjacent Segment Disease > Radiculopathy",
+            "child_blocks": [
+                "b269",
+                "b270",
+                "b271",
+                "b272",
+                "b273",
+                "b274",
+                "b275",
+                "b276",
+                "b277",
+                "b278",
+                "b279",
+                "b280",
+                "b281",
+                "b282",
+                "b283",
+                "b284",
+                "b285",
+                "b286",
+                "b287",
+                "b288",
+                "b289",
+                "b290",
+                "b291",
+                "b292",
+                "b293",
+                "b294",
+                "b295",
+                "b296"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S28",
+            "title": "Myelopathy",
+            "level": 5,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b297"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S25",
+                "S26",
+                "S28"
+            ],
+            "path_list": [
+                "CMM-601.7: Adjacent Segment Disease",
+                "CMM-601.7: Adjacent Segment Disease",
+                "Myelopathy"
+            ],
+            "path": "CMM-601.7: Adjacent Segment Disease > CMM-601.7: Adjacent Segment Disease > Myelopathy",
+            "child_blocks": [
+                "b298",
+                "b299",
+                "b300",
+                "b301",
+                "b302",
+                "b303",
+                "b304",
+                "b305",
+                "b306",
+                "b307",
+                "b308",
+                "b309",
+                "b310",
+                "b311",
+                "b312",
+                "b313",
+                "b314",
+                "b315",
+                "b316",
+                "b317",
+                "b318",
+                "b319",
+                "b320"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S29",
+            "title": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b321"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "child_blocks": [
+                "b322",
+                "b323",
+                "b324",
+                "b325"
+            ],
+            "child_sections": [
+                "S30",
+                "S35",
+                "S39",
+                "S41",
+                "S44"
+            ]
+        },
+        {
+            "id": "S30",
+            "title": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 2,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b326"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S30"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "child_blocks": [
+                "b327",
+                "b328",
+                "b329"
+            ],
+            "child_sections": [
+                "S31",
+                "S32",
+                "S33",
+                "S34"
+            ]
+        },
+        {
+            "id": "S31",
+            "title": "Failed Cervical Disc Arthroplasty Implant",
+            "level": 5,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b330"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Failed Cervical Disc Arthroplasty Implant"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Failed Cervical Disc Arthroplasty Implant",
+            "child_blocks": [
+                "b331"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S32",
+            "title": "Unremitting Neck Pain",
+            "level": 5,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b332"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S30",
+                "S32"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Unremitting Neck Pain"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Unremitting Neck Pain",
+            "child_blocks": [
+                "b333",
+                "b334",
+                "b335",
+                "b336",
+                "b337",
+                "b338",
+                "b339",
+                "b340",
+                "b341",
+                "b342",
+                "b343"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S33",
+            "title": "Radiculopathy",
+            "level": 5,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b344"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S30",
+                "S33"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Radiculopathy"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Radiculopathy",
+            "child_blocks": [
+                "b345",
+                "b346",
+                "b347",
+                "b348",
+                "b349",
+                "b350",
+                "b351",
+                "b352",
+                "b353",
+                "b354",
+                "b355",
+                "b356",
+                "b357",
+                "b358",
+                "b359",
+                "b360",
+                "b361",
+                "b362",
+                "b363",
+                "b364",
+                "b365",
+                "b366",
+                "b367",
+                "b368",
+                "b369"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S34",
+            "title": "Myelopathy",
+            "level": 5,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b370"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S30",
+                "S34"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Myelopathy"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Myelopathy",
+            "child_blocks": [
+                "b371",
+                "b372",
+                "b373",
+                "b374",
+                "b375",
+                "b376",
+                "b377",
+                "b378",
+                "b379",
+                "b380",
+                "b381",
+                "b382",
+                "b383",
+                "b384",
+                "b385",
+                "b386",
+                "b387",
+                "b388",
+                "b389",
+                "b390",
+                "b391",
+                "b392",
+                "b393",
+                "b394"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S35",
+            "title": "CMM-601.9: Non-Indications",
+            "level": 2,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b395"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S35"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.9: Non-Indications"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.9: Non-Indications",
+            "child_blocks": [
+                "b396",
+                "b397",
+                "b398",
+                "b399",
+                "b400",
+                "b401",
+                "b402",
+                "b403",
+                "b404"
+            ],
+            "child_sections": [
+                "S36",
+                "S37",
+                "S38"
+            ]
+        },
+        {
+            "id": "S36",
+            "title": "Not Medically Necessary",
+            "level": 5,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b405"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S35",
+                "S36"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.9: Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.9: Non-Indications > Not Medically Necessary",
+            "child_blocks": [
+                "b406",
+                "b407",
+                "b408",
+                "b409",
+                "b410",
+                "b411"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S37",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 5,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b412"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S35",
+                "S37"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.9: Non-Indications",
+                "Experimental, Investigational, or Unproven (EIU)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.9: Non-Indications > Experimental, Investigational, or Unproven (EIU)",
+            "child_blocks": [
+                "b413",
+                "b414",
+                "b415"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S38",
+            "title": "CMM-601.9: Non-Indications",
+            "level": 3,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b416"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S35",
+                "S38"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-601.9: Non-Indications",
+                "CMM-601.9: Non-Indications"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > CMM-601.9: Non-Indications > CMM-601.9: Non-Indications",
+            "child_blocks": [
+                "b417"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S39",
+            "title": "Codes (CMM-601)",
+            "level": 2,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b418"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S39"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Codes (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Codes (CMM-601)",
+            "child_blocks": [
+                "b419",
+                "b420",
+                "b421",
+                "b422",
+                "b423",
+                "b424",
+                "b425"
+            ],
+            "child_sections": [
+                "S40"
+            ]
+        },
+        {
+            "id": "S40",
+            "title": "Codes (CMM-601)",
+            "level": 3,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b426"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S39",
+                "S40"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Codes (CMM-601)",
+                "Codes (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Codes (CMM-601) > Codes (CMM-601)",
+            "child_blocks": [
+                "b427",
+                "b428",
+                "b429",
+                "b430",
+                "b431",
+                "b432",
+                "b433"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S41",
+            "title": "Evidence Discussion (CMM-601)",
+            "level": 2,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b434"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S41"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Evidence Discussion (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Evidence Discussion (CMM-601)",
+            "child_blocks": [
+                "b435",
+                "b436",
+                "b437",
+                "b438",
+                "b439",
+                "b440",
+                "b441",
+                "b442",
+                "b443"
+            ],
+            "child_sections": [
+                "S42"
+            ]
+        },
+        {
+            "id": "S42",
+            "title": "Evidence Discussion (CMM-601)",
+            "level": 3,
+            "parent_id": "S41",
+            "source_blocks": [
+                "b444"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S41",
+                "S42"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Evidence Discussion (CMM-601)",
+                "Evidence Discussion (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Evidence Discussion (CMM-601) > Evidence Discussion (CMM-601)",
+            "child_blocks": [
+                "b445"
+            ],
+            "child_sections": [
+                "S43"
+            ]
+        },
+        {
+            "id": "S43",
+            "title": "Anterior Cervical Discectomy and Fusion",
+            "level": 5,
+            "parent_id": "S42",
+            "source_blocks": [
+                "b446"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S41",
+                "S42",
+                "S43"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "Evidence Discussion (CMM-601)",
+                "Evidence Discussion (CMM-601)",
+                "Anterior Cervical Discectomy and Fusion"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > Evidence Discussion (CMM-601) > Evidence Discussion (CMM-601) > Anterior Cervical Discectomy and Fusion",
+            "child_blocks": [
+                "b447",
+                "b448",
+                "b449",
+                "b450",
+                "b451",
+                "b452",
+                "b453",
+                "b454",
+                "b455"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S44",
+            "title": "References (CMM-601)",
+            "level": 2,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b456"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S44"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "References (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > References (CMM-601)",
+            "child_blocks": [
+                "b457",
+                "b458",
+                "b459",
+                "b460",
+                "b461",
+                "b462",
+                "b463"
+            ],
+            "child_sections": [
+                "S45"
+            ]
+        },
+        {
+            "id": "S45",
+            "title": "References (CMM-601)",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b464"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S29",
+                "S44",
+                "S45"
+            ],
+            "path_list": [
+                "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+                "References (CMM-601)",
+                "References (CMM-601)"
+            ],
+            "path": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery > References (CMM-601) > References (CMM-601)",
+            "child_blocks": [
+                "b465",
+                "b466",
+                "b467",
+                "b468",
+                "b469",
+                "b470",
+                "b471",
+                "b472",
+                "b473",
+                "b474",
+                "b475",
+                "b476",
+                "b477",
+                "b478",
+                "b479",
+                "b480",
+                "b481",
+                "b482",
+                "b483",
+                "b484",
+                "b485",
+                "b486",
+                "b487",
+                "b488",
+                "b489",
+                "b490",
+                "b491",
+                "b492",
+                "b493",
+                "b494",
+                "b495",
+                "b496",
+                "b497",
+                "b498",
+                "b499",
+                "b500",
+                "b501",
+                "b502",
+                "b503",
+                "b504",
+                "b505",
+                "b506",
+                "b507",
+                "b508",
+                "b509",
+                "b510",
+                "b511",
+                "b512",
+                "b513",
+                "b514",
+                "b515",
+                "b516",
+                "b517",
+                "b518",
+                "b519",
+                "b520",
+                "b521",
+                "b522",
+                "b523",
+                "b524",
+                "b525",
+                "b526",
+                "b527",
+                "b528",
+                "b529",
+                "b530",
+                "b531",
+                "b532",
+                "b533",
+                "b534",
+                "b535",
+                "b536",
+                "b537",
+                "b538",
+                "b539",
+                "b540",
+                "b541",
+                "b542",
+                "b543",
+                "b544",
+                "b545",
+                "b546",
+                "b547",
+                "b548",
+                "b549",
+                "b550",
+                "b551",
+                "b552",
+                "b553",
+                "b554",
+                "b555",
+                "b556",
+                "b557",
+                "b558",
+                "b559",
+                "b560",
+                "b561",
+                "b562",
+                "b563",
+                "b564",
+                "b565",
+                "b566",
+                "b567",
+                "b568",
+                "b569",
+                "b570",
+                "b571",
+                "b572",
+                "b573",
+                "b574",
+                "b575",
+                "b576",
+                "b577",
+                "b578",
+                "b579",
+                "b580",
+                "b581",
+                "b582",
+                "b583",
+                "b584",
+                "b585",
+                "b586",
+                "b587",
+                "b588",
+                "b589",
+                "b590",
+                "b591",
+                "b592",
+                "b593"
+            ],
+            "child_sections": []
+        }
+    ]
+}

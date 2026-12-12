@@ -1,0 +1,596 @@
+[
+    {
+        "page": 32,
+        "table": 1,
+        "row": 0,
+        "cells": [
+            "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCodes (CMM-609)\nCMM.SP.PC.609\nv1.0.2026\nThe inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\nPage 32 of 50\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "",
+            "",
+            "CMM-609: Lumbar Fusion (Arthrodesis)"
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 1,
+        "cells": [
+            "",
+            "Code",
+            "Code Description/Definition",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 2,
+        "cells": [
+            "",
+            "22207",
+            "Osteotomy of spine, posterior or posterolateral approach, 3\ncolumns, 1 vertebral segment (e.g., Pedicle/vertebral body\nsubtraction); lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 3,
+        "cells": [
+            "",
+            "+22208",
+            "Osteotomy of spine, posterior or posterolateral approach, 3\ncolumns, 1 vertebral segment (e.g., Pedicle/vertebral body\nsubtraction); each additional vertebral segment (List separately in\naddition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 4,
+        "cells": [
+            "",
+            "22214",
+            "Osteotomy of spine, posterior or posterolateral approach, 1\nvertebral segment; lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 5,
+        "cells": [
+            "",
+            "+22216",
+            "Osteotomy of spine, posterior or posterolateral approach, 1\nvertebral segment; each additional vertebral segment (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 6,
+        "cells": [
+            "",
+            "22224",
+            "Osteotomy of spine, including discectomy, anterior approach, single\nvertebral segment; lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 7,
+        "cells": [
+            "",
+            "+22226",
+            "Osteotomy of spine, including discectomy, anterior approach,\nsingle vertebral segment, each additional vertebral segment (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 8,
+        "cells": [
+            "",
+            "22533",
+            "Arthrodesis, lateral extracavitary technique, including minimal\ndiscectomy to prepare interspace (other than for decompression);\nlumbar",
+            ""
+        ]
+    },
+    {
+        "page": 32,
+        "table": 1,
+        "row": 9,
+        "cells": [
+            "",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 0,
+        "cells": [
+            "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nPage 33 of 50\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "",
+            "",
+            "CMM-609: Lumbar Fusion (Arthrodesis)"
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 1,
+        "cells": [
+            "",
+            "Code",
+            "Code Description/Definition",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 2,
+        "cells": [
+            "",
+            "+22534",
+            "Arthrodesis, lateral extracavitary technique, including minimal\ndiscectomy to prepare interspace (other than for decompression);\nthoracic or lumbar, each additional vertebral segment (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 3,
+        "cells": [
+            "",
+            "22558",
+            "Arthrodesis, anterior interbody technique, including minimal\ndiscectomy to prepare interspace (other than for decompression);\nlumbar",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 4,
+        "cells": [
+            "",
+            "+22585",
+            "Arthrodesis, anterior interbody technique, including minimal\ndiscectomy to prepare interspace (other than for decompression);\neach additional interspace (List separately in addition to code for\nprimary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 5,
+        "cells": [
+            "",
+            "22586",
+            "Arthrodesis, pre-sacral interbody technique, including disc space\npreparation, discectomy, with posterior instrumentation, with image\nguidance, includes bone graft when performed, L5-S1 interspace",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 6,
+        "cells": [
+            "",
+            "22612",
+            "Arthrodesis, posterior or posterolateral technique, single interspace;\nlumbar (with lateral transverse technique, when performed)",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 7,
+        "cells": [
+            "",
+            "+22614",
+            "Arthrodesis, posterior or posterolateral technique, single interspace;\neach additional vertebral segment (List separately in addition to\ncode for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 8,
+        "cells": [
+            "",
+            "22630",
+            "Arthrodesis, posterior interbody technique, including laminectomy\nand/or discectomy to prepare interspace (other than for\ndecompression), single interspace; lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 9,
+        "cells": [
+            "",
+            "+22632",
+            "Arthrodesis, posterior interbody technique, including laminectomy\nand/or discectomy to prepare interspace (other than for\ndecompression), single interspace; each additional interspace (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 10,
+        "cells": [
+            "",
+            "22633",
+            "Arthrodesis, combined posterior or posterolateral technique\nwith posterior interbody technique including laminectomy and/\nor discectomy sufficient to prepare interspace (other than for\ndecompression), single interspace; lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 33,
+        "table": 2,
+        "row": 11,
+        "cells": [
+            "",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 0,
+        "cells": [
+            "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nPage 34 of 50\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "",
+            "",
+            "CMM-609: Lumbar Fusion (Arthrodesis)"
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 1,
+        "cells": [
+            "",
+            "Code",
+            "Code Description/Definition",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 2,
+        "cells": [
+            "",
+            "+22634",
+            "Arthrodesis, combined posterior or posterolateral technique\nwith posterior interbody technique including laminectomy and/\nor discectomy sufficient to prepare interspace (other than for\ndecompression); each additional interspace (List separately in\naddition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 3,
+        "cells": [
+            "",
+            "22800",
+            "Arthrodesis, posterior, for spinal deformity, with or without cast; up\nto 6 vertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 4,
+        "cells": [
+            "",
+            "22802",
+            "Arthrodesis, posterior, for spinal deformity, with or without cast; 7 to\n12 vertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 5,
+        "cells": [
+            "",
+            "22804",
+            "Arthrodesis, posterior, for spinal deformity, with or without cast; 13\nor more vertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 6,
+        "cells": [
+            "",
+            "22808",
+            "Arthrodesis, anterior, for spinal deformity, with or without cast; 2 to 3\nvertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 7,
+        "cells": [
+            "",
+            "22810",
+            "Arthrodesis, anterior, for spinal deformity, with or without cast; 4 to 7\nvertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 8,
+        "cells": [
+            "",
+            "22812",
+            "Arthrodesis, anterior, for spinal deformity, with or without cast; 8 or\nmore vertebral segments",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 9,
+        "cells": [
+            "",
+            "+22840",
+            "Posterior non-segmental instrumentation (e.g. Harrington rod\ntechnique, pedicle fixation across 1 interspace, atlantoaxial\ntransarticular screw fixation, sublaminar wiring at C1, facet screw\nfixation) (List separately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 10,
+        "cells": [
+            "",
+            "+22841",
+            "Internal spinal fixation by wiring of spinous processes (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 11,
+        "cells": [
+            "",
+            "+22842",
+            "Posterior segmental instrumentation (e.g., pedicle fixation, dual\nrods with multiple hooks and sublaminar wires); 3 to 6 vertebral\nsegments (List separately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 34,
+        "table": 3,
+        "row": 12,
+        "cells": [
+            "",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 0,
+        "cells": [
+            "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nPage 35 of 50\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "",
+            "",
+            "CMM-609: Lumbar Fusion (Arthrodesis)"
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 1,
+        "cells": [
+            "",
+            "Code",
+            "Code Description/Definition",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 2,
+        "cells": [
+            "",
+            "+22843",
+            "Posterior segmental instrumentation (e.g., pedicle fixation, dual\nrods with multiple hooks and sublaminar wires); 7 to 12 vertebral\nsegments (List separately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 3,
+        "cells": [
+            "",
+            "+22844",
+            "Posterior segmental instrumentation (e.g., pedicle fixation, dual rods\nwith multiple hooks and sublaminar wires); 13 or more vertebral\nsegments (List separately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 4,
+        "cells": [
+            "",
+            "+22845",
+            "Anterior instrumentation; 2 to 3 vertebral segments (List separately\nin addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 5,
+        "cells": [
+            "",
+            "+22846",
+            "Anterior instrumentation; 4 to 7 vertebral segments (List separately\nin addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 6,
+        "cells": [
+            "",
+            "+22847",
+            "Anterior instrumentation; 8 of more vertebral segments (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 7,
+        "cells": [
+            "",
+            "+22848",
+            "Pelvic fixation (attachment of caudal end of instrumentation to pelvic\nbony structures) other than sacrum (List separately in addition to\ncode for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 8,
+        "cells": [
+            "",
+            "22849",
+            "Reinsertion of spinal fixation device",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 9,
+        "cells": [
+            "",
+            "+22853",
+            "Insertion of interbody biomechanical device(s) (e.g., synthetic cage,\nmesh) with integral anterior instrumentation for device anchoring\n(eg, screws, flanges), when performed, to intervertebral disc space\nin conjunction with interbody arthrodesis, each interspace (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 10,
+        "cells": [
+            "",
+            "+22854",
+            "Insertion of intervertebral biomechanical device(s) (e.g., synthetic\ncage, mesh) with integral anterior instrumentation for device\nanchoring (eg, screws, flanges), when performed, to vertebral\ncorpectomy(ies) (vertebral body resection, partial or complete)\ndefect, in conjunction with interbody arthrodesis, each contiguous\ndefect (List separately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 35,
+        "table": 4,
+        "row": 11,
+        "cells": [
+            "",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 0,
+        "cells": [
+            "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCMM-609: Lumbar Fusion (Arthrodesis)\nPage 36 of 50\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 1,
+        "cells": [
+            "",
+            "Code",
+            "Code Description/Definition",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 2,
+        "cells": [
+            "",
+            "+22859",
+            "Insertion of intervertebral biomechanical device(s) (e.g., synthetic\ncage, mesh, methylmethacrylate) to intervertebral disc space\nor vertebral body defect without interbody arthrodesis, each\ncontiguous defect (List separately in addition to code for primary\nprocedure)",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 3,
+        "cells": [
+            "",
+            "0202T",
+            "Posterior vertebral joint(s) arthroplasty (e.g., facet joint[s]\nreplacement), including facetectomy, laminectomy, foraminotomy,\nand vertebral column fixation, injection of bone cement, when\nperformed, including fluoroscopy, single level, lumbar spine",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 4,
+        "cells": [
+            "",
+            "0221T",
+            "Placement of a posterior intrafacet implant(s), unilateral or bilateral,\nincluding imaging and placement of bone graft(s) or synthetic\ndevice(s), single level; lumbar",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 5,
+        "cells": [
+            "",
+            "+0222T",
+            "Placement of a posterior intrafacet implant(s), unilateral or bilateral,\nincluding imaging and placement of bone graft(s) or synthetic\ndevice(s), single level; each additional vertebral segment (List\nseparately in addition to code for primary procedure)",
+            ""
+        ]
+    },
+    {
+        "page": 36,
+        "table": 5,
+        "row": 6,
+        "cells": [
+            "",
+            "",
+            "",
+            ""
+        ]
+    }
+]

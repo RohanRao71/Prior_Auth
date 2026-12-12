@@ -1,0 +1,163 @@
+[
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "Related Community Plan Policy"
+            },
+            {
+                "0": "Hysterectomy \n•"
+            }
+        ]
+    },
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "C\nommercial Policy"
+            },
+            {
+                "0": "Abnormal Uterine Bleeding and Uterine Fibroids \n•"
+            },
+            {
+                "0": ""
+            }
+        ]
+    },
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "State",
+                "1": "Policy/Guideline"
+            },
+            {
+                "0": "Idaho",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Idaho Only)"
+            },
+            {
+                "0": "Indiana",
+                "1": "None"
+            },
+            {
+                "0": "Kansas",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Kansas Only)"
+            },
+            {
+                "0": "Kentucky",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Kentucky Only)"
+            },
+            {
+                "0": "Nebraska",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Nebraska Only)"
+            },
+            {
+                "0": "New Jersey",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for New Jersey Only)"
+            },
+            {
+                "0": "New Mexico",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for New Mexico Only)"
+            },
+            {
+                "0": "North Carolina",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for North Carolina Only)"
+            },
+            {
+                "0": "Ohio",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Ohio Only)"
+            },
+            {
+                "0": "Pennsylvania",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Pennsylvania Only)"
+            },
+            {
+                "0": "Tennessee",
+                "1": "Abnormal Uterine Bleeding and Uterine Fibroids (for Tennessee Only)"
+            }
+        ]
+    },
+    {
+        "page": 2,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "Uterine Fibroids",
+                "1": ""
+            },
+            {
+                "0": "0071T",
+                "1": "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume less than 200 cc of tissue"
+            },
+            {
+                "0": "0072T",
+                "1": "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume greater or equal to 200 cc of tissue"
+            },
+            {
+                "0": "37243",
+                "1": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, \nintraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for \ntumors, organ ischemia, or infarction"
+            },
+            {
+                "0": "58563",
+                "1": "Hysteroscopy, surgical; with endometrial ablation (e.g., endometrial resection, electrosurgical \nablation, thermoablation)"
+            }
+        ]
+    },
+    {
+        "page": 2,
+        "data": [
+            {
+                "0": "HCPCS Code",
+                "1": "Description"
+            },
+            {
+                "0": "Levonorgestrel-Releasing Intrauterine Device",
+                "1": ""
+            },
+            {
+                "0": "J7296",
+                "1": "Levonorgestrel-releasing intrauterine contraceptive system, (Kyleena), 19.5 mg"
+            },
+            {
+                "0": "J7297",
+                "1": "Levonorgestrel-releasing intrauterine contraceptive system (Liletta), 52 mg"
+            },
+            {
+                "0": "J7298",
+                "1": "Levonorgestrel-releasing intrauterine contraceptive system (Mirena), 52 mg"
+            },
+            {
+                "0": "J7301",
+                "1": "Levonorgestrel-releasing intrauterine contraceptive system (Skyla), 13.5 mg"
+            },
+            {
+                "0": "J7306",
+                "1": "Levonorgestrel (contraceptive) implant system, including implants and supplies"
+            },
+            {
+                "0": "S4981",
+                "1": "Insertion of levonorgestrel-releasing intrauterine system"
+            }
+        ]
+    },
+    {
+        "page": 15,
+        "data": [
+            {
+                "0": "Date",
+                "1": "Summary of Changes"
+            },
+            {
+                "0": "04/01/2026",
+                "1": "Template Update \n \nRemoved content/language pertaining to the state of Louisiana"
+            },
+            {
+                "0": "11/01/2025",
+                "1": "Supporting Information \n \nUpdated Clinical Evidence and References sections to reflect the most current information \n \nArchived previous policy version CS002.AF"
+            }
+        ]
+    }
+]

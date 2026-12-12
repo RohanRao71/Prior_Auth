@@ -1,0 +1,1126 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Knee_Replacement_Arthroplasty.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-311: Knee Replacement/",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-311: Knee Replacement/"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-311: Knee Replacement/"
+        },
+        {
+            "id": "S1",
+            "title": "Arthroplasty",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Arthroplasty"
+            ],
+            "path": "Arthroplasty"
+        },
+        {
+            "id": "S2",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S2"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Effective Date: August 04, 2026"
+            ],
+            "path": "Arthroplasty > Effective Date: August 04, 2026"
+        },
+        {
+            "id": "S3",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b3"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S3"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Instructions for use"
+            ],
+            "path": "Arthroplasty > Instructions for use"
+        },
+        {
+            "id": "S4",
+            "title": "Table of Contents",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S4"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Table of Contents"
+            ],
+            "path": "Arthroplasty > Table of Contents"
+        },
+        {
+            "id": "S5",
+            "title": "Definitions",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions"
+            ],
+            "path": "Arthroplasty > Definitions"
+        },
+        {
+            "id": "S6",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S6"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > Definitions > Guideline Page"
+        },
+        {
+            "id": "S7",
+            "title": "Focal Articular Resurfacing",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b11"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S7"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Focal Articular Resurfacing"
+            ],
+            "path": "Arthroplasty > Definitions > Focal Articular Resurfacing"
+        },
+        {
+            "id": "S8",
+            "title": "Kellgren-Lawrence Grading System",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b12"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S8"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Kellgren-Lawrence Grading System"
+            ],
+            "path": "Arthroplasty > Definitions > Kellgren-Lawrence Grading System"
+        },
+        {
+            "id": "S9",
+            "title": "Knee Arthroplasty",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b13"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S9"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Knee Arthroplasty"
+            ],
+            "path": "Arthroplasty > Definitions > Knee Arthroplasty"
+        },
+        {
+            "id": "S10",
+            "title": "Knee Replacement",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S10"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Knee Replacement"
+            ],
+            "path": "Arthroplasty > Definitions > Knee Replacement"
+        },
+        {
+            "id": "S11",
+            "title": "Definitions",
+            "level": 3,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S11"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Definitions"
+            ],
+            "path": "Arthroplasty > Definitions > Definitions"
+        },
+        {
+            "id": "S12",
+            "title": "CMM.JT.DF.311",
+            "level": 5,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S11",
+                "S12"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Definitions",
+                "CMM.JT.DF.311"
+            ],
+            "path": "Arthroplasty > Definitions > Definitions > CMM.JT.DF.311"
+        },
+        {
+            "id": "S13",
+            "title": "Modified Outerbridge Classification",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S11",
+                "S12",
+                "S13"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Definitions",
+                "CMM.JT.DF.311",
+                "Modified Outerbridge Classification"
+            ],
+            "path": "Arthroplasty > Definitions > Definitions > CMM.JT.DF.311 > Modified Outerbridge Classification"
+        },
+        {
+            "id": "S14",
+            "title": "Non-Surgical Management (with regard to the treatment of lower extremity joint pain)",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b27"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S11",
+                "S12",
+                "S14"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Definitions",
+                "CMM.JT.DF.311",
+                "Non-Surgical Management (with regard to the treatment of lower extremity joint pain)"
+            ],
+            "path": "Arthroplasty > Definitions > Definitions > CMM.JT.DF.311 > Non-Surgical Management (with regard to the treatment of lower extremity joint pain)"
+        },
+        {
+            "id": "S15",
+            "title": "Outerbridge Classification",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b28"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S11",
+                "S12",
+                "S15"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Definitions",
+                "Definitions",
+                "CMM.JT.DF.311",
+                "Outerbridge Classification"
+            ],
+            "path": "Arthroplasty > Definitions > Definitions > CMM.JT.DF.311 > Outerbridge Classification"
+        },
+        {
+            "id": "S16",
+            "title": "General Guidelines",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines"
+            ],
+            "path": "Arthroplasty > General Guidelines"
+        },
+        {
+            "id": "S17",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b41"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16",
+                "S17"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > General Guidelines > Guideline Page"
+        },
+        {
+            "id": "S18",
+            "title": "General Guidelines.......................................................................................................... 8",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b42"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16",
+                "S18"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines",
+                "General Guidelines.......................................................................................................... 8"
+            ],
+            "path": "Arthroplasty > General Guidelines > General Guidelines.......................................................................................................... 8"
+        },
+        {
+            "id": "S19",
+            "title": "Application of Guideline",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b43"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16",
+                "S19"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines",
+                "Application of Guideline"
+            ],
+            "path": "Arthroplasty > General Guidelines > Application of Guideline"
+        },
+        {
+            "id": "S20",
+            "title": "Health Equity Considerations",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b46"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16",
+                "S20"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines",
+                "Health Equity Considerations"
+            ],
+            "path": "Arthroplasty > General Guidelines > Health Equity Considerations"
+        },
+        {
+            "id": "S21",
+            "title": "General Guidelines",
+            "level": 3,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b48"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S16",
+                "S21"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "General Guidelines",
+                "General Guidelines"
+            ],
+            "path": "Arthroplasty > General Guidelines > General Guidelines"
+        },
+        {
+            "id": "S22",
+            "title": "Partial Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b51"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement"
+        },
+        {
+            "id": "S23",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b52"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S23"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Guideline Page"
+        },
+        {
+            "id": "S24",
+            "title": "Partial Knee Replacement Indications",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b53"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S24"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement Indications"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement Indications"
+        },
+        {
+            "id": "S25",
+            "title": "Partial Knee Replacement - Unicompartmental (Medial, Lateral, or Patellofemoral)",
+            "level": 6,
+            "parent_id": "S24",
+            "source_blocks": [
+                "b55"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S24",
+                "S25"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement Indications",
+                "Partial Knee Replacement - Unicompartmental (Medial, Lateral, or Patellofemoral)"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement Indications > Partial Knee Replacement - Unicompartmental (Medial, Lateral, or Patellofemoral)"
+        },
+        {
+            "id": "S26",
+            "title": "Patellofemoral Unicompartmental Replacement Following a Total Knee Replacement",
+            "level": 6,
+            "parent_id": "S24",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S24",
+                "S26"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement Indications",
+                "Patellofemoral Unicompartmental Replacement Following a Total Knee Replacement"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement Indications > Patellofemoral Unicompartmental Replacement Following a Total Knee Replacement"
+        },
+        {
+            "id": "S27",
+            "title": "Partial Knee Replacement NonIndications",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b84"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S27"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement NonIndications"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement NonIndications"
+        },
+        {
+            "id": "S28",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b87"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S27",
+                "S28"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement NonIndications",
+                "Not Medically Necessary"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement NonIndications > Not Medically Necessary"
+        },
+        {
+            "id": "S29",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b111"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S22",
+                "S27",
+                "S29"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Partial Knee Replacement",
+                "Partial Knee Replacement NonIndications",
+                "Experimental, Investigational, or Unproven (EIU)"
+            ],
+            "path": "Arthroplasty > Partial Knee Replacement > Partial Knee Replacement NonIndications > Experimental, Investigational, or Unproven (EIU)"
+        },
+        {
+            "id": "S30",
+            "title": "Total Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b117"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement"
+        },
+        {
+            "id": "S31",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b118"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Guideline Page"
+        },
+        {
+            "id": "S32",
+            "title": "Total Knee Replacement Indications",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b120"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S32"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Indications"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Indications"
+        },
+        {
+            "id": "S33",
+            "title": "Fracture of Distal Femur",
+            "level": 6,
+            "parent_id": "S32",
+            "source_blocks": [
+                "b123"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S32",
+                "S33"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Indications",
+                "Fracture of Distal Femur"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Indications > Fracture of Distal Femur"
+        },
+        {
+            "id": "S34",
+            "title": "Osteoarthritis (OA) or Avascular Necrosis (AVN)",
+            "level": 6,
+            "parent_id": "S32",
+            "source_blocks": [
+                "b126"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S32",
+                "S34"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Indications",
+                "Osteoarthritis (OA) or Avascular Necrosis (AVN)"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Indications > Osteoarthritis (OA) or Avascular Necrosis (AVN)"
+        },
+        {
+            "id": "S35",
+            "title": "Total Knee Replacement Non-Indications",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b139"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S35"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Non-Indications"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Non-Indications"
+        },
+        {
+            "id": "S36",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b141"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S35",
+                "S36"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S37",
+            "title": "Experimental, Investigational, or Unproven",
+            "level": 6,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S30",
+                "S35",
+                "S37"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Total Knee Replacement",
+                "Total Knee Replacement Non-Indications",
+                "Experimental, Investigational, or Unproven"
+            ],
+            "path": "Arthroplasty > Total Knee Replacement > Total Knee Replacement Non-Indications > Experimental, Investigational, or Unproven"
+        },
+        {
+            "id": "S38",
+            "title": "Revision of Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b153"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement"
+        },
+        {
+            "id": "S39",
+            "title": "Revision of Knee Replacement (Partial or Total) Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b155"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38",
+                "S39"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement",
+                "Revision of Knee Replacement (Partial or Total) Indications"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement > Revision of Knee Replacement (Partial or Total) Indications"
+        },
+        {
+            "id": "S40",
+            "title": "Revision of Knee Replacement (Partial or Total) Non-Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b173"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38",
+                "S40"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement",
+                "Revision of Knee Replacement (Partial or Total) Non-Indications"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement > Revision of Knee Replacement (Partial or Total) Non-Indications"
+        },
+        {
+            "id": "S41",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b175"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38",
+                "S40",
+                "S41"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement",
+                "Revision of Knee Replacement (Partial or Total) Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement > Revision of Knee Replacement (Partial or Total) Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S42",
+            "title": "Isolated Polyethylene Liner Exchange (IPE) Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b177"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38",
+                "S42"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement",
+                "Isolated Polyethylene Liner Exchange (IPE) Indications"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement > Isolated Polyethylene Liner Exchange (IPE) Indications"
+        },
+        {
+            "id": "S43",
+            "title": "Isolated Polyethylene Liner Exchange (IPE) Non-Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b192"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S38",
+                "S43"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Revision of Knee Replacement",
+                "Isolated Polyethylene Liner Exchange (IPE) Non-Indications"
+            ],
+            "path": "Arthroplasty > Revision of Knee Replacement > Isolated Polyethylene Liner Exchange (IPE) Non-Indications"
+        },
+        {
+            "id": "S44",
+            "title": "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b196"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S44"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau"
+            ],
+            "path": "Arthroplasty > Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau"
+        },
+        {
+            "id": "S45",
+            "title": "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S44",
+                "S45"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau",
+                "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications"
+            ],
+            "path": "Arthroplasty > Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau > Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications"
+        },
+        {
+            "id": "S46",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S45",
+            "source_blocks": [
+                "b202"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S44",
+                "S45",
+                "S46"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau",
+                "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "Arthroplasty > Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau > Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S47",
+            "title": "Codes (CMM-311)",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b204"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S47"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Codes (CMM-311)"
+            ],
+            "path": "Arthroplasty > Codes (CMM-311)"
+        },
+        {
+            "id": "S48",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b205"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S47",
+                "S48"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Codes (CMM-311)",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > Codes (CMM-311) > Guideline Page"
+        },
+        {
+            "id": "S49",
+            "title": "Codes (CMM-311)",
+            "level": 3,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b207"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S47",
+                "S49"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "Codes (CMM-311)",
+                "Codes (CMM-311)"
+            ],
+            "path": "Arthroplasty > Codes (CMM-311) > Codes (CMM-311)"
+        },
+        {
+            "id": "S50",
+            "title": "References (CMM-311)",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b211"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S50"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "References (CMM-311)"
+            ],
+            "path": "Arthroplasty > References (CMM-311)"
+        },
+        {
+            "id": "S51",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b212"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S50",
+                "S51"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "References (CMM-311)",
+                "Guideline Page"
+            ],
+            "path": "Arthroplasty > References (CMM-311) > Guideline Page"
+        },
+        {
+            "id": "S52",
+            "title": "References (CMM-311)",
+            "level": 3,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b214"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S50",
+                "S52"
+            ],
+            "path_list": [
+                "Arthroplasty",
+                "References (CMM-311)",
+                "References (CMM-311)"
+            ],
+            "path": "Arthroplasty > References (CMM-311) > References (CMM-311)"
+        }
+    ]
+}

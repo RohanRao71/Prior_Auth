@@ -1,0 +1,539 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "apheresis-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "Apheresis",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b20"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b161"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b163"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "CPT Code",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b165"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Description",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b166"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b169"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b188"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Acute Inflammatory Demyelinating Polyneuropathy, Primary Treatment",
+            "level": 3,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b189"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Acute Liver Failure",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b191"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "Cryoglobulinemia, Second Line Therapy",
+            "level": 3,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b193"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Desensitization for Kidney Transplants",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b195"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Familial Hypercholesterolemia and Lipoprotein(a) Hyperlipoproteinemia",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b201"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Hypertriglyceridemic Pancreatitis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b204"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "Idiopathic Dilated Cardiomyopathy (DCM) via Immunoadsorption",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b207"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "Inflammatory Bowel Disease (IBD)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b209"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "Myasthenia Gravis, Acute",
+            "level": 3,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b215"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "Myeloma Cast Nephropathy (Light Chain Cast Nephropathy), Second Line Therapy",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b217"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "Neuromyelitis Optica Spectrum Disorder (NMOSD), Acute or Relapse, Second Line Therapy",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b222"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "Pediatric ABO-Incompatible Heart Transplantation",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b224"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Rheumatoid Arthritis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b231"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "Sickle Cell Disease",
+            "level": 4,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b235"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "Acute Chest Syndrome",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b236"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "Individuals Requiring Chronic Transfusion",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b238"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Stroke Prophylaxis",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b246"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "Vasculitis, Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Including Microscopic Polyangiitis or Granulomatosis With Polyangiitis",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b248"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "Alzheimer's Disease ( Mild or Moderate)",
+            "level": 3,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b252"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "Focal Segmental Glomerulosclerosis (FSGS)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b255"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "Idiopathic Inflammatory Myopathies",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b258"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "Immune Thrombocytopenia (ITP)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b262"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "Pemphigus Vulgaris",
+            "level": 3,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b265"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "Post Transfusion Purpura (PTP)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b268"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "Sepsis With Multiorgan Failure",
+            "level": 3,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b271"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "Stiff-Person Syndrome",
+            "level": 3,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b274"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S36",
+            "title": "Sydenham's Chorea",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b278"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S37",
+            "title": "Toxic Epidermal Necrolysis (TEN)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b281"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S38",
+            "title": "Vasculitis Kawasaki Disease",
+            "level": 4,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b285"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S39",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b288"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S40",
+            "title": "American Academy of Pediatrics (AAP)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b289"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S41",
+            "title": "American Academy of Neurology (AAN)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b292"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S42",
+            "title": "American Society for Apheresis (ASFA)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b295"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S43",
+            "title": "Regarding sickle cell disease, ASFA states:",
+            "level": 6,
+            "parent_id": "S42",
+            "source_blocks": [
+                "b309"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S44",
+            "title": "American Society of Hematology (ASH)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b314"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S45",
+            "title": "European Atherosclerosis Society (EAS)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b340"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S46",
+            "title": "National Comprehensive Cancer Network (NCCN)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b342"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S47",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b345"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S48",
+            "title": "National Institute of Neurological Disorders and Stroke (NINDS)",
+            "level": 4,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S49",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b354"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S50",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S51",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b442"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S52",
+            "title": "Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b443"
+            ],
+            "visible": true
+        }
+    ]
+}

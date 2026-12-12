@@ -1,0 +1,4279 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Radiation_Oncology.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "CLINICAL GUIDELINES",
+            "level": 5,
+            "parent_id": null,
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "Radiation Oncology",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "NCCN Notice",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b11"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "NCCN Notice",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "Table of Contents",
+            "level": 3,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "General Information",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Preface to the Radiation Oncology Guidelines",
+            "level": 3,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b25"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Prior Authorization Requirements",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b28"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Out of Scope Treatments",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b35"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Similar or Duplicate Requests",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b38"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Sequential Versus Concurrent Requests",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "Medicare Coverage Policies",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b44"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Experimental, Investigational or Unproven (EIU) Studies",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b46"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Clinical and Research Trials",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b48"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Radiopharmaceuticals",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b50"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "Legislative Mandate",
+            "level": 6,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b53"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "Abbreviations and Definitions for Radiation Oncology Guidelines",
+            "level": 3,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b56"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "Definitions",
+            "level": 4,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b67"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "Karnofsky scale",
+            "level": 6,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "Eastern Cooperative Oncology Group (ECOG) performance scale",
+            "level": 6,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b77"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Radiation Oncology Guidelines For Special Techniques",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b87"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "POLICY",
+            "level": 4,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b91"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Biology-Guided Radiation Therapy (BgRT)",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b103"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "Brachytherapy of the Coronary Arteries",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b111"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b113"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b118"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "II. Meta-analyses",
+            "level": 6,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b137"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "III. Professional societies/organizations",
+            "level": 6,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "IV. Summary",
+            "level": 6,
+            "parent_id": "S29",
+            "source_blocks": [
+                "b162"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b165"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b212"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b227"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S36",
+            "title": "Hyperthermia",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b234"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S37",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b251"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S38",
+            "title": "Image-Guided Radiation Therapy (IGRT)",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b265"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S39",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b267"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S40",
+            "title": "IV. IGRT and brachytherapy",
+            "level": 6,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b295"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S41",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b300"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S42",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b309"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S43",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S42",
+            "source_blocks": [
+                "b336"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S44",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b338"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S45",
+            "title": "Neutron Beam Therapy",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b345"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S46",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S45",
+            "source_blocks": [
+                "b349"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S47",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b364"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S48",
+            "title": "Group 1:",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b367"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S49",
+            "title": "Proton Beam Therapy",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b389"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S50",
+            "title": "Group 2:",
+            "level": 6,
+            "parent_id": "S49",
+            "source_blocks": [
+                "b393"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S51",
+            "title": "Group 3:",
+            "level": 6,
+            "parent_id": "S49",
+            "source_blocks": [
+                "b403"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S52",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S49",
+            "source_blocks": [
+                "b424"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S53",
+            "title": "Group 1",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b426"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S54",
+            "title": "II. Uveal melanoma",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b433"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S55",
+            "title": "III. Sinus Tumors",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b436"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S56",
+            "title": "D. PBT",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b460"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S57",
+            "title": "V. Seminoma",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b464"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S58",
+            "title": "Group 2",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b474"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S59",
+            "title": "II. Low-grade gliomas",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b481"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S60",
+            "title": "III. Esophageal cancer",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b492"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S61",
+            "title": "A. Neoadjuvant treatment",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b499"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S62",
+            "title": "B. Definitive treatment",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b506"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S63",
+            "title": "C. Other considerations",
+            "level": 6,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b514"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S64",
+            "title": "IV. Breast cancer",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b517"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S65",
+            "title": "V. Prostate cancer",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b532"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S66",
+            "title": "B. Oropharynx",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b581"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S67",
+            "title": "C. Salivary gland",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b594"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S68",
+            "title": "D. Adenoid cystic carcinoma",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b600"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S69",
+            "title": "E. Lacrimal gland",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b604"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S70",
+            "title": "F. Reirradiation",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b610"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S71",
+            "title": "VII. Non-small cell lung cancer",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b617"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S72",
+            "title": "VIII. Pancreatic Cancer",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b644"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S73",
+            "title": "Other considerations",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b669"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S74",
+            "title": "IX. Thymoma",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b675"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S75",
+            "title": "X. Lymphoma",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b677"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S76",
+            "title": "Group 3:",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b689"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S77",
+            "title": "III. Cervical and endometrial cancer",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b696"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S78",
+            "title": "IV. Gastric cancer",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b698"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S79",
+            "title": "V. Rectal cancer",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b700"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S80",
+            "title": "VI. Sarcoma",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b702"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S81",
+            "title": "Additional considerations",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b704"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S82",
+            "title": "References",
+            "level": 5,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b712"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S83",
+            "title": "Radiation Oncology Guidelines For Treatment by Site",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b972"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S84",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S83",
+            "source_blocks": [
+                "b977"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S85",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S83",
+            "source_blocks": [
+                "b986"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S86",
+            "title": "Adrenocortical Carcinoma",
+            "level": 3,
+            "parent_id": "S83",
+            "source_blocks": [
+                "b993"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S87",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S86",
+            "source_blocks": [
+                "b1007"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S88",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S87",
+            "source_blocks": [
+                "b1020"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S89",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S86",
+            "source_blocks": [
+                "b1026"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S90",
+            "title": "Anal Canal Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1032"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S91",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S90",
+            "source_blocks": [
+                "b1037"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S92",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S91",
+            "source_blocks": [
+                "b1052"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S93",
+            "title": "III. Palliation",
+            "level": 6,
+            "parent_id": "S91",
+            "source_blocks": [
+                "b1062"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S94",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S90",
+            "source_blocks": [
+                "b1064"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S95",
+            "title": "Bladder Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1070"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S96",
+            "title": "Bladder Cancer",
+            "level": 4,
+            "parent_id": "S95",
+            "source_blocks": [
+                "b1072"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S97",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S95",
+            "source_blocks": [
+                "b1082"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S98",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S97",
+            "source_blocks": [
+                "b1111"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S99",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S95",
+            "source_blocks": [
+                "b1126"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S100",
+            "title": "Bone Metastases",
+            "level": 3,
+            "parent_id": "S95",
+            "source_blocks": [
+                "b1132"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S101",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S100",
+            "source_blocks": [
+                "b1147"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S102",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S101",
+            "source_blocks": [
+                "b1174"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S103",
+            "title": "Brain Metastases",
+            "level": 3,
+            "parent_id": "S95",
+            "source_blocks": [
+                "b1199"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S104",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S103",
+            "source_blocks": [
+                "b1207"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S105",
+            "title": "A. Postoperative SRS",
+            "level": 6,
+            "parent_id": "S104",
+            "source_blocks": [
+                "b1244"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S106",
+            "title": "2. N107C/CEC.3",
+            "level": 6,
+            "parent_id": "S104",
+            "source_blocks": [
+                "b1248"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S107",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S103",
+            "source_blocks": [
+                "b1259"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S108",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S107",
+            "source_blocks": [
+                "b1309"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S109",
+            "title": "Breast Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1331"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S110",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S109",
+            "source_blocks": [
+                "b1345"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S111",
+            "title": "Hypofractionated whole breast irradiation (HF-WBI)",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1347"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S112",
+            "title": "UK Fast-Forward",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1354"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S113",
+            "title": "UK Fast",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1356"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S114",
+            "title": "ASTRO Guideline",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1361"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S115",
+            "title": "Radiation planning techniques",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1363"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S116",
+            "title": "Boost",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1367"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S117",
+            "title": "Partial breast irradiation",
+            "level": 6,
+            "parent_id": "S110",
+            "source_blocks": [
+                "b1375"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S118",
+            "title": "Breast Cancer",
+            "level": 4,
+            "parent_id": "S109",
+            "source_blocks": [
+                "b1395"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S119",
+            "title": "IORT",
+            "level": 6,
+            "parent_id": "S118",
+            "source_blocks": [
+                "b1400"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S120",
+            "title": "TARGIT-A",
+            "level": 6,
+            "parent_id": "S118",
+            "source_blocks": [
+                "b1405"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S121",
+            "title": "ELIOT",
+            "level": 6,
+            "parent_id": "S118",
+            "source_blocks": [
+                "b1421"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S122",
+            "title": "ASTRO Consensus Statement",
+            "level": 6,
+            "parent_id": "S118",
+            "source_blocks": [
+                "b1426"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S123",
+            "title": "Palliation",
+            "level": 6,
+            "parent_id": "S118",
+            "source_blocks": [
+                "b1439"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S124",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S109",
+            "source_blocks": [
+                "b1441"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S125",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S124",
+            "source_blocks": [
+                "b1519"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S126",
+            "title": "Cervical Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1545"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S127",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S126",
+            "source_blocks": [
+                "b1554"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S128",
+            "title": "II. Brachytherapy",
+            "level": 6,
+            "parent_id": "S127",
+            "source_blocks": [
+                "b1561"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S129",
+            "title": "IV. Locoregional recurrence",
+            "level": 6,
+            "parent_id": "S127",
+            "source_blocks": [
+                "b1574"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S130",
+            "title": "V. Palliative therapy",
+            "level": 6,
+            "parent_id": "S127",
+            "source_blocks": [
+                "b1576"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S131",
+            "title": "VI. Chemotherapy",
+            "level": 6,
+            "parent_id": "S127",
+            "source_blocks": [
+                "b1578"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S132",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S126",
+            "source_blocks": [
+                "b1583"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S133",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S132",
+            "source_blocks": [
+                "b1621"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S134",
+            "title": "DOSE and TECHNIQUE",
+            "level": 4,
+            "parent_id": "S126",
+            "source_blocks": [
+                "b1638"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S135",
+            "title": "Endometrial Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1648"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S136",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S135",
+            "source_blocks": [
+                "b1665"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S137",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S135",
+            "source_blocks": [
+                "b1676"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S138",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S137",
+            "source_blocks": [
+                "b1708"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S139",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S135",
+            "source_blocks": [
+                "b1719"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S140",
+            "title": "Esophageal Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1726"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S141",
+            "title": "B. Adenocarcinoma",
+            "level": 6,
+            "parent_id": "S140",
+            "source_blocks": [
+                "b1734"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S142",
+            "title": "III. Definitive chemoradiotherapy (CRT)",
+            "level": 6,
+            "parent_id": "S140",
+            "source_blocks": [
+                "b1736"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S143",
+            "title": "IV. Treatment technique",
+            "level": 6,
+            "parent_id": "S140",
+            "source_blocks": [
+                "b1743"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S144",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S140",
+            "source_blocks": [
+                "b1753"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S145",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S144",
+            "source_blocks": [
+                "b1779"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S146",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S140",
+            "source_blocks": [
+                "b1789"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S147",
+            "title": "Gastric Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b1796"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S148",
+            "title": "Gastric Cancer",
+            "level": 4,
+            "parent_id": "S147",
+            "source_blocks": [
+                "b1798"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S149",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S147",
+            "source_blocks": [
+                "b1802"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S150",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S149",
+            "source_blocks": [
+                "b1820"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S151",
+            "title": "Head and Neck Cancer",
+            "level": 3,
+            "parent_id": "S147",
+            "source_blocks": [
+                "b1851"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S152",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S151",
+            "source_blocks": [
+                "b1863"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S153",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S151",
+            "source_blocks": [
+                "b1872"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S154",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S153",
+            "source_blocks": [
+                "b1893"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S155",
+            "title": "Hepatobiliary Cancer",
+            "level": 3,
+            "parent_id": "S147",
+            "source_blocks": [
+                "b1918"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S156",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S155",
+            "source_blocks": [
+                "b1940"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S157",
+            "title": "II. Intrahepatic bile duct cancer (cholangiocarcinoma)",
+            "level": 6,
+            "parent_id": "S156",
+            "source_blocks": [
+                "b1955"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S158",
+            "title": "III. Extrahepatic bile duct cancer (cholangiocarcinoma)",
+            "level": 6,
+            "parent_id": "S156",
+            "source_blocks": [
+                "b1959"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S159",
+            "title": "IV. Gallbladder cancer",
+            "level": 6,
+            "parent_id": "S156",
+            "source_blocks": [
+                "b1966"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S160",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S155",
+            "source_blocks": [
+                "b1970"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S161",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S160",
+            "source_blocks": [
+                "b1987"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S162",
+            "title": "Hodgkin Lymphoma",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b2007"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S163",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S162",
+            "source_blocks": [
+                "b2020"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S164",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S162",
+            "source_blocks": [
+                "b2026"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S165",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S164",
+            "source_blocks": [
+                "b2068"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S166",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S162",
+            "source_blocks": [
+                "b2072"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S167",
+            "title": "Kidney Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b2082"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S168",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S167",
+            "source_blocks": [
+                "b2088"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S169",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S168",
+            "source_blocks": [
+                "b2112"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S170",
+            "title": "External beam photon radiation therapy is considered medically necessary for the following:",
+            "level": 6,
+            "parent_id": "S168",
+            "source_blocks": [
+                "b2113"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S171",
+            "title": "Fractionation",
+            "level": 6,
+            "parent_id": "S168",
+            "source_blocks": [
+                "b2116"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S172",
+            "title": "Techniques",
+            "level": 6,
+            "parent_id": "S168",
+            "source_blocks": [
+                "b2123"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S173",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S167",
+            "source_blocks": [
+                "b2127"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S174",
+            "title": "Multiple Myeloma and Solitary Plasmacytomas",
+            "level": 3,
+            "parent_id": "S167",
+            "source_blocks": [
+                "b2134"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S175",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S174",
+            "source_blocks": [
+                "b2146"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S176",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2157"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S177",
+            "title": "Low-grade follicular lymphoma",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2159"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S178",
+            "title": "Mucosa-Associated Lymphoid Tissue (MALT) lymphomas",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2161"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S179",
+            "title": "Mantle cell lymphoma",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2163"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S180",
+            "title": "Diffuse large B-cell lymphoma (DLBCL)",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2165"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S181",
+            "title": "Extranodal NK/T-cell lymphoma",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2171"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S182",
+            "title": "Peripheral T-cell lymphoma (PTCL)",
+            "level": 6,
+            "parent_id": "S175",
+            "source_blocks": [
+                "b2174"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S183",
+            "title": "Non-Hodgkin Lymphoma",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b2181"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S184",
+            "title": "III. IMRT",
+            "level": 6,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2188"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S185",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2190"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S186",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2193"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S187",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S186",
+            "source_blocks": [
+                "b2215"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S188",
+            "title": "Non-Malignant Disorders",
+            "level": 3,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2245"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S189",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S188",
+            "source_blocks": [
+                "b2314"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S190",
+            "title": "I. Condition",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2324"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S191",
+            "title": "A. Abortion",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2325"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S192",
+            "title": "B. Acne",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2328"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S193",
+            "title": "C. Adamantinoma (ameloblastoma)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2330"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S194",
+            "title": "I. Anovulation",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2342"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S195",
+            "title": "J. Arachnoiditis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2344"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S196",
+            "title": "K. Bowen's disease (squamous cell carcinoma in situ)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2346"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S197",
+            "title": "L. Carcinoid tumors",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2348"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S198",
+            "title": "M. Cardiac radioablation",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2350"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S199",
+            "title": "N. Castleman's disease (giant lymph node hyperplasia)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2357"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S200",
+            "title": "O. Castration",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2359"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S201",
+            "title": "P. Choroid plexus papilloma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2363"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S202",
+            "title": "Q. Choroidal hemangioma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2365"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S203",
+            "title": "R. Corneal vascularization",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2367"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S204",
+            "title": "S. Corneal xanthogranuloma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2369"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S205",
+            "title": "T. Degenerative skeletal disorders",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2371"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S206",
+            "title": "U. Desmoid tumor",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2373"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S207",
+            "title": "V. Dupuytren's contracture (fibromatosis)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2377"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S208",
+            "title": "W. Erythroplasia of Queyrat",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2379"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S209",
+            "title": "X. Extramedullary hematopoiesis (hypersplenism)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2381"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S210",
+            "title": "Y. Fibrosclerosis (sclerosing disorders)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2383"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S211",
+            "title": "Z. Fungal infections (see Infections, fungal)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2385"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S212",
+            "title": "AA. Gas gangrene",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2387"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S213",
+            "title": "AB. Giant cell tumor of bone (osteoclastoma)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2389"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S214",
+            "title": "AC. Gorham-Stout syndrome (disappearing bone syndrome)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2391"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S215",
+            "title": "AD. Graves' ophthalmopathy",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2393"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S216",
+            "title": "AE. Gynecomastia",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2395"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S217",
+            "title": "AF. Hemangiomas",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2397"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S218",
+            "title": "AG. Herpes zoster",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2401"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S219",
+            "title": "AH. Heterotopic ossification (before or after surgery)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2403"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S220",
+            "title": "AI. Hidradenitis suppurativa",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2405"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S221",
+            "title": "AJ. Hypersalivation of amyotrophic lateral sclerosis (ALS)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2407"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S222",
+            "title": "AK. Hyperthyroidism",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2409"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S223",
+            "title": "AL. Infections (bacterial)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2411"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S224",
+            "title": "AM. Infections (fungal and parasitic)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2413"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S225",
+            "title": "AO. Inverted papilloma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2417"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S226",
+            "title": "AP. Keloid scar",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2419"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S227",
+            "title": "AQ. Keratitis (bullous and filamentary)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2421"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S228",
+            "title": "AR. Langerhans cell histiocytosis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2423"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S229",
+            "title": "AS. Lymphangiomas",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2425"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S230",
+            "title": "AT. Lethal midline granuloma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2427"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S231",
+            "title": "AU. Macular degeneration",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2429"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S232",
+            "title": "AV. Non-cutaneous neurofibromas",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2431"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S233",
+            "title": "AW. Ocular trichiasis (epilation)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2433"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S234",
+            "title": "AX. Orbital myositis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2435"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S235",
+            "title": "AY. Orbital pseudotumor (lymphoid hyperplasia)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2437"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S236",
+            "title": "AZ. Osteoid osteoma (osteoblastoma, giant osteoid osteoma)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2442"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S237",
+            "title": "BA. Otitis media",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2444"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S238",
+            "title": "BB. Pancreatitis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2446"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S239",
+            "title": "BC. Paraganglioma (chromaffin positive)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2448"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S240",
+            "title": "BD. Parotid adenoma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2450"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S241",
+            "title": "BE. Parotitis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2452"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S242",
+            "title": "BF. Peptic ulcer disease",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2454"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S243",
+            "title": "BG. Perifolliculitis (scalp)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2456"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S244",
+            "title": "BH. Persistent lymphatic fistula",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2458"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S245",
+            "title": "BO. Pregnancy",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2473"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S246",
+            "title": "BP. Psoriasis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2475"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S247",
+            "title": "BQ. Psychiatric disorders",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2477"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S248",
+            "title": "BR. Pterygium",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2479"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S249",
+            "title": "BS. Pyogenic granuloma",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2481"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S250",
+            "title": "BT. Rheumatoid arthritis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2483"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S251",
+            "title": "BU. Rosai-Dorfman disease",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2485"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S252",
+            "title": "BV. Sinusitis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2487"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S253",
+            "title": "BW. Splenomegaly",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2489"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S254",
+            "title": "BX. Thyroiditis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2491"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S255",
+            "title": "BY. Tolosa-hunt syndrome (episodic orbital pain)",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2493"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S256",
+            "title": "BZ. Tonsillitis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2495"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S257",
+            "title": "CA. Total body irradiation",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2497"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S258",
+            "title": "CB. Total lymphoid irradiation",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2499"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S259",
+            "title": "CC. Tuberculosis lymphadenitis",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2501"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S260",
+            "title": "CD. Vernal catarrh",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2503"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S261",
+            "title": "CE. Warts",
+            "level": 6,
+            "parent_id": "S189",
+            "source_blocks": [
+                "b2505"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S262",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S188",
+            "source_blocks": [
+                "b2507"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S263",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S262",
+            "source_blocks": [
+                "b2546"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S264",
+            "title": "Non-Small Cell Lung Cancer",
+            "level": 3,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2566"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S265",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S264",
+            "source_blocks": [
+                "b2573"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S266",
+            "title": "II. Preoperative and postoperative therapy",
+            "level": 6,
+            "parent_id": "S265",
+            "source_blocks": [
+                "b2596"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S267",
+            "title": "III. Prophylactic cranial irradiation (PCI) for NSCLC",
+            "level": 6,
+            "parent_id": "S265",
+            "source_blocks": [
+                "b2601"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S268",
+            "title": "IV. Early stage NSCLC",
+            "level": 6,
+            "parent_id": "S265",
+            "source_blocks": [
+                "b2603"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S269",
+            "title": "V. Oligometastatic presentations/genetic variants",
+            "level": 6,
+            "parent_id": "S265",
+            "source_blocks": [
+                "b2605"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S270",
+            "title": "VI. Palliative treatment",
+            "level": 6,
+            "parent_id": "S265",
+            "source_blocks": [
+                "b2610"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S271",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S264",
+            "source_blocks": [
+                "b2614"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S272",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S271",
+            "source_blocks": [
+                "b2665"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S273",
+            "title": "Oligometastases",
+            "level": 3,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2687"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S274",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S273",
+            "source_blocks": [
+                "b2689"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S275",
+            "title": "I. Definitions",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2690"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S276",
+            "title": "A. Non-small cell lung",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2727"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S277",
+            "title": "B. Colon",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2733"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S278",
+            "title": "C. Breast",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2735"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S279",
+            "title": "STOMP (Ost et al JCO 2018)",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2743"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S280",
+            "title": "ORIOLE (Phillips et al 2020)",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2752"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S281",
+            "title": "ASTRO editorial",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2757"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S282",
+            "title": "F. Treatment of > 3 sites or nonhematogenous sites",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2771"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S283",
+            "title": "G. Oligoprogression",
+            "level": 6,
+            "parent_id": "S274",
+            "source_blocks": [
+                "b2774"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S284",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S273",
+            "source_blocks": [
+                "b2778"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S285",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S284",
+            "source_blocks": [
+                "b2829"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S286",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S273",
+            "source_blocks": [
+                "b2838"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S287",
+            "title": "Other Cancers",
+            "level": 3,
+            "parent_id": "S183",
+            "source_blocks": [
+                "b2847"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S288",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S287",
+            "source_blocks": [
+                "b2849"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S289",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S287",
+            "source_blocks": [
+                "b2864"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S290",
+            "title": "Pancreatic Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b2870"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S291",
+            "title": "Locally advanced (unresectable)",
+            "level": 6,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2873"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S292",
+            "title": "Postoperative (adjuvant)",
+            "level": 6,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2879"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S293",
+            "title": "Preoperative (neoadjuvant)",
+            "level": 6,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2887"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S294",
+            "title": "3D vs. IMRT",
+            "level": 6,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2897"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S295",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2903"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S296",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S295",
+            "source_blocks": [
+                "b2943"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S297",
+            "title": "Primary Craniospinal Tumors and Neurologic Conditions",
+            "level": 3,
+            "parent_id": "S290",
+            "source_blocks": [
+                "b2964"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S298",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S297",
+            "source_blocks": [
+                "b2984"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S299",
+            "title": "II. Low-grade gliomas (LGG)",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b2990"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S300",
+            "title": "III. Recurrent disease",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b2992"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S301",
+            "title": "IV. Primary CNS lymphoma",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b2996"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S302",
+            "title": "V. SRS",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b2998"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S303",
+            "title": "A. Malignant tumors",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b2999"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S304",
+            "title": "5. Accurate simulation and reproducibility of all treatment angles or arcs",
+            "level": 6,
+            "parent_id": "S298",
+            "source_blocks": [
+                "b3011"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S305",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S297",
+            "source_blocks": [
+                "b3012"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S306",
+            "title": "Malignant tumors",
+            "level": 6,
+            "parent_id": "S305",
+            "source_blocks": [
+                "b3013"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S307",
+            "title": "Benign conditions",
+            "level": 6,
+            "parent_id": "S305",
+            "source_blocks": [
+                "b3045"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S308",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S305",
+            "source_blocks": [
+                "b3075"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S309",
+            "title": "Prostate Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b3103"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S310",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S309",
+            "source_blocks": [
+                "b3150"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S311",
+            "title": "UK CHHiP",
+            "level": 6,
+            "parent_id": "S310",
+            "source_blocks": [
+                "b3157"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S312",
+            "title": "RTOG 0415",
+            "level": 6,
+            "parent_id": "S310",
+            "source_blocks": [
+                "b3160"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S313",
+            "title": "Prostate Cancer",
+            "level": 4,
+            "parent_id": "S309",
+            "source_blocks": [
+                "b3166"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S314",
+            "title": "PROFIT",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3169"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S315",
+            "title": "Dutch HYPRO",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3171"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S316",
+            "title": "Regina Elena National Cancer Institute",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3173"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S317",
+            "title": "MDACC",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3178"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S318",
+            "title": "Cleveland Clinic",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3180"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S319",
+            "title": "Fox Chase",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3182"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S320",
+            "title": "V. Palliative radiation therapy",
+            "level": 6,
+            "parent_id": "S313",
+            "source_blocks": [
+                "b3196"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S321",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S309",
+            "source_blocks": [
+                "b3208"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S322",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S321",
+            "source_blocks": [
+                "b3302"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S323",
+            "title": "Rectal Cancer",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b3328"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S324",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3332"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S325",
+            "title": "Hypofractionation",
+            "level": 6,
+            "parent_id": "S324",
+            "source_blocks": [
+                "b3346"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S326",
+            "title": "Palliative therapy",
+            "level": 6,
+            "parent_id": "S324",
+            "source_blocks": [
+                "b3356"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S327",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3358"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S328",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S327",
+            "source_blocks": [
+                "b3388"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S329",
+            "title": "Skin Cancer- Melanoma",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3415"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S330",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S329",
+            "source_blocks": [
+                "b3419"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S331",
+            "title": "Overview",
+            "level": 6,
+            "parent_id": "S330",
+            "source_blocks": [
+                "b3420"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S332",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S329",
+            "source_blocks": [
+                "b3430"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S333",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S332",
+            "source_blocks": [
+                "b3447"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S334",
+            "title": "I. Technique",
+            "level": 6,
+            "parent_id": "S332",
+            "source_blocks": [
+                "b3448"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S335",
+            "title": "Skin Cancer- Non-Melanoma",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3474"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S336",
+            "title": "Kaposi Sarcoma (KS)",
+            "level": 6,
+            "parent_id": "S335",
+            "source_blocks": [
+                "b3477"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S337",
+            "title": "Extramammary Paget Disease (EMPD)",
+            "level": 6,
+            "parent_id": "S335",
+            "source_blocks": [
+                "b3485"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S338",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S335",
+            "source_blocks": [
+                "b3490"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S339",
+            "title": "Overview",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3491"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S340",
+            "title": "Management",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3497"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S341",
+            "title": "Electronic brachytherapy",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3500"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S342",
+            "title": "Merkel cell",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3505"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S343",
+            "title": "Kaposi Sarcoma (KS)",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3507"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S344",
+            "title": "Mycosis Fungoides (MF)",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3511"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S345",
+            "title": "Extramammary Paget Disease (EMPD)",
+            "level": 6,
+            "parent_id": "S338",
+            "source_blocks": [
+                "b3516"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S346",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S335",
+            "source_blocks": [
+                "b3518"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S347",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S346",
+            "source_blocks": [
+                "b3548"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S348",
+            "title": "Small Cell Lung Cancer",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3566"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S349",
+            "title": "VI. Palliative treatment",
+            "level": 6,
+            "parent_id": "S348",
+            "source_blocks": [
+                "b3569"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S350",
+            "title": "Prophylactic Cranial Irradiation (PCI)",
+            "level": 6,
+            "parent_id": "S348",
+            "source_blocks": [
+                "b3571"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S351",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S348",
+            "source_blocks": [
+                "b3576"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S352",
+            "title": "Limited stage",
+            "level": 6,
+            "parent_id": "S351",
+            "source_blocks": [
+                "b3577"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S353",
+            "title": "Postoperative radiation",
+            "level": 6,
+            "parent_id": "S351",
+            "source_blocks": [
+                "b3579"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S354",
+            "title": "SBRT",
+            "level": 6,
+            "parent_id": "S351",
+            "source_blocks": [
+                "b3581"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S355",
+            "title": "Definitive chemoradiation",
+            "level": 6,
+            "parent_id": "S351",
+            "source_blocks": [
+                "b3587"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S356",
+            "title": "Extensive stage",
+            "level": 6,
+            "parent_id": "S351",
+            "source_blocks": [
+                "b3589"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S357",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S348",
+            "source_blocks": [
+                "b3604"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S358",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S357",
+            "source_blocks": [
+                "b3649"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S359",
+            "title": "Brachytherapy",
+            "level": 6,
+            "parent_id": "S357",
+            "source_blocks": [
+                "b3664"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S360",
+            "title": "Soft Tissue Sarcomas",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3672"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S361",
+            "title": "SBRT",
+            "level": 6,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3675"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S362",
+            "title": "Palliation",
+            "level": 6,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3677"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S363",
+            "title": "IORT (intraoperative radiation therapy)",
+            "level": 6,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3679"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S364",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3681"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S365",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3696"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S366",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S365",
+            "source_blocks": [
+                "b3727"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S367",
+            "title": "Fractionation",
+            "level": 6,
+            "parent_id": "S365",
+            "source_blocks": [
+                "b3730"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S368",
+            "title": "Technique",
+            "level": 6,
+            "parent_id": "S365",
+            "source_blocks": [
+                "b3733"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S369",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S360",
+            "source_blocks": [
+                "b3737"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S370",
+            "title": "I. Seminoma",
+            "level": 6,
+            "parent_id": "S369",
+            "source_blocks": [
+                "b3738"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S371",
+            "title": "Testicular Cancer",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3745"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S372",
+            "title": "II. Nonseminoma",
+            "level": 6,
+            "parent_id": "S371",
+            "source_blocks": [
+                "b3751"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S373",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S371",
+            "source_blocks": [
+                "b3753"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S374",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S373",
+            "source_blocks": [
+                "b3767"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S375",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S371",
+            "source_blocks": [
+                "b3780"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S376",
+            "title": "Thymoma and Thymic Cancer",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3783"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S377",
+            "title": "Postoperative radiation",
+            "level": 6,
+            "parent_id": "S376",
+            "source_blocks": [
+                "b3786"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S378",
+            "title": "Preoperative therapy",
+            "level": 6,
+            "parent_id": "S376",
+            "source_blocks": [
+                "b3794"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S379",
+            "title": "Unresectable disease",
+            "level": 6,
+            "parent_id": "S376",
+            "source_blocks": [
+                "b3796"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S380",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S376",
+            "source_blocks": [
+                "b3800"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S381",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S380",
+            "source_blocks": [
+                "b3825"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S382",
+            "title": "Urethral cancer",
+            "level": 6,
+            "parent_id": "S380",
+            "source_blocks": [
+                "b3826"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S383",
+            "title": "Cancers of the ureter and renal pelvis",
+            "level": 6,
+            "parent_id": "S380",
+            "source_blocks": [
+                "b3833"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S384",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S376",
+            "source_blocks": [
+                "b3836"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S385",
+            "title": "Urethral Cancer and Cancers of the Ureter and Renal Pelvis",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3844"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S386",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S385",
+            "source_blocks": [
+                "b3848"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S387",
+            "title": "Vulvar Cancer",
+            "level": 3,
+            "parent_id": "S323",
+            "source_blocks": [
+                "b3856"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S388",
+            "title": "IV. Brachytherapy",
+            "level": 6,
+            "parent_id": "S387",
+            "source_blocks": [
+                "b3877"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S389",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S387",
+            "source_blocks": [
+                "b3879"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S390",
+            "title": "I. Indications for radiation",
+            "level": 6,
+            "parent_id": "S389",
+            "source_blocks": [
+                "b3886"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S391",
+            "title": "II. Technique",
+            "level": 6,
+            "parent_id": "S389",
+            "source_blocks": [
+                "b3892"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S392",
+            "title": "III. Dose",
+            "level": 6,
+            "parent_id": "S389",
+            "source_blocks": [
+                "b3896"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S393",
+            "title": "BRACHYTHERAPY",
+            "level": 6,
+            "parent_id": "S389",
+            "source_blocks": [
+                "b3898"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S394",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S387",
+            "source_blocks": [
+                "b3900"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S395",
+            "title": "Radiation Oncology Guidelines For Radiopharmaceuticals",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b3929"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S396",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b3933"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S397",
+            "title": "Azedra \u00ae (iobenguane I-131)",
+            "level": 3,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b3957"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S398",
+            "title": "V. Usage",
+            "level": 6,
+            "parent_id": "S397",
+            "source_blocks": [
+                "b3970"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S399",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S397",
+            "source_blocks": [
+                "b3975"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S400",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S397",
+            "source_blocks": [
+                "b3980"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S401",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S400",
+            "source_blocks": [
+                "b3984"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S402",
+            "title": "When ALL of the following criteria are met:",
+            "level": 6,
+            "parent_id": "S400",
+            "source_blocks": [
+                "b3989"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S403",
+            "title": "177 Lu-dotatate (Lutathera \u00ae )",
+            "level": 3,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b4004"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S404",
+            "title": "VI. Usage",
+            "level": 6,
+            "parent_id": "S403",
+            "source_blocks": [
+                "b4018"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S405",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S403",
+            "source_blocks": [
+                "b4023"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S406",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S403",
+            "source_blocks": [
+                "b4043"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S407",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S406",
+            "source_blocks": [
+                "b4074"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S408",
+            "title": "Selective Internal Radiation Therapy (SIRT)",
+            "level": 3,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b4093"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S409",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S408",
+            "source_blocks": [
+                "b4103"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S410",
+            "title": "IV. Treatment target planning",
+            "level": 6,
+            "parent_id": "S409",
+            "source_blocks": [
+                "b4126"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S411",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S408",
+            "source_blocks": [
+                "b4137"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S412",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S411",
+            "source_blocks": [
+                "b4188"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S413",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S408",
+            "source_blocks": [
+                "b4194"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S414",
+            "title": "Pluvicto \u00ae (lutetium Lu 177 vipivotide tetraxetan)",
+            "level": 3,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b4200"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S415",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S414",
+            "source_blocks": [
+                "b4207"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S416",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S415",
+            "source_blocks": [
+                "b4213"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S417",
+            "title": "DISCUSSION",
+            "level": 4,
+            "parent_id": "S414",
+            "source_blocks": [
+                "b4224"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S418",
+            "title": "Xofigo \u00ae (Radium-223)",
+            "level": 3,
+            "parent_id": "S395",
+            "source_blocks": [
+                "b4231"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S419",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S418",
+            "source_blocks": [
+                "b4236"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S420",
+            "title": "POLICY",
+            "level": 6,
+            "parent_id": "S419",
+            "source_blocks": [
+                "b4245"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S421",
+            "title": "DISCUSSION",
+            "level": 6,
+            "parent_id": "S419",
+            "source_blocks": [
+                "b4254"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S422",
+            "title": "III. Contraindications",
+            "level": 6,
+            "parent_id": "S419",
+            "source_blocks": [
+                "b4321"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S423",
+            "title": "IV. Investigational",
+            "level": 6,
+            "parent_id": "S419",
+            "source_blocks": [
+                "b4327"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S424",
+            "title": "References",
+            "level": 4,
+            "parent_id": "S418",
+            "source_blocks": [
+                "b4334"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S425",
+            "title": "Key Updates",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b4431"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S426",
+            "title": "Cigna V1.0.2025 Key Updates: Radiation Oncology Guidelines",
+            "level": 3,
+            "parent_id": "S425",
+            "source_blocks": [
+                "b4432"
+            ],
+            "visible": true
+        }
+    ]
+}

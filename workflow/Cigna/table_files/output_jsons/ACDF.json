@@ -1,0 +1,144 @@
+[
+    {
+        "page": 29,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCodes (CMM-601)\nCMM.SP.PC.601\nv1.0.2026\nThe inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\nPage 29 of 39\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": "CMM-601: Anterior Cervical Discectomy and Fusion"
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22220",
+                "2": "Osteotomy of spine, including discectomy, anterior approach, single vertebral\nsegment, cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22226",
+                "2": "Osteotomy of spine, including discectomy, anterior approach, single vertebral\nsegment, each additional vertebral segment (List separately in addition to code\nfor primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22548",
+                "2": "Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis),\nwith or without excision of odontoid process",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22551",
+                "2": "Arthrodesis, anterior interbody, including disc space preparation, discectomy,\nosteophytectomy and decompression of spinal cord and/or nerve roots;\ncervical below C2",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22552",
+                "2": "Arthrodesis, anterior interbody, including disc space preparation, discectomy,\nosteophytectomy and decompression of spinal cord and/or nerve roots;\ncervical below C2, each additional interspace (List separately in addition to\ncode for separate procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22554",
+                "2": "Arthrodesis, anterior interbody technique, including minimal discectomy to\nprepare interspace (other than for decompression); cervical below C2",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22585",
+                "2": "Arthrodesis, anterior interbody technique, including minimal discectomy to\nprepare interspace (other than for decompression); each additional interspace\n(List separately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22845",
+                "2": "Anterior instrumentation; 2 to 3 vertebral segments (List separately in addition\nto code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 30,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nPage 30 of 39\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": "CMM-601: Anterior Cervical Discectomy and Fusion"
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22846",
+                "2": "Anterior instrumentation; 4 to 7 vertebral segments (List separately in addition\nto code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22853",
+                "2": "Insertion of interbody biomechanical device(s) (e.g., synthetic cage, mesh)\nwith integral anterior instrumentation for device anchoring (e.g., screws,\nflanges), when performed, to intervertebral disc space in conjunction with\ninterbody arthrodesis, each interspace (List separately in addition to code for\nprimary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22854",
+                "2": "Insertion of intervertebral biomechanical device(s) (e.g., synthetic cage,\nmesh) with integral anterior instrumentation for device anchoring (e.g.,\nscrews, flanges), when performed, to vertebral corpectomy(ies) (vertebral\nbody resection, partial or complete) defect, in conjunction with interbody\narthrodesis, each contiguous defect (List separately in addition to code for\nprimary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22859",
+                "2": "Insertion of intervertebral biomechanical device(s) (e.g., synthetic cage, mesh,\nmethylmethacrylate) to intervertebral disc space or vertebral body defect\nwithout interbody arthrodesis, each contiguous defect (List separately in\naddition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63075",
+                "2": "Discectomy, anterior, with decompression of spinal cord and/or nerve root(s),\nincluding osteophytectomy; cervical, single interspace",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63076",
+                "2": "Discectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; cervical, each additional interspace (List\nseparately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63081",
+                "2": "Vertebral corpectomy (vertebral body resection), partial or complete, anterior\napproach with decompression of spinal cord and/or nerve roots(s); cervical,\nsingle segment",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63082",
+                "2": "Vertebral corpectomy (vertebral body resection), partial or complete, anterior\napproach with decompression of spinal cord and/or nerve roots(s); cervical,\nsingle segment; cervical, each additional segment (List separately in addition\nto code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    }
+]

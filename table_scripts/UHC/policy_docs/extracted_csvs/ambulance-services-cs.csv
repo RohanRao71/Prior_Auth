@@ -1,0 +1,96 @@
+page,table,row,column_0,column_1
+1,1,0,Commercial Policy,
+1,1,1,"Ambulance Services 
+•",
+1,1,2,,
+1,2,0,State,Policy/Guideline
+1,2,1,Idaho,Ambulance Services (for Idaho Only)
+1,2,2,Indiana,None
+1,2,3,Kansas,Ambulance Services (for Kansas Only)
+1,2,4,Kentucky,Ambulance Services (for Kentucky Only)
+1,2,5,Nebraska,Ambulance Services (for Nebraska Only)
+1,2,6,New Jersey,Ambulance Services (for New Jersey Only)
+1,2,7,New Mexico,Ambulance Services (for New Mexico Only)
+1,2,8,North Carolina,Ambulance Services (for North Carolina Only)
+1,2,9,Ohio,Ambulance Services (for Ohio Only)
+1,2,10,Pennsylvania,Ambulance Services (for Pennsylvania Only)
+1,2,11,Tennessee,Ambulance Services (for Tennessee Only)
+4,3,0,Modifier,Location
+4,3,1,"Ambulance Modifiers 
+Ambulance claims are billed with two of the following modifiers. The first modifier indicates the place of origin, and the 
+second modifier indicates the destination. *Exception: QL must be billed in place of the origin/destination combination.",
+4,3,2,D,Diagnostic or therapeutic site other than p or H when these are used as origin codes
+4,3,3,E,"Residential, domiciliary, custodial facility (other than 1819 facility)"
+4,3,4,G,Hospital-based ESRD facility
+4,3,5,H,Hospital
+4,3,6,I,"Site of transfer (e.g., airport or helicopter pad) between modes of ambulance transport"
+4,3,7,J,Freestanding ESRD facility
+4,3,8,N,Skilled nursing facility
+4,3,9,P,Physician’s office
+4,3,10,QL*,Patient pronounced dead after ambulance called
+4,3,11,R,Residence
+4,3,12,S,Scene of accident or acute event
+4,3,13,X,"Intermediate stop at physician’s office on way to hospital (destination code only)  
+Note: Modifier X can only be used as a destination code in the second position of a modifier."
+4,4,0,HCPCS Code,Description
+4,4,1,Air Ambulance (Also refer to Air Ambulance Revenue Code 0545 below),
+4,4,2,A0430,"Ambulance service, conventional air services, transport, one way (fixed wing)"
+4,4,3,A0431,"Ambulance service, conventional air services, transport, one way (rotary wing)"
+4,4,4,A0435,"Fixed wing air mileage, per statute mile"
+4,4,5,A0436,"Rotary wing air mileage, per statute mile"
+4,4,6,S9960,"Ambulance service, conventional air services, nonemergency transport, one way (fixed wing)"
+4,4,7,S9961,"Ambulance service, conventional air service, nonemergency transport, one way (rotary wing)"
+4,4,8,T2007,"Transportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour 
+increments"
+4,4,9,Ground/Other Ambulance,
+4,4,10,A0140,Nonemergency transport and air travel (private or commercial) intra- or interstate
+4,4,11,A0225,"Ambulance service, neonatal transport, base rate, emergency transport, one way"
+4,4,12,A0380,BLS mileage (per mile)
+4,4,13,A0382,BLS routine disposable supplies
+4,4,14,A0384,"BLS specialized service disposable supplies; defibrillation (used by ALS ambulances and BLS 
+ambulances in jurisdictions where defibrillation is permitted in BLS ambulances)"
+4,4,15,A0390,ALS milage (per mile)
+5,5,0,HCPCS Code,Description
+5,5,1,Ground/Other Ambulance,
+5,5,2,A0392,"ALS specialized service disposable supplies; defibrillation (to be used only in jurisdictions where 
+defibrillation cannot be performed in BLS ambulances)"
+5,5,3,A0394,ALS specialized service disposable supplies; IV drug therapy
+5,5,4,A0396,ALS specialized service disposable supplies; esophageal intubation
+5,5,5,A0398,ALS routine disposable supplies
+5,5,6,A0420,"Ambulance waiting time (ALS or BLS), one-half (1/2) hour increments"
+5,5,7,A0422,"Ambulance (ALS or BLS) oxygen and oxygen supplies, life sustaining situation"
+5,5,8,A0424,"Extra ambulance attendant, ground (ALS or BLS) or air (fixed or rotary winged); (requires medical 
+review)"
+5,5,9,A0425,"Ground mileage, per statute mile"
+5,5,10,A0426,"Ambulance service, advanced life support, nonemergency transport, level 1 (ALS 1)"
+5,5,11,A0427,"Ambulance service, advanced life support, emergency transport, level 1  
+(ALS 1 emergency)"
+5,5,12,A0428,"Ambulance service, basic life support, nonemergency transport (BLS)"
+5,5,13,A0429,"Ambulance service, basic life support, emergency transport (BLS, emergency)"
+5,5,14,A0432,"Paramedic intercept (PI), rural area, transport furnished by a volunteer ambulance company which 
+is prohibited by state law from billing third-party payers"
+5,5,15,A0433,"Advanced life support, level 2 (ALS 2)"
+5,5,16,A0434,Specialty care transport (SCT)
+5,5,17,A0998,"Ambulance response and treatment, no transport"
+5,5,18,S0207,"Paramedic intercept, nonhospital based ALS service (nonvoluntary), nontransport"
+5,5,19,S0208,"Paramedic intercept, hospital-based ALS service (nonvoluntary), nontransport"
+5,6,0,Revenue Code,Description
+5,6,1,0540,Ambulance-General Classification
+5,6,2,0541,Ambulance-Supplies
+5,6,3,0542,Ambulance-Medical Transport
+5,6,4,0543,Ambulance-Heart Mobile
+5,6,5,0544,Ambulance-Oxygen
+5,6,6,0545,Ambulance-Air Ambulance
+5,6,7,0546,Ambulance-Neonatal Ambulance Services
+5,6,8,0547,Ambulance-Pharmacy
+5,6,9,0548,Ambulance-EKG Transmission
+5,6,10,0549,Ambulance-Other Ambulance
+12,7,0,Date,Summary of Changes
+12,7,1,06/01/2026,"Definitions 
+ 
+Added definition of “Independent Freestanding Emergency Department” 
+Supporting Information 
+ 
+Updated Clinical Evidence and References sections to reflect the most current information 
+ 
+Archived previous policy version CS003.S"

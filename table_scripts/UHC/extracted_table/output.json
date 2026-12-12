@@ -1,0 +1,1167 @@
+{
+    "23470": {
+        "cpt": "23470",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "23472": {
+        "cpt": "23472",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "23473": {
+        "cpt": "23473",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "23474": {
+        "cpt": "23474",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "24360": {
+        "cpt": "24360",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "24361": {
+        "cpt": "24361",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "24362": {
+        "cpt": "24362",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "24363": {
+        "cpt": "24363",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "24365": {
+        "cpt": "24365",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "25441": {
+        "cpt": "25441",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "25442": {
+        "cpt": "25442",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "25443": {
+        "cpt": "25443",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "25444": {
+        "cpt": "25444",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "25446": {
+        "cpt": "25446",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27120": {
+        "cpt": "27120",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27125": {
+        "cpt": "27125",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27130": {
+        "cpt": "27130",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27132": {
+        "cpt": "27132",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27134": {
+        "cpt": "27134",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27137": {
+        "cpt": "27137",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27138": {
+        "cpt": "27138",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27437": {
+        "cpt": "27437",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27438": {
+        "cpt": "27438",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27440": {
+        "cpt": "27440",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27441": {
+        "cpt": "27441",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27442": {
+        "cpt": "27442",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27443": {
+        "cpt": "27443",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27446": {
+        "cpt": "27446",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27447": {
+        "cpt": "27447",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27486": {
+        "cpt": "27486",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27487": {
+        "cpt": "27487",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "27702": {
+        "cpt": "27702",
+        "procedure": "Arthroplasty",
+        "pa_requirement": "Prior authorization required."
+    },
+    "Prior authorization is required for all states.": {
+        "cpt": "Prior authorization is required for all states.",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "null": {
+        "cpt": null,
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "29826": {
+        "cpt": "29826",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29843": {
+        "cpt": "29843",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29871": {
+        "cpt": "29871",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "Prior authorization is required for all states. In addition, site of service will be reviewed as part of the prior authorization process for the following codes except in Alaska, Guam, Illinois, Massachusetts, Puerto Rico, Rhode Island, Texas, Utah, the Virgin Islands and Wisconsin.": {
+        "cpt": "Prior authorization is required for all states. In addition, site of service will be reviewed as part of the prior authorization process for the following codes except in Alaska, Guam, Illinois, Massachusetts, Puerto Rico, Rhode Island, Texas, Utah, the Virgin Islands and Wisconsin.",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29806": {
+        "cpt": "29806",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29807": {
+        "cpt": "29807",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29819": {
+        "cpt": "29819",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29820": {
+        "cpt": "29820",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29821": {
+        "cpt": "29821",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29822": {
+        "cpt": "29822",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29823": {
+        "cpt": "29823",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29824": {
+        "cpt": "29824",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29825": {
+        "cpt": "29825",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29827": {
+        "cpt": "29827",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29828": {
+        "cpt": "29828",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29834": {
+        "cpt": "29834",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29835": {
+        "cpt": "29835",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29836": {
+        "cpt": "29836",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29837": {
+        "cpt": "29837",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29838": {
+        "cpt": "29838",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29844": {
+        "cpt": "29844",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29845": {
+        "cpt": "29845",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29846": {
+        "cpt": "29846",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29847": {
+        "cpt": "29847",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29848": {
+        "cpt": "29848",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29861": {
+        "cpt": "29861",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29862": {
+        "cpt": "29862",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29863": {
+        "cpt": "29863",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29870": {
+        "cpt": "29870",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29873": {
+        "cpt": "29873",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29874": {
+        "cpt": "29874",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29875": {
+        "cpt": "29875",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29876": {
+        "cpt": "29876",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29877": {
+        "cpt": "29877",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29879": {
+        "cpt": "29879",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29880": {
+        "cpt": "29880",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29881": {
+        "cpt": "29881",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29882": {
+        "cpt": "29882",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29883": {
+        "cpt": "29883",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29884": {
+        "cpt": "29884",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29885": {
+        "cpt": "29885",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29886": {
+        "cpt": "29886",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29887": {
+        "cpt": "29887",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29888": {
+        "cpt": "29888",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29889": {
+        "cpt": "29889",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29891": {
+        "cpt": "29891",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29892": {
+        "cpt": "29892",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29893": {
+        "cpt": "29893",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29894": {
+        "cpt": "29894",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29895": {
+        "cpt": "29895",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29897": {
+        "cpt": "29897",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29898": {
+        "cpt": "29898",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29899": {
+        "cpt": "29899",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29914": {
+        "cpt": "29914",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29915": {
+        "cpt": "29915",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "29916": {
+        "cpt": "29916",
+        "procedure": "Arthroscopy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "43644": {
+        "cpt": "43644",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43645": {
+        "cpt": "43645",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43659": {
+        "cpt": "43659",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43770": {
+        "cpt": "43770",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43771": {
+        "cpt": "43771",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43772": {
+        "cpt": "43772",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43773": {
+        "cpt": "43773",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43774": {
+        "cpt": "43774",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43775": {
+        "cpt": "43775",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43842": {
+        "cpt": "43842",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43843": {
+        "cpt": "43843",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43845": {
+        "cpt": "43845",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43846": {
+        "cpt": "43846",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43847": {
+        "cpt": "43847",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43848": {
+        "cpt": "43848",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43860*": {
+        "cpt": "43860*",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43865*": {
+        "cpt": "43865*",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43886": {
+        "cpt": "43886",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43887": {
+        "cpt": "43887",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "43888": {
+        "cpt": "43888",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "*Notification/prior authorization required for the following diagnosis codes: E66.01, E66.09, E66.1-E66.3, E66.8, E66.9, Z68.1, Z68.20 - Z68.22, Z68.30-Z68.39, Z68.41- Z68.45": {
+        "cpt": "*Notification/prior authorization required for the following diagnosis codes: E66.01, E66.09, E66.1-E66.3, E66.8, E66.9, Z68.1, Z68.20 - Z68.22, Z68.30-Z68.39, Z68.41- Z68.45",
+        "procedure": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices",
+        "pa_requirement": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren\u2019t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+    },
+    "For specific codes requiring prior authorization, please call the number on the member\u2019s health plan ID card to refer for mental health and substance abuse/substance services.": {
+        "cpt": "For specific codes requiring prior authorization, please call the number on the member\u2019s health plan ID card to refer for mental health and substance abuse/substance services.",
+        "procedure": "Behavioral health services",
+        "pa_requirement": "Many of our benefit plans only provide coverage for behavioral health services through a designated behavioral health network."
+    },
+    "20974": {
+        "cpt": "20974",
+        "procedure": "Bone growth stimulator\nElectronic stimulation or ultrasound to heal fractures",
+        "pa_requirement": "Prior authorization required"
+    },
+    "20975": {
+        "cpt": "20975",
+        "procedure": "Bone growth stimulator\nElectronic stimulation or ultrasound to heal fractures",
+        "pa_requirement": "Prior authorization required"
+    },
+    "20979": {
+        "cpt": "20979",
+        "procedure": "Bone growth stimulator\nElectronic stimulation or ultrasound to heal fractures",
+        "pa_requirement": "Prior authorization required"
+    },
+    "15771": {
+        "cpt": "15771",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19300": {
+        "cpt": "19300",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19316": {
+        "cpt": "19316",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19318": {
+        "cpt": "19318",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19325": {
+        "cpt": "19325",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19328": {
+        "cpt": "19328",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19330": {
+        "cpt": "19330",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19340": {
+        "cpt": "19340",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19342": {
+        "cpt": "19342",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19350": {
+        "cpt": "19350",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19357": {
+        "cpt": "19357",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19361": {
+        "cpt": "19361",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19364": {
+        "cpt": "19364",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19367": {
+        "cpt": "19367",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19368": {
+        "cpt": "19368",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19369": {
+        "cpt": "19369",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19370": {
+        "cpt": "19370",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19371": {
+        "cpt": "19371",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "19396": {
+        "cpt": "19396",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "L8600": {
+        "cpt": "L8600",
+        "procedure": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy",
+        "pa_requirement": "Prior authorization required."
+    },
+    "C50.422": {
+        "cpt": "C50.422",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.429": {
+        "cpt": "C50.429",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.521": {
+        "cpt": "C50.521",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.522": {
+        "cpt": "C50.522",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.529": {
+        "cpt": "C50.529",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.621": {
+        "cpt": "C50.621",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.622": {
+        "cpt": "C50.622",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.629": {
+        "cpt": "C50.629",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.821": {
+        "cpt": "C50.821",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.822": {
+        "cpt": "C50.822",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.829": {
+        "cpt": "C50.829",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.921": {
+        "cpt": "C50.921",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.922": {
+        "cpt": "C50.922",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C50.929": {
+        "cpt": "C50.929",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "C79.81": {
+        "cpt": "C79.81",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.90": {
+        "cpt": "D05.90",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.00": {
+        "cpt": "D05.00",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.01": {
+        "cpt": "D05.01",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.02": {
+        "cpt": "D05.02",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.10": {
+        "cpt": "D05.10",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.11": {
+        "cpt": "D05.11",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.12": {
+        "cpt": "D05.12",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.80": {
+        "cpt": "D05.80",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.81": {
+        "cpt": "D05.81",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.82": {
+        "cpt": "D05.82",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.91": {
+        "cpt": "D05.91",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "D05.92": {
+        "cpt": "D05.92",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z85.3": {
+        "cpt": "Z85.3",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z90.10": {
+        "cpt": "Z90.10",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z90.11": {
+        "cpt": "Z90.11",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z90.12": {
+        "cpt": "Z90.12",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z90.13": {
+        "cpt": "Z90.13",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Z42.1": {
+        "cpt": "Z42.1",
+        "procedure": "Breast reconstruction (non-mastectomy)",
+        "pa_requirement": null
+    },
+    "Q5136": {
+        "cpt": "Q5136",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Q5157": {
+        "cpt": "Q5157",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Q5158": {
+        "cpt": "Q5158",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Q5159": {
+        "cpt": "Q5159",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Anti-Emetics that require prior authorization:": {
+        "cpt": "Anti-Emetics that require prior authorization:",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Akynzeo (palonosetron/fosnetupitant)\nJ1454": {
+        "cpt": "Akynzeo (palonosetron/fosnetupitant)\nJ1454",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "J2469": {
+        "cpt": "J2469",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Emend (fosaprepitant)\nJ1453 J1456": {
+        "cpt": "Emend (fosaprepitant)\nJ1453 J1456",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Sustol (granisetron extended release)\nJ1627": {
+        "cpt": "Sustol (granisetron extended release)\nJ1627",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Bone-modifying agent that requires prior authorization:": {
+        "cpt": "Bone-modifying agent that requires prior authorization:",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Denosumab (Prolia, Xgeva)\nJ0897": {
+        "cpt": "Denosumab (Prolia, Xgeva)\nJ0897",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Erythropoiesis-Stimulating Agents": {
+        "cpt": "Erythropoiesis-Stimulating Agents",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Epoetin Alfa\nJ0885": {
+        "cpt": "Epoetin Alfa\nJ0885",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Injectable colony-stimulating factor drugs that require prior authorization:": {
+        "cpt": "Injectable colony-stimulating factor drugs that require prior authorization:",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Eflapegrastim-xnst (Rolvedon)\nJ1449": {
+        "cpt": "Eflapegrastim-xnst (Rolvedon)\nJ1449",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Filgrastim (Neupogen)\nJ1442*": {
+        "cpt": "Filgrastim (Neupogen)\nJ1442*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Filgrastim-aafi (Nivestym)\nQ5110*": {
+        "cpt": "Filgrastim-aafi (Nivestym)\nQ5110*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Filgrastim-ayow (Releuko)\nQ5125*": {
+        "cpt": "Filgrastim-ayow (Releuko)\nQ5125*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Filgrastim-sndz (Zarxio)\nQ5101*": {
+        "cpt": "Filgrastim-sndz (Zarxio)\nQ5101*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Filgrasatim-txid (Nypozi)\nQ5148": {
+        "cpt": "Filgrasatim-txid (Nypozi)\nQ5148",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Pegfilgrastim (Neulasta)\nJ2506*": {
+        "cpt": "Pegfilgrastim (Neulasta)\nJ2506*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Pegfilgrastim-apgf (Nyvepria)\nQ5122*": {
+        "cpt": "Pegfilgrastim-apgf (Nyvepria)\nQ5122*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Pegfilgrastim-bmez (Ziextenzo)\nQ5120*": {
+        "cpt": "Pegfilgrastim-bmez (Ziextenzo)\nQ5120*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Pegfilgrastim-cbqv (UDENYCA)\nQ5111*": {
+        "cpt": "Pegfilgrastim-cbqv (UDENYCA)\nQ5111*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Pegfilgrastim-jmdb (Fulphila)\nQ5108*": {
+        "cpt": "Pegfilgrastim-jmdb (Fulphila)\nQ5108*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Sargramostim (Leukine)\nJ2820": {
+        "cpt": "Sargramostim (Leukine)\nJ2820",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Tbo-filgrastim (Granix)\nJ1447*": {
+        "cpt": "Tbo-filgrastim (Granix)\nJ1447*",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Trilaciclib (Cosela)\nJ1448": {
+        "cpt": "Trilaciclib (Cosela)\nJ1448",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Medical Benefit Therapeutic Equivalent Medications1": {
+        "cpt": "Medical Benefit Therapeutic Equivalent Medications1",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Cinvanti (aprepitant)\nJ0185": {
+        "cpt": "Cinvanti (aprepitant)\nJ0185",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Focinvez (fosaprepitant)\nJ1434": {
+        "cpt": "Focinvez (fosaprepitant)\nJ1434",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Posfrea (Palonosetron, avyxa)\nJ2468": {
+        "cpt": "Posfrea (Palonosetron, avyxa)\nJ2468",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "Please submit prior authorization requests online using the Prior Authorization and Notification tool on the Provider Portal. Go to UHCprovider.com and log in by clicking Sign In at the top-right corner. Or, you can call 888-397-8129.": {
+        "cpt": "Please submit prior authorization requests online using the Prior Authorization and Notification tool on the Provider Portal. Go to UHCprovider.com and log in by clicking Sign In at the top-right corner. Or, you can call 888-397-8129.",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "1 Some members may not have coverage for these drugs.": {
+        "cpt": "1 Some members may not have coverage for these drugs.",
+        "procedure": "Cancer supportive care",
+        "pa_requirement": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+    },
+    "For prior authorization, please submit requests online using the UnitedHealthcare Provider Portal. Or, you can call 866-889-8054.": {
+        "cpt": "For prior authorization, please submit requests online using the UnitedHealthcare Provider Portal. Or, you can call 866-889-8054.",
+        "procedure": "Cardiology",
+        "pa_requirement": "Prior authorization required for participating physicians for outpatient and office-based diagnostic catheterizations, echocardiograms, electrophysiology implants and stress echocardiograms prior to performance."
+    },
+    "For more details and the CPT codes that require prior authorization, please visit Cardiology Prior Authorization and Notification > Commercial.": {
+        "cpt": "For more details and the CPT codes that require prior authorization, please visit Cardiology Prior Authorization and Notification > Commercial.",
+        "procedure": "Cardiology",
+        "pa_requirement": "Prior authorization required for participating physicians for outpatient and office-based diagnostic catheterizations, echocardiograms, electrophysiology implants and stress echocardiograms prior to performance."
+    },
+    "Cardiology": {
+        "cpt": "Cardiology",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "33285": {
+        "cpt": "33285",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37254": {
+        "cpt": "37254",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37256 *": {
+        "cpt": "37256 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37258 *": {
+        "cpt": "37258 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37260 *": {
+        "cpt": "37260 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37263 *": {
+        "cpt": "37263 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37265 *": {
+        "cpt": "37265 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37267 *": {
+        "cpt": "37267 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37269 *": {
+        "cpt": "37269 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37271 *": {
+        "cpt": "37271 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37273 *": {
+        "cpt": "37273 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37275 *": {
+        "cpt": "37275 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37277 *": {
+        "cpt": "37277 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37280 *": {
+        "cpt": "37280 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37282 *": {
+        "cpt": "37282 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37284 *": {
+        "cpt": "37284 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37286 *": {
+        "cpt": "37286 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37288 *": {
+        "cpt": "37288 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37290 *": {
+        "cpt": "37290 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37292 *": {
+        "cpt": "37292 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37294 *": {
+        "cpt": "37294 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37296 *": {
+        "cpt": "37296 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "37298 *": {
+        "cpt": "37298 *",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "93580**": {
+        "cpt": "93580**",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "93653 0570T": {
+        "cpt": "93653 0570T",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "93656": {
+        "cpt": "93656",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "E0616": {
+        "cpt": "E0616",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    },
+    "0569T": {
+        "cpt": "0569T",
+        "procedure": "Cardiovascular",
+        "pa_requirement": "Prior authorization required"
+    }
+}

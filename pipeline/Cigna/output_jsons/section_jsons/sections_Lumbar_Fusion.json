@@ -1,0 +1,619 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Lumbar_Fusion.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "CMM-609: Lumbar Fusion (Arthrodesis)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b3"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "Table of Contents",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "CMM-609.1: General Guidelines",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "CMM-609.1: General Guidelines..................................................................................... 4",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "CMM-609.1: General Guidelines",
+            "level": 3,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Application of Guideline",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b11"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Urgent/Emergent Indications/Conditions",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Health Equity Considerations",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "CMM-609.2: Osteotomy",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b30"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b31"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Posterior Column Osteotomy (PCO)",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b33"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Three-Column Osteotomy",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b42"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "CMM-609.2: Osteotomy",
+            "level": 3,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b48"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "CMM-609.3: Pediatric Spinal Deformity",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b53"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b54"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "CMM-609.3: Pediatric Spinal Deformity",
+            "level": 2,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b56"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "Pediatric Lumbar Fusion",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b58"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "Pediatric Osteotomy",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b65"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b69"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+            "level": 2,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "Actual Instability",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b83"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "Anticipated Iatrogenic Instability",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b104"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Adult Symptomatic Degenerative Spinal Deformity",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b114"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "Initial Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b130"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "Recurrent Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b141"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "Second or Greater Recurrent Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b157"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b166"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "Degenerative Spondylolisthesis without Spondylolysis",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "Spondylolisthesis with Spondylolysis (e.g., Isthmic Spondylolisthesis)",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b182"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "Discogenic Lower Back Pain/Degenerative Disc Disease",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "Adult Symptomatic Degenerative Spinal Deformity",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b215"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S36",
+            "title": "CMM-609.6: Adjacent Segment Disease",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b236"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S37",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b237"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S38",
+            "title": "CMM-609.6: Adjacent Segment Disease",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b239"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S39",
+            "title": "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b248"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S40",
+            "title": "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+            "level": 3,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b253"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S41",
+            "title": "Failed Lumbar Disc Arthroplasty Implant",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b257"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S42",
+            "title": "Evidence of Neural Structure Compression",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b259"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S43",
+            "title": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b267"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S44",
+            "title": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b277"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S45",
+            "title": "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+            "level": 6,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b281"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S46",
+            "title": "Symptomatic Pseudoarthrosis",
+            "level": 6,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b283"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S47",
+            "title": "CMM-609.9: Non-Indications",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b301"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S48",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b302"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S49",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b308"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S50",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b311"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S51",
+            "title": "CMM-609.9: Non-Indications",
+            "level": 3,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b325"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S52",
+            "title": "Codes (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b330"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S53",
+            "title": "Codes (CMM-609)",
+            "level": 3,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b340"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S54",
+            "title": "Evidence Discussion (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b349"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S55",
+            "title": "Evidence Discussion (CMM-609)",
+            "level": 3,
+            "parent_id": "S54",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S56",
+            "title": "Lumbar Fusion (Arthrodesis)",
+            "level": 6,
+            "parent_id": "S55",
+            "source_blocks": [
+                "b354"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S57",
+            "title": "References (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S58",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b362"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S59",
+            "title": "References (CMM-609)................................................................................................. 40",
+            "level": 6,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b363"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S60",
+            "title": "References (CMM-609)",
+            "level": 3,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b371"
+            ],
+            "visible": true
+        }
+    ]
+}

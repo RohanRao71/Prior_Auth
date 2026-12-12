@@ -1,0 +1,20 @@
+,case_id,payer,cpt,condition,test_case_type,expected_result,system_result
+0,C1,Cigna,63081,Cervical vertebral-body pathology at C5 with severe vertebral-body collapse and neural compression,All Criteria Met,MET,MET
+1,C2,Cigna,63081,Cervical vertebral-body pathology at C6,One Criterion Not Met,NOT MET,NOT MET
+2,C3,Cigna,63081,Cervical vertebral-body pathology at C5,Information Missing,UNKNOWN,UNKNOWN
+3,C4,Cigna,63081,Cervical foraminal stenosis caused by osteophyte,Wrong Condition / Non-qualifying Procedure,NOT MET,NOT MET
+4,C5,Cigna,63081,Cervical vertebral-body pathology at C6,Boundary Condition - Exactly at Threshold,MET,UNKNOWN
+5,C6,Cigna,63081,Cervical vertebral-body pathology at C6,Boundary Condition - Just Below Threshold,NOT MET,NOT MET
+6,C7,Cigna,63081,Cervical vertebral osteomyelitis with vertebral-body destruction,Exception / Alternative Indication,MET,MET
+7,C8,Cigna,63081,Traumatic cervical vertebral-body fracture,Exception / Alternative Indication,MET,MET
+8,C9,Cigna,63081,Cervical radiculopathy at C6-C7,All Criteria Met - Radiculopathy Pathway,MET,UNKNOWN
+9,C10,Cigna,63081,Cervical radiculopathy at C5-C6,One Criterion Not Met - Radiculopathy,NOT MET,NOT MET
+10,C11,Cigna,63081,Cervical radiculopathy,Missing Document,UNKNOWN,UNKNOWN
+11,C12,Cigna,63081,Cervical myelopathy due to cervical spinal cord compression,All Criteria Met - Myelopathy Pathway,MET,UNKNOWN
+12,C13,Cigna,63081,Cervical radiculopathy,Conflicting Evidence,CONFLICT/REVIEW,CONFLICT/REVIEW
+13,C14,Cigna,63081,Cervical radiculopathy at C5-C6,Boundary Condition - Exactly 6 Weeks,MET,UNKNOWN
+14,C15,Cigna,22220,"Fixed cervical kyphotic deformity, C4-C6, chin-on-chest posture",All Criteria Met,MET,UNKNOWN
+15,C16,Cigna,22220,Adjacent segment disease at C6-C7 with right upper extremity radiculopathy; prior C5-C6 ACDF,All Criteria Met,MET,UNKNOWN
+16,C17,Cigna,22220,"Adjacent segment disease at C5-C6 with cervical myelopathy, prior C4-C5 fusion",All Criteria Met,MET,UNKNOWN
+17,C18,Cigna,22220,Adjacent segment disease at C6-C7 with left upper extremity radiculopathy; prior C5-C6 fusion,One Criterion Not Met,NOT MET,NOT MET
+18,C19,Cigna,22220,"Adjacent segment disease at C6-C7 with right upper extremity radiculopathy, prior C5-C6 fusion",One Criterion Not Met,NOT MET,NOT MET

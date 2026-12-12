@@ -1,0 +1,3712 @@
+{
+    "document": {
+        "filename": "ACDF"
+    },
+    "blocks": [
+        {
+            "id": "b1",
+            "page": 1,
+            "content": "CIGNA MEDICAL COVERAGE\nPOLICIES - MUSCULOSKELETAL\nCMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                85.12200164794922,
+                86.48200225830078,
+                526.8779296875,
+                161.83001708984375
+            ]
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "content": "Effective Date: August 04, 2026\n",
+            "bbox": [
+                221.802001953125,
+                162.447998046875,
+                390.1980285644531,
+                178.39599609375
+            ]
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "content": "Instructions for use\n",
+            "bbox": [
+                73.0,
+                274.9739990234375,
+                166.25,
+                288.8340148925781
+            ]
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "content": "The following coverage policy applies to health benefit plans administered by Cigna. Coverage policies\nare intended to provide guidance in interpreting certain standard Cigna benefit plans and are used by\nmedical directors and other health care professionals in making medical necessity and other coverage\ndeterminations. Please note the terms of a customer's particular benefit plan document may differ\nsignificantly from the standard benefit plans upon which these coverage policies are based. For example,\na customer's benefit plan document may contain a specific exclusion related to a topic addressed in a\ncoverage policy.\n",
+            "bbox": [
+                73.0,
+                295.0240173339844,
+                536.849853515625,
+                392.3139953613281
+            ]
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "content": "In the event of a conflict, a customer's benefit plan document always supersedes the information in\nthe coverage policy. In the absence of federal or state coverage mandates, benefits are ultimately\ndetermined by the terms of the applicable benefit plan document. Coverage determinations in each\nspecific instance require consideration of:\n",
+            "bbox": [
+                73.0,
+                399.0240173339844,
+                509.6397705078125,
+                454.3139953613281
+            ]
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "content": "1. The terms of the applicable benefit plan document in effect on the date of service\n",
+            "bbox": [
+                76.00900268554688,
+                456.5240173339844,
+                444.6928405761719,
+                469.8139953613281
+            ]
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "content": "2. Any applicable laws and regulations\n",
+            "bbox": [
+                76.00900268554688,
+                472.0240173339844,
+                246.07298278808594,
+                485.3139953613281
+            ]
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "content": "3. Any relevant collateral source materials including coverage policies\n",
+            "bbox": [
+                76.00900268554688,
+                487.5240173339844,
+                383.8329772949219,
+                500.8139953613281
+            ]
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "content": "4. The specific facts of the particular situation\n",
+            "bbox": [
+                76.00900268554688,
+                503.02398681640625,
+                275.99298095703125,
+                516.31396484375
+            ]
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "content": "Coverage policies relate exclusively to the administration of health benefit plans. Coverage policies are\nnot recommendations for treatment and should never be used as treatment guidelines.\n",
+            "bbox": [
+                73.0,
+                518.5239868164062,
+                526.8497924804688,
+                545.81396484375
+            ]
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "content": "This evidence-based medical coverage policy has been developed by EviCore, Inc. Some information in\nthis coverage policy may not apply to all benefit plans administered by Cigna.\n",
+            "bbox": [
+                73.0,
+                552.5239868164062,
+                532.4297485351562,
+                579.81396484375
+            ]
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "content": "These guidelines include procedures EviCore does not review for Cigna. Please refer to the  Cigna CPT\ncode list  for the current list of high-tech imaging procedures that EviCore reviews for Cigna.\n",
+            "bbox": [
+                73.0,
+                586.4739990234375,
+                533.43994140625,
+                614.333984375
+            ]
+        },
+        {
+            "id": "b13",
+            "page": 1,
+            "content": "CPT\u00ae (Current Procedural Terminology) is a registered trademark of the American Medical Association\n(AMA). CPT\u00ae five-digit codes, nomenclature and other data are copyright 2026 American Medical\nAssociation. All Rights Reserved. No fee schedules, basic units, relative values or related listings are\nincluded in the CPT book. AMA does not directly or indirectly practice medicine or dispense medical\nservices. AMA assumes no liability for the data contained herein or not contained herein.\n",
+            "bbox": [
+                73.0,
+                620.236572265625,
+                526.1998291015625,
+                689.81396484375
+            ]
+        },
+        {
+            "id": "b14",
+            "page": 1,
+            "content": "\u00a9 Copyright 2026 EviCore healthcare\n",
+            "bbox": [
+                73.0,
+                696.5239868164062,
+                238.69000244140625,
+                709.81396484375
+            ]
+        },
+        {
+            "id": "b15",
+            "page": 2,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b16",
+            "page": 2,
+            "content": "Table of Contents\n",
+            "bbox": [
+                210.87600708007812,
+                100.69598388671875,
+                397.5240173339844,
+                132.59197998046875
+            ]
+        },
+        {
+            "id": "b17",
+            "page": 2,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                148.0479736328125,
+                538.8379516601562,
+                163.9959716796875
+            ]
+        },
+        {
+            "id": "b18",
+            "page": 2,
+            "content": "CMM-601.1: General Guidelines.................................................................................... 3\nCMM-601.2: Osteotomy.................................................................................................. 6\nCMM-601.3: Anterior Cervical Discectomy...................................................................8\nCMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF).......10\nCMM-601.5: Anterior Cervical Corpectomy................................................................13\nCMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the\n",
+            "bbox": [
+                69.79998779296875,
+                171.88800048828125,
+                539.3709716796875,
+                260.5199890136719
+            ]
+        },
+        {
+            "id": "b19",
+            "page": 2,
+            "content": "Same Level................................................................................................................ 15\nCMM-601.7: Adjacent Segment Disease.....................................................................19\nCMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery............... 22\nCMM-601.9: Non-Indications........................................................................................26\nCodes (CMM-601)..........................................................................................................28\nEvidence Discussion (CMM-601).................................................................................31\nReferences (CMM-601)..................................................................................................33\n",
+            "bbox": [
+                69.79998779296875,
+                258.28802490234375,
+                538.9979858398438,
+                361.32000732421875
+            ]
+        },
+        {
+            "id": "b20",
+            "page": 2,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 2 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b21",
+            "page": 3,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b22",
+            "page": 3,
+            "content": "CMM-601.1:\nGeneral Guidelines\n",
+            "bbox": [
+                133.0800018310547,
+                152.4259796142578,
+                475.3199462890625,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b23",
+            "page": 3,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b24",
+            "page": 3,
+            "content": "General Guidelines..........................................................................................................4\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b25",
+            "page": 3,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b26",
+            "page": 3,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 3 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b27",
+            "page": 4,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b28",
+            "page": 4,
+            "content": "General Guidelines\n",
+            "bbox": [
+                320.5039978027344,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b29",
+            "page": 4,
+            "content": "CMM.SP.GG.601.1\n",
+            "bbox": [
+                420.3079833984375,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b30",
+            "page": 4,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.6479797363281,
+                141.18798828125,
+                538.9999389648438,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b31",
+            "page": 4,
+            "content": "Application of Guideline\n\u2022\nThe determination of medical necessity for the performance of anterior cervical\ndiscectomy with fusion/corpectomy (with or without osteotomy) is always made on a\ncase-by-case basis.\n\u2022\nFor additional timing and documentation requirements, see CMM-600.1: Prior\nAuthorization Requirements.\n",
+            "bbox": [
+                69.39999389648438,
+                170.5880126953125,
+                527.4650268554688,
+                262.2200012207031
+            ]
+        },
+        {
+            "id": "b32",
+            "page": 4,
+            "content": "Urgent/Emergent Indications/Conditions\n\u2022\nThe presence of urgent/emergent indications/conditions warrants definitive surgical\ntreatment. Imaging findings noted in the applicable procedure section(s) are\nrequired.\n\u25e6\nThe following criteria are NOT required for confirmed urgent/emergent conditions:\n\u25aa\nplain x-rays of the cervical spine\n\u25aa\nprovider-directed non-surgical management\n\u25aa\nabsence of unmanaged significant mental and/or behavioral health disorders\n(e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid\nand alcohol use disorders)\n\u25aa\nproof of smoking cessation\n\u25aa\ntime frame for repeat procedure\n\u2022\nUrgent/emergent conditions for anterior cervical fusion with discectomy/corpectomy\ninclude ANY of the following:\n\u25e6\nacute/unstable traumatic spinal fractures or dislocations with neural compression\n\u25e6\ncentral cord syndrome\n\u25e6\nmyelopathy or cord signal changes on MRI due to cord compression\n\u25e6\nprogressive neurological deficit documented on two separate physical exams\n\u25e6\nneurocompressive pathology with ANY of the following:\n\u25aa\nmotor weakness of grade 3/5 or less of specified muscle(s)\n\u25aa\nrapidly progressive symptoms of motor loss\n\u25aa\nbowel incontinence\n\u25aa\nbladder incontinence/retention\n\u25e6\noccipitocervical or atlantoaxial (C1-C2) instability (non-traumatic) due to ANY of the\nfollowing\n\u25aa\nrheumatoid arthritis\n\u25aa\ncongenital abnormality of occipitocervical/C1-C2 vertebrae\n",
+            "bbox": [
+                69.39999389648438,
+                274.9880065917969,
+                538.2899780273438,
+                695.3958740234375
+            ]
+        },
+        {
+            "id": "b33",
+            "page": 4,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b34",
+            "page": 4,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 4 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b35",
+            "page": 5,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b36",
+            "page": 5,
+            "content": "\u25aa\nOs odontoideum\n\u25e6\nplain x-rays show instability and include EITHER of the following findings:\n\u25aa\nsubluxation or translation >3.5mm on static lateral or dynamic flexion/extension\nviews\n\u25aa\nsagittal plane angulation >11\u00b0 between adjacent spinal segments on static or\ndynamic flexion/extension lateral views\n\u25e6\nepidural hematoma\n\u25e6\ninfection (e.g., discitis, epidural abscess, osteomyelitis)\n\u25e6\nneoplasms of the spine\n\u25e6\nprimary or metastatic neoplastic disease causing pathologic fracture, cord\ncompression, or instability\n\u25e6\na condition otherwise meeting criteria listed in the applicable procedure section(s)\nwith documentation of severe debilitating pain and/or dysfunction to the point of\nbeing incapacitated\n",
+            "bbox": [
+                83.572998046875,
+                85.64801025390625,
+                530.8510131835938,
+                300.7962646484375
+            ]
+        },
+        {
+            "id": "b37",
+            "page": 5,
+            "content": "Health Equity Considerations\n",
+            "bbox": [
+                69.4000015258789,
+                314.1882629394531,
+                236.58404541015625,
+                330.82025146484375
+            ]
+        },
+        {
+            "id": "b38",
+            "page": 5,
+            "content": "Health equity is the highest level of health for all individuals; health inequity is the\navoidable difference in health status or distribution of health resources due to the social\nconditions in which individuals are born, grow, live, work, and age. Social determinants\nof health are the conditions in the environment that affect a wide range of health,\nfunctioning, and quality of life outcomes and risks. Examples include the following:\nsafe housing, transportation, and neighborhoods; racism, discrimination, and violence;\neducation, job opportunities, and income; access to nutritious foods and physical activity\nopportunities; access to clean air and water; and language and literacy skills.\n",
+            "bbox": [
+                69.4000015258789,
+                335.8482666015625,
+                536.679931640625,
+                452.5962219238281
+            ]
+        },
+        {
+            "id": "b39",
+            "page": 5,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b40",
+            "page": 5,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 5 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b41",
+            "page": 6,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b42",
+            "page": 6,
+            "content": "CMM-601.2: Osteotomy\n",
+            "bbox": [
+                92.04000091552734,
+                152.4259796142578,
+                516.35986328125,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b43",
+            "page": 6,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                223.31402587890625,
+                538.8379516601562,
+                239.26202392578125
+            ]
+        },
+        {
+            "id": "b44",
+            "page": 6,
+            "content": "Anterior Osteotomy or Vertebral Column Resection....................................................... 7\n",
+            "bbox": [
+                69.39999389648438,
+                261.2139892578125,
+                533.9979248046875,
+                277.16204833984375
+            ]
+        },
+        {
+            "id": "b45",
+            "page": 6,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b46",
+            "page": 6,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 6 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b47",
+            "page": 7,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b48",
+            "page": 7,
+            "content": "Anterior Osteotomy or Vertebral Column\n",
+            "bbox": [
+                78.00800323486328,
+                83.77599334716797,
+                539.0001220703125,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b49",
+            "page": 7,
+            "content": "Resection\n",
+            "bbox": [
+                424.3760070800781,
+                112.57598114013672,
+                539.0,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b50",
+            "page": 7,
+            "content": "CMM.SP.IN.601.2\n",
+            "bbox": [
+                428.0780029296875,
+                152.88600158691406,
+                538.9999389648438,
+                172.29000854492188
+            ]
+        },
+        {
+            "id": "b51",
+            "page": 7,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                169.98797607421875,
+                539.0,
+                186.61996459960938
+            ]
+        },
+        {
+            "id": "b52",
+            "page": 7,
+            "content": "Anterior cervical osteotomy or vertebral column resection (VCR) is considered\nmedically necessary (in addition to fusion) when ALL of the following criteria have\nbeen met:\n",
+            "bbox": [
+                69.39999389648438,
+                191.64794921875,
+                509.3200378417969,
+                236.39599609375
+            ]
+        },
+        {
+            "id": "b53",
+            "page": 7,
+            "content": "\u2022\nPerformed for EITHER of the following:\n\u25e6\ncorrection of fixed cervical kyphotic deformity\n\u25e6\nconverting a cervical kyphotic deformity from fixed to mobile\n\u2022\nCorrection of cervical kyphotic deformity cannot be attained by cervical fusion (with or\nwithout decompression/corpectomy) alone.\n\u2022\nAnterior cervical discectomy and fusion criteria have been met in the applicable\nprocedure-specific section:\n\u25e6\nCMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)\n\u25e6\nCMM-601.5: Anterior Cervical Corpectomy\n\u25e6\nCMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the\nSame Level\n\u25e6\nCMM-601.7: Adjacent Segment Disease\n\u25e6\nCMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery\n",
+            "bbox": [
+                69.39999389648438,
+                242.0479736328125,
+                536.1409301757812,
+                444.91998291015625
+            ]
+        },
+        {
+            "id": "b54",
+            "page": 7,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b55",
+            "page": 7,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 7 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b56",
+            "page": 8,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b57",
+            "page": 8,
+            "content": "CMM-601.3: Anterior\n",
+            "bbox": [
+                118.69999694824219,
+                152.4259796142578,
+                489.6999206542969,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b58",
+            "page": 8,
+            "content": "Cervical Discectomy\n",
+            "bbox": [
+                123.1199951171875,
+                200.4259796142578,
+                485.27996826171875,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b59",
+            "page": 8,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b60",
+            "page": 8,
+            "content": "CMM-601.3: Anterior Cervical Discectomy..................................................................... 9\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979248046875,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b61",
+            "page": 8,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b62",
+            "page": 8,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 8 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b63",
+            "page": 9,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b64",
+            "page": 9,
+            "content": "CMM-601.3: Anterior Cervical\n",
+            "bbox": [
+                205.78399658203125,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b65",
+            "page": 9,
+            "content": "Discectomy\n",
+            "bbox": [
+                404.33599853515625,
+                112.57598114013672,
+                539.0,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b66",
+            "page": 9,
+            "content": "CMM.SP.IN.601.3\n",
+            "bbox": [
+                428.0780029296875,
+                152.88600158691406,
+                538.9999389648438,
+                172.29000854492188
+            ]
+        },
+        {
+            "id": "b67",
+            "page": 9,
+            "content": "v1.0.2026\n\u2022\nAnterior cervical discectomy must be performed with a cervical fusion  due to the\niatrogenic instability/increased disc degeneration of the anterior cervical discectomy\nprocedure.\n\u2022\nAnterior cervical discectomy is considered medically necessary when performed\nwith a cervical fusion\n\u2022\nAnterior cervical discectomy and fusion criteria have been met in the applicable\nprocedure-specific section:\n\u25e6\nCMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)\n\u25e6\nCMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the\nSame Level\n\u25e6\nCMM-601.7: Adjacent Segment Disease\n\u25e6\nCMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery\n",
+            "bbox": [
+                69.39999389648438,
+                169.98797607421875,
+                539.0,
+                369.91998291015625
+            ]
+        },
+        {
+            "id": "b68",
+            "page": 9,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b69",
+            "page": 9,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 9 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b70",
+            "page": 10,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b71",
+            "page": 10,
+            "content": "CMM-601.4: Initial\n",
+            "bbox": [
+                142.0399932861328,
+                152.4259796142578,
+                466.3598937988281,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b72",
+            "page": 10,
+            "content": "Primary Anterior\nCervical Discectomy\n",
+            "bbox": [
+                123.1199951171875,
+                200.4259796142578,
+                485.27996826171875,
+                301.5859680175781
+            ]
+        },
+        {
+            "id": "b73",
+            "page": 10,
+            "content": "and Fusion (ACDF)\n",
+            "bbox": [
+                132.0399932861328,
+                296.42596435546875,
+                476.3600158691406,
+                349.5859680175781
+            ]
+        },
+        {
+            "id": "b74",
+            "page": 10,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                367.3139953613281,
+                538.8379516601562,
+                383.2619934082031
+            ]
+        },
+        {
+            "id": "b75",
+            "page": 10,
+            "content": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF).............11\n",
+            "bbox": [
+                69.39999389648438,
+                405.2139892578125,
+                533.9970092773438,
+                421.1619873046875
+            ]
+        },
+        {
+            "id": "b76",
+            "page": 10,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b77",
+            "page": 10,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 10 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b78",
+            "page": 11,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b79",
+            "page": 11,
+            "content": "CMM-601.4: Initial Primary Anterior\nCervical Discectomy and Fusion (ACDF)\n",
+            "bbox": [
+                80.62400817871094,
+                83.77599334716797,
+                539.0001220703125,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b80",
+            "page": 11,
+            "content": "CMM.SP.IN.601.4\n",
+            "bbox": [
+                428.0780029296875,
+                152.88600158691406,
+                538.9999389648438,
+                172.29000854492188
+            ]
+        },
+        {
+            "id": "b81",
+            "page": 11,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                169.98797607421875,
+                539.0,
+                186.61996459960938
+            ]
+        },
+        {
+            "id": "b82",
+            "page": 11,
+            "content": "Initial primary anterior cervical discectomy and fusion (ACDF) is considered medically\nnecessary when performed for EITHER of the following conditions when ALL of the\nassociated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                191.5880126953125,
+                526.6119384765625,
+                236.39599609375
+            ]
+        },
+        {
+            "id": "b83",
+            "page": 11,
+            "content": "Radiculopathy\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity resulting in\ndisability\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ndermatomal sensory deficit\n\u25e6\nmotor deficit (e.g., biceps, triceps weakness)\n\u25e6\nreflex changes\n\u25e6\nshoulder abduction relief sign\n\u25e6\nnerve root tension sign (e.g., Spurling's maneuver)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity without\nconcordant objective physical exam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPlain x-rays of the cervical spine (including flexion/extension lateral views) have been\nperformed\n\u2022\nMRI/CT shows neural structure compression at the requested level(s) that is\nconcordant with the individual's symptoms and physical exam findings and that is\ncaused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n",
+            "bbox": [
+                69.39999389648438,
+                249.78802490234375,
+                537.0540161132812,
+                695.9959716796875
+            ]
+        },
+        {
+            "id": "b84",
+            "page": 11,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b85",
+            "page": 11,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 11 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b86",
+            "page": 12,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b87",
+            "page": 12,
+            "content": "\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\nas within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                69.39999389648438,
+                85.64801025390625,
+                528.342041015625,
+                267.49627685546875
+            ]
+        },
+        {
+            "id": "b88",
+            "page": 12,
+            "content": "Myelopathy\n\u2022\nSymptoms include ANY of the following:\n\u25e6\nupper/lower extremity weakness, numbness, or pain\n\u25e6\nfine motor dysfunction (buttoning, handwriting, clumsiness of hands)\n\u25e6\ngait disturbance\n\u25e6\nnew-onset bowel or bladder dysfunction\n\u25e6\nfrequent falls\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ngrip and release test\n\u25e6\nataxic gait\n\u25e6\nhyperreflexia\n\u25e6\nHoffmann sign\n\u25e6\nBabinski sign\n\u25e6\ntandem walking test demonstrating ataxia\n\u25e6\ninverted brachial radial reflex\n\u25e6\nincreased muscle tone or spasticity\n\u25e6\nclonus\n\u25e6\nmyelopathic hand\n\u2022\nMRI/CT shows findings that are concordant with the individual's symptoms and\nphysical exam findings and that are caused by EITHER of the following:\n\u25e6\ncervical spinal cord compression\n\u25e6\ncervical spinal stenosis\n",
+            "bbox": [
+                69.39999389648438,
+                280.8882751464844,
+                501.10101318359375,
+                629.2960205078125
+            ]
+        },
+        {
+            "id": "b89",
+            "page": 12,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b90",
+            "page": 12,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 12 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b91",
+            "page": 13,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b92",
+            "page": 13,
+            "content": "CMM-601.5: Anterior\nCervical Corpectomy\n",
+            "bbox": [
+                118.65999603271484,
+                152.4259796142578,
+                489.7399597167969,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b93",
+            "page": 13,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b94",
+            "page": 13,
+            "content": "CMM-601.5: Anterior Cervical Corpectomy...................................................................14\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b95",
+            "page": 13,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b96",
+            "page": 13,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 13 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b97",
+            "page": 14,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b98",
+            "page": 14,
+            "content": "CMM-601.5: Anterior Cervical\n",
+            "bbox": [
+                205.78399658203125,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b99",
+            "page": 14,
+            "content": "Corpectomy\n",
+            "bbox": [
+                399.0559997558594,
+                112.57598114013672,
+                539.0000610351562,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b100",
+            "page": 14,
+            "content": "CMM.SP.IN.601.5\n",
+            "bbox": [
+                428.0780029296875,
+                152.88600158691406,
+                538.9999389648438,
+                172.29000854492188
+            ]
+        },
+        {
+            "id": "b101",
+            "page": 14,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                169.98797607421875,
+                539.0,
+                186.61996459960938
+            ]
+        },
+        {
+            "id": "b102",
+            "page": 14,
+            "content": "Anterior cervical corpectomy with fusion is considered medically necessary and can\nbe performed as an alternative for anterior cervical discectomy and fusion (ACDF) when\nALL of the following criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                191.5880126953125,
+                535.31201171875,
+                236.39599609375
+            ]
+        },
+        {
+            "id": "b103",
+            "page": 14,
+            "content": "\u2022\nComplete corpectomy or partial corpectomy (i.e., removal of at least one-half of the\nvertebral body [not for resection of osteophytes alone]) is performed for ANY of the\nfollowing:\n\u25e6\ninfection\n\u25e6\ntrauma\n\u25e6\ntumor\n\u25e6\ncompression at or behind the level of the vertebral body\n\u2022\nAnterior cervical corpectomy must be performed with a cervical fusion due to the\niatrogenic instability of the corpectomy procedure.\n\u2022\nAnterior cervical discectomy and fusion criteria have been met in the applicable\nprocedure-specific section:\n\u25e6\nCMM-601.4: Initial Primary Anterior Cervical Discectomy with Fusion (ACDF)\n\u25e6\nCMM-601.6: Repeat Anterior Cervical Discectomy with Fusion (ACDF) at the\nSame Level\n\u25e6\nCMM-601.7: Adjacent Segment Disease\n\u25e6\nCMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery\n",
+            "bbox": [
+                69.39999389648438,
+                242.0479736328125,
+                532.1221313476562,
+                489.6199951171875
+            ]
+        },
+        {
+            "id": "b104",
+            "page": 14,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b105",
+            "page": 14,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 14 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b106",
+            "page": 15,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b107",
+            "page": 15,
+            "content": "CMM-601.6: Repeat\n",
+            "bbox": [
+                124.22000122070312,
+                152.4259796142578,
+                484.179931640625,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b108",
+            "page": 15,
+            "content": "Anterior Cervical\nDiscectomy and Fusion\n(ACDF) at the Same Level\n",
+            "bbox": [
+                69.86000061035156,
+                200.4259796142578,
+                538.5399780273438,
+                349.5859680175781
+            ]
+        },
+        {
+            "id": "b109",
+            "page": 15,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                367.3139953613281,
+                538.8379516601562,
+                383.2619934082031
+            ]
+        },
+        {
+            "id": "b110",
+            "page": 15,
+            "content": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same\nLevel...............................................................................................................................16\n",
+            "bbox": [
+                69.39999389648438,
+                405.2139892578125,
+                533.9999389648438,
+                435.56201171875
+            ]
+        },
+        {
+            "id": "b111",
+            "page": 15,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b112",
+            "page": 15,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 15 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b113",
+            "page": 16,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b114",
+            "page": 16,
+            "content": "CMM-601.6: Repeat Anterior Cervical\nDiscectomy and Fusion (ACDF) at the\n",
+            "bbox": [
+                110.0,
+                83.77599334716797,
+                539.0001831054688,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b115",
+            "page": 16,
+            "content": "Same Level\n",
+            "bbox": [
+                407.02398681640625,
+                141.37596130371094,
+                539.0,
+                174.6399688720703
+            ]
+        },
+        {
+            "id": "b116",
+            "page": 16,
+            "content": "CMM.SP.IN.601.6\n",
+            "bbox": [
+                428.0780029296875,
+                181.6859893798828,
+                538.9999389648438,
+                201.08999633789062
+            ]
+        },
+        {
+            "id": "b117",
+            "page": 16,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                198.7879638671875,
+                539.0,
+                215.41995239257812
+            ]
+        },
+        {
+            "id": "b118",
+            "page": 16,
+            "content": "Repeat anterior cervical discectomy and fusion (ACDF) at the same level is considered\nmedically necessary when performed for ANY of the following conditions when ALL of\nthe associated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                220.44793701171875,
+                531.9759521484375,
+                265.196044921875
+            ]
+        },
+        {
+            "id": "b119",
+            "page": 16,
+            "content": "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft\n\u2022\nPost-operative imaging shows evidence of malposition or failure of the implant/\ninstrumentation or structural bone graft (e.g., migration, pedicle screw breakage,\npedicle screw loosening, dislodged hooks, rod breakage, rod bending, rod loosening,\nloss of curve correction, decompensation, etc.)\n",
+            "bbox": [
+                69.39999389648438,
+                278.5880432128906,
+                533.6209716796875,
+                353.69598388671875
+            ]
+        },
+        {
+            "id": "b120",
+            "page": 16,
+            "content": "Unremitting Neck Pain with Pseudoarthrosis\n\u2022\nGreater than six (6) months since the prior anterior cervical discectomy and fusion\n(ACDF) at the same level\n\u2022\nSymptoms include significant level of pain on a daily basis defined as clinically\nsignificant functional impairment (e.g., inability to perform household chores,\nprolonged standing, etc.)\n\u2022\nPost-operative physical exam findings are concordant with the individual's symptoms\n\u2022\nLess than clinically meaningful improvement with BOTH of the following (unless\ncontraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u2022\nPost-operative imaging (performed at no less than six (6) months after the prior\ncervical fusion) shows pseudoarthrosis at the requested level(s)\n\u2022\nPost-operative MRI/CT findings are concordant with the individual's symptoms\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n",
+            "bbox": [
+                69.39999389648438,
+                367.0879821777344,
+                537.0540161132812,
+                687.5960083007812
+            ]
+        },
+        {
+            "id": "b121",
+            "page": 16,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b122",
+            "page": 16,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 16 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b123",
+            "page": 17,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b124",
+            "page": 17,
+            "content": "\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\nas within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                83.572998046875,
+                85.64801025390625,
+                528.342041015625,
+                159.19610595703125
+            ]
+        },
+        {
+            "id": "b125",
+            "page": 17,
+            "content": "Radiculopathy with Pseudoarthrosis\n\u2022\nGreater than six (6) months since the prior anterior cervical discectomy and fusion\n(ACDF) at the same level\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity resulting in\ndisability\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ndermatomal sensory deficit\n\u25e6\nmotor deficit (e.g., biceps, triceps weakness)\n\u25e6\nreflex changes\n\u25e6\nshoulder abduction relief sign\n\u25e6\nnerve root tension sign (e.g., Spurling's maneuver)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity without\nconcordant objective physical exam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPost-operative imaging (performed at no less than six (6) months after the prior\ncervical fusion) shows pseudoarthrosis at the requested level(s)\n\u2022\nPost-operative MRI/CT shows neural structure compression at the requested level(s)\nthat is concordant with the individual's symptoms and physical exam findings and that\nis caused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n",
+            "bbox": [
+                69.39999389648438,
+                172.588134765625,
+                537.0540161132812,
+                680.89599609375
+            ]
+        },
+        {
+            "id": "b126",
+            "page": 17,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b127",
+            "page": 17,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 17 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b128",
+            "page": 18,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b129",
+            "page": 18,
+            "content": "\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\nas within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                69.39999389648438,
+                85.64801025390625,
+                528.342041015625,
+                235.69622802734375
+            ]
+        },
+        {
+            "id": "b130",
+            "page": 18,
+            "content": "Myelopathy with Pseudoarthrosis\n\u2022\nGreater than six (6) months since the prior anterior cervical discectomy and fusion\n(ACDF) at the same level\n\u2022\nSymptoms include ANY of the following:\n\u25e6\nupper/lower extremity weakness, numbness, or pain\n\u25e6\nfine motor dysfunction (buttoning, handwriting, clumsiness of hands)\n\u25e6\ngait disturbance\n\u25e6\nnew-onset bowel or bladder dysfunction\n\u25e6\nfrequent falls\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ngrip and release test\n\u25e6\nataxic gait\n\u25e6\nhyperreflexia\n\u25e6\nHoffmann sign\n\u25e6\nBabinski sign\n\u25e6\ntandem walking test demonstrating ataxia\n\u25e6\ninverted brachial radial reflex\n\u25e6\nincreased muscle tone or spasticity\n\u25e6\nclonus\n\u25e6\nmyelopathic hand\n\u2022\nPost-operative imaging (performed at no less than six (6) months after the prior\ncervical fusion) shows pseudoarthrosis at the requested level(s)\n\u2022\nPost-operative MRI/CT shows findings that are concordant with the individual's\nsymptoms and physical exam findings and that are caused by EITHER of the\nfollowing:\n\u25e6\ncervical spinal cord compression\n\u25e6\ncervical spinal stenosis\n",
+            "bbox": [
+                69.39999389648438,
+                249.0882568359375,
+                518.1530151367188,
+                672.4960327148438
+            ]
+        },
+        {
+            "id": "b131",
+            "page": 18,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b132",
+            "page": 18,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 18 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b133",
+            "page": 19,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b134",
+            "page": 19,
+            "content": "CMM-601.7: Adjacent\n",
+            "bbox": [
+                110.9000015258789,
+                152.4259796142578,
+                497.4999084472656,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b135",
+            "page": 19,
+            "content": "Segment Disease\n",
+            "bbox": [
+                146.4199981689453,
+                200.4259796142578,
+                461.9799499511719,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b136",
+            "page": 19,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b137",
+            "page": 19,
+            "content": "CMM-601.7: Adjacent Segment Disease...................................................................... 20\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b138",
+            "page": 19,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b139",
+            "page": 19,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 19 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b140",
+            "page": 20,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b141",
+            "page": 20,
+            "content": "CMM-601.7: Adjacent Segment Disease\n",
+            "bbox": [
+                92.4800033569336,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b142",
+            "page": 20,
+            "content": "CMM.SP.IN.601.7\n",
+            "bbox": [
+                428.0780029296875,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b143",
+            "page": 20,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b144",
+            "page": 20,
+            "content": "Anterior cervical discectomy and fusion (ACDF) for a degenerative spinal segment\nadjacent to a previous decompression or fusion procedure is considered medically\nnecessary when performed for EITHER of the following conditions when ALL of the\nassociated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                162.84796142578125,
+                513.3040161132812,
+                221.99603271484375
+            ]
+        },
+        {
+            "id": "b145",
+            "page": 20,
+            "content": "Radiculopathy\n\u2022\nGreater than six (6) months since the prior cervical decompression or cervical fusion\nat an adjacent level\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity resulting in\ndisability\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ndermatomal sensory deficit\n\u25e6\nmotor deficit (e.g., biceps, triceps weakness)\n\u25e6\nreflex changes\n\u25e6\nshoulder abduction relief sign\n\u25e6\nnerve root tension sign (e.g., Spurling's maneuver)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity without\nconcordant objective physical exam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPlain x-rays of the cervical spine (including flexion/extension lateral views) and\nadvanced diagnostic imaging show successful decompression and fusion at the\nprevious operative level\n\u2022\nMRI/CT shows neural structure compression at the requested level(s) that is\nconcordant with the individual's symptoms and physical exam findings and that is\ncaused by ANY of the following:\n",
+            "bbox": [
+                69.39999389648438,
+                235.3880615234375,
+                537.0540161132812,
+                694.4960327148438
+            ]
+        },
+        {
+            "id": "b146",
+            "page": 20,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b147",
+            "page": 20,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 20 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b148",
+            "page": 21,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b149",
+            "page": 21,
+            "content": "\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\nas within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                69.39999389648438,
+                85.64801025390625,
+                528.342041015625,
+                299.2962646484375
+            ]
+        },
+        {
+            "id": "b150",
+            "page": 21,
+            "content": "Myelopathy\n\u2022\nSymptoms include ANY of the following:\n\u25e6\nupper/lower extremity weakness, numbness, or pain\n\u25e6\nfine motor dysfunction (buttoning, handwriting, clumsiness of hands)\n\u25e6\ngait disturbance\n\u25e6\nnew-onset bowel or bladder dysfunction\n\u25e6\nfrequent falls\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ngrip and release test\n\u25e6\nataxic gait\n\u25e6\nhyperreflexia\n\u25e6\nHoffmann sign\n\u25e6\nBabinski sign\n\u25e6\ntandem walking test demonstrating ataxia\n\u25e6\ninverted brachial radial reflex\n\u25e6\nincreased muscle tone or spasticity\n\u25e6\nclonus\n\u25e6\nmyelopathic hand\n\u2022\nMRI/CT shows findings that are concordant with the individual's symptoms and\nphysical exam findings and that are caused by EITHER of the following:\n",
+            "bbox": [
+                69.39999389648438,
+                312.6882629394531,
+                501.10101318359375,
+                629.2959594726562
+            ]
+        },
+        {
+            "id": "b151",
+            "page": 21,
+            "content": "\u25e6\ncervical spinal cord compression\n\u25e6\ncervical spinal stenosis\n",
+            "bbox": [
+                83.572998046875,
+                634.9479370117188,
+                271.08599853515625,
+                666.7960205078125
+            ]
+        },
+        {
+            "id": "b152",
+            "page": 21,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b153",
+            "page": 21,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 21 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b154",
+            "page": 22,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b155",
+            "page": 22,
+            "content": "CMM-601.8: ACDF\nFollowing Failed Cervical\nDisc Arthroplasty Surgery\n",
+            "bbox": [
+                77.60000610351562,
+                152.4259796142578,
+                530.7999877929688,
+                301.5859680175781
+            ]
+        },
+        {
+            "id": "b156",
+            "page": 22,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                319.3139953613281,
+                538.8379516601562,
+                335.2619934082031
+            ]
+        },
+        {
+            "id": "b157",
+            "page": 22,
+            "content": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery..................... 23\n",
+            "bbox": [
+                69.39999389648438,
+                357.2139892578125,
+                533.9969482421875,
+                373.1619873046875
+            ]
+        },
+        {
+            "id": "b158",
+            "page": 22,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b159",
+            "page": 22,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 22 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b160",
+            "page": 23,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b161",
+            "page": 23,
+            "content": "CMM-601.8: ACDF Following Failed\n",
+            "bbox": [
+                138.05599975585938,
+                83.77599334716797,
+                539.000244140625,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b162",
+            "page": 23,
+            "content": "Cervical Disc Arthroplasty Surgery\n",
+            "bbox": [
+                141.84800720214844,
+                112.57598114013672,
+                539.0001220703125,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b163",
+            "page": 23,
+            "content": "CMM.SP.IN.601.8\n",
+            "bbox": [
+                428.0780029296875,
+                152.88600158691406,
+                538.9999389648438,
+                172.29000854492188
+            ]
+        },
+        {
+            "id": "b164",
+            "page": 23,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                169.98797607421875,
+                539.0,
+                186.61996459960938
+            ]
+        },
+        {
+            "id": "b165",
+            "page": 23,
+            "content": "Anterior cervical discectomy and fusion (ACDF) following a failed cervical total disc\narthroplasty is considered medically necessary when performed for ANY of the\nfollowing conditions when ALL of the associated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                191.64794921875,
+                507.9400329589844,
+                236.39599609375
+            ]
+        },
+        {
+            "id": "b166",
+            "page": 23,
+            "content": "Failed Cervical Disc Arthroplasty Implant\n\u2022\nPost-operative imaging shows evidence of cervical disc arthroplasty implant\nmalposition or failure (e.g., subsidence, loosening, infection, dislocation, subluxation,\nvertebral body fracture, dislodgement)\n",
+            "bbox": [
+                69.39999389648438,
+                249.78802490234375,
+                532.1809692382812,
+                310.4959716796875
+            ]
+        },
+        {
+            "id": "b167",
+            "page": 23,
+            "content": "Unremitting Neck Pain\n\u2022\nGreater than six (6) months since the prior cervical total disc arthroplasty at the same\nlevel\n\u2022\nSymptoms include significant level of pain on a daily basis defined as clinically\nsignificant functional impairment (e.g., inability to perform household chores,\nprolonged standing, etc.)\n\u2022\nPost-operative physical exam findings are concordant with the individual's symptoms\n\u2022\nLess than clinically meaningful improvement with BOTH of the following (unless\ncontraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u2022\nPost-operative MRI/CT findings are concordant with the individual's symptoms\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\nas within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                69.39999389648438,
+                323.8879699707031,
+                537.0540161132812,
+                687.595947265625
+            ]
+        },
+        {
+            "id": "b168",
+            "page": 23,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b169",
+            "page": 23,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 23 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b170",
+            "page": 24,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b171",
+            "page": 24,
+            "content": "Radiculopathy\n\u2022\nGreater than six (6) months since the prior cervical total disc arthroplasty at the same\nlevel\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity resulting in\ndisability\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ndermatomal sensory deficit\n\u25e6\nmotor deficit (e.g., biceps, triceps weakness)\n\u25e6\nreflex changes\n\u25e6\nshoulder abduction relief sign\n\u25e6\nnerve root tension sign (e.g., Spurling's maneuver)\n\u25e6\nunremitting radicular pain to shoulder girdle and/or upper extremity without\nconcordant objective physical exam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPost-operative MRI/CT shows neural structure compression at the requested level(s)\nthat is concordant with the individual's symptoms and physical exam findings and that\nis caused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n\u2022\nDocumentation of nicotine-free status with EITHER of the following:\n\u25e6\nindividual is a never-smoker\n\u25e6\nindividual has refrained from smoking, use of smokeless tobacco products, and/\nor nicotine replacement therapy for at least six (6) weeks prior to planned surgery\nvalidated by objective cotinine testing methods (serum, urinary, or saliva) verified\n",
+            "bbox": [
+                69.39999389648438,
+                85.58800506591797,
+                537.0540161132812,
+                684.7959594726562
+            ]
+        },
+        {
+            "id": "b172",
+            "page": 24,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b173",
+            "page": 24,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 24 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b174",
+            "page": 25,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b175",
+            "page": 25,
+            "content": "as within the normal range for the testing method and lab at which the test was\nperformed\n",
+            "bbox": [
+                97.74600219726562,
+                85.64801025390625,
+                514.9739990234375,
+                115.99603271484375
+            ]
+        },
+        {
+            "id": "b176",
+            "page": 25,
+            "content": "Myelopathy\n\u2022\nGreater than six (6) months since the prior cervical total disc arthroplasty at the same\nlevel\n\u2022\nSymptoms include ANY of the following:\n\u25e6\nupper/lower extremity weakness, numbness, or pain\n\u25e6\nfine motor dysfunction (buttoning, handwriting, clumsiness of hands)\n\u25e6\ngait disturbance\n\u25e6\nnew-onset bowel or bladder dysfunction\n\u25e6\nfrequent falls\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\ngrip and release test\n\u25e6\nataxic gait\n\u25e6\nhyperreflexia\n\u25e6\nHoffmann sign\n\u25e6\nBabinski sign\n\u25e6\ntandem walking test demonstrating ataxia\n\u25e6\ninverted brachial radial reflex\n\u25e6\nincreased muscle tone or spasticity\n\u25e6\nclonus\n\u25e6\nmyelopathic hand\n\u2022\nPost-operative MRI/CT shows findings that are concordant with the individual's\nsymptoms and physical exam findings and that are caused by EITHER of the\nfollowing:\n",
+            "bbox": [
+                69.39999389648438,
+                129.3880615234375,
+                534.7730102539062,
+                490.69598388671875
+            ]
+        },
+        {
+            "id": "b177",
+            "page": 25,
+            "content": "\u25e6\ncervical spinal cord compression\n\u25e6\ncervical spinal stenosis\n",
+            "bbox": [
+                83.57300567626953,
+                496.3479919433594,
+                271.08599853515625,
+                528.1959838867188
+            ]
+        },
+        {
+            "id": "b178",
+            "page": 25,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b179",
+            "page": 25,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 25 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b180",
+            "page": 26,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b181",
+            "page": 26,
+            "content": "CMM-601.9:\nNon-Indications\n",
+            "bbox": [
+                165.3000030517578,
+                152.4259796142578,
+                443.0999450683594,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b182",
+            "page": 26,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b183",
+            "page": 26,
+            "content": "CMM-601.9: Non-Indications.........................................................................................27\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979248046875,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b184",
+            "page": 26,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b185",
+            "page": 26,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 26 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b186",
+            "page": 27,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b187",
+            "page": 27,
+            "content": "CMM-601.9: Non-Indications\n",
+            "bbox": [
+                217.9040069580078,
+                83.77599334716797,
+                539.0001220703125,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b188",
+            "page": 27,
+            "content": "CMM.SP.NI.601.9\n",
+            "bbox": [
+                428.0780029296875,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b189",
+            "page": 27,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b190",
+            "page": 27,
+            "content": "Not Medically Necessary\n",
+            "bbox": [
+                69.4000244140625,
+                170.5880126953125,
+                210.04000854492188,
+                187.22000122070312
+            ]
+        },
+        {
+            "id": "b191",
+            "page": 27,
+            "content": "\u2022\nAnterior cervical discectomy/corpectomy and fusion performed without meeting the\ncriteria in the General Guidelines when applicable for urgent/emergent conditions)\nand the criteria in the applicable procedure-specific section(s) (initial fusion,\ncorpectomy, repeat fusion, adjacent segment disease, or fusion following failed\ndisc arthroplasty) is considered not medically necessary.\n\u2022\nAnterior cervical discectomy/corpectomy and fusion performed for ANY other reason\nis considered not medically necessary including, but not limited to, performed for\nEITHER of the following conditions:\n\u25e6\nchronic non-specific neck or arm pain of unknown etiology\n\u25e6\ncervical degenerative disc disease without radiculopathy or myelopathy\n\u2022\nAnterior cervical discectomy/corpectomy performed alone (i.e., performed without a\ncervical fusion) is considered not medically necessary.\n\u2022\nAnterior cervical osteotomy or vertebral column resection (VCR) performed without\nmeeting the criteria in the General Guidelines section (when applicable for urgent/\nemergent conditions) and the criteria in CMM-601.2 Osteotomy is considered not\nmedically necessary.\n",
+            "bbox": [
+                69.39997863769531,
+                192.24798583984375,
+                535.8650512695312,
+                432.3199768066406
+            ]
+        },
+        {
+            "id": "b192",
+            "page": 27,
+            "content": "Experimental, Investigational, or Unproven (EIU)\n",
+            "bbox": [
+                69.39999389648438,
+                445.0880126953125,
+                344.4881286621094,
+                461.7200012207031
+            ]
+        },
+        {
+            "id": "b193",
+            "page": 27,
+            "content": "\u2022\nAnterior endoscopic cervical disc/nerve root decompression is considered\nexperimental, investigational, or unproven, including ANY of the following\nprocedures:\n\u25e6\nanterior endoscopic cervical decompression with microforaminotomy (e.g., Jho\nprocedure)\n\u25e6\nanterior endoscopic cervical disc decompression (e.g., Cervical Deuk Laser Disc\nRepair)\n",
+            "bbox": [
+                69.39999389648438,
+                466.7480163574219,
+                524.3820190429688,
+                572.0960083007812
+            ]
+        },
+        {
+            "id": "b194",
+            "page": 27,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b195",
+            "page": 27,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 27 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b196",
+            "page": 28,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b197",
+            "page": 28,
+            "content": "Codes (CMM-601)\n",
+            "bbox": [
+                139.75999450683594,
+                152.4259796142578,
+                468.6400146484375,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b198",
+            "page": 28,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                223.31402587890625,
+                538.8379516601562,
+                239.26202392578125
+            ]
+        },
+        {
+            "id": "b199",
+            "page": 28,
+            "content": "Codes (CMM-601)......................................................................................................... 29\n",
+            "bbox": [
+                69.39999389648438,
+                261.2139892578125,
+                533.9979858398438,
+                277.16204833984375
+            ]
+        },
+        {
+            "id": "b200",
+            "page": 28,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b201",
+            "page": 28,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 28 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b202",
+            "page": 29,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b203",
+            "page": 29,
+            "content": "Codes (CMM-601)\n",
+            "bbox": [
+                337.7359924316406,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b204",
+            "page": 29,
+            "content": "CMM.SP.PC.601\n",
+            "bbox": [
+                434.29400634765625,
+                124.08601379394531,
+                539.0,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b205",
+            "page": 29,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b206",
+            "page": 29,
+            "content": "The inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\n",
+            "bbox": [
+                69.4000244140625,
+                162.84796142578125,
+                528.6520385742188,
+                236.39605712890625
+            ]
+        },
+        {
+            "id": "b207",
+            "page": 29,
+            "content": "Code\nCode Description/Definition\n",
+            "bbox": [
+                79.39199829101562,
+                249.68798828125,
+                408.09808349609375,
+                266.3199768066406
+            ]
+        },
+        {
+            "id": "b208",
+            "page": 29,
+            "content": "22220 Osteotomy of spine, including discectomy, anterior approach, single vertebral\nsegment, cervical\n",
+            "bbox": [
+                77.69999694824219,
+                279.5480041503906,
+                528.2560424804688,
+                309.89599609375
+            ]
+        },
+        {
+            "id": "b209",
+            "page": 29,
+            "content": "+22226\n",
+            "bbox": [
+                74.2020034790039,
+                338.0880126953125,
+                114.55799865722656,
+                354.7200012207031
+            ]
+        },
+        {
+            "id": "b210",
+            "page": 29,
+            "content": "Osteotomy of spine, including discectomy, anterior approach, single vertebral\nsegment, each additional vertebral segment (List separately in addition to code\nfor primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                323.7480163574219,
+                537.83203125,
+                368.4960021972656
+            ]
+        },
+        {
+            "id": "b211",
+            "page": 29,
+            "content": "22548 Arthrodesis, anterior transoral or extraoral technique, clivus-C1-C2 (atlas-axis),\nwith or without excision of odontoid process\n",
+            "bbox": [
+                77.69999694824219,
+                382.3479919433594,
+                537.77197265625,
+                412.69598388671875
+            ]
+        },
+        {
+            "id": "b212",
+            "page": 29,
+            "content": "22551\nArthrodesis, anterior interbody, including disc space preparation, discectomy,\nosteophytectomy and decompression of spinal cord and/or nerve roots;\ncervical below C2\n",
+            "bbox": [
+                77.69999694824219,
+                426.5480041503906,
+                526.7079467773438,
+                471.2959899902344
+            ]
+        },
+        {
+            "id": "b213",
+            "page": 29,
+            "content": "+22552\n",
+            "bbox": [
+                74.2020034790039,
+                506.68798828125,
+                114.55799865722656,
+                523.3200073242188
+            ]
+        },
+        {
+            "id": "b214",
+            "page": 29,
+            "content": "Arthrodesis, anterior interbody, including disc space preparation, discectomy,\nosteophytectomy and decompression of spinal cord and/or nerve roots;\ncervical below C2, each additional interspace (List separately in addition to\ncode for separate procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                485.14801025390625,
+                526.7079467773438,
+                544.2959594726562
+            ]
+        },
+        {
+            "id": "b215",
+            "page": 29,
+            "content": "22554 Arthrodesis, anterior interbody technique, including minimal discectomy to\nprepare interspace (other than for decompression); cervical below C2\n",
+            "bbox": [
+                77.69999694824219,
+                558.1480102539062,
+                511.1440124511719,
+                588.4959716796875
+            ]
+        },
+        {
+            "id": "b216",
+            "page": 29,
+            "content": "+22585\n",
+            "bbox": [
+                74.2020034790039,
+                616.68798828125,
+                114.55799865722656,
+                633.3200073242188
+            ]
+        },
+        {
+            "id": "b217",
+            "page": 29,
+            "content": "Arthrodesis, anterior interbody technique, including minimal discectomy to\nprepare interspace (other than for decompression); each additional interspace\n(List separately in addition to code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                602.3480224609375,
+                533.2000122070312,
+                647.0960083007812
+            ]
+        },
+        {
+            "id": "b218",
+            "page": 29,
+            "content": "+22845 Anterior instrumentation; 2 to 3 vertebral segments (List separately in addition\n",
+            "bbox": [
+                74.2020034790039,
+                660.947998046875,
+                531.7720336914062,
+                684.7200317382812
+            ]
+        },
+        {
+            "id": "b219",
+            "page": 29,
+            "content": "to code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                675.3480224609375,
+                281.176025390625,
+                691.2960205078125
+            ]
+        },
+        {
+            "id": "b220",
+            "page": 29,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b221",
+            "page": 29,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 29 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b222",
+            "page": 30,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b223",
+            "page": 30,
+            "content": "Code\nCode Description/Definition\n",
+            "bbox": [
+                79.39199829101562,
+                93.28801727294922,
+                408.09808349609375,
+                109.9200210571289
+            ]
+        },
+        {
+            "id": "b224",
+            "page": 30,
+            "content": "+22846 Anterior instrumentation; 4 to 7 vertebral segments (List separately in addition\n",
+            "bbox": [
+                74.2020034790039,
+                123.14801025390625,
+                531.7720336914062,
+                146.92001342773438
+            ]
+        },
+        {
+            "id": "b225",
+            "page": 30,
+            "content": "to code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                137.54803466796875,
+                281.176025390625,
+                153.49603271484375
+            ]
+        },
+        {
+            "id": "b226",
+            "page": 30,
+            "content": "+22853\n",
+            "bbox": [
+                74.2020034790039,
+                196.0880126953125,
+                114.55799865722656,
+                212.72000122070312
+            ]
+        },
+        {
+            "id": "b227",
+            "page": 30,
+            "content": "Insertion of interbody biomechanical device(s) (e.g., synthetic cage, mesh)\nwith integral anterior instrumentation for device anchoring (e.g., screws,\nflanges), when performed, to intervertebral disc space in conjunction with\ninterbody arthrodesis, each interspace (List separately in addition to code for\nprimary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                167.3480224609375,
+                525.8199462890625,
+                240.8961181640625
+            ]
+        },
+        {
+            "id": "b228",
+            "page": 30,
+            "content": "+22854\n",
+            "bbox": [
+                74.2020034790039,
+                290.6880187988281,
+                114.55799865722656,
+                307.32000732421875
+            ]
+        },
+        {
+            "id": "b229",
+            "page": 30,
+            "content": "Insertion of intervertebral biomechanical device(s) (e.g., synthetic cage,\nmesh) with integral anterior instrumentation for device anchoring (e.g.,\nscrews, flanges), when performed, to vertebral corpectomy(ies) (vertebral\nbody resection, partial or complete) defect, in conjunction with interbody\narthrodesis, each contiguous defect (List separately in addition to code for\nprimary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                254.74798583984375,
+                511.8160400390625,
+                342.6959533691406
+            ]
+        },
+        {
+            "id": "b230",
+            "page": 30,
+            "content": "+22859\n",
+            "bbox": [
+                74.2020034790039,
+                378.0880126953125,
+                114.55799865722656,
+                394.7200012207031
+            ]
+        },
+        {
+            "id": "b231",
+            "page": 30,
+            "content": "Insertion of intervertebral biomechanical device(s) (e.g., synthetic cage, mesh,\nmethylmethacrylate) to intervertebral disc space or vertebral body defect\nwithout interbody arthrodesis, each contiguous defect (List separately in\naddition to code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                356.5480041503906,
+                534.4480590820312,
+                415.69598388671875
+            ]
+        },
+        {
+            "id": "b232",
+            "page": 30,
+            "content": "63075 Discectomy, anterior, with decompression of spinal cord and/or nerve root(s),\nincluding osteophytectomy; cervical, single interspace\n",
+            "bbox": [
+                77.69999694824219,
+                429.5480041503906,
+                526.8999633789062,
+                459.89599609375
+            ]
+        },
+        {
+            "id": "b233",
+            "page": 30,
+            "content": "+63076\n",
+            "bbox": [
+                74.2020034790039,
+                488.0880126953125,
+                114.55799865722656,
+                504.7200012207031
+            ]
+        },
+        {
+            "id": "b234",
+            "page": 30,
+            "content": "Discectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; cervical, each additional interspace (List\nseparately in addition to code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                473.7480163574219,
+                521.8119506835938,
+                518.4960327148438
+            ]
+        },
+        {
+            "id": "b235",
+            "page": 30,
+            "content": "63081\nVertebral corpectomy (vertebral body resection), partial or complete, anterior\napproach with decompression of spinal cord and/or nerve roots(s); cervical,\nsingle segment\n",
+            "bbox": [
+                77.69999694824219,
+                532.3480224609375,
+                525.1239624023438,
+                577.0960083007812
+            ]
+        },
+        {
+            "id": "b236",
+            "page": 30,
+            "content": "+63082\n",
+            "bbox": [
+                74.2020034790039,
+                612.488037109375,
+                114.55799865722656,
+                629.1200561523438
+            ]
+        },
+        {
+            "id": "b237",
+            "page": 30,
+            "content": "Vertebral corpectomy (vertebral body resection), partial or complete, anterior\napproach with decompression of spinal cord and/or nerve roots(s); cervical,\nsingle segment; cervical, each additional segment (List separately in addition\nto code for primary procedure)\n",
+            "bbox": [
+                119.86000061035156,
+                590.947998046875,
+                527.1640014648438,
+                650.0960083007812
+            ]
+        },
+        {
+            "id": "b238",
+            "page": 30,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b239",
+            "page": 30,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 30 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b240",
+            "page": 31,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b241",
+            "page": 31,
+            "content": "Evidence Discussion\n",
+            "bbox": [
+                119.73999786376953,
+                152.4259796142578,
+                488.6600036621094,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b242",
+            "page": 31,
+            "content": "(CMM-601)\n",
+            "bbox": [
+                203.10000610351562,
+                200.4259796142578,
+                405.3000183105469,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b243",
+            "page": 31,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b244",
+            "page": 31,
+            "content": "Evidence Discussion (CMM-601).................................................................................. 32\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b245",
+            "page": 31,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b246",
+            "page": 31,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 31 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b247",
+            "page": 32,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b248",
+            "page": 32,
+            "content": "Evidence Discussion (CMM-601)\n",
+            "bbox": [
+                171.17599487304688,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b249",
+            "page": 32,
+            "content": "CMM.SP.ED.601\n",
+            "bbox": [
+                434.29400634765625,
+                124.08601379394531,
+                539.0,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b250",
+            "page": 32,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b251",
+            "page": 32,
+            "content": "Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                69.4000244140625,
+                170.5880126953125,
+                303.91607666015625,
+                187.22000122070312
+            ]
+        },
+        {
+            "id": "b252",
+            "page": 32,
+            "content": "Risks of anterior discectomy and fusion include, but are not limited to, the following:\ninfection; dysphagia; dysphonia; bleeding; vertebral artery injury; recurrent laryngeal\nnerve injury; esophageal or tracheal injury; dural tear; hematoma; nerve root injury;\nspinal cord injury; paralysis; and death.82,116 Complications related to the implants (e.g.,\nmigration, subsidence, screw failure/backout) are also possible. Late complications\ninclude adjacent segment disease and pseudoarthrosis often necessitating revision\nsurgery at the adjacent or index levels. This may start a cascade of multiple fusions,\nmore complications and poor long term outcome. Indications for surgery include\nindividuals with underlying cervical degenerative disc disease with the clinical\npresentation of cervical radiculopathy or myelopathy.79,116 Given the possibility of\nsignificant surgical complications, proper surgical candidacy selection is crucial to\nminimize the risk benefit ratio. Supportive subjective symptoms and physical exam\nfindings should be present and concordant with imaging findings as abnormal advanced\nimaging findings are not uncommon in asymptomatic individuals.15,73,80\n",
+            "bbox": [
+                69.39999389648438,
+                192.24798583984375,
+                534.77197265625,
+                395.3959655761719
+            ]
+        },
+        {
+            "id": "b253",
+            "page": 32,
+            "content": "Multiple studies have shown that the vast majority of individuals with cervical\nradiculopathy will improve with a 4-6 week course of non-operative treatment.23,71,103\n",
+            "bbox": [
+                69.4000015258789,
+                401.0480041503906,
+                520.01806640625,
+                431.39599609375
+            ]
+        },
+        {
+            "id": "b254",
+            "page": 32,
+            "content": "Initial non-operative management is also noted as a recommendation in the North\nAmerican Spine Society (NASS) Coverage Policy Recommendations: Cervical\nFusion.79 However, for individuals with myelopathy or other urgent/emergent conditions\n(e.g., progressive neurologic deficit), a trial of non-operative treatment would not be\nnecessary.\n",
+            "bbox": [
+                69.4000015258789,
+                429.8479919433594,
+                531.3519897460938,
+                503.39599609375
+            ]
+        },
+        {
+            "id": "b255",
+            "page": 32,
+            "content": "Contraindications to anterior cervical discectomy and fusion, as noted in North American\nSpine Society (NASS) Coverage Policy Recommendations: Cervical Fusion, include\ntreatment of discogenic axial neck pain and isolated cervical radiculopathy due to\nforaminal stenosis amenable to simple foraminotomy.79\n",
+            "bbox": [
+                69.4000015258789,
+                509.04803466796875,
+                537.3280639648438,
+                568.1959838867188
+            ]
+        },
+        {
+            "id": "b256",
+            "page": 32,
+            "content": "Jackson et al. (2020) noted higher rates of postoperative complications and worse\nfunctional outcomes in individuals with psychological disorders undergoing spinal\nsurgery.51 It was concluded that proper identification and treatment of these conditions\nprior to surgery may significantly improve many outcome measures in this population.\n",
+            "bbox": [
+                69.39999389648438,
+                573.8480224609375,
+                526.4440307617188,
+                632.9959716796875
+            ]
+        },
+        {
+            "id": "b257",
+            "page": 32,
+            "content": "Evidence supports that the various methods of cotinine testing (serum, saliva, urinary)\nare sufficiently equivalent in accuracy to confirm nicotine abstinence. Serum testing\ncutoff values ranged from 3.0ng/mL to 20ng/mL. Salivary testing cutoff values ranged\nfrom 10ng/mL to 44ng/mL. Urinary testing cutoff is 10ng/mL.1,10,25,59\n",
+            "bbox": [
+                69.39999389648438,
+                638.6480102539062,
+                524.6439819335938,
+                697.7960205078125
+            ]
+        },
+        {
+            "id": "b258",
+            "page": 32,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b259",
+            "page": 32,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 32 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b260",
+            "page": 33,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b261",
+            "page": 33,
+            "content": "References (CMM-601)\n",
+            "bbox": [
+                95.31999969482422,
+                152.4259796142578,
+                513.0800170898438,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b262",
+            "page": 33,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                223.31402587890625,
+                538.8379516601562,
+                239.26202392578125
+            ]
+        },
+        {
+            "id": "b263",
+            "page": 33,
+            "content": "References (CMM-601)................................................................................................. 34\n",
+            "bbox": [
+                69.39999389648438,
+                261.2139892578125,
+                533.9979858398438,
+                277.16204833984375
+            ]
+        },
+        {
+            "id": "b264",
+            "page": 33,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b265",
+            "page": 33,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 33 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b266",
+            "page": 34,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b267",
+            "page": 34,
+            "content": "References (CMM-601)\n",
+            "bbox": [
+                281.6719970703125,
+                83.77599334716797,
+                539.0,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b268",
+            "page": 34,
+            "content": "CMM.SP.RF.601\n",
+            "bbox": [
+                436.61798095703125,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b269",
+            "page": 34,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.6479797363281,
+                141.18798828125,
+                538.9999389648438,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b270",
+            "page": 34,
+            "content": "1. Achilihu H, Feng J, Wang L, Bernert JT. Tobacco use classification by inexpensive urinary cotinine\nimmunoassay test strips. J Anal Toxicol. 2019;43(2):149-153. doi:10.1093/jat/bky075.\n2. Albert TJ, Murrell SE. Surgical management of cervical radiculopathy. J Am Acad Orthop Surg.\n1999;7(6):368-376. doi:10.5435/00124635-199911000-00003.\n3. American Academy of Orthopaedic Surgeons (AAOS\u00ae). Information Statement 1047: The effects of tobacco\nexposure on the musculoskeletal system. Feb 2016. \u00a9 American Academy of Orthopaedic Surgeons (AAOS).\nAvailable at: https://www.aaos.org/globalassets/about/bylaws-library/information-statements/1047-tobacco-use-\nand-orthopaedic-surgery-3.pdf.\n4. American Academy of Orthopedic Surgeons (AAOS\u00ae). OrthoInfo: Orthopaedic Surgery and Smoking. May\n2024. \u00a9 American Academy of Orthopaedic Surgeons (AAOS\u00ae). Available at: https://orthoinfo.aaos.org/en/\ntreatment/surgery-and-smoking.\n5. American Medical Association. Code 20660 as an independent or unrelated procedure-coding tip. CPT\u00ae\nAssistant Newsletter. April 2012:11. Accessed October 5, 2023. Available at: https://ocm.ama-assn.org/OCM/\nCPTAA/Newsletters.do?articleType=IssueArticle&filename=20120411&hitTerms=corpectomy.\n6. An HS, Simpson HM, Glover JM, et al. Comparison between allograft plus demineralized bone matrix versus\nautograft in anterior cervical fusion: a prospective multicenter study. Spine. 1995;20(20):2211-2216.\n7. Anderson PA, Subach BR, Riw KD. Predictors of outcome after anterior cervical discectomy and fusion: a\nmultivariate analysis. Spine. 2009;34:161-166.\n8. Badiee RK, Mayer R, Pennicooke B, Chou D, Mummaneni PV, Tan LA. Complications following posterior\ncervical decompression and fusion: a review of incidence, risk factors, and prevention strategies. J Spine Surg.\n2020;6(1):323-333. doi:10.21037/jss.2019.11.01.\n9. Barton C, Kalakoti P, Bedard NA, Hendrickson NR, Saifi C, Pugely AJ. What are the costs of cervical\nradiculopathy prior to surgical treatment? Spine. 2019;44(13):937-942. doi:10.1097/brs.0000000000002983.\n10. Benowitz NL, Bernert JT, Foulds J, et al. Biochemical verification of tobacco use and abstinence: 2019 update.\nNicotine Tob Res. 2020;22(7):1086-1097. doi:10.1093/ntr/ntz132.\n11. Bishop RC, Moore KA, Hadley MN. Anterior cervical interbody fusion using autogeneic and allogeneic bone\ngraft substrate: a prospective comparative analysis. J Neurosurg. 1996;85:206-210.\n12. Bohlman HH, Emery SE, Goodfellow DB, et al. Robinson anterior cervical discectomy and arthrodesis for\ncervical radiculopathy. Long-term followup of one hundred and twenty-two patients. J Bone Joint Surg Am.\n1993;75:1298-307.\n13. Bond M, McIntosh G, Fisher C, et al. Treatment of mild cervical myelopathy. Spine (Phila Pa 1976).\n2019;44(22):1606-1612. doi:10.1097/brs.0000000000003124.\n14. Boonstra AM, Schiphorst Preuper HR, Balk GA, Stewart RE. Cut-off points for mild, moderate, and\nsevere pain on the visual analogue scale for pain in patients with chronic musculoskeletal pain. Pain.\n2014;155(12):2545-2550. doi:10.1016/j.pain.2014.09.014.\n15. Brinjikji W, Luetmer PH, Comstock B, et al. Systematic literature review of imaging features of spinal\ndegeneration in asymptomatic populations. AJNR Am J Neuroradiol. 2015;36(4):811-816. doi:10.3174/\najnr.A4173.\n16. Broekema AEH, Sim\u00f5es de Souza NF, Soer R, et al. Noninferiority of posterior cervical foraminotomy vs\nanterior cervical discectomy with fusion for procedural success and reduction in arm pain among patients with\ncervical radiculopathy at 1 year. JAMA Neurol. 2023;80(1):40-40. doi:10.1001/jamaneurol.2022.4208.\n17. Brown MD, Malinin TI, Davis PB. A roentgenographic evaluation of frozen allografts versus autografts in anterior\ncervical spine fusions. Clin Orthop Relat Res. 1976;119:231-236.\n18. Butterman, GR. Anterior cervical discectomy and fusion outcomes over 10 tears. Spine. 2018;43(3):207-214.\n19. Cardoso MJ, Koski TR, Ganju A, Liu JC. Approach-related complications after decompression\nfor cervical ossification of the posterior longitudinal ligament. Neurosurg Focus. 2011;30(3):E12.\ndoi:10.3171/2011.1.FOCUS10278.\n",
+            "bbox": [
+                74.89899444580078,
+                163.28599548339844,
+                538.7741088867188,
+                701.135009765625
+            ]
+        },
+        {
+            "id": "b271",
+            "page": 34,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b272",
+            "page": 34,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 34 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b273",
+            "page": 35,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b274",
+            "page": 35,
+            "content": "20. Carrier CS, Bono CM, Lebl DR. Evidence-based analysis of adjacent segment degeneration and disease after\nACDF: a systematic review. Spine J. 2013;13:1370-1378.\n21. Cauthen JC, Kinard RE, Vogler JB, et al. Outcome analysis of noninstrumented anterior cervical discectomy\nand interbody fusion in 348 patients. Spine. 1998;23:188-192.\n22. Chatley A, Kumar R, Jain V, Behari S, Sahu R. Effect of spinal cord signal intensity changes on clinical\noutcome after surgery for cervical spondylotic myelopathy. J Neurosurg Spine. 2009;11(5):562-567.\ndoi:10.3171/2009.6.spine091.\n23. Childress MA, Becker BA. Nonoperative management of cervical radiculopathy. Am Fam Physician.\n2016;93(9):746-754.\n24. Cohen SP, Hanling S, Bicket MC, et al. Epidural steroid injections compared with gabapentin for lumbosacral\nradicular pain: multicenter randomized double blind comparative efficacy study. BMJ. 2015;350:h1748. doi:\n10.1136/bmj.h1748.\n25. Cooke F, Bullen C, Whittaker R, McRobbie H, Chen MH, Walker N. Diagnostic accuracy of NicAlert\ncotinine test strips in saliva for verifying smoking status. Nicotine Tob Res. 2008;10(4):607-612.\ndoi:10.1080/14622200801978680.\n26. Daniels AH, Riew KD, Yoo JU, et al. Adverse events associated with anterior cervical spine surgery. JAAOS.\n2008;16(12):729-738. doi: 0.5435/00124635-200812000-00005.\n27. Dru AB, Lockney DT, Vaziri S, et al. Cervical spine deformity correction techniques. Neurospine.\n2019;16(3):470-482. doi:10.14245/ns.1938288.144.\n28. Eck JC, Humphreys SC, Hodges SD, et al. A comparison of outcomes of anterior cervical discectomy and\nfusion in patients with and without radicular symptoms. J Surg Orthop Adv. 2006;15:24-26.\n29. Emery SE, Bohlman HH, Bolesta MJ, et al. Anterior cervical decompression and arthrodesis for the treatment of\ncervical spondylotic myelopathy. Two to seventeen year follow-up. J Bone Joint Surg Am. 1998;80:941-951.\n30. Emery SE, Fisher JR, Bohlman HH. Three-level anterior cervical discectomy and fusion: radiographic and\nclinical results. Spine. 1997;22:2622-2624.\n31. Epstein NE. Iliac crest autograft versus alternative constructs for anterior cervical spine surgery: pros, cons and\ncosts. Surg Neurol Int. 2012;3(Suppl3):S143-S156.\n32. Eubanks JD, Thorpe SW, Cheruvu VK, et al. Does smoking influence fusion rates in posterior cervical\narthrodesis with lateral mass instrumentation? Clinical Orthop Relat Res. 2011;469(3):696-701.\n33. Farshad M, Burgstaller JM, Held U, et al. Do preoperative corticosteroid injections increase the risk for\ninfections or wound healing problems after spine surgery? Spine. 2018;43(15): 089-1094.\n34. Fejer R, Jordan A, Hartvigsen J. Categorising the severity of neck pain: Establishment of cut-points for use in\nclinical and epidemiological research. Pain. 2005;119(1-3):176-182. doi:10.1016/j.pain.2005.09.033.\n35. Floyd T, Ohnmeiss D. A meta-analysis of autograft versus allograft in anterior cervical fusion. Eur Spine J.\n2000;9:398-403.\n36. Fountas KN, Kapsalaki E, Nikolakakos LG, et al. Anterior cervical discectomy and fusion associated\ncomplications. Spine. 2007;32(21):2310-7. doi:10.1097/BRS.0b013e318154c57e.\n37. Harris A, Marrache M, Puvanesarajah V, et al. Are preoperative depression and anxiety associated with patient-\nreported outcomes, health care payments, and opioid use after anterior discectomy and fusion?. Spine J.\n2020;20(8):1167-1175. doi:10.1016/j.spinee.2020.03.004.\n38. Garringer SM, Sasso RC. Safety of anterior cervical discectomy and fusion performed as outpatient surgery. J\nSpinal Disord Tech. 2010;23(7):439-443.\n39. Garvey TA, Transfeldt EE, Malcolm JR, et al. Outcome of anterior cervical discectomy and fusion as perceived\nby patients treated for dominant axial-mechanical cervical spine pain. Spine. 2002;27:1887-1895.\n40. Glassman SD, Anagnost SC, Parker A, et al. The effect of cigarette smoking and smoking cessation on spinal\nfusion. Spine (Phila Pa 1976). 2000;25(20):2608-2615.\n41. Goedmakers CMW, de Vries F, Bosscher L, Peul WC, Arts MP, Vleggeert-Lankamp CLA. Long-term results\nof the NECK trial\u2014implanting a disc prosthesis after cervical anterior discectomy cannot prevent adjacent\nsegment disease: five-year clinical follow-up of a double-blinded randomised controlled trial. Spine J.\n2023;23(3):350-360. doi:10.1016/j.spinee.2022.11.006.\n42. Goffin J, Geusens E, Vantomme N, et al. Long-term follow-up after interbody fusion of the cervical spine. J\nSpinal Disord Tech. 2004;17:79-85.\n",
+            "bbox": [
+                74.89898681640625,
+                86.08598327636719,
+                537.2440795898438,
+                681.8470458984375
+            ]
+        },
+        {
+            "id": "b275",
+            "page": 35,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b276",
+            "page": 35,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 35 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b277",
+            "page": 36,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b278",
+            "page": 36,
+            "content": "43. Gore DR, Sepic SB. Anterior cervical fusion for degenerated or protruded discs. A review of one hundred and\nforty-six patients. Spine. 1984;9:667-671.\n44. Gore DR, Sepic SB. Anterior discectomy and fusion for painful cervical disc disease. A report of 50 patients with\nan average follow-up of 21 years. Spine. 1998;23:2047-2051.\n45. Gyu Yeul Ji, Chang Hyun Oh, Dong Ah Shin, et al. Artificial disk replacement combined with fusion versus 2-\nlevel fusion in cervical 2-level disk disease with a 5-year follow-up. Clin Spine Surg. 2017;30(5):E620-E627.\ndoi:10.1097/bsd.0000000000000316.\n46. Hacker RJ, Miller CG. Failed anterior cervical foraminotomy. J Neurosurg. 2003;98(2 Suppl):126-130.\ndoi:10.3171/spi.2003.98.2.0126.\n47. Hashimoto M, Mochizuki M, Aiba A, et al. C5 palsy following anterior decompression and spinal fusion for\ncervical degenerative diseases. Eur Spine J. 2010;19(10):1702-1710. doi:10.1007/s00586-010-1427-5.\n48. Hermansen A, Hedlund R, Vavruch L, et al. A comparison between the carbon fiber cage and the cloward\nprocedure in cervical spine surgery: a ten to thirteen year follow-up of a prospective randomized study. Spine.\n2011;36:919-925.\n49. Hilibrand AS, Fye MA, Emery SE, et al. Impact of smoking on the outcome of anterior cervical arthrodesis with\ninterbody or strut-grafting. J Bone Joint Surg Am. 2001;83-A:668-673.\n50. Hilton B, Tempest-Mitchell J, Davies B, Kotter M. Assessment of degenerative cervical myelopathy differs\nbetween specialists and may influence time to diagnosis and clinical outcomes. PLoS ONE. 2018;13(12).\ndoi:10.1371/journal.pone.0207709.\n51. Ishihara H, Kanamori M, Kawaguchi Y, et al. Adjacent segment disease after anterior cervical interbody fusion.\nSpine J. 2004;4:624-628.\n52. Jackson KL, Rumley J, Griffith M, Agochukwu U, DeVine J. Correlating psychological comorbidities and\noutcomes after spine surgery. Global Spine J. 2020;10(7):929-939. doi:10.1177/2192568219886595.\n53. Jacob K, Patel M, Parsons A, et al. Level-specific perioperative and clinical outcome comparison: cervical\ndisk replacement versus anterior cervical diskectomy and fusion at C5-C6 in patients with myeloradiculopathy.\nJAAOS. 2022;30(17):e1137-e1147. doi:10.5435/jaaos-d-21-01276.\n54. Jayaram RH, Joo P, Gouzoulis MJ, Ratnasamy PP, Caruana D, Grauer JN. Single-level anterior cervical\ndiscectomy and fusion has lower five-year revisions than posterior cervical foraminotomy in a large national\ncohort. Spine (Phila Pa 1976). 2023;48(18):1266-1271. doi:10.1097/BRS.0000000000004754.\n55. Jim\u00e9nez-Almonte J, Hautala G, Abbenhaus E, et al. Spine patients demystified: what are the predictive\nfactors of poor surgical outcome in patients after elective cervical and lumbar spine surgery?. Spine J.\n2020;20(10):1529-1534. doi:10.1016/j.spinee.2020.05.550.\n56. Jung A, Schramm J. How to reduce recurrent laryngeal nerve palsy in anterior cervical spine surgery: a\nprospective observational study. Neurosurgery. 2010;67(1):10-15; doi:10.1227/01.NEU.0000370203.26164.24.\n57. Kalsi-Ryan S, Singh A, Massicotte EM, et al. Ancillary outcomes measures for assessment of individuals with\ncervical spondylotic myelopathy. Spine. 2013;(22 Suppl 1):S111-122.\n58. Kim K, Hoffman G, Bae H, et al. Ten-year outcomes of 1- and 2-level cervical disc arthroplasty from the Mobi-C\ninvestigational device exemption clinical trial. Neurosurgery. 2021;88(3):497-505. doi: 10.1093/neuros/nyaa459.\n59. Kim S. Overview of cotinine cutoff values for smoking status classification. Int J Environ Res Public Health.\n2016;13(12):1236. Published 2016 Dec 14. doi:10.3390/ijerph13121236.\n60. Klein GR, Vaccaro AR, Albert TJ. Health outcome assessment before and after anterior cervical discectomy and\nfusion for radiculopathy: a prospective analysis. Spine. 2000;25:801-803.\n61. Kuri M, Nakagawa M, Tanaka H, et al. Determination of the duration of preoperative smoking cessation to\nimprove wound healing after head and neck surgery. Anesthesiology. 2005;102(5):892-896.\n62. Kushchayev SV, Glushko T, Jarraya M, et al. ABCs of the degenerative spine. Insights Imaging.\n2018;9(2):253-274. doi:10.1007/s13244-017-0584-z.\n63. Kwon B, Kim Dh, Marvin A, et al. Outcomes following anterior cervical discectomy and fusion: the role of\ninterbody disc height, angulation, and spinous process distance. J Spinal Disord Tech. 2005;18:304-308.\n64. Laratta JL, Shillingford JN, Saifi C, Riew KD. Cervical disc arthroplasty: a comprehensive review of single-level,\nmultilevel, and hybrid procedures. Global Spine J. 2017;8(1):78-83. doi:10.1177/2192568217701095.\n65. Lau D, Chou D, Ziewacz JE, et al. The effects of smoking on perioperative outcomes and pseudarthrosis\nfollowing anterior cervical corpectomy: clinical article. J Neurosurg Spine. 2014;21(4):547-58.\ndoi:10.3171/2014.6.SPINE13762.\n",
+            "bbox": [
+                74.89896392822266,
+                86.08598327636719,
+                538.1080932617188,
+                692.6470336914062
+            ]
+        },
+        {
+            "id": "b279",
+            "page": 36,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b280",
+            "page": 36,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 36 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b281",
+            "page": 37,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b282",
+            "page": 37,
+            "content": "66. Lawrence BD, Hilibrand AS, Brodt ED, et al. Predicting the risk of adjacent segment pathology in the cervical\nspine: a systematic review. Spine. 2012;37(22 Suppl):S52-S64.\n67. Lee BS, Nault R, Grabowski M, et al. Utility of repeat magnetic resonance imaging in surgical patients with\nlumbar stenosis without disc herniation. Spine J. 2019;19(2):191-198. doi:10.1016/j.spinee.2018.06.357.\n68. Lee JC, Lee SH, Peters C, et al. Adjacent segment pathology requiring reoperation after anterior cervical\narthrodesis: the influence of smoking, sex and number of operated levels. Spine. 2015;40:E571-E577.\n69. Liu JT, Briner RP, Friedman JA. Comparison of inpatient vs. outpatient anterior cervical discectomy and fusion:\na retrospective case series. BMC Surgery. 2009;9:3.\n70. Loidolt T, Kurra S, Riew K, Levi A, Florman J, Lavelle W. Comparison of adverse events between cervical disc\narthroplasty and anterior cervical discectomy and fusion: a 10-year follow-up. Spine J. 2021;21(2):253-264.\ndoi:10.1016/j.spinee.2020.10.013.\n71. Luszcyk M, Smith JS, Fischgrund JS, et al. Does smoking have an impact on fusion rate in single-level anterior\ncervical discectomy and fusion with allograft and rigid plate fixation?: clinical article. J Neurosurg Spine.\n2013;19(5):527-531.\n72. Luyao H, Xiaoxiao Y, Tianxiao F, Yuandong L, Ping Wang. Management of cervical spondylotic radiculopathy: a\nsystematic review. Global Spine J. 2022;12(8):1912-1924. doi:10.1177/21925682221075290.\n73. Malloy KM, Hilibrand AS. Autograft versus allograft in degenerative cervical disease. Clin Orthop Relat Res.\n2002;394:27-38.\n74. Matsumoto M, Fujimura Y, Suzuki N, et al. MRI of cervical intervertebral discs in asymptomatic subjects. J Bone\nJoint Surg Br. 1998;80(1):19-24. doi:10.1302/0301-620x.80b1.7929.\n75. Matsumoto M, Okada E, Ichihara D, et al. Anterior cervical decompression and fusion accelerates adjacent\nsegment degeneration: comparison with asymptomatic volunteers in a ten-year magnetic resonance imaging\nfollow-up study. Spine. 2010;35:36-43.\n76. Matz PG, Holly LT, Groff MW, et al. Indications for anterior cervical decompression for the treatment of cervical\ndegenerative radiculopathy. J Neurosurg Spine. 2009;11(2):174-182. doi:10.3171/2009.3.SPINE08720.\n77. Matz PG, Holly LT, Mummaneni P, et al. Anterior cervical surgery for the treatment of cervical degenerative\nmyelopathy. J Neurosurg Spine. 2009;11(2):170-173. doi:10.3171/2009.3.SPINE08724.\n78. Matz PG, Ryken TC, Groff MW, et al. Techniques for anterior cervical decompression for radiculopathy. J\nNeurosurg Spine. 2009;11(2):183-197. doi:10.3171/2009.2.SPINE08721.\n79. Mills E, Eyawo O, Lockhart I, et al. Smoking cessation reduces postoperative complications: a systematic\nreview and meta-analysis. Am J Med. 2011;124(2):144-154.\n80. North American Spine Society (NASS). Coverage Policy Recommendations: Cervical Fusion. May 2023. Burr\nRidge, IL. \u00a9 North American Spine Society (NASS). Available at: https://www.spine.org.\n81. North American Spine Society (NASS). Evidence-Based Clinical Guidelines for Multidisciplinary Spine Care:\nDiagnosis and Treatment of Cervical Radiculopathy from Degenerative Disorders. 2010. Burr Ridge, IL. \u00a9 North\nAmerican Spine Society (NASS). Available at: https://www.spine.org.\n82. North American Spine Society (NASS). Hills BB, Kasliwal MK, eds. Cervical radiographic parameters\nin the management of cervical spine disorders: the minimum that needs to be measured. SpineLine.\n2019;20(5):12-16. Available at: https://www.spine.org/Portals/0/assets/downloads/Publications/SpineLine/\nSeptOct19.pdf.\n83. Nunna RS, Ryoo JS, Ostrov PB, et al. Single-level cervical disc replacement (CDR) versus anterior cervical\ndiscectomy and fusion (ACDF): a nationwide matched analysis of complications, 30- and 90-day readmission\nrates, and cost. World Neurosurg X. 2023;21:100242. doi:10.1016/j.wnsx.2023.100242.\n84. Palit M, Schofferman J, Goldthwaite N, et al. Anterior discectomy and fusion for the management of neck pain.\nSpine. 1999;24:2224-2228.\n85. Panagopoulos J, Hush J, Steffens D, Hancock MJ. Do MRI findings change over a period of up to 1 year in\npatients with low back pain and/or sciatica? Spine. 2017;42(7):504-512. doi:10.1097/brs.0000000000001790.\n86. Papadopoulos EC, Huang RC, Girardi FP, et al. Three-level anterior cervical discectomy and fusion with plate\nfixation: radiographic and clinical results. Spine. 2006;31:897-902.\n87. Patel CK, Fischgrund JS. Complications of anterior cervical spine surgery. Instr Course Lect. 2003;52:465-469.\n88. Peolsson A, Peolsson M. Predictive factors for long-term outcome of anterior cervical decompression and\nfusion: a multivariate data analysis. Eur Spine J. 2008;17:406-414.\n",
+            "bbox": [
+                74.89898681640625,
+                86.08598327636719,
+                536.7670288085938,
+                681.8470458984375
+            ]
+        },
+        {
+            "id": "b283",
+            "page": 37,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b284",
+            "page": 37,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 37 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b285",
+            "page": 38,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b286",
+            "page": 38,
+            "content": "89. Qi M, Xu C, Liu Y, et al. Comparison of clinical outcomes between cervical disc arthroplasty and anterior\ncervical discectomy and fusion for the treatment of single-level cervical spondylosis: a 10-year follow-up study.\nSpine J. 2023;23(3):361-368. doi:10.1016/j.spinee.2022.11.013.\n90. Quinto ES Jr, Paisner ND, Huish EG Jr, Senegor M. Ten-year outcomes of cervical disc arthroplasty versus\nanterior cervical discectomy and fusion: a systematic review with meta-analysis. Spine (Phila Pa 1976).\n2024;49(7):463-469. doi:10.1097/BRS.0000000000004887.\n91. Raoi RD, Gore DR, Tang SJ, et al. Radiographic changes in the cervical spine following anterior arthrodesis: a\nlong term analysis of 166 patients. J Bone Joint Surg. 2016;98:1606-1613.\n92. Raja M, Garg A, Yadav P, et al. Diagnostic methods for detection of cotinine level in tobacco users: a review. J\nClin Diagn Res. 2016;10(3):ZE04\u2013ZE06.\n93. Ries ZG, Glassman SD, Vasilyev I, Metcalfe L, Carreon LY. Updated imaging does not affect revision rates in\nadults undergoing spine surgery for lumbar degenerative disease. J Neurosurg Spine. Published online Nov\n2018. 2019;30(2):228-223. doi:10.3171/2018.8.spine18586.\n94. Riley LH, Vaccaro AR, Dettori JR, Hashimoto R. Postoperative dysphagia in anterior cervical spine surgery.\nSpine. 2010;35(9 Suppl):S76-S85.\n95. Samartzis D, Shen FH, Lyon C, et al. Does rigid instrumentation increase the fusion rate in on-level anterior\ncervical discectomy and fusion. Spine J. 2004;4:636-643.\n96. Shafshak TS, Elnemr R. The visual analogue scale versus numerical rating scale in measuring pain severity\nand predicting disability in low back pain. J Clin Rheumatol. 2020;27(7):1. doi:10.1097/rhu.0000000000001320.\n97. Shen FH, Samartzis D, Khanna N, et al. Comparison of clinical and radiographic outcome in instrumented\nanterior cervical discectomy and fusion with or without direct uncovertebral joint decompression. Spine J.\n2004;4:629-635.\n98. Sim\u00f5es de Souza NF, Broekema AEH, Reneman MF, et al. Posterior cervical foraminotomy compared with\nanterior cervical discectomy with fusion for cervical radiculopathy: two-year results of the FACET randomized\nnoninferiority study. J Bone Joint Surg Am. 2024;106(18):1653-1663. doi:10.2106/JBJS.23.00775.\n99. Singh M, Balmaceno-Criss M, Anderson G, et al. Anterior cervical discectomy and fusion versus cervical\ndisc arthroplasty: an epidemiological review of 433,660 surgical patients from 2011 to 2021. Spine J.\n2024;24(8):1342-1351. doi:10.1016/j.spinee.2024.02.016.\n100. Sivaganesan A, Khan I, Pennings J, et al. Why are patients dissatisfied after spine surgery when improvements\nin disability and pain are clinically meaningful?. Spine J (Phila Pa 1976). 2020;20(10):1535-1543. doi:10.1016/\nj.spinee.2020.06.008.\n101. Sorensen LT. Wound healing and infection in surgery: the pathophysiological impact of smoking, smoking\ncessation, and nicotine replacement therapy: a systematic review. Ann Surg. 2012;255(6):1069-1079.\ndoi:10.1097/SLA.0b013e31824f632d.\n102. Stieber JR, Brown K, Donald GD, Cohen JD. Anterior cervical decompression and fusion with plate fixation as\nan outpatient procedure. Spine J. 2005;5(5):503-507.\n103. Suchomel P, Barsa P, Buchavald P, et al. Autogenous versus allogenic bone grafts in instrumented anterior\ncervical discectomy and fusion: A prospective study with respect to bone union pattern. Eur Spine J.\n2004;13:510-515.\n104. Swezey RL. Conservative treatment of cervical radiculopathy. J Clin Rheumatol. 1999;5(2):65-73.\ndoi:10.1097/00124743-199904000-00006.\n105. Tetreault L, Le D, C\u00f4t\u00e9 P, Fehlings M. The practical application of clinical prediction rules: s commentary using\ncase examples in surgical patients with degenerative cervical myelopathy. Global Spine J. 2015;5(6):457\u2013465.\ndoi:10.1055/s-0035-1567838.\n106. Thayer LS, Tiffany EM, Carreira DS. Addressing smoking in musculoskeletal specialty care. J Bone Joint Surg\nAm. 2021;103(22):2145-2152. doi:10.2106/jbjs.21.00108.\n107. Tumialan LM, Gluf WM. Progressive vertebral body osteolysis after cervicomedial disc arthroplasty. Spine (Phila\nPa 1976). 2011;36(14):E973-E978.\n108. Van Eck CF, Regan C, Donaldson WF, et al. The revisions rate and occurrence of adjacent segment disease\nafter anterior cervical discectomy and fusion: a study of 672 consecutive patients. Spine. 2014;39:2143-2147.\n109. Villavicencio AT, Pushchak E, Burneikiene S, Thramann JJ. The safety of instrumented outpatient anterior\ncervical discectomy and fusion. Spine J. 2007;7(2):148-153.\n110. Wang JC, ed. Advanced Reconstruction: Spine. Rosemont, III: American Academy of Orthopaedic Surgeons;\n2011. ISBN: 978-0-89-203581-6.\n",
+            "bbox": [
+                69.8949966430664,
+                86.08598327636719,
+                537.7750244140625,
+                701.947021484375
+            ]
+        },
+        {
+            "id": "b287",
+            "page": 38,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b288",
+            "page": 38,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 38 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b289",
+            "page": 39,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b290",
+            "page": 39,
+            "content": "111. Wang JC, McDonough PW, Endow KK, et al. Increase fusion rates with cervical plating for two-level anterior\ncervical discectomy and fusion. Spine. 2000;25:41-45.\n112. Weinberg D, Chugh AJ, Gebhart JJ, et al. Magnetic resonance imaging of the cervical spine under-represents\nsagittal plane deformity in degenerative myelopathy patients. Int J Spine Surg. 2016;10:32. doi:10.14444/3032.\n113. White AA, Johnson RM, Panjabi MM, Southwick WO. Biomechanical analysis of clinical stability in the cervical\nspine. Clin Orthop Relat Res. 1975;(109):85-96. doi:10.1097/00003086-197506000-00011.\n114. White AA 3rd, Southwick WO, Deponte RJ, Gainor JW, Hardy R. Relief of pain by anterior cervical-spine fusion\nfor spondylosis. A report of sixty-five patients. J Bone joint Surg Am. 1973;55(3):525-534.\n115. Wong J, Lam DP, Abrishami A, et al. Short-term preoperative smoking cessation and postoperative\ncomplications: a systematic review and meta-analysis. Can J Anaesth. 2012;59(3):268-279.\n116. Yaksi A, \u00d6zg\u00f6nenel L, \u00d6zg\u00f6nenel B. The efficiency of gabapentin therapy in patients with lumbar spinal\nstenosis. Spine. 2007;32(9):939-942. doi:10.1097/01.brs.0000261029.29170.e6.\n117. Yee TJ, Swong K, Park P. Complications of anterior cervical spine surgery: a systematic review of the literature.\nJ Spine Surg. 2020;6(1):302-322. doi:10.21037/jss.2020.01.14.\n118. Yin L, Zhang J, Wu Y, Li J, Yang Q. Increased signal intensity of spinal cord on T2W magnetic resonance\nimaging for cervical spondylotic myelopathy patients. Medicine (Baltimore). 2020;99(49):e23098. doi:10.1097/\nmd.0000000000023098.\n119. Yue WM, Brodner W, Highland TR. Long-term results after anterior cervical discectomy and fusion with allograft\nand plating: a 5 to 11 year radiologic and clinical follow-up study. Spine. 2005;30:2138-2144.\n120. Zhang J, Meng F, Ding Y, et al. Comprehensive analysis of hybrid surgery and anterior cervical discectomy and\nfusion in cervical diseases. Medicine. 2020;99(5):e19055. doi:10.1097/md.0000000000019055.\n121. Zhuang T, Ku S, Shapiro L, Hu S, Cabell A, Kamal R. A Cost-effectiveness analysis of smoking-cessation\ninterventions prior to posterolateral lumbar fusion. J Bone Joint Surg. 2020;102(23):2032-2042. doi:10.2106/\njbjs.20.00393.\n",
+            "bbox": [
+                69.89500427246094,
+                86.08598327636719,
+                535.7590942382812,
+                364.4709777832031
+            ]
+        },
+        {
+            "id": "b291",
+            "page": 39,
+            "content": "CMM-601: Anterior Cervical Discectomy and Fusion\n",
+            "bbox": [
+                544.1799926757812,
+                229.1599884033203,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b292",
+            "page": 39,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 39 of 39\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "id": "S1",
+            "title": "CMM-601: Anterior Cervical Discectomy and Fusion Table of Contents",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "child_blocks": [
+                "b15",
+                "b16",
+                "b17",
+                "b18",
+                "b19",
+                "b20"
+            ]
+        },
+        {
+            "id": "S2",
+            "title": "CMM-601.1: General Guidelines",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "child_blocks": [
+                "b21",
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26",
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40"
+            ]
+        },
+        {
+            "id": "S3",
+            "title": "General Guidelines",
+            "level": 3,
+            "page": 4,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S4",
+            "title": "CMM-601.2: Osteotomy",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "child_blocks": [
+                "b41",
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55"
+            ]
+        },
+        {
+            "id": "S5",
+            "title": "Anterior Osteotomy or Vertebral Column Resection",
+            "level": 3,
+            "page": 7,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S6",
+            "title": "CMM-601.3: Anterior Cervical Discectomy",
+            "level": 2,
+            "page": 8,
+            "visible": true,
+            "child_blocks": [
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63",
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69"
+            ]
+        },
+        {
+            "id": "S7",
+            "title": "CMM-601.3: Anterior Cervical Discectomy",
+            "level": 3,
+            "page": 9,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S8",
+            "title": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "level": 2,
+            "page": 10,
+            "visible": true,
+            "child_blocks": [
+                "b70",
+                "b71",
+                "b72",
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81",
+                "b82",
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90"
+            ]
+        },
+        {
+            "id": "S9",
+            "title": "CMM-601.4: Initial Primary Anterior Cervical Discectomy and Fusion (ACDF)",
+            "level": 3,
+            "page": 11,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S10",
+            "title": "CMM-601.5: Anterior Cervical Corpectomy",
+            "level": 2,
+            "page": 13,
+            "visible": true,
+            "child_blocks": [
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97",
+                "b98",
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105"
+            ]
+        },
+        {
+            "id": "S11",
+            "title": "CMM-601.5: Anterior Cervical Corpectomy",
+            "level": 3,
+            "page": 14,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S12",
+            "title": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "level": 2,
+            "page": 15,
+            "visible": true,
+            "child_blocks": [
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131",
+                "b132"
+            ]
+        },
+        {
+            "id": "S13",
+            "title": "CMM-601.6: Repeat Anterior Cervical Discectomy and Fusion (ACDF) at the Same Level",
+            "level": 3,
+            "page": 16,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S14",
+            "title": "CMM-601.7: Adjacent Segment Disease",
+            "level": 2,
+            "page": 19,
+            "visible": true,
+            "child_blocks": [
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147",
+                "b148",
+                "b149",
+                "b150",
+                "b151",
+                "b152",
+                "b153"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "CMM-601.7: Adjacent Segment Disease",
+            "level": 3,
+            "page": 20,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S16",
+            "title": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 2,
+            "page": 22,
+            "visible": true,
+            "child_blocks": [
+                "b154",
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160",
+                "b161",
+                "b162",
+                "b163",
+                "b164",
+                "b165",
+                "b166",
+                "b167",
+                "b168",
+                "b169",
+                "b170",
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175",
+                "b176",
+                "b177",
+                "b178",
+                "b179"
+            ]
+        },
+        {
+            "id": "S17",
+            "title": "CMM-601.8: ACDF Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 3,
+            "page": 23,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S18",
+            "title": "CMM-601.9: Non-Indications",
+            "level": 2,
+            "page": 26,
+            "visible": true,
+            "child_blocks": [
+                "b180",
+                "b181",
+                "b182",
+                "b183",
+                "b184",
+                "b185",
+                "b186",
+                "b187",
+                "b188",
+                "b189",
+                "b190",
+                "b191",
+                "b192",
+                "b193",
+                "b194",
+                "b195"
+            ]
+        },
+        {
+            "id": "S19",
+            "title": "CMM-601.9: Non-Indications",
+            "level": 3,
+            "page": 27,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S20",
+            "title": "Codes (CMM-601)",
+            "level": 2,
+            "page": 28,
+            "visible": true,
+            "child_blocks": [
+                "b196",
+                "b197",
+                "b198",
+                "b199",
+                "b200",
+                "b201",
+                "b202",
+                "b203",
+                "b204",
+                "b205",
+                "b206",
+                "b207",
+                "b208",
+                "b209",
+                "b210",
+                "b211",
+                "b212",
+                "b213",
+                "b214",
+                "b215",
+                "b216",
+                "b217",
+                "b218",
+                "b219",
+                "b220",
+                "b221",
+                "b222",
+                "b223",
+                "b224",
+                "b225",
+                "b226",
+                "b227",
+                "b228",
+                "b229",
+                "b230",
+                "b231",
+                "b232",
+                "b233",
+                "b234",
+                "b235",
+                "b236",
+                "b237",
+                "b238",
+                "b239"
+            ]
+        },
+        {
+            "id": "S21",
+            "title": "Codes (CMM-601)",
+            "level": 3,
+            "page": 29,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S22",
+            "title": "Evidence Discussion (CMM-601)",
+            "level": 2,
+            "page": 31,
+            "visible": true,
+            "child_blocks": [
+                "b240",
+                "b241",
+                "b242",
+                "b243",
+                "b244",
+                "b245",
+                "b246",
+                "b247",
+                "b248",
+                "b249",
+                "b250",
+                "b251",
+                "b252",
+                "b253",
+                "b254",
+                "b255",
+                "b256",
+                "b257",
+                "b258",
+                "b259"
+            ]
+        },
+        {
+            "id": "S23",
+            "title": "Evidence Discussion (CMM-601)",
+            "level": 3,
+            "page": 32,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S24",
+            "title": "References (CMM-601)",
+            "level": 2,
+            "page": 33,
+            "visible": true,
+            "child_blocks": [
+                "b260",
+                "b261",
+                "b262",
+                "b263",
+                "b264",
+                "b265",
+                "b266",
+                "b267",
+                "b268",
+                "b269",
+                "b270",
+                "b271",
+                "b272",
+                "b273",
+                "b274",
+                "b275",
+                "b276",
+                "b277",
+                "b278",
+                "b279",
+                "b280",
+                "b281",
+                "b282",
+                "b283",
+                "b284",
+                "b285",
+                "b286",
+                "b287",
+                "b288",
+                "b289",
+                "b290",
+                "b291",
+                "b292"
+            ]
+        },
+        {
+            "id": "S25",
+            "title": "References (CMM-601)",
+            "level": 3,
+            "page": 34,
+            "visible": false,
+            "child_blocks": []
+        }
+    ]
+}

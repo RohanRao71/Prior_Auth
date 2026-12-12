@@ -1,0 +1,4656 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Lumbar_Microdiscectomy.pdf"
+    },
+    "blocks": [
+        {
+            "id": "b0",
+            "page": 1,
+            "type": "section_header",
+            "text": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-606: Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+            "level": 4,
+            "bbox": [
+                91.46699905,
+                700.20799896,
+                520.53299905,
+                606.9467925692079
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b1",
+            "page": 1,
+            "type": "section_header",
+            "text": "Effective Date: August 04, 2026",
+            "level": 6,
+            "bbox": [
+                221.80200195,
+                600.87200134,
+                390.1980019500002,
+                589.5259117877612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "type": "section_header",
+            "text": "Instructions for use",
+            "level": 6,
+            "bbox": [
+                73.0,
+                488.87599985,
+                166.25,
+                479.0642176717822
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "type": "text",
+            "text": "The following coverage policy applies to health benefit plans administered by Cigna. Coverage policies are intended to provide guidance in interpreting certain standard Cigna benefit plans and are used by medical directors and other health care professionals in making medical necessity and other coverage determinations. Please note the terms of a customer's particular benefit plan document may differ significantly from the standard benefit plans upon which these coverage policies are based. For example, a customer's benefit plan document may contain a specific exclusion related to a topic addressed in a coverage policy. In the event of a conflict, a customer's benefit plan document always supersedes the information in the coverage policy. In the absence of federal or state coverage mandates, benefits are ultimately determined by the terms of the applicable benefit plan document. Coverage determinations in each specific instance require consideration of: 1. The terms of the applicable benefit plan document in effect on the date of service 2. Any applicable laws and regulations 3. Any relevant collateral source materials including coverage policies 4. The specific facts of the particular situation Coverage policies relate exclusively to the administration of health benefit plans. Coverage policies are not recommendations for treatment and should never be used as treatment guidelines. This evidence-based medical coverage policy has been developed by EviCore, Inc. Some information in this coverage policy may not apply to all benefit plans administered by Cigna. These guidelines include procedures EviCore does not review for Cigna. Please refer to the Cigna CPT code list for the current list of high-tech imaging procedures that EviCore reviews for Cigna. CPT \u00ae  (Current Procedural Terminology) is a registered trademark of the American Medical Association (AMA). CPT \u00ae  five-digit codes, nomenclature and other data are copyright 2026 American Medical Association. All Rights Reserved. No fee schedules, basic units, relative values or related listings are included in the CPT book. AMA does not directly or indirectly practice medicine or dispense medical services. AMA assumes no liability for the data contained herein or not contained herein.",
+            "bbox": [
+                73.0,
+                468.87599985,
+                536.8500000000001,
+                77.92092903313437
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "type": "text",
+            "text": "\u00a9 Copyright 2026 EviCore healthcare",
+            "bbox": [
+                73.0,
+                67.37600365999992,
+                238.69000000000003,
+                57.92092903313437
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b5",
+            "page": 2,
+            "type": "section_header",
+            "text": "Table of Contents",
+            "level": 1,
+            "bbox": [
+                210.876,
+                684.3439999999999,
+                397.5240000000001,
+                661.6518208955224
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b6",
+            "page": 2,
+            "type": "section_header",
+            "text": "Guideline",
+            "level": 6,
+            "bbox": [
+                69.4,
+                640.4720000000001,
+                120.076,
+                629.1259104477613
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b7",
+            "page": 2,
+            "type": "text",
+            "text": "Page",
+            "bbox": [
+                510.83,
+                640.4720000000001,
+                538.8380000000001,
+                629.1259104477613
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b8",
+            "page": 2,
+            "type": "text",
+            "text": "CMM-606.1: General Guidelines.................................................................................... 3",
+            "bbox": [
+                69.80000000000001,
+                616.5720000000001,
+                538.9980039999999,
+                604.7978613861386
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b9",
+            "page": 2,
+            "type": "text",
+            "text": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy,",
+            "bbox": [
+                69.80000000000001,
+                602.172,
+                448.67600000000033,
+                590.3978613861386
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b10",
+            "page": 2,
+            "type": "text",
+            "text": "Laminectomy or Hemilaminectomy)......................................................................... 6",
+            "bbox": [
+                83.80000000000001,
+                587.772,
+                538.9979959999998,
+                575.9978613861387
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b11",
+            "page": 2,
+            "type": "text",
+            "text": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy)",
+            "bbox": [
+                69.80000000000001,
+                573.3720000000001,
+                506.90000000000026,
+                561.5978613861387
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b12",
+            "page": 2,
+            "type": "text",
+            "text": "at the Same Level.......................................................................................................9",
+            "bbox": [
+                83.80000000000001,
+                558.9720000000001,
+                538.9980039999999,
+                547.1978613861387
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b13",
+            "page": 2,
+            "type": "text",
+            "text": "CMM-606.4: Non-Indications........................................................................................ 12",
+            "bbox": [
+                69.80000000000007,
+                544.5720000000001,
+                538.9979960000001,
+                532.7978613861386
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b14",
+            "page": 2,
+            "type": "text",
+            "text": "Codes (CMM-606).......................................................................................................... 14",
+            "bbox": [
+                69.80000000000001,
+                530.172,
+                538.9979999999999,
+                518.3978613861386
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b15",
+            "page": 2,
+            "type": "text",
+            "text": "Evidence Discussion (CMM-606).................................................................................17",
+            "bbox": [
+                69.79999999999995,
+                515.772,
+                538.9979999999999,
+                503.9978613861386
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b16",
+            "page": 2,
+            "type": "text",
+            "text": "References (CMM-606)..................................................................................................19",
+            "bbox": [
+                69.79999999999995,
+                501.372,
+                538.9980039999999,
+                489.59786138613856
+            ],
+            "parent": "#/groups/0"
+        },
+        {
+            "id": "b17",
+            "page": 3,
+            "type": "section_header",
+            "text": "CMM-606.1: General Guidelines",
+            "level": 2,
+            "bbox": [
+                133.07999999999998,
+                627.974,
+                475.32,
+                542.1537014925374
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b18",
+            "page": 3,
+            "type": "section_header",
+            "text": "Guideline Page",
+            "level": 6,
+            "bbox": [
+                69.4,
+                517.206,
+                538.8380000000001,
+                505.8599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b19",
+            "page": 3,
+            "type": "section_header",
+            "text": "General Guidelines.......................................................................................................... 4",
+            "level": 6,
+            "bbox": [
+                69.39999999999998,
+                479.306,
+                533.9980039999999,
+                467.9599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b20",
+            "page": 4,
+            "type": "section_header",
+            "text": "Application of Guideline",
+            "level": 5,
+            "bbox": [
+                69.40000000000003,
+                617.8720000000001,
+                207.22000000000006,
+                606.0978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b21",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u00b7 The determination of medical necessity for the performance of lumbar microdiscectomy and excision of extradural lesion other than neoplasm is always made on a case-by-case basis.",
+            "text": "The determination of medical necessity for the performance of lumbar microdiscectomy and excision of extradural lesion other than neoplasm is always made on a case-by-case basis.",
+            "marker": "\u00b7",
+            "bbox": [
+                69.40000000000003,
+                601.9720000000001,
+                512.213,
+                561.8259104477612
+            ],
+            "parent": "#/groups/1"
+        },
+        {
+            "id": "b22",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u00b7 For additional timing and documentation requirements, see CMM-600.1: Prior Authorization Requirements .",
+            "text": "For additional timing and documentation requirements, see CMM-600.1: Prior Authorization Requirements .",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999998,
+                557.272,
+                497.5009960000003,
+                531.0978613861387
+            ],
+            "parent": "#/groups/1"
+        },
+        {
+            "id": "b23",
+            "page": 4,
+            "type": "section_header",
+            "text": "Urgent/Emergent Indications/Conditions",
+            "level": 5,
+            "bbox": [
+                69.4,
+                513.4720000000001,
+                299.16400000000004,
+                501.69786138613864
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b24",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u00b7 The presence of urgent/emergent indications/conditions warrants definitive surgical treatment. Imaging findings noted in the applicable procedure section(s) are required.",
+            "text": "The presence of urgent/emergent indications/conditions warrants definitive surgical treatment. Imaging findings noted in the applicable procedure section(s) are required.",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                497.57200000000006,
+                523.5409960000005,
+                456.9978613861386
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b25",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 The following criteria are NOT required for confirmed urgent/emergent conditions:",
+            "text": "The following criteria are NOT required for confirmed urgent/emergent conditions:",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                452.872,
+                529.6499960000004,
+                441.52591044776125
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b26",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa provider-directed non-surgical management",
+            "text": "provider-directed non-surgical management",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                436.97200000000004,
+                343.95099600000015,
+                425.62591044776127
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b27",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "text": "absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                421.07200000000006,
+                533.9110000000005,
+                380.92591044776134
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b28",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa time frame for repeat procedure",
+            "text": "time frame for repeat procedure",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                376.3720000000001,
+                280.5549960000002,
+                365.02591044776136
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b29",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u00b7 Urgent/emergent conditions for lumbar microdiscectomy and/or excision of extradural lesion other than neoplasm include ANY of the following:",
+            "text": "Urgent/emergent conditions for lumbar microdiscectomy and/or excision of extradural lesion other than neoplasm include ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                360.47200000000015,
+                534.8569960000003,
+                334.72591044776124
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b30",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 cauda equina syndrome (CES)",
+            "text": "cauda equina syndrome (CES)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                330.172,
+                261.74999599999995,
+                318.82591044776126
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b31",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 progressive neurological deficit documented on two separate physical exams",
+            "text": "progressive neurological deficit documented on two separate physical exams",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                314.27200000000005,
+                505.75799600000045,
+                302.9259104477613
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b32",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 neurocompressive pathology with ANY of the following:",
+            "text": "neurocompressive pathology with ANY of the following:",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                298.37200000000007,
+                390.3659960000003,
+                287.0259104477613
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b33",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa motor weakness of grade 3/5 or less of specified muscle(s)",
+            "text": "motor weakness of grade 3/5 or less of specified muscle(s)",
+            "marker": "\u25aa",
+            "bbox": [
+                97.74599999999998,
+                282.4720000000001,
+                424.5309960000003,
+                271.12591044776127
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b34",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa rapidly progressive symptoms of motor loss",
+            "text": "rapidly progressive symptoms of motor loss",
+            "marker": "\u25aa",
+            "bbox": [
+                97.74599999999998,
+                266.5720000000001,
+                342.5469960000001,
+                255.2259104477613
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b35",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa bowel incontinence",
+            "text": "bowel incontinence",
+            "marker": "\u25aa",
+            "bbox": [
+                97.74599999999998,
+                250.67200000000014,
+                213.94299599999994,
+                239.32591044776132
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b36",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25aa bladder incontinence/retention",
+            "text": "bladder incontinence/retention",
+            "marker": "\u25aa",
+            "bbox": [
+                97.74599999999998,
+                234.77200000000016,
+                272.61099600000006,
+                223.42591044776134
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b37",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 epidural hematoma",
+            "text": "epidural hematoma",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                218.87200000000007,
+                200.429996,
+                207.52591044776136
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b38",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 infection (e.g., discitis, epidural abscess, osteomyelitis)",
+            "text": "infection (e.g., discitis, epidural abscess, osteomyelitis)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                202.9720000000001,
+                388.99799600000017,
+                191.62591044776127
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b39",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 primary or metastatic neoplastic disease causing pathologic fracture, cord compression, or instability",
+            "text": "primary or metastatic neoplastic disease causing pathologic fracture, cord compression, or instability",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                187.07200000000012,
+                488.36999600000047,
+                161.32591044776132
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b40",
+            "page": 4,
+            "type": "list_item",
+            "orig": "\u25e6 a condition otherwise meeting criteria listed in the applicable procedure section(s) with documentation of severe debilitating pain and/or dysfunction to the point of being incapacitated",
+            "text": "a condition otherwise meeting criteria listed in the applicable procedure section(s) with documentation of severe debilitating pain and/or dysfunction to the point of being incapacitated",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57299999999998,
+                156.77200000000016,
+                529.7099960000004,
+                116.62591044776127
+            ],
+            "parent": "#/groups/2"
+        },
+        {
+            "id": "b41",
+            "page": 4,
+            "type": "section_header",
+            "text": "General Guidelines",
+            "level": 3,
+            "bbox": [
+                320.504,
+                701.144,
+                539.0000000000002,
+                677.5957227722772
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b42",
+            "page": 4,
+            "type": "text",
+            "text": "CMM.SP.IN.606.1 v1.0.2026",
+            "bbox": [
+                428.07800000000003,
+                663.784,
+                539.0000000000002,
+                635.4978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b43",
+            "page": 5,
+            "type": "section_header",
+            "text": "Credentialed Spine Surgeon Required",
+            "level": 5,
+            "bbox": [
+                69.4,
+                702.8720000000001,
+                285.196,
+                691.0978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b44",
+            "page": 5,
+            "type": "list_item",
+            "orig": "\u00b7 Endoscopic lumbar discectomy requires the procedure be performed by a spine surgeon with surgical privileges at a hospital, hospital outpatient department, or ambulatory surgery center to perform open surgical approach(es) for lumbar discectomy.",
+            "text": "Endoscopic lumbar discectomy requires the procedure be performed by a spine surgeon with surgical privileges at a hospital, hospital outpatient department, or ambulatory surgery center to perform open surgical approach(es) for lumbar discectomy.",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                686.9720000000001,
+                505.57700000000057,
+                632.4259104477612
+            ],
+            "parent": "#/groups/3"
+        },
+        {
+            "id": "b45",
+            "page": 5,
+            "type": "section_header",
+            "text": "Health Equity Considerations",
+            "level": 5,
+            "bbox": [
+                69.4,
+                614.3720000000001,
+                236.584,
+                602.5978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b46",
+            "page": 5,
+            "type": "text",
+            "text": "Health equity is the highest level of health for all individuals; health inequity is the avoidable difference in health status or distribution of health resources due to the social conditions in which individuals are born, grow, live, work, and age. Social determinants of health are the conditions in the environment that affect a wide range of health, functioning, and quality of life outcomes and risks. Examples include the following: safe housing, transportation, and neighborhoods; racism, discrimination, and violence; education, job opportunities, and income; access to nutritious foods and physical activity opportunities; access to clean air and water; and language and literacy skills.",
+            "bbox": [
+                69.4,
+                592.772,
+                536.6800000000004,
+                480.6259104477614
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b47",
+            "page": 5,
+            "type": "text",
+            "text": "Page 5 of 23",
+            "bbox": [
+                487.05800000000005,
+                73.65999999999997,
+                543.7179999999998,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b48",
+            "page": 5,
+            "type": "text",
+            "text": "www.EviCore.com Guideline Page CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)........................................................................................................... 7",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b49",
+            "page": 6,
+            "type": "text",
+            "text": "Page 6 of 23",
+            "bbox": [
+                487.05800000000005,
+                73.65999999999997,
+                543.7179999999998,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b50",
+            "page": 6,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b51",
+            "page": 6,
+            "type": "section_header",
+            "text": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 2,
+            "bbox": [
+                138.66,
+                627.974,
+                469.73999999999995,
+                350.1537014925373
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b52",
+            "page": 7,
+            "type": "section_header",
+            "text": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 3,
+            "bbox": [
+                133.856,
+                701.144,
+                539.0000000000002,
+                619.9957227722773
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b53",
+            "page": 7,
+            "type": "text",
+            "text": "CMM.SP.IN.606.2",
+            "bbox": [
+                428.078,
+                606.1840000000001,
+                539.0,
+                592.4475049504952
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b54",
+            "page": 7,
+            "type": "text",
+            "text": "v1.0.2026",
+            "bbox": [
+                485.64799999999997,
+                589.6720000000001,
+                539.0000000000001,
+                577.8978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b55",
+            "page": 7,
+            "type": "text",
+            "text": "Initial primary lumbar microdiscectomy (laminotomy, laminectomy, or hemilaminectomy) is considered medically necessary when performed for EITHER of the following conditions when ALL of the associated criteria have been met:",
+            "bbox": [
+                69.39999999999998,
+                568.0720000000001,
+                532.1800000000002,
+                527.9259104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b56",
+            "page": 7,
+            "type": "section_header",
+            "text": "Neurogenic Claudication",
+            "level": 5,
+            "bbox": [
+                69.4,
+                509.872,
+                210.604,
+                498.0978613861386
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b57",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u00b7 Symptoms include BOTH of the following:",
+            "text": "Symptoms include BOTH of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                493.97200000000004,
+                304.8170000000001,
+                482.6259104477612
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b58",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "text": "significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                478.072,
+                525.6780000000006,
+                452.32591044776126
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b59",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 pain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s) brought about by walking or positions that cause thecal sac or nerve root compression (e.g., standing, extension) and EITHER of the following:",
+            "text": "pain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s) brought about by walking or positions that cause thecal sac or nerve root compression (e.g., standing, extension) and EITHER of the following:",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                447.77200000000005,
+                507.66599600000046,
+                407.6259104477613
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b60",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25aa symptoms worsen with standing and/or walking",
+            "text": "symptoms worsen with standing and/or walking",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                403.0720000000001,
+                362.5629960000003,
+                391.72591044776135
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b61",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25aa symptoms are alleviated with sitting and/or forward flexion",
+            "text": "symptoms are alleviated with sitting and/or forward flexion",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                387.17200000000014,
+                419.1789960000003,
+                375.8259104477614
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b62",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u00b7 Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "text": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                371.27200000000016,
+                499.44499600000034,
+                345.5259104477614
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b63",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "text": "prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                340.9720000000002,
+                512.4179960000006,
+                315.22591044776146
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b64",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "text": "provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                310.67200000000025,
+                537.0539960000004,
+                284.9259104477612
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b65",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "text": "epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                280.372,
+                531.6779960000005,
+                254.62591044776127
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b66",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u00b7 MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "text": "MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                250.07200000000012,
+                513.1490000000006,
+                209.92591044776123
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b67",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "text": "herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                205.37200000000007,
+                467.69399600000037,
+                194.02591044776125
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b68",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 synovial cyst or arachnoid cyst",
+            "text": "synovial cyst or arachnoid cyst",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                189.47199999999998,
+                260.3939960000001,
+                178.12591044776127
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b69",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 central/lateral/foraminal stenosis",
+            "text": "central/lateral/foraminal stenosis",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                173.572,
+                269.71799599999997,
+                162.22591044776118
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b70",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u25e6 osteophytes",
+            "text": "osteophytes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                157.67200000000003,
+                162.42599600000003,
+                146.3259104477612
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b71",
+            "page": 7,
+            "type": "list_item",
+            "orig": "\u00b7 Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "text": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                141.77200000000005,
+                521.5609960000005,
+                101.62591044776116
+            ],
+            "parent": "#/groups/4"
+        },
+        {
+            "id": "b72",
+            "page": 8,
+            "type": "section_header",
+            "text": "Radiculopathy",
+            "level": 5,
+            "bbox": [
+                69.4,
+                702.8720000000001,
+                151.996,
+                691.0978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b73",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u00b7 Symptoms include BOTH of the following:",
+            "text": "Symptoms include BOTH of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                686.9720000000001,
+                304.8170000000001,
+                675.6259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b74",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "text": "significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                671.0720000000001,
+                525.6780000000006,
+                645.3259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b75",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 persistent radiating pain into the buttock(s) and/or lower extremity(ies)",
+            "text": "persistent radiating pain into the buttock(s) and/or lower extremity(ies)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                640.7720000000002,
+                468.3299960000003,
+                629.4259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b76",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u00b7 Physical exam findings include ANY of the following:",
+            "text": "Physical exam findings include ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                624.8720000000002,
+                361.5050000000002,
+                613.5259104477612
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b77",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 positive straight leg raise",
+            "text": "positive straight leg raise",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                608.9720000000001,
+                229.72199600000005,
+                597.6259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b78",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 positive crossed straight leg raise",
+            "text": "positive crossed straight leg raise",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                593.0720000000001,
+                275.0579960000001,
+                581.7259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b79",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 positive femoral stretch test",
+            "text": "positive femoral stretch test",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                577.1720000000001,
+                243.68999600000012,
+                565.8259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b80",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 dermatomal sensory deficit",
+            "text": "dermatomal sensory deficit",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                561.2720000000002,
+                241.06199600000002,
+                549.9259104477613
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b81",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 functionally limiting motor weakness (e.g., foot drop, quadriceps weakness)",
+            "text": "functionally limiting motor weakness (e.g., foot drop, quadriceps weakness)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                545.3720000000002,
+                496.34999600000054,
+                534.0259104477614
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b82",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 reflex changes",
+            "text": "reflex changes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                529.4720000000002,
+                175.757996,
+                518.1259104477614
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b83",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 unremitting radicular pain into the lower extremity(ies) without concordant objective exam findings",
+            "text": "unremitting radicular pain into the lower extremity(ies) without concordant objective exam findings",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                513.5720000000002,
+                537.0059960000003,
+                487.82591044776143
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b84",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u00b7 Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "text": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                483.2720000000002,
+                499.44499600000034,
+                457.5259104477615
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b85",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "text": "prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                452.97200000000026,
+                512.4179960000007,
+                427.22591044776124
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b86",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "text": "provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000004,
+                422.672,
+                537.0539960000004,
+                396.9259104477612
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b87",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "text": "epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                392.372,
+                531.6779960000005,
+                366.62591044776127
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b88",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u00b7 MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "text": "MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                362.07200000000006,
+                513.1490000000006,
+                321.92591044776134
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b89",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "text": "herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                317.3720000000001,
+                467.69399600000037,
+                306.02591044776136
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b90",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 synovial cyst or arachnoid cyst",
+            "text": "synovial cyst or arachnoid cyst",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                301.47200000000015,
+                260.3939960000001,
+                290.1259104477614
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b91",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 central/lateral/foraminal stenosis",
+            "text": "central/lateral/foraminal stenosis",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                285.5720000000002,
+                269.71799599999997,
+                274.2259104477614
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b92",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u25e6 osteophytes",
+            "text": "osteophytes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                269.67200000000025,
+                162.42599600000003,
+                258.32591044776143
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b93",
+            "page": 8,
+            "type": "list_item",
+            "orig": "\u00b7 Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "text": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                253.77200000000016,
+                521.5609960000005,
+                213.62591044776138
+            ],
+            "parent": "#/groups/5"
+        },
+        {
+            "id": "b94",
+            "page": 8,
+            "type": "text",
+            "text": "Page 8 of 23",
+            "bbox": [
+                487.05800000000005,
+                73.65999999999997,
+                543.7179999999998,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b95",
+            "page": 8,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b96",
+            "page": 9,
+            "type": "section_header",
+            "text": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 2,
+            "bbox": [
+                81.97999999999999,
+                627.974,
+                526.4200000000001,
+                398.1537014925373
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b97",
+            "page": 9,
+            "type": "text",
+            "text": "Guideline Page",
+            "bbox": [
+                69.4,
+                373.20599999999996,
+                120.076,
+                361.8599104477612
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b98",
+            "page": 9,
+            "type": "text",
+            "text": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level....................................................................................................................10",
+            "bbox": [
+                69.39999999999998,
+                335.306,
+                533.9979999999999,
+                309.55991044776124
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b99",
+            "page": 9,
+            "type": "text",
+            "text": "\u00a9202",
+            "bbox": [
+                68.228,
+                73.65999999999997,
+                92.268,
+                64.2049253731343
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b100",
+            "page": 9,
+            "type": "text",
+            "text": "6",
+            "bbox": [
+                92.28,
+                73.66999999999996,
+                97.84,
+                64.27250000000004
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b101",
+            "page": 9,
+            "type": "text",
+            "text": "EviCore by EVERNORTH",
+            "bbox": [
+                97.84,
+                73.65999999999997,
+                214.99,
+                64.2049253731343
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b102",
+            "page": 9,
+            "type": "text",
+            "text": "Page 9 of 23",
+            "bbox": [
+                487.05800000000005,
+                73.65999999999997,
+                543.7179999999998,
+                64.2049253731343
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b103",
+            "page": 9,
+            "type": "text",
+            "text": "730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.40000000000003,
+                61.65999999999997,
+                328.93000000000006,
+                52.2049253731343
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b104",
+            "page": 9,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b105",
+            "page": 9,
+            "type": "text",
+            "text": "These guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+            "bbox": [
+                38.19499999999999,
+                49.65999999999997,
+                574.3949999999999,
+                39.848217821782214
+            ],
+            "parent": "#/groups/6"
+        },
+        {
+            "id": "b106",
+            "page": 10,
+            "type": "section_header",
+            "text": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 3,
+            "bbox": [
+                155.24,
+                701.144,
+                539.0000000000002,
+                619.9957227722773
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b107",
+            "page": 10,
+            "type": "text",
+            "text": "CMM.SP.IN.606.3",
+            "bbox": [
+                428.07800000000003,
+                606.1840000000001,
+                539.0,
+                592.4475049504952
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b108",
+            "page": 10,
+            "type": "text",
+            "text": "v1.0.2026",
+            "bbox": [
+                485.648,
+                589.6720000000001,
+                539.0000000000002,
+                577.8978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b109",
+            "page": 10,
+            "type": "text",
+            "text": "Repeat lumbar microdiscectomy (laminotomy or laminectomy) at the same levelis considered medically necessary when performed for EITHER of the following conditions when ALL of the associated criteria have been met:",
+            "bbox": [
+                69.39999999999998,
+                568.0720000000001,
+                500.6560000000002,
+                527.9259104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b110",
+            "page": 10,
+            "type": "section_header",
+            "text": "Neurogenic Claudication",
+            "level": 5,
+            "bbox": [
+                69.4,
+                509.872,
+                210.604,
+                498.0978613861386
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b111",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u00b7 Greater than 12 weeks since the prior lumbar microdiscectomy",
+            "text": "Greater than 12 weeks since the prior lumbar microdiscectomy",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                493.97200000000004,
+                416.1890000000001,
+                482.6259104477612
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b112",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u00b7 Symptoms include BOTH of the following:",
+            "text": "Symptoms include BOTH of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                478.072,
+                304.8170000000001,
+                466.72591044776124
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b113",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "text": "significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                462.172,
+                525.6780000000006,
+                436.4259104477613
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b114",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 pain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s) brought about by walking or positions that cause thecal sac or nerve root compression (e.g., standing, extension) and EITHER of the following:",
+            "text": "pain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s) brought about by walking or positions that cause thecal sac or nerve root compression (e.g., standing, extension) and EITHER of the following:",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                431.87200000000007,
+                507.66599600000046,
+                391.72591044776135
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b115",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25aa symptoms worsen with standing and/or walking",
+            "text": "symptoms worsen with standing and/or walking",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                387.17200000000014,
+                362.5629960000003,
+                375.8259104477614
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b116",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25aa symptoms are alleviated with sitting and/or forward flexion",
+            "text": "symptoms are alleviated with sitting and/or forward flexion",
+            "marker": "\u25aa",
+            "bbox": [
+                97.746,
+                371.27200000000016,
+                419.1789960000003,
+                359.9259104477614
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b117",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u00b7 Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "text": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                355.3720000000002,
+                499.44499600000034,
+                329.62591044776144
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b118",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "text": "prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                325.07200000000023,
+                512.4179960000006,
+                299.3259104477615
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b119",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "text": "provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                294.7720000000003,
+                537.0539960000004,
+                269.02591044776113
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b120",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "text": "epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                264.472,
+                531.6779960000005,
+                238.72591044776118
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b121",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u00b7 Post-operative MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "text": "Post-operative MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                234.17200000000003,
+                536.4650000000003,
+                194.02591044776113
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b122",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "text": "herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                189.47199999999998,
+                467.6939960000003,
+                178.12591044776116
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b123",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 synovial cyst or arachnoid cyst",
+            "text": "synovial cyst or arachnoid cyst",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                173.572,
+                260.393996,
+                162.22591044776118
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b124",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 central/lateral/foraminal stenosis",
+            "text": "central/lateral/foraminal stenosis",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                157.67200000000003,
+                269.71799599999997,
+                146.3259104477612
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b125",
+            "page": 10,
+            "type": "list_item",
+            "orig": "\u25e6 osteophytes",
+            "text": "osteophytes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                141.77199999999993,
+                162.425996,
+                130.42591044776123
+            ],
+            "parent": "#/groups/7"
+        },
+        {
+            "id": "b126",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "text": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                702.8720000000001,
+                521.5609960000005,
+                662.7259104477613
+            ],
+            "parent": "#/groups/8"
+        },
+        {
+            "id": "b127",
+            "page": 11,
+            "type": "section_header",
+            "text": "Radiculopathy",
+            "level": 5,
+            "bbox": [
+                69.4,
+                644.6720000000001,
+                151.996,
+                632.8978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b128",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Greater than 12 weeks since the prior lumbar microdiscectomy",
+            "text": "Greater than 12 weeks since the prior lumbar microdiscectomy",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                628.7720000000002,
+                416.1890000000001,
+                617.4259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b129",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Symptoms include BOTH of the following:",
+            "text": "Symptoms include BOTH of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                612.8720000000001,
+                304.8170000000001,
+                601.5259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b130",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "text": "significant level of pain on a daily basis defined as clinically significant functional impairment (e.g., inability to perform household chores, prolonged standing, etc.)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                596.9720000000001,
+                525.6780000000006,
+                571.2259104477613
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b131",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 persistent radiating pain into the buttock(s) and/or lower extremity(ies)",
+            "text": "persistent radiating pain into the buttock(s) and/or lower extremity(ies)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                566.6720000000001,
+                468.3299960000003,
+                555.3259104477613
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b132",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Physical exam findings include ANY of the following:",
+            "text": "Physical exam findings include ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                550.7720000000002,
+                361.5050000000002,
+                539.4259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b133",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 positive straight leg raise",
+            "text": "positive straight leg raise",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                534.8720000000001,
+                229.72199600000005,
+                523.5259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b134",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 positive crossed straight leg raise",
+            "text": "positive crossed straight leg raise",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                518.9720000000001,
+                275.0579960000001,
+                507.62591044776127
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b135",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 positive femoral stretch test",
+            "text": "positive femoral stretch test",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                503.07200000000006,
+                243.68999600000012,
+                491.7259104477613
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b136",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 dermatomal sensory deficit",
+            "text": "dermatomal sensory deficit",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                487.1720000000001,
+                241.06199600000002,
+                475.8259104477613
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b137",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 functionally limiting motor weakness (e.g., foot drop, quadriceps weakness)",
+            "text": "functionally limiting motor weakness (e.g., foot drop, quadriceps weakness)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                471.2720000000001,
+                496.34999600000054,
+                459.92591044776134
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b138",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 reflex changes",
+            "text": "reflex changes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                455.3720000000001,
+                175.757996,
+                444.02591044776136
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b139",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 unremitting radicular pain into the lower extremity(ies) without concordant objective exam findings",
+            "text": "unremitting radicular pain into the lower extremity(ies) without concordant objective exam findings",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                439.47200000000015,
+                537.0059960000003,
+                413.7259104477614
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b140",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "text": "Less than clinically meaningful improvement with at least TWO of the following (unless contraindicated):",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                409.1720000000002,
+                499.44499600000034,
+                383.42591044776145
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b141",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "text": "prescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal anti-inflammatory drugs (NSAIDs) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                378.87200000000024,
+                512.4179960000007,
+                353.1259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b142",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "text": "provider-directed exercise program (prescribed by a physical therapist, chiropractic provider, osteopathic or allopathic physician) for six (6) weeks",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000004,
+                348.572,
+                537.0539960000004,
+                322.8259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b143",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "text": "epidural steroid injection(s) or selective nerve root block(s) performed at the same level(s) as the requested surgery",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                318.272,
+                531.6779960000005,
+                292.52591044776125
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b144",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Post-operative MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "text": "Post-operative MRI/CT shows neural structure compression at the requested level(s) that is concordant with the individual's symptoms and physical exam findings and that is caused by ANY of the following:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                287.97200000000004,
+                536.4650000000003,
+                247.8259104477612
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b145",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "text": "herniated disc(s) (retained disc material or a recurrent disc herniation)",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                243.27200000000005,
+                467.6939960000003,
+                231.92591044776123
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b146",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 synovial cyst or arachnoid cyst",
+            "text": "synovial cyst or arachnoid cyst",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                227.37200000000007,
+                260.393996,
+                216.02591044776113
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b147",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 central/lateral/foraminal stenosis",
+            "text": "central/lateral/foraminal stenosis",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                211.47199999999998,
+                269.71799599999997,
+                200.12591044776116
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b148",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u25e6 osteophytes",
+            "text": "osteophytes",
+            "marker": "\u25e6",
+            "bbox": [
+                83.573,
+                195.572,
+                162.425996,
+                184.22591044776118
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b149",
+            "page": 11,
+            "type": "list_item",
+            "orig": "\u00b7 Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "text": "Absence of unmanaged significant mental and/or behavioral health disorders (e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid and alcohol use disorders)",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                179.67200000000003,
+                521.5609960000005,
+                139.52591044776113
+            ],
+            "parent": "#/groups/9"
+        },
+        {
+            "id": "b150",
+            "page": 12,
+            "type": "section_header",
+            "text": "CMM-606.4: Non-Indications",
+            "level": 2,
+            "bbox": [
+                165.3,
+                627.974,
+                443.1,
+                542.1537014925374
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b151",
+            "page": 12,
+            "type": "section_header",
+            "text": "Guideline Page",
+            "level": 6,
+            "bbox": [
+                69.4,
+                517.206,
+                538.8380000000001,
+                505.8599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b152",
+            "page": 12,
+            "type": "section_header",
+            "text": "CMM-606.4: Non-Indications......................................................................................... 13",
+            "level": 6,
+            "bbox": [
+                69.39999999999998,
+                479.306,
+                533.998,
+                467.9599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b153",
+            "page": 13,
+            "type": "section_header",
+            "text": "Not Medically Necessary",
+            "level": 5,
+            "bbox": [
+                69.39999999999998,
+                617.8720000000001,
+                210.04,
+                606.0978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b154",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u00b7 Lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) performed without meeting the criteria in the General Guidelines ( Credentialed Spine Surgeon Required ); and, when applicable, Urgent/Emergent Indications/ Conditions ) and the criteria in the applicable procedure-specific section ( initial microdiscectomy or repeat microdiscectomy ) is considered not medically necessary .",
+            "text": "Lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) performed without meeting the criteria in the General Guidelines ( Credentialed Spine Surgeon Required ); and, when applicable, Urgent/Emergent Indications/ Conditions ) and the criteria in the applicable procedure-specific section ( initial microdiscectomy or repeat microdiscectomy ) is considered not medically necessary .",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999998,
+                601.9720000000001,
+                520.5890000000003,
+                518.1978613861387
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b155",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u00b7 Initial and repeat lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) is considered not medically necessary when performed for ANY of the following sole indications:",
+            "text": "Initial and repeat lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) is considered not medically necessary when performed for ANY of the following sole indications:",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999999,
+                514.0720000000001,
+                538.7930000000001,
+                473.9259104477612
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b156",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u25e6 annular tears",
+            "text": "annular tears",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                469.372,
+                167.75399600000006,
+                458.02591044776125
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b157",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u25e6 degenerative disc disease",
+            "text": "degenerative disc disease",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                453.47200000000004,
+                236.441996,
+                442.12591044776127
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b158",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u25e6 concordant discography",
+            "text": "concordant discography",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                437.57200000000006,
+                225.11399600000001,
+                426.2259104477613
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b159",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u25e6 MR Spectroscopy results",
+            "text": "MR Spectroscopy results",
+            "marker": "\u25e6",
+            "bbox": [
+                83.57300000000001,
+                421.6720000000001,
+                231.05399600000004,
+                410.3259104477613
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b160",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u00b7 Lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) performed with laser technique is considered not medically necessary .",
+            "text": "Lumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty) performed with laser technique is considered not medically necessary .",
+            "marker": "\u00b7",
+            "bbox": [
+                69.4,
+                405.7720000000001,
+                490.42100000000033,
+                379.59786138613856
+            ],
+            "parent": "#/groups/10"
+        },
+        {
+            "id": "b161",
+            "page": 13,
+            "type": "section_header",
+            "text": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 5,
+            "bbox": [
+                69.39999999999998,
+                361.972,
+                344.48800000000006,
+                350.1978613861386
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b162",
+            "page": 13,
+            "type": "list_item",
+            "orig": "\u00b7 Percutaneous lumbar discectomy (i.e., performed with indirect visualization of the spine) is considered experimental, investigational, or unproven .",
+            "text": "Percutaneous lumbar discectomy (i.e., performed with indirect visualization of the spine) is considered experimental, investigational, or unproven .",
+            "marker": "\u00b7",
+            "bbox": [
+                69.39999999999998,
+                346.072,
+                514.1450000000004,
+                319.8978613861386
+            ],
+            "parent": "#/groups/11"
+        },
+        {
+            "id": "b163",
+            "page": 13,
+            "type": "text",
+            "text": "Page 13 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b164",
+            "page": 13,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b165",
+            "page": 13,
+            "type": "section_header",
+            "text": "CMM-606.4: Non-Indications",
+            "level": 3,
+            "bbox": [
+                217.904,
+                701.144,
+                539.0000000000001,
+                677.5957227722772
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b166",
+            "page": 13,
+            "type": "text",
+            "text": "CMM.SP.NI.606.4 v1.0.2026",
+            "bbox": [
+                428.078,
+                663.784,
+                539.0000000000001,
+                635.4978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b167",
+            "page": 14,
+            "type": "section_header",
+            "text": "Codes (CMM-606)",
+            "level": 2,
+            "bbox": [
+                139.76,
+                627.974,
+                468.64,
+                590.1537014925374
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b168",
+            "page": 14,
+            "type": "section_header",
+            "text": "Guideline Page",
+            "level": 6,
+            "bbox": [
+                69.4,
+                565.206,
+                538.8380000000001,
+                553.8599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b169",
+            "page": 14,
+            "type": "text",
+            "text": "Codes (CMM-606)......................................................................................................... 15",
+            "bbox": [
+                69.39999999999998,
+                527.306,
+                533.998,
+                515.9599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b170",
+            "page": 15,
+            "type": "section_header",
+            "text": "Codes (CMM-606)",
+            "level": 3,
+            "bbox": [
+                337.736,
+                701.144,
+                539.0,
+                677.5957227722772
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b171",
+            "page": 15,
+            "type": "text",
+            "text": "CMM.SP.PC.606",
+            "bbox": [
+                434.294,
+                663.784,
+                539.0,
+                650.0475049504951
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b172",
+            "page": 15,
+            "type": "text",
+            "text": "v1.0.2026",
+            "bbox": [
+                485.64799999999997,
+                647.272,
+                539.0000000000001,
+                635.4978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b173",
+            "page": 15,
+            "type": "text",
+            "text": "The inclusion of any code in this table does not imply that the code is under management or requires prior authorization. Refer to the applicable health plan for management details. Prior authorization of a code listed in this table is not a guarantee of payment. The Certificate of Coverage or Evidence of Coverage policy outlines the terms and conditions of the member's health insurance policy.",
+            "bbox": [
+                69.39999999999998,
+                625.672,
+                528.6520000000007,
+                556.7259104477613
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b174",
+            "page": 15,
+            "type": "text",
+            "text": "Code",
+            "bbox": [
+                88.784,
+                538.772,
+                118.75999999999999,
+                526.9978613861387
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b175",
+            "page": 15,
+            "type": "text",
+            "text": "Code Description/Definition",
+            "bbox": [
+                259.654,
+                538.772,
+                417.49000000000007,
+                526.9978613861387
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b176",
+            "page": 15,
+            "type": "text",
+            "text": "62380",
+            "bbox": [
+                87.092,
+                494.572,
+                120.45199999999998,
+                482.7978613861386
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b177",
+            "page": 15,
+            "type": "text",
+            "text": "Endoscopic decompression of spinal cord, nerve root(s), including",
+            "bbox": [
+                138.644,
+                508.972,
+                488.6360000000004,
+                497.6259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b178",
+            "page": 15,
+            "type": "text",
+            "text": "laminotomy, partial facetectomy, foraminotomy, discectomy and/or excision",
+            "bbox": [
+                138.644,
+                494.572,
+                534.5600000000005,
+                483.22591044776124
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b179",
+            "page": 15,
+            "type": "text",
+            "text": "of herniated intervertebral disc, 1 interspace, lumbar",
+            "bbox": [
+                138.644,
+                480.172,
+                415.2680000000003,
+                468.82591044776126
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b180",
+            "page": 15,
+            "type": "text",
+            "text": "63030",
+            "bbox": [
+                87.092,
+                435.972,
+                120.45199999999998,
+                424.1978613861386
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b181",
+            "page": 15,
+            "type": "text",
+            "text": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),",
+            "bbox": [
+                138.644,
+                450.37199999999996,
+                509.25200000000035,
+                439.0259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b182",
+            "page": 15,
+            "type": "text",
+            "text": "including partial facetectomy, foraminotomy and/or excision of herniated",
+            "bbox": [
+                138.644,
+                435.972,
+                519.0440000000004,
+                424.6259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b183",
+            "page": 15,
+            "type": "text",
+            "text": "intervertebral disc; 1 interspace, lumbar",
+            "bbox": [
+                138.644,
+                421.572,
+                348.6080000000002,
+                410.22591044776124
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b184",
+            "page": 15,
+            "type": "text",
+            "text": "+63035",
+            "bbox": [
+                83.594,
+                370.17199999999997,
+                123.94999999999997,
+                358.3978613861386
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b185",
+            "page": 15,
+            "type": "text",
+            "text": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),",
+            "bbox": [
+                138.644,
+                391.772,
+                509.25200000000035,
+                380.4259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b186",
+            "page": 15,
+            "type": "text",
+            "text": "including partial facetectomy, foraminotomy and/or excision of herniated",
+            "bbox": [
+                138.644,
+                377.372,
+                519.0440000000004,
+                366.02591044776125
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b187",
+            "page": 15,
+            "type": "text",
+            "text": "intervertebral disc; each additional interspace, cervical or lumbar (List",
+            "bbox": [
+                138.644,
+                362.97200000000004,
+                506.5880000000004,
+                351.62591044776127
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b188",
+            "page": 15,
+            "type": "text",
+            "text": "separately in addition to code for primary procedure)",
+            "bbox": [
+                138.644,
+                348.57200000000006,
+                416.62400000000025,
+                337.2259104477613
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b189",
+            "page": 15,
+            "type": "text",
+            "text": "63042",
+            "bbox": [
+                87.092,
+                304.37199999999996,
+                120.45199999999998,
+                292.59786138613856
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b190",
+            "page": 15,
+            "type": "text",
+            "text": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),",
+            "bbox": [
+                138.644,
+                318.772,
+                509.25200000000035,
+                307.4259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b191",
+            "page": 15,
+            "type": "text",
+            "text": "including partial facetectomy, foraminotomy and/or excision of herniated",
+            "bbox": [
+                138.644,
+                304.372,
+                519.0440000000004,
+                293.02591044776125
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b192",
+            "page": 15,
+            "type": "text",
+            "text": "intervertebral disc, reexploration, single interspace; lumbar",
+            "bbox": [
+                138.644,
+                289.97200000000004,
+                449.2760000000004,
+                278.62591044776127
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b193",
+            "page": 15,
+            "type": "text",
+            "text": "+63044",
+            "bbox": [
+                83.594,
+                238.572,
+                123.94999999999997,
+                226.7978613861386
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b194",
+            "page": 15,
+            "type": "text",
+            "text": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),",
+            "bbox": [
+                138.644,
+                260.172,
+                509.25200000000035,
+                248.8259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b195",
+            "page": 15,
+            "type": "text",
+            "text": "including partial facetectomy, foraminotomy and/or excision of herniated",
+            "bbox": [
+                138.644,
+                245.77200000000005,
+                519.0440000000004,
+                234.42591044776123
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b196",
+            "page": 15,
+            "type": "text",
+            "text": "intervertebral disc, reexploration, single interspace; each additional lumbar",
+            "bbox": [
+                138.644,
+                231.37200000000007,
+                533.2880000000007,
+                220.02591044776113
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b197",
+            "page": 15,
+            "type": "text",
+            "text": "interspace (List separately in addition to code for primary procedure)",
+            "bbox": [
+                138.644,
+                216.97199999999998,
+                501.2720000000005,
+                205.62591044776116
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b198",
+            "page": 15,
+            "type": "text",
+            "text": "63056",
+            "bbox": [
+                87.092,
+                165.572,
+                120.45199999999998,
+                153.7978613861386
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b199",
+            "page": 15,
+            "type": "text",
+            "text": "Transpedicular approach with decompression of spinal cord, equina and/",
+            "bbox": [
+                138.644,
+                187.17200000000003,
+                524.2160000000005,
+                175.8259104477612
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b200",
+            "page": 15,
+            "type": "text",
+            "text": "or nerve root(s) (e.g. herniated intervertebral disc), single segment; lumbar",
+            "bbox": [
+                138.644,
+                172.77200000000005,
+                533.9000000000007,
+                161.42591044776123
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b201",
+            "page": 15,
+            "type": "text",
+            "text": "(including transfacet, or lateral extraforaminal approach) (e.g. far lateral",
+            "bbox": [
+                138.644,
+                158.37200000000007,
+                516.5600000000004,
+                147.02591044776113
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b202",
+            "page": 15,
+            "type": "text",
+            "text": "herniated intervertebral disc)",
+            "bbox": [
+                138.644,
+                143.97199999999998,
+                290.636,
+                132.62591044776116
+            ],
+            "parent": "#/groups/12"
+        },
+        {
+            "id": "b203",
+            "page": 15,
+            "type": "text",
+            "text": "730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.39999999999998,
+                61.65999999999997,
+                328.93,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b204",
+            "page": 16,
+            "type": "text",
+            "text": "Code",
+            "bbox": [
+                88.784,
+                695.172,
+                118.75999999999999,
+                683.3978613861386
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b205",
+            "page": 16,
+            "type": "text",
+            "text": "Code Description/Definition",
+            "bbox": [
+                259.654,
+                695.172,
+                417.49000000000007,
+                683.3978613861386
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b206",
+            "page": 16,
+            "type": "text",
+            "text": "+63057",
+            "bbox": [
+                83.594,
+                643.772,
+                123.94999999999997,
+                631.9978613861387
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b207",
+            "page": 16,
+            "type": "text",
+            "text": "Transpedicular approach with decompression of spinal cord, equina and/",
+            "bbox": [
+                138.644,
+                665.3720000000001,
+                524.2160000000005,
+                654.0259104477612
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b208",
+            "page": 16,
+            "type": "text",
+            "text": "or nerve root(s) (e.g. herniated intervertebral disc), single segment; each",
+            "bbox": [
+                138.644,
+                650.9720000000001,
+                523.2440000000006,
+                639.6259104477613
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b209",
+            "page": 16,
+            "type": "text",
+            "text": "additional segment, thoracic or lumbar (List separately in addition to code",
+            "bbox": [
+                138.644,
+                636.5720000000001,
+                527.2640000000005,
+                625.2259104477613
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b210",
+            "page": 16,
+            "type": "text",
+            "text": "for primary procedure)",
+            "bbox": [
+                138.644,
+                622.1720000000001,
+                257.30000000000007,
+                610.8259104477613
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b211",
+            "page": 16,
+            "type": "text",
+            "text": "S2350",
+            "bbox": [
+                86.432,
+                585.172,
+                121.112,
+                573.3978613861386
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b212",
+            "page": 16,
+            "type": "text",
+            "text": "Diskectomy, anterior, with decompression of spinal cord and/or nerve",
+            "bbox": [
+                138.644,
+                592.3720000000001,
+                504.38000000000056,
+                581.0259104477612
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b213",
+            "page": 16,
+            "type": "text",
+            "text": "root(s), including osteophytectomy; lumbar, single interspace",
+            "bbox": [
+                138.644,
+                577.9720000000001,
+                460.6160000000004,
+                566.6259104477613
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b214",
+            "page": 16,
+            "type": "text",
+            "text": "+S2351",
+            "bbox": [
+                82.934,
+                533.772,
+                124.60999999999999,
+                521.9978613861387
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b215",
+            "page": 16,
+            "type": "text",
+            "text": "Diskectomy, anterior, with decompression of spinal cord and/or nerve",
+            "bbox": [
+                138.644,
+                548.172,
+                504.38000000000056,
+                536.8259104477612
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b216",
+            "page": 16,
+            "type": "text",
+            "text": "root(s), including osteophytectomy; lumbar, each additional interspace (list",
+            "bbox": [
+                138.644,
+                533.772,
+                531.9320000000005,
+                522.4259104477612
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b217",
+            "page": 16,
+            "type": "text",
+            "text": "separately in addition to code for primary procedure)",
+            "bbox": [
+                138.644,
+                519.3720000000001,
+                416.62400000000025,
+                508.02591044776125
+            ],
+            "parent": "#/groups/13"
+        },
+        {
+            "id": "b218",
+            "page": 16,
+            "type": "text",
+            "text": "Page 16 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b219",
+            "page": 16,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b220",
+            "page": 17,
+            "type": "section_header",
+            "text": "Evidence Discussion (CMM-606)",
+            "level": 2,
+            "bbox": [
+                119.74,
+                627.974,
+                488.66,
+                542.1537014925374
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b221",
+            "page": 17,
+            "type": "section_header",
+            "text": "Guideline Page",
+            "level": 6,
+            "bbox": [
+                69.4,
+                517.206,
+                538.8380000000001,
+                505.8599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b222",
+            "page": 17,
+            "type": "text",
+            "text": "Evidence Discussion (CMM-606).................................................................................. 18",
+            "bbox": [
+                69.39999999999998,
+                479.306,
+                533.997996,
+                467.9599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b223",
+            "page": 17,
+            "type": "text",
+            "text": "CMM-606: Lumbar Microdiscectomy",
+            "bbox": [
+                550.08,
+                414.08000000000004,
+                569.7035643564357,
+                72.0
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b224",
+            "page": 18,
+            "type": "section_header",
+            "text": "Evidence Discussion (CMM-606)",
+            "level": 3,
+            "bbox": [
+                171.176,
+                701.144,
+                539.0,
+                677.5957227722772
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b225",
+            "page": 18,
+            "type": "text",
+            "text": "CMM.SP.ED.606 v1.0.2026",
+            "bbox": [
+                434.294,
+                663.784,
+                539.0000000000001,
+                635.4978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b226",
+            "page": 18,
+            "type": "section_header",
+            "text": "Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)",
+            "level": 5,
+            "bbox": [
+                69.39999999999998,
+                617.8720000000001,
+                504.0280000000003,
+                606.0978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b227",
+            "page": 18,
+            "type": "text",
+            "text": "Risks of lumbar microdiscectomy surgery include, but are not limited to, the following: infection; neurovascular injury; persistent or incomplete relief of symptoms; possible need for more surgery; dural tear; deep vein thrombosis; pulmonary embolus; paralysis; and death. Given the potential possibility for significant complications, proper patient selection is critical to minimize the risk benefit ratio.",
+            "bbox": [
+                69.39999999999998,
+                596.272,
+                534.0160000000004,
+                527.3259104477613
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b228",
+            "page": 18,
+            "type": "text",
+            "text": "As recommended by the North American Spine Society (NASS) Coverage Policy Recommendations: Lumbar Discectomy , 54 symptoms, physical exam findings, and imaging findings should support lumbar discectomy surgery. Subjective symptoms and examination findings need to be concordant with imaging as it is not uncommon for asymptomatic individuals to have abnormalities on MRI. 38",
+            "bbox": [
+                69.39999999999998,
+                517.0720000000001,
+                527.1520000000004,
+                448.12591044776127
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b229",
+            "page": 18,
+            "type": "text",
+            "text": "Multiple studies and reports have shown most cases of acute back pain and sciatica are self-limited and typically improve within six (6) weeks with conservative care. 13 , 33 Therefore, a six (6) week course of non-operative treatment is recommended prior to surgical intervention. 54 However, the presence of an urgent/emergent condition (e.g., cauda equina syndrome, infection, epidural hematoma) would obviate the need for conservative treatment.",
+            "bbox": [
+                69.4,
+                437.87199999999996,
+                518.6920000000006,
+                354.52591044776125
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b230",
+            "page": 18,
+            "type": "text",
+            "text": "Jackson et al. (2020) noted higher rates of postoperative complications and worse functional outcomes in individuals with psychological disorders undergoing spinal surgery. 34 It was concluded that proper identification and treatment of these conditions prior to surgery may significantly improve many outcome measures in this population.",
+            "bbox": [
+                69.4,
+                344.272,
+                526.4440000000006,
+                289.72591044776124
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b231",
+            "page": 18,
+            "type": "text",
+            "text": "Page 18 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b232",
+            "page": 18,
+            "type": "text",
+            "text": "730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.39999999999998,
+                61.65999999999997,
+                328.93,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b233",
+            "page": 18,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b234",
+            "page": 19,
+            "type": "section_header",
+            "text": "References (CMM-606)",
+            "level": 2,
+            "bbox": [
+                95.32,
+                627.974,
+                513.08,
+                590.1537014925374
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b235",
+            "page": 19,
+            "type": "section_header",
+            "text": "Guideline Page",
+            "level": 6,
+            "bbox": [
+                69.4,
+                565.206,
+                538.8380000000001,
+                553.8599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b236",
+            "page": 19,
+            "type": "section_header",
+            "text": "References (CMM-606)................................................................................................. 20",
+            "level": 6,
+            "bbox": [
+                69.39999999999998,
+                527.306,
+                533.998004,
+                515.9599104477612
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b237",
+            "page": 20,
+            "type": "section_header",
+            "text": "References (CMM-606)",
+            "level": 3,
+            "bbox": [
+                281.672,
+                701.144,
+                539.0000000000001,
+                677.5957227722772
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b238",
+            "page": 20,
+            "type": "text",
+            "text": "CMM.SP.RF.606",
+            "bbox": [
+                436.61800000000005,
+                663.784,
+                539.0,
+                650.0475049504951
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b239",
+            "page": 20,
+            "type": "text",
+            "text": "v1.0.2026",
+            "bbox": [
+                485.648,
+                647.272,
+                539.0000000000002,
+                635.4978613861387
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b240",
+            "page": 20,
+            "type": "list_item",
+            "orig": "1. Ahn Y, Youn M, Heo D. Endoscopic transforaminal lumbar interbody fusion: a comprehensive review. Expert Rev Med Devices . 2019;16(5):373-380. doi:10.1080/17434440.2019.1610388.",
+            "text": "Ahn Y, Youn M, Heo D. Endoscopic transforaminal lumbar interbody fusion: a comprehensive review. Expert Rev Med Devices . 2019;16(5):373-380. doi:10.1080/17434440.2019.1610388.",
+            "marker": "1.",
+            "bbox": [
+                79.90300000000002,
+                626.1039999999999,
+                521.845,
+                606.7777863590773
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b241",
+            "page": 20,
+            "type": "list_item",
+            "orig": "2. Arts MP, Brand R, van den Akker ME, et al. Tubular diskectomy vs conventional microdiskectomy for sciatica: a randomized controlled trial. JAMA . 2009;302(2):149-158. doi:10.1001/jama.2009.972.",
+            "text": "Arts MP, Brand R, van den Akker ME, et al. Tubular diskectomy vs conventional microdiskectomy for sciatica: a randomized controlled trial. JAMA . 2009;302(2):149-158. doi:10.1001/jama.2009.972.",
+            "marker": "2.",
+            "bbox": [
+                79.90300000000003,
+                603.004,
+                534.7510030000004,
+                583.6777863590773
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b242",
+            "page": 20,
+            "type": "list_item",
+            "orig": "3. Albert R, Lange M, Brawanski A, et al. Urgent discectomy: clinical features and neurological outcome. Surgical Neurol Int . 2016;7:17.",
+            "text": "Albert R, Lange M, Brawanski A, et al. Urgent discectomy: clinical features and neurological outcome. Surgical Neurol Int . 2016;7:17.",
+            "marker": "3.",
+            "bbox": [
+                79.90300000000003,
+                579.9040000000001,
+                532.2850030000004,
+                560.5777863590774
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b243",
+            "page": 20,
+            "type": "list_item",
+            "orig": "4. Bailey C, Glennie A, Rasoulinejad P, et al. Discectomy compared with standardized nonoperative care for chronic sciatica due to a lumbar disc herniation. JBJS . 2021;103(23):2161-2169. doi:10.2106/jbjs.21.00448.",
+            "text": "Bailey C, Glennie A, Rasoulinejad P, et al. Discectomy compared with standardized nonoperative care for chronic sciatica due to a lumbar disc herniation. JBJS . 2021;103(23):2161-2169. doi:10.2106/jbjs.21.00448.",
+            "marker": "4.",
+            "bbox": [
+                79.903,
+                556.804,
+                520.8910000000006,
+                537.4777863590773
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b244",
+            "page": 20,
+            "type": "list_item",
+            "orig": "5. Best NM, Sasso RC. Success and safety in outpatient microlumbar discectomy. J Spinal Disord Tech . 2006;19(5):334-337.",
+            "text": "Best NM, Sasso RC. Success and safety in outpatient microlumbar discectomy. J Spinal Disord Tech . 2006;19(5):334-337.",
+            "marker": "5.",
+            "bbox": [
+                79.90299999999999,
+                533.704,
+                496.28500300000024,
+                514.3944328358209
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b245",
+            "page": 20,
+            "type": "list_item",
+            "orig": "6. Boonstra AM, Schiphorst Preuper HR, Balk GA, Stewart RE. Cut-off points for mild, moderate, and severe pain on the visual analogue scale for pain in patients with chronic musculoskeletal pain. Pain . 2014;155(12):2545-2550. doi:10.1016/j.pain.2014.09.014.",
+            "text": "Boonstra AM, Schiphorst Preuper HR, Balk GA, Stewart RE. Cut-off points for mild, moderate, and severe pain on the visual analogue scale for pain in patients with chronic musculoskeletal pain. Pain . 2014;155(12):2545-2550. doi:10.1016/j.pain.2014.09.014.",
+            "marker": "6.",
+            "bbox": [
+                79.90299999999999,
+                510.60400000000004,
+                493.36900000000014,
+                480.49443283582093
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b246",
+            "page": 20,
+            "type": "list_item",
+            "orig": "7. Boonstra, AM, Stewart RE, Koke AJA, Oosterwijk RFA, Swann JL, Schreurs KMG, Sciphorst Preuper HR. Cut-off Points for mild, moderate, and severe pain on the numeric rating scale for pain in patients with chronic musculoskeletal pain: variability and influence of sex and catastrophizing. Front Psychol . 2016;(7)1466:1-9.",
+            "text": "Boonstra, AM, Stewart RE, Koke AJA, Oosterwijk RFA, Swann JL, Schreurs KMG, Sciphorst Preuper HR. Cut-off Points for mild, moderate, and severe pain on the numeric rating scale for pain in patients with chronic musculoskeletal pain: variability and influence of sex and catastrophizing. Front Psychol . 2016;(7)1466:1-9.",
+            "marker": "7.",
+            "bbox": [
+                79.90299999999999,
+                476.704,
+                528.1270000000003,
+                446.5777863590772
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b247",
+            "page": 20,
+            "type": "list_item",
+            "orig": "8. Brouwer PA, Brand R, Elske van den Akker-van Marle M, et al. Percutaneous laser disc decompression versus conventional microdiscectomy in sciatica: a randomized controlled trial. Spine J . 2015:(15) 857-865. doi:10.1016/j.spinee.2015.01.020.",
+            "text": "Brouwer PA, Brand R, Elske van den Akker-van Marle M, et al. Percutaneous laser disc decompression versus conventional microdiscectomy in sciatica: a randomized controlled trial. Spine J . 2015:(15) 857-865. doi:10.1016/j.spinee.2015.01.020.",
+            "marker": "8.",
+            "bbox": [
+                79.90299999999999,
+                442.804,
+                518.8570000000003,
+                412.6944328358209
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b248",
+            "page": 20,
+            "type": "list_item",
+            "orig": "9. Carragee, EJ, Don AS, Hurwitz EL Cuellar JM, Carrino JA, Herzog R. 2009 ISSLS prize winner: does discography cause accelerated progression of degeneration changes in the lumbar Disc: a ten-year Matched Cohort Study. Spine . 2009;34(21):2338-2345. doi:10.1097/BRS.0b013e3181ab5432.",
+            "text": "Carragee, EJ, Don AS, Hurwitz EL Cuellar JM, Carrino JA, Herzog R. 2009 ISSLS prize winner: does discography cause accelerated progression of degeneration changes in the lumbar Disc: a ten-year Matched Cohort Study. Spine . 2009;34(21):2338-2345. doi:10.1097/BRS.0b013e3181ab5432.",
+            "marker": "9.",
+            "bbox": [
+                79.90300000000003,
+                408.904,
+                525.4180000000005,
+                378.77778635907725
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b249",
+            "page": 20,
+            "type": "list_item",
+            "orig": "10. Carragee, J, Lincoln T, Parmar VS, Alamin T. A gold standard evaluation of the 'discogenic pain' diagnosis as determined by provocative discography. Spine . 2006;31(18):2115-2123. doi:10.1097/01.brs.0000231436.30262.dd.",
+            "text": "Carragee, J, Lincoln T, Parmar VS, Alamin T. A gold standard evaluation of the 'discogenic pain' diagnosis as determined by provocative discography. Spine . 2006;31(18):2115-2123. doi:10.1097/01.brs.0000231436.30262.dd.",
+            "marker": "10.",
+            "bbox": [
+                74.89899999999999,
+                375.004,
+                453.8050030000003,
+                344.8944328358209
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b250",
+            "page": 20,
+            "type": "list_item",
+            "orig": "11. Chen Z, Zhang L, Dong J, et al. Percutaneous transforaminal endoscopic discectomy versus microendoscopic discectomy for lumbar disc herniation: 5-year long-term results of a randomized controlled trial. Spine (Phila Pa 1976) . 2023;48(2):79-88. doi:10.1097/brs.0000000000004468.",
+            "text": "Chen Z, Zhang L, Dong J, et al. Percutaneous transforaminal endoscopic discectomy versus microendoscopic discectomy for lumbar disc herniation: 5-year long-term results of a randomized controlled trial. Spine (Phila Pa 1976) . 2023;48(2):79-88. doi:10.1097/brs.0000000000004468.",
+            "marker": "11.",
+            "bbox": [
+                75.56500000000003,
+                341.104,
+                534.3010000000006,
+                310.9777863590772
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b251",
+            "page": 20,
+            "type": "list_item",
+            "orig": "12. Chin BZ, Yong JH, Wang E, et al. Full-endoscopic versus microscopic spinal decompression for lumbar spinal stenosis: a systematic review & meta-analysis. Spine J . 2024;24(6):1022-1033. doi:10.1016/ j.spinee.2023.12.009.",
+            "text": "Chin BZ, Yong JH, Wang E, et al. Full-endoscopic versus microscopic spinal decompression for lumbar spinal stenosis: a systematic review & meta-analysis. Spine J . 2024;24(6):1022-1033. doi:10.1016/ j.spinee.2023.12.009.",
+            "marker": "12.",
+            "bbox": [
+                74.899,
+                307.204,
+                502.6480030000003,
+                277.09443283582095
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b252",
+            "page": 20,
+            "type": "list_item",
+            "orig": "13. Chou R, Huffman LH. Medications for acute and chronic low back pain: a review of the evidence for an American Pain Society/American College of Physicians clinical practice guideline. Ann Int Med . 2007;147(7):505-514. doi:10.7326/0003-4819-147-7-200710020-00008.",
+            "text": "Chou R, Huffman LH. Medications for acute and chronic low back pain: a review of the evidence for an American Pain Society/American College of Physicians clinical practice guideline. Ann Int Med . 2007;147(7):505-514. doi:10.7326/0003-4819-147-7-200710020-00008.",
+            "marker": "13.",
+            "bbox": [
+                74.899,
+                273.304,
+                488.1580030000002,
+                243.19443283582086
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b253",
+            "page": 20,
+            "type": "list_item",
+            "orig": "14. Chou R, Loeser JD, Owens DK, et al. Interventional therapies, surgery, and interdisciplinary rehabilitation for low back pain: an evidence-based clinical practice guideline from the American Pain Society. Spine . 2009;34(10):1066-1077. doi:10.1097/BRS.0b013e3181a1390d.",
+            "text": "Chou R, Loeser JD, Owens DK, et al. Interventional therapies, surgery, and interdisciplinary rehabilitation for low back pain: an evidence-based clinical practice guideline from the American Pain Society. Spine . 2009;34(10):1066-1077. doi:10.1097/BRS.0b013e3181a1390d.",
+            "marker": "14.",
+            "bbox": [
+                74.89899999999997,
+                239.404,
+                510.6400030000003,
+                209.29443283582088
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b254",
+            "page": 20,
+            "type": "list_item",
+            "orig": "15. Chou R, Qaseem A, Snow V, et al. Diagnosis and treatment of low back pain: a joint clinical practice guideline from the American College of Physicians and the American Pain Society. Ann Int Med . 2007;147(7):478-491. doi: 10.7326/0003-4819-147-7-200710020-00006.",
+            "text": "Chou R, Qaseem A, Snow V, et al. Diagnosis and treatment of low back pain: a joint clinical practice guideline from the American College of Physicians and the American Pain Society. Ann Int Med . 2007;147(7):478-491. doi: 10.7326/0003-4819-147-7-200710020-00006.",
+            "marker": "15.",
+            "bbox": [
+                74.89899999999997,
+                205.5039999999999,
+                528.9550030000003,
+                175.3944328358208
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b255",
+            "page": 20,
+            "type": "list_item",
+            "orig": "16. Clark R, Weber RP, Kahwati L. Surgical management of lumbar radiculopathy: a systematic review. J Gen Intern Med . 2020;35(3):855-864. doi:10.1007/s11606-019-05476-8.",
+            "text": "Clark R, Weber RP, Kahwati L. Surgical management of lumbar radiculopathy: a systematic review. J Gen Intern Med . 2020;35(3):855-864. doi:10.1007/s11606-019-05476-8.",
+            "marker": "16.",
+            "bbox": [
+                74.89899999999997,
+                171.60399999999993,
+                538.9450030000004,
+                152.27778635907714
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b256",
+            "page": 20,
+            "type": "list_item",
+            "orig": "17. Cohen SP, Hanling S, Bicket MC, et al. Epidural steroid injections compared with gabapentin for lumbosacral radicular pain: multicenter randomized double blind comparative efficacy study. BMJ . 2015;350:h1748. doi:10.1136/bmj.h1748.",
+            "text": "Cohen SP, Hanling S, Bicket MC, et al. Epidural steroid injections compared with gabapentin for lumbosacral radicular pain: multicenter randomized double blind comparative efficacy study. BMJ . 2015;350:h1748. doi:10.1136/bmj.h1748.",
+            "marker": "17.",
+            "bbox": [
+                74.89900000000002,
+                148.50400000000002,
+                524.6440030000005,
+                118.39443283582091
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b257",
+            "page": 20,
+            "type": "list_item",
+            "orig": "18. Conn A, Buenaventura RM, Datta S, Abdi S, Diwan S. Systematic review of caudal epidural injections in the management of chronic low back pain. Pain Physician . 2009;12(1):109-135.",
+            "text": "Conn A, Buenaventura RM, Datta S, Abdi S, Diwan S. Systematic review of caudal epidural injections in the management of chronic low back pain. Pain Physician . 2009;12(1):109-135.",
+            "marker": "18.",
+            "bbox": [
+                74.89900000000002,
+                114.60400000000004,
+                521.2510030000002,
+                95.27778635907725
+            ],
+            "parent": "#/groups/14"
+        },
+        {
+            "id": "b258",
+            "page": 20,
+            "type": "text",
+            "text": "\u00a9202 6 EviCore by EVERNORTH",
+            "bbox": [
+                68.227,
+                73.66999999999996,
+                214.99,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b259",
+            "page": 20,
+            "type": "text",
+            "text": "Page 20 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b260",
+            "page": 20,
+            "type": "text",
+            "text": "730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.39999999999998,
+                61.65999999999997,
+                328.93,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b261",
+            "page": 20,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b262",
+            "page": 21,
+            "type": "list_item",
+            "orig": "19. Desai A, Ball PA, Bekelis K, et al. Outcomes after incidental durotomy during first-time lumbar discectomy. J Neurosurg Spine . 2011;14(5):647-653. doi:10.3171/2011.1.SPINE10426.",
+            "text": "Desai A, Ball PA, Bekelis K, et al. Outcomes after incidental durotomy during first-time lumbar discectomy. J Neurosurg Spine . 2011;14(5):647-653. doi:10.3171/2011.1.SPINE10426.",
+            "marker": "19.",
+            "bbox": [
+                74.899,
+                703.304,
+                520.8730030000003,
+                683.9777863590773
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b263",
+            "page": 21,
+            "type": "list_item",
+            "orig": "20. Eliyas JK, Karahalios D. Surgery for degenerative lumbar spine disease. Dis Mon . 2011;57(10):592-606. doi:10.1016/j.disamonth.2011.09.001",
+            "text": "Eliyas JK, Karahalios D. Surgery for degenerative lumbar spine disease. Dis Mon . 2011;57(10):592-606. doi:10.1016/j.disamonth.2011.09.001",
+            "marker": "20.",
+            "bbox": [
+                74.89899999999999,
+                680.204,
+                507.1840000000003,
+                660.8944328358209
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b264",
+            "page": 21,
+            "type": "list_item",
+            "orig": "21. Fallah A, Massicotte EM, Fehlings MG, et al. Admission and acute complication rate for outpatient lumbar microdiscectomy. Can J Neurol Sci . 2010;37(1):49-53. doi:10.1017/s0317167100009641.",
+            "text": "Fallah A, Massicotte EM, Fehlings MG, et al. Admission and acute complication rate for outpatient lumbar microdiscectomy. Can J Neurol Sci . 2010;37(1):49-53. doi:10.1017/s0317167100009641.",
+            "marker": "21.",
+            "bbox": [
+                74.89899999999997,
+                657.104,
+                512.2510030000003,
+                637.7777863590773
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b265",
+            "page": 21,
+            "type": "list_item",
+            "orig": "22. Farshad M, Burgstaller JM, Held U, et al. Do preoperative corticosteroid injections increase the risk for infections or wound healing problems after spine surgery? Spine . 2018;43(15):1089-1094.",
+            "text": "Farshad M, Burgstaller JM, Held U, et al. Do preoperative corticosteroid injections increase the risk for infections or wound healing problems after spine surgery? Spine . 2018;43(15):1089-1094.",
+            "marker": "22.",
+            "bbox": [
+                74.89900000000002,
+                634.004,
+                499.27300300000024,
+                614.6777863590773
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b266",
+            "page": 21,
+            "type": "list_item",
+            "orig": "23. Gadjradj P, Harhangi B, Amelink J, et al. Percutaneous transforaminal endoscopic discectomy versus open microdiscectomy for lumbar disc herniation. Spine (Phila Pa 1976) . 2020;46(8):538-549. doi:10.1097/ brs.0000000000003843.",
+            "text": "Gadjradj P, Harhangi B, Amelink J, et al. Percutaneous transforaminal endoscopic discectomy versus open microdiscectomy for lumbar disc herniation. Spine (Phila Pa 1976) . 2020;46(8):538-549. doi:10.1097/ brs.0000000000003843.",
+            "marker": "23.",
+            "bbox": [
+                74.89900000000002,
+                610.9040000000001,
+                517.3720000000004,
+                580.7944328358209
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b267",
+            "page": 21,
+            "type": "list_item",
+            "orig": "24. Gadjradj PS, Rubinstein SM, Peul WC, et al. Full endoscopic versus open discectomy for sciatica: randomised controlled non-inferiority trial. BMJ . 2022;376:e065846. doi:10.1136/bmj-2021-065846.",
+            "text": "Gadjradj PS, Rubinstein SM, Peul WC, et al. Full endoscopic versus open discectomy for sciatica: randomised controlled non-inferiority trial. BMJ . 2022;376:e065846. doi:10.1136/bmj-2021-065846.",
+            "marker": "24.",
+            "bbox": [
+                74.89900000000003,
+                577.004,
+                531.7720030000004,
+                557.6777863590773
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b268",
+            "page": 21,
+            "type": "list_item",
+            "orig": "25. Gebara, NV, Meltzer DE. Extraspinal findings on lumbar spine MR imaging. Radiol Case . 2009;3(8):5-13.",
+            "text": "Gebara, NV, Meltzer DE. Extraspinal findings on lumbar spine MR imaging. Radiol Case . 2009;3(8):5-13.",
+            "marker": "25.",
+            "bbox": [
+                74.899,
+                553.904,
+                509.98300300000034,
+                545.3777863590773
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b269",
+            "page": 21,
+            "type": "list_item",
+            "orig": "26. Gerbershagen HJ, Rothaug J, Kalkman CJ, Meissner W. Determination of moderate-to-severe postoperative pain on the numeric rating scale: a cut-off point analysis applying four different methods. Br J Aneaesth . 2011;107(4):619-626. doi:10.1093/bja/aer195.",
+            "text": "Gerbershagen HJ, Rothaug J, Kalkman CJ, Meissner W. Determination of moderate-to-severe postoperative pain on the numeric rating scale: a cut-off point analysis applying four different methods. Br J Aneaesth . 2011;107(4):619-626. doi:10.1093/bja/aer195.",
+            "marker": "26.",
+            "bbox": [
+                74.899,
+                541.604,
+                524.3290030000004,
+                511.4944328358211
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b270",
+            "page": 21,
+            "type": "list_item",
+            "orig": "27. German JW, Adamo MA, Hoppenot RG, Blossom JH, Nagle HA. Perioperative results following lumbar discectomy: comparison of minimally invasive discectomy and standard microdiscectomy. Neurosurg Focus . 2008;25(2):E20.",
+            "text": "German JW, Adamo MA, Hoppenot RG, Blossom JH, Nagle HA. Perioperative results following lumbar discectomy: comparison of minimally invasive discectomy and standard microdiscectomy. Neurosurg Focus . 2008;25(2):E20.",
+            "marker": "27.",
+            "bbox": [
+                74.899,
+                507.7040000000002,
+                522.6820000000001,
+                477.5944328358209
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b271",
+            "page": 21,
+            "type": "list_item",
+            "orig": "28. Gibson JN, Waddell G. Surgical interventions for lumbar disc prolapse. Cochrane Database of Syst Rev . 2007;2007(2):CD001350. doi:10.1002/14651858.CD001350.pub4.",
+            "text": "Gibson JN, Waddell G. Surgical interventions for lumbar disc prolapse. Cochrane Database of Syst Rev . 2007;2007(2):CD001350. doi:10.1002/14651858.CD001350.pub4.",
+            "marker": "28.",
+            "bbox": [
+                74.89899999999997,
+                473.80400000000003,
+                507.463,
+                454.49443283582093
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b272",
+            "page": 21,
+            "type": "list_item",
+            "orig": "29. Goldberg H, Firtch W, Tyburski M, et al. Oral steroids for acute radiculopathy due to a herniated lumbar disk: a randomized clinical trial. JAMA . 2015:(313)19:1915-1923. doi:10.1001/jama.2015.4468.",
+            "text": "Goldberg H, Firtch W, Tyburski M, et al. Oral steroids for acute radiculopathy due to a herniated lumbar disk: a randomized clinical trial. JAMA . 2015:(313)19:1915-1923. doi:10.1001/jama.2015.4468.",
+            "marker": "29.",
+            "bbox": [
+                74.89900000000003,
+                450.704,
+                530.7460030000005,
+                431.3777863590772
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b273",
+            "page": 21,
+            "type": "list_item",
+            "orig": "30. Hahne AJ, Ford JJ, McMeeken JM. Conservative management of lumbar disc herniation with associated radiculopathy: a systematic review. Spine . 2010;35(11):E488-E504.",
+            "text": "Hahne AJ, Ford JJ, McMeeken JM. Conservative management of lumbar disc herniation with associated radiculopathy: a systematic review. Spine . 2010;35(11):E488-E504.",
+            "marker": "30.",
+            "bbox": [
+                74.899,
+                427.604,
+                508.3360030000004,
+                408.2777863590772
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b274",
+            "page": 21,
+            "type": "list_item",
+            "orig": "31. Harrington JF, French P. Open versus minimally invasive lumbar microdiscectomy: comparison of operative times, length of hospital stay, narcotic use and complications. Minim Invasive Neurosurg . 2008;51(1):30-35.",
+            "text": "Harrington JF, French P. Open versus minimally invasive lumbar microdiscectomy: comparison of operative times, length of hospital stay, narcotic use and complications. Minim Invasive Neurosurg . 2008;51(1):30-35.",
+            "marker": "31.",
+            "bbox": [
+                74.899,
+                404.504,
+                519.6670000000003,
+                385.17778635907723
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b275",
+            "page": 21,
+            "type": "list_item",
+            "orig": "32. Heo D, Son S, Eum J, Park C. Fully endoscopic lumbar interbody fusion using a percutaneous unilateral biportal endoscopic technique: technical note and preliminary clinical results. Neurosurg Focus . 2017;43(2):E8. doi:10.3171/2017.5.focus17146.",
+            "text": "Heo D, Son S, Eum J, Park C. Fully endoscopic lumbar interbody fusion using a percutaneous unilateral biportal endoscopic technique: technical note and preliminary clinical results. Neurosurg Focus . 2017;43(2):E8. doi:10.3171/2017.5.focus17146.",
+            "marker": "32.",
+            "bbox": [
+                74.899,
+                381.404,
+                533.8690000000003,
+                351.2944328358209
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b276",
+            "page": 21,
+            "type": "list_item",
+            "orig": "33. Hutchins TA, Peckham M, Shah LM, et al. ACR Appropriateness Criteria \u00ae : Low back pain . American College of Radiology (ACR). Revised 2021. Available at: https://acsearch.acr.org/docs/69483/narrative/.",
+            "text": "Hutchins TA, Peckham M, Shah LM, et al. ACR Appropriateness Criteria \u00ae : Low back pain . American College of Radiology (ACR). Revised 2021. Available at: https://acsearch.acr.org/docs/69483/narrative/.",
+            "marker": "33.",
+            "bbox": [
+                74.89900000000003,
+                347.50399999999996,
+                534.0580000000003,
+                327.6724328358209
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b277",
+            "page": 21,
+            "type": "list_item",
+            "orig": "34. Jackson KL, Rumley J, Griffith M, Agochukwu U, DeVine J. Correlating psychological comorbidities and outcomes after spine surgery. Global Spine J . 2020;10(7):929-939. doi:10.1177/2192568219886595.",
+            "text": "Jackson KL, Rumley J, Griffith M, Agochukwu U, DeVine J. Correlating psychological comorbidities and outcomes after spine surgery. Global Spine J . 2020;10(7):929-939. doi:10.1177/2192568219886595.",
+            "marker": "34.",
+            "bbox": [
+                74.89900000000003,
+                323.882,
+                503.9710030000003,
+                304.5557863590772
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b278",
+            "page": 21,
+            "type": "list_item",
+            "orig": "35. Jacobs WCH, Van Tulder M, Arts M, et al. Surgery versus conservative management of sciatica due to a lumbar herniated disc: a systematic review. Eur Spine J . 2011;20(4):513-522. doi:10.1001/jama.2009.972.",
+            "text": "Jacobs WCH, Van Tulder M, Arts M, et al. Surgery versus conservative management of sciatica due to a lumbar herniated disc: a systematic review. Eur Spine J . 2011;20(4):513-522. doi:10.1001/jama.2009.972.",
+            "marker": "35.",
+            "bbox": [
+                74.89899999999997,
+                300.782,
+                537.7570030000003,
+                281.45578635907725
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b279",
+            "page": 21,
+            "type": "list_item",
+            "orig": "36. Jarvik JG, Hollingworth W, Heagerty PJ, et al. Three-year incidence of low back pain in an initially asymptomatic cohort: clinical and imaging risk factors. Spine (Phila Pa 1976) . 2005;30:1541.",
+            "text": "Jarvik JG, Hollingworth W, Heagerty PJ, et al. Three-year incidence of low back pain in an initially asymptomatic cohort: clinical and imaging risk factors. Spine (Phila Pa 1976) . 2005;30:1541.",
+            "marker": "36.",
+            "bbox": [
+                74.899,
+                277.682,
+                538.2610030000003,
+                258.35578635907723
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b280",
+            "page": 21,
+            "type": "list_item",
+            "orig": "37. Jarvik JJ, Hollingworth W, Heagerty P, et al. The longitudinal assessment of imaging and disability of the back (LAIDBack) study: baseline data. Spine (Phila Pa 1976) . 2001;26:1158.",
+            "text": "Jarvik JJ, Hollingworth W, Heagerty P, et al. The longitudinal assessment of imaging and disability of the back (LAIDBack) study: baseline data. Spine (Phila Pa 1976) . 2001;26:1158.",
+            "marker": "37.",
+            "bbox": [
+                74.899,
+                254.582,
+                528.1270030000003,
+                235.2557863590772
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b281",
+            "page": 21,
+            "type": "list_item",
+            "orig": "38. Jensen MC, Brant-Zawadzki MN, Obuchowski N, Modic MT, Malkasian D, Ross JS. Magnetic resonance imaging of the lumbar spine in people without back pain. N Engl J Med . 1994;331(2):69-73. doi:10.1056/ NEJM199407143310201.",
+            "text": "Jensen MC, Brant-Zawadzki MN, Obuchowski N, Modic MT, Malkasian D, Ross JS. Magnetic resonance imaging of the lumbar spine in people without back pain. N Engl J Med . 1994;331(2):69-73. doi:10.1056/ NEJM199407143310201.",
+            "marker": "38.",
+            "bbox": [
+                74.899,
+                231.48199999999997,
+                508.29100300000016,
+                201.37243283582086
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b282",
+            "page": 21,
+            "type": "list_item",
+            "orig": "39. Kamson S, Lu D, Sampson P, Zhang Y. Full-endoscopic lumbar fusion outcomes in patients with minimal deformities: a retrospective study of data collected between 2011 and 2015. Pain Physician . 2019;1(22;1):75-88. doi: 0.36076/ppj/2019.22.75.",
+            "text": "Kamson S, Lu D, Sampson P, Zhang Y. Full-endoscopic lumbar fusion outcomes in patients with minimal deformities: a retrospective study of data collected between 2011 and 2015. Pain Physician . 2019;1(22;1):75-88. doi: 0.36076/ppj/2019.22.75.",
+            "marker": "39.",
+            "bbox": [
+                74.89899999999997,
+                197.582,
+                491.677,
+                167.47243283582088
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b283",
+            "page": 21,
+            "type": "list_item",
+            "orig": "40. Kanayama M, Hashimoto T, Shigenobu K, Oha F, Togawa D. Effective prevention of surgical site infection using a Centers for Disease Control and Prevention guideline-based antimicrobial prophylaxis in lumbar spine surgery. J Neurosurg Spine . 2007;6(4):327-329.",
+            "text": "Kanayama M, Hashimoto T, Shigenobu K, Oha F, Togawa D. Effective prevention of surgical site infection using a Centers for Disease Control and Prevention guideline-based antimicrobial prophylaxis in lumbar spine surgery. J Neurosurg Spine . 2007;6(4):327-329.",
+            "marker": "40.",
+            "bbox": [
+                74.89900000000003,
+                163.68200000000002,
+                529.3960000000005,
+                133.55578635907727
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b284",
+            "page": 21,
+            "type": "list_item",
+            "orig": "41. Kim J, Yoo H, Choi D, Park E, Jee S. Comparison of minimal invasive versus biportal endoscopic transforaminal lumbar interbody fusion for single-level lumbar disease. Clin Spine Surg . 2020;34(2):E64-E71. doi:10.1097/ bsd.0000000000001024.",
+            "text": "Kim J, Yoo H, Choi D, Park E, Jee S. Comparison of minimal invasive versus biportal endoscopic transforaminal lumbar interbody fusion for single-level lumbar disease. Clin Spine Surg . 2020;34(2):E64-E71. doi:10.1097/ bsd.0000000000001024.",
+            "marker": "41.",
+            "bbox": [
+                74.89900000000002,
+                129.78199999999993,
+                537.9460030000004,
+                99.67243283582093
+            ],
+            "parent": "#/groups/15"
+        },
+        {
+            "id": "b285",
+            "page": 21,
+            "type": "text",
+            "text": "\u00a9202 6 EviCore by EVERNORTH 730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.227,
+                73.66999999999996,
+                328.93,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b286",
+            "page": 21,
+            "type": "text",
+            "text": "Page 21 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b287",
+            "page": 21,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b288",
+            "page": 22,
+            "type": "list_item",
+            "orig": "42. Koc Z, Ozcakir S, Sivrioglu K, Gurbet A, Kucukoglu S. Effectiveness of physical therapy and epidural steroid injections in lumbar spinal stenosis. Spine . 2009;34(10):985-989.",
+            "text": "Koc Z, Ozcakir S, Sivrioglu K, Gurbet A, Kucukoglu S. Effectiveness of physical therapy and epidural steroid injections in lumbar spinal stenosis. Spine . 2009;34(10):985-989.",
+            "marker": "42.",
+            "bbox": [
+                74.899,
+                703.304,
+                522.5740030000004,
+                683.9777863590773
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b289",
+            "page": 22,
+            "type": "list_item",
+            "orig": "43. Kushchayev SV, Glushko T, Jarraya M, et al. ABCs of the degenerative spine. Insights Imaging . 2018;9(2):253-274. doi:10.1007/s13244-017-0584-z.",
+            "text": "Kushchayev SV, Glushko T, Jarraya M, et al. ABCs of the degenerative spine. Insights Imaging . 2018;9(2):253-274. doi:10.1007/s13244-017-0584-z.",
+            "marker": "43.",
+            "bbox": [
+                74.899,
+                680.204,
+                472.4620030000003,
+                660.8944328358209
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b290",
+            "page": 22,
+            "type": "list_item",
+            "orig": "44. Lee BS, Nault R, Grabowski M, et al. Utility of repeat magnetic resonance imaging in surgical patients with lumbar stenosis without disc herniation. Spine J . 2019;19(2):191-198. doi:10.1016/j.spinee.2018.06.357.",
+            "text": "Lee BS, Nault R, Grabowski M, et al. Utility of repeat magnetic resonance imaging in surgical patients with lumbar stenosis without disc herniation. Spine J . 2019;19(2):191-198. doi:10.1016/j.spinee.2018.06.357.",
+            "marker": "44.",
+            "bbox": [
+                74.899,
+                657.104,
+                515.2570030000002,
+                637.7777863590773
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b291",
+            "page": 22,
+            "type": "list_item",
+            "orig": "45. Lee J, Choi K, Kang S, et al. Nonsurgical treatments for patients with radicular pain from lumbosacral disc herniation. Spine J . 2019;19(9):1478-1489. doi:10.1016/j.spinee.2019.06.004.",
+            "text": "Lee J, Choi K, Kang S, et al. Nonsurgical treatments for patients with radicular pain from lumbosacral disc herniation. Spine J . 2019;19(9):1478-1489. doi:10.1016/j.spinee.2019.06.004.",
+            "marker": "45.",
+            "bbox": [
+                74.899,
+                634.004,
+                513.2680030000002,
+                614.6777863590772
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b292",
+            "page": 22,
+            "type": "list_item",
+            "orig": "46. Lequin Ml B, Verbaan D, Jacobs, WCH, Brand R, Bouma GJ, Vandertop WP, Peul, WC for the Leiden-The Hague Spine Intervention Prognostic Study Group. Surgery versus prolonged conservative treatment for sciatica: 5-year results of a randomized controlled trial. BMJ Open . 2013;3:e002534.",
+            "text": "Lequin Ml B, Verbaan D, Jacobs, WCH, Brand R, Bouma GJ, Vandertop WP, Peul, WC for the Leiden-The Hague Spine Intervention Prognostic Study Group. Surgery versus prolonged conservative treatment for sciatica: 5-year results of a randomized controlled trial. BMJ Open . 2013;3:e002534.",
+            "marker": "46.",
+            "bbox": [
+                74.89899999999999,
+                610.904,
+                514.4020030000004,
+                580.7777863590774
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b293",
+            "page": 22,
+            "type": "list_item",
+            "orig": "47. Leyendecker J, Mahan M, Findlay MC, et al. Full-endoscopic spinal decompression or discectomy show benefits regarding 30-day readmission rates when compared to other spine surgery techniques: a propensity score matched analysis. Spine J . 2025;25(5):996-1005. doi:10.1016/j.spinee.2024.11.007.",
+            "text": "Leyendecker J, Mahan M, Findlay MC, et al. Full-endoscopic spinal decompression or discectomy show benefits regarding 30-day readmission rates when compared to other spine surgery techniques: a propensity score matched analysis. Spine J . 2025;25(5):996-1005. doi:10.1016/j.spinee.2024.11.007.",
+            "marker": "47.",
+            "bbox": [
+                74.89899999999999,
+                577.0040000000001,
+                524.9050000000005,
+                546.8777863590773
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b294",
+            "page": 22,
+            "type": "list_item",
+            "orig": "48. Lurie JD, Tosteson TD, Tosteson ANA, Zhao W, Morgan TS, Abdu WA, Herkowitz H, Weinstein JN. Surgical versus Non-Operative Treatment for Lumbar Disc Herniation: Eight-year results for the spine patient outcomes research trial (SPORT). Spine . 2014;39(1):3-16.",
+            "text": "Lurie JD, Tosteson TD, Tosteson ANA, Zhao W, Morgan TS, Abdu WA, Herkowitz H, Weinstein JN. Surgical versus Non-Operative Treatment for Lumbar Disc Herniation: Eight-year results for the spine patient outcomes research trial (SPORT). Spine . 2014;39(1):3-16.",
+            "marker": "48.",
+            "bbox": [
+                74.89899999999999,
+                543.104,
+                531.4660000000002,
+                512.9777863590772
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b295",
+            "page": 22,
+            "type": "list_item",
+            "orig": "49. McGill, C.M. Industrial back problems. J Occup Med . 1968;10:1740-1748.",
+            "text": "McGill, C.M. Industrial back problems. J Occup Med . 1968;10:1740-1748.",
+            "marker": "49.",
+            "bbox": [
+                74.899,
+                509.204,
+                385.8370000000003,
+                500.6777863590772
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b296",
+            "page": 22,
+            "type": "list_item",
+            "orig": "50. Munter FM, Wasserman BA, Wu HM, Yousem DM. Serial MR imaging of annular tears in lumbar intervertebral disks. AJNR . 2002;23:1105.",
+            "text": "Munter FM, Wasserman BA, Wu HM, Yousem DM. Serial MR imaging of annular tears in lumbar intervertebral disks. AJNR . 2002;23:1105.",
+            "marker": "50.",
+            "bbox": [
+                74.89900000000003,
+                496.904,
+                530.4130030000005,
+                477.5777863590772
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b297",
+            "page": 22,
+            "type": "list_item",
+            "orig": "51. North American Spine Society (NASS) Coverage Policy Recommendations. Endsocopic Decompression . Feb 2019. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "text": "North American Spine Society (NASS) Coverage Policy Recommendations. Endsocopic Decompression . Feb 2019. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "marker": "51.",
+            "bbox": [
+                74.89899999999999,
+                473.80400000000003,
+                528.8290000000001,
+                454.49443283582093
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b298",
+            "page": 22,
+            "type": "list_item",
+            "orig": "52. North American Spine Society (NASS) Coverage Policy Recommendations. Laser Spine Surgery . May 2014. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "text": "North American Spine Society (NASS) Coverage Policy Recommendations. Laser Spine Surgery . May 2014. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "marker": "52.",
+            "bbox": [
+                74.89900000000003,
+                450.704,
+                525.8140030000005,
+                431.3944328358209
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b299",
+            "page": 22,
+            "type": "list_item",
+            "orig": "53. North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Decompression: Laminectomy, Laminotomy & Foraminotomy. Jan 2022. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "text": "North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Decompression: Laminectomy, Laminotomy & Foraminotomy. Jan 2022. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "marker": "53.",
+            "bbox": [
+                74.89900000000003,
+                427.604,
+                530.9170000000005,
+                397.4944328358209
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b300",
+            "page": 22,
+            "type": "list_item",
+            "orig": "54. North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Discectomy . Dec 2019. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "text": "North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Discectomy . Dec 2019. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.",
+            "marker": "54.",
+            "bbox": [
+                74.89900000000003,
+                393.704,
+                522.3130000000001,
+                374.3944328358209
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b301",
+            "page": 22,
+            "type": "list_item",
+            "orig": "55. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial (SPORT) for degenerative spondylolisthesis. Spine . 2020;45(12):820-824. doi:10.1097/brs.0000000000003485.",
+            "text": "Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial (SPORT) for degenerative spondylolisthesis. Spine . 2020;45(12):820-824. doi:10.1097/brs.0000000000003485.",
+            "marker": "55.",
+            "bbox": [
+                74.89899999999997,
+                370.604,
+                537.1900000000005,
+                340.4944328358209
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b302",
+            "page": 22,
+            "type": "list_item",
+            "orig": "56. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial for intervertebral disc herniation. Spine . 2020;45(12):825-831. doi:10.1097/brs.0000000000003400.",
+            "text": "Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial for intervertebral disc herniation. Spine . 2020;45(12):825-831. doi:10.1097/brs.0000000000003400.",
+            "marker": "56.",
+            "bbox": [
+                74.89899999999997,
+                336.70399999999995,
+                512.7460030000002,
+                306.59443283582084
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b303",
+            "page": 22,
+            "type": "list_item",
+            "orig": "57. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial (SPORT) for spinal stenosis. Spine . 2019;45(12):832-836. doi:10.1097/ brs.0000000000003323.",
+            "text": "Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of spine patient outcomes research trial (SPORT) for spinal stenosis. Spine . 2019;45(12):832-836. doi:10.1097/ brs.0000000000003323.",
+            "marker": "57.",
+            "bbox": [
+                74.89899999999997,
+                302.8039999999999,
+                525.6700000000005,
+                272.69443283582086
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b304",
+            "page": 22,
+            "type": "list_item",
+            "orig": "58. Panagopoulos J, Hush J, Steffens D, Hancock MJ. Do MRI findings change over a period of up to 1 year in patients with low back pain and/or sciatica? Spine . 2017;42(7):504-512. doi:10.1097/brs.0000000000001790.",
+            "text": "Panagopoulos J, Hush J, Steffens D, Hancock MJ. Do MRI findings change over a period of up to 1 year in patients with low back pain and/or sciatica? Spine . 2017;42(7):504-512. doi:10.1097/brs.0000000000001790.",
+            "marker": "58.",
+            "bbox": [
+                74.89899999999997,
+                268.9039999999999,
+                527.4340000000008,
+                249.5777863590771
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b305",
+            "page": 22,
+            "type": "list_item",
+            "orig": "59. Park SM, Park J, Jang HS, et al. Biportal endoscopic versus microscopic lumbar decompressive laminectomy in patients with spinal stenosis: a randomized controlled trial. Spine J . 2020;20(2):156-165. doi:10.1016/ j.spinee.2019.09.015.",
+            "text": "Park SM, Park J, Jang HS, et al. Biportal endoscopic versus microscopic lumbar decompressive laminectomy in patients with spinal stenosis: a randomized controlled trial. Spine J . 2020;20(2):156-165. doi:10.1016/ j.spinee.2019.09.015.",
+            "marker": "59.",
+            "bbox": [
+                74.899,
+                245.80399999999997,
+                528.2980030000002,
+                215.69443283582086
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b306",
+            "page": 22,
+            "type": "list_item",
+            "orig": "60. Peul WC, van De Hout WB, Brand R, et al. Prolonged conservative care versus early surgery in patients with sciatica caused by lumbar disc herniation: two year results of a randomised controlled trial. BMJ . 2008;336(7657):1355-1358. doi:10.1136/bmj.a143.",
+            "text": "Peul WC, van De Hout WB, Brand R, et al. Prolonged conservative care versus early surgery in patients with sciatica caused by lumbar disc herniation: two year results of a randomised controlled trial. BMJ . 2008;336(7657):1355-1358. doi:10.1136/bmj.a143.",
+            "marker": "60.",
+            "bbox": [
+                74.89900000000003,
+                211.904,
+                506.7700030000004,
+                181.79443283582077
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b307",
+            "page": 22,
+            "type": "list_item",
+            "orig": "61. Peul WC, van houwelingen HC, van De Hout WB, et al. Surgery versus prolonged conservative treatment for sciatica. NEJM . 2007;356(22):2245-2256. doi:10.1056/NEJMoa064039.",
+            "text": "Peul WC, van houwelingen HC, van De Hout WB, et al. Surgery versus prolonged conservative treatment for sciatica. NEJM . 2007;356(22):2245-2256. doi:10.1056/NEJMoa064039.",
+            "marker": "61.",
+            "bbox": [
+                74.89900000000003,
+                178.0039999999999,
+                525.2830030000005,
+                158.67778635907723
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b308",
+            "page": 22,
+            "type": "list_item",
+            "orig": "62. Podichetty VK, Spears J, Isaacs RE, Booher J, Biscup RS. Complications associated with minimally invasive decompression for lumbar spinal stenosis. J Spinal Disord Tech . 2006;19(3):161-166.",
+            "text": "Podichetty VK, Spears J, Isaacs RE, Booher J, Biscup RS. Complications associated with minimally invasive decompression for lumbar spinal stenosis. J Spinal Disord Tech . 2006;19(3):161-166.",
+            "marker": "62.",
+            "bbox": [
+                74.89900000000002,
+                154.904,
+                524.7520030000003,
+                135.5777863590772
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b309",
+            "page": 22,
+            "type": "list_item",
+            "orig": "63. Rampersaud YR, Moro ERP, Neary MA, et al. Intraoperative adverse events and related postoperative complications in spine surgery: implications for enhancing patient safety founded on evidence-based protocols. Spine . 2006;31(13):1503-1510. doi:10.1097/01.brs.0000220652.39970.c2.",
+            "text": "Rampersaud YR, Moro ERP, Neary MA, et al. Intraoperative adverse events and related postoperative complications in spine surgery: implications for enhancing patient safety founded on evidence-based protocols. Spine . 2006;31(13):1503-1510. doi:10.1097/01.brs.0000220652.39970.c2.",
+            "marker": "63.",
+            "bbox": [
+                74.899,
+                131.80399999999997,
+                533.8960000000005,
+                101.67778635907723
+            ],
+            "parent": "#/groups/16"
+        },
+        {
+            "id": "b310",
+            "page": 22,
+            "type": "text",
+            "text": "\u00a9202 6 EviCore by EVERNORTH 730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924",
+            "bbox": [
+                68.227,
+                73.66999999999996,
+                328.93,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b311",
+            "page": 23,
+            "type": "list_item",
+            "orig": "64. Ries ZG, Glassman SD, Vasilyev I, Metcalfe L, Carreon LY. Updated imaging does not affect revision rates in adults undergoing spine surgery for lumbar degenerative disease. J Neurosurg Spine . 2019;30(2):228-223. doi:10.3171/2018.8.spine18586.",
+            "text": "Ries ZG, Glassman SD, Vasilyev I, Metcalfe L, Carreon LY. Updated imaging does not affect revision rates in adults undergoing spine surgery for lumbar degenerative disease. J Neurosurg Spine . 2019;30(2):228-223. doi:10.3171/2018.8.spine18586.",
+            "marker": "64.",
+            "bbox": [
+                74.899,
+                703.304,
+                525.0940030000005,
+                673.194432835821
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b312",
+            "page": 23,
+            "type": "list_item",
+            "orig": "65. Shafshak TS, Elnemr R. The visual analogue scale versus numerical rating scale in measuring pain severity and predicting disability in low back pain. J Clin Rheumatol . 2020;27(7):1. doi:10.1097/rhu.0000000000001320.",
+            "text": "Shafshak TS, Elnemr R. The visual analogue scale versus numerical rating scale in measuring pain severity and predicting disability in low back pain. J Clin Rheumatol . 2020;27(7):1. doi:10.1097/rhu.0000000000001320.",
+            "marker": "65.",
+            "bbox": [
+                74.899,
+                669.4040000000001,
+                535.4170000000007,
+                650.0777863590772
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b313",
+            "page": 23,
+            "type": "list_item",
+            "orig": "66. Simpson A, Lightsey H, Xiong G, Crawford A, Minamide A, Schoenfeld A. Spinal endoscopy: evidence, techniques, global trends, and future projections. Spine J . 2022;22(1):64-74. doi:10.1016/j.spinee.2021.07.004.",
+            "text": "Simpson A, Lightsey H, Xiong G, Crawford A, Minamide A, Schoenfeld A. Spinal endoscopy: evidence, techniques, global trends, and future projections. Spine J . 2022;22(1):64-74. doi:10.1016/j.spinee.2021.07.004.",
+            "marker": "66.",
+            "bbox": [
+                74.89900000000003,
+                646.304,
+                534.3910000000008,
+                626.9777863590772
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b314",
+            "page": 23,
+            "type": "list_item",
+            "orig": "67. Song Q, Zhu B, Zhao W, Liang C, Hai B, Liu X. Full-endoscopic lumbar decompression versus open decompression and fusion surgery for the lumbar spinal stenosis: a 3-year follow-up study. J Pain Res . 2021; (14):1331-1338. doi:10.2147/jpr.s309693.",
+            "text": "Song Q, Zhu B, Zhao W, Liang C, Hai B, Liu X. Full-endoscopic lumbar decompression versus open decompression and fusion surgery for the lumbar spinal stenosis: a 3-year follow-up study. J Pain Res . 2021; (14):1331-1338. doi:10.2147/jpr.s309693.",
+            "marker": "67.",
+            "bbox": [
+                74.89900000000003,
+                623.204,
+                526.1740000000003,
+                593.094432835821
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b315",
+            "page": 23,
+            "type": "list_item",
+            "orig": "68. Thomas JG, Hwang SW, Whitehead WE, Curry DJ, Luerssen TG, Jea A. Minimally invasive lumbar microdiscectomy in pediatric patients: a series of 6 patients. J Neurosurg . Pediatrics . 2011;7(6):616-619. doi:10.3171/2011.3.PEDS10570.",
+            "text": "Thomas JG, Hwang SW, Whitehead WE, Curry DJ, Luerssen TG, Jea A. Minimally invasive lumbar microdiscectomy in pediatric patients: a series of 6 patients. J Neurosurg . Pediatrics . 2011;7(6):616-619. doi:10.3171/2011.3.PEDS10570.",
+            "marker": "68.",
+            "bbox": [
+                74.89900000000003,
+                589.3040000000001,
+                507.65200000000027,
+                559.1944328358209
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b316",
+            "page": 23,
+            "type": "list_item",
+            "orig": "69. Tran de QH, Duong S, Finlayson RJ. Lumbar spinal stenosis: a brief review of the nonsurgical management. Can J Anaesth . 2010;57(7):694-703. doi:10.1007/s12630-010-9315-3.",
+            "text": "Tran de QH, Duong S, Finlayson RJ. Lumbar spinal stenosis: a brief review of the nonsurgical management. Can J Anaesth . 2010;57(7):694-703. doi:10.1007/s12630-010-9315-3.",
+            "marker": "69.",
+            "bbox": [
+                74.89900000000003,
+                555.404,
+                523.4740030000005,
+                536.0777863590773
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b317",
+            "page": 23,
+            "type": "list_item",
+            "orig": "70. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical versus nonoperative treatment for lumbar disc herniation: four-year results for the spine patient outcomes research trial (SPORT). Spine . 2008;33(25):2789-800. doi:10.1097/BRS.0b013e31818ed8f4.",
+            "text": "Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical versus nonoperative treatment for lumbar disc herniation: four-year results for the spine patient outcomes research trial (SPORT). Spine . 2008;33(25):2789-800. doi:10.1097/BRS.0b013e31818ed8f4.",
+            "marker": "70.",
+            "bbox": [
+                74.89900000000003,
+                532.3040000000001,
+                529.6120030000005,
+                502.19443283582086
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b318",
+            "page": 23,
+            "type": "list_item",
+            "orig": "71. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs nonoperative treatment for lumbar disk herniation: the Spine Patient Outcomes Research Trial (SPORT): a randomized trial. JAMA . 2006;296(20):2441-2450. doi:10.1001/jama.296.20.2441.",
+            "text": "Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs nonoperative treatment for lumbar disk herniation: the Spine Patient Outcomes Research Trial (SPORT): a randomized trial. JAMA . 2006;296(20):2441-2450. doi:10.1001/jama.296.20.2441.",
+            "marker": "71.",
+            "bbox": [
+                74.89899999999997,
+                498.40399999999994,
+                517.2910000000004,
+                468.2944328358209
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b319",
+            "page": 23,
+            "type": "list_item",
+            "orig": "72. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs Nonoperative treatment for lumbar disk herniation: the spine patient outcomes research trial (SPORT) observational cohort. JAMA . 2006:296(20):2451-2459. doi:10.1001/jama.296.20.2451.",
+            "text": "Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs Nonoperative treatment for lumbar disk herniation: the spine patient outcomes research trial (SPORT) observational cohort. JAMA . 2006:296(20):2451-2459. doi:10.1001/jama.296.20.2451.",
+            "marker": "72.",
+            "bbox": [
+                74.89899999999997,
+                464.50399999999996,
+                513.6730000000005,
+                434.3944328358209
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b320",
+            "page": 23,
+            "type": "list_item",
+            "orig": "73. Wilby M, Best A, Wood E, et al. Microdiscectomy compared with transforaminal epidural steroid injection for persistent radicular pain caused by prolapsed intervertebral disc: the NERVES RCT. Health Technol Assess . 2021;25(24):1-86. doi:10.3310/hta25240.",
+            "text": "Wilby M, Best A, Wood E, et al. Microdiscectomy compared with transforaminal epidural steroid injection for persistent radicular pain caused by prolapsed intervertebral disc: the NERVES RCT. Health Technol Assess . 2021;25(24):1-86. doi:10.3310/hta25240.",
+            "marker": "73.",
+            "bbox": [
+                74.89899999999997,
+                430.604,
+                523.33,
+                400.49443283582093
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b321",
+            "page": 23,
+            "type": "list_item",
+            "orig": "74. Williams KD, Park AL. Lower back pain and disorders of intervertebral discs. In: Canale ST, Beaty JH, eds. Campbell's Operative Orthopaedics . 11 th ed. Philadelphia, PA. Mosby Elsevier. 2008:2159-236.",
+            "text": "Williams KD, Park AL. Lower back pain and disorders of intervertebral discs. In: Canale ST, Beaty JH, eds. Campbell's Operative Orthopaedics . 11 th ed. Philadelphia, PA. Mosby Elsevier. 2008:2159-236.",
+            "marker": "74.",
+            "bbox": [
+                74.89899999999997,
+                396.704,
+                516.7420030000004,
+                374.3537863590772
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b322",
+            "page": 23,
+            "type": "list_item",
+            "orig": "75. Winters ME, Kluetz P, Zilberstein J. Back pain emergencies. Med Clin North Am . 2006;90(3):505-523.",
+            "text": "Winters ME, Kluetz P, Zilberstein J. Back pain emergencies. Med Clin North Am . 2006;90(3):505-523.",
+            "marker": "75.",
+            "bbox": [
+                74.89899999999994,
+                370.58,
+                496.60900300000037,
+                362.0537863590772
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b323",
+            "page": 23,
+            "type": "list_item",
+            "orig": "76. Yaksi A, \u00d6zg\u00f6nenel L, \u00d6zg\u00f6nenel B. The efficiency of gabapentin therapy in patients with lumbar spinal stenosis. Spine . 2007;32(9):939-942. doi:10.1097/01.brs.0000261029.29170.e6.",
+            "text": "Yaksi A, \u00d6zg\u00f6nenel L, \u00d6zg\u00f6nenel B. The efficiency of gabapentin therapy in patients with lumbar spinal stenosis. Spine . 2007;32(9):939-942. doi:10.1097/01.brs.0000261029.29170.e6.",
+            "marker": "76.",
+            "bbox": [
+                74.89899999999994,
+                358.28,
+                503.9890030000002,
+                338.9537863590772
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b324",
+            "page": 23,
+            "type": "list_item",
+            "orig": "77. Young K, Brown R, Kaufmann L. Clinical inquiries. when is discectomy indicated for lumbar disc disease? J Family Pract . 2011;60(8):490.",
+            "text": "Young K, Brown R, Kaufmann L. Clinical inquiries. when is discectomy indicated for lumbar disc disease? J Family Pract . 2011;60(8):490.",
+            "marker": "77.",
+            "bbox": [
+                74.89899999999994,
+                335.17999999999995,
+                518.4880030000002,
+                315.85378635907716
+            ],
+            "parent": "#/groups/17"
+        },
+        {
+            "id": "b325",
+            "page": 23,
+            "type": "text",
+            "text": "Page 23 of 23",
+            "bbox": [
+                481.498,
+                73.65999999999997,
+                543.7179999999997,
+                64.2049253731343
+            ],
+            "parent": "#/body"
+        },
+        {
+            "id": "b326",
+            "page": 23,
+            "type": "text",
+            "text": "www.EviCore.com",
+            "bbox": [
+                462.683,
+                61.65999999999997,
+                543.7790000000001,
+                52.2049253731343
+            ],
+            "parent": "#/body"
+        }
+    ]
+}

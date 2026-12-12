@@ -1,0 +1,236 @@
+[
+    [
+        {
+            "query": "63081",
+            "call_details": [
+                {
+                    "call_no": 1,
+                    "details": {
+                        "input_tokens": 619,
+                        "output_tokens": 153,
+                        "total_tokens": 772,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 142
+                        },
+                        "call": 1
+                    }
+                },
+                {
+                    "call_no": 2,
+                    "details": {
+                        "input_tokens": 857,
+                        "output_tokens": 163,
+                        "total_tokens": 1020,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 70
+                        }
+                    }
+                },
+                {
+                    "call_no": 3,
+                    "details": {
+                        "input_tokens": 693,
+                        "output_tokens": 151,
+                        "total_tokens": 844,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 128
+                        }
+                    }
+                },
+                {
+                    "call_no": 4,
+                    "details": {
+                        "input_tokens": 7369,
+                        "output_tokens": 4632,
+                        "total_tokens": 12001,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 7366
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 276
+                        },
+                        "call": 2
+                    }
+                }
+            ],
+            "query_token_usage": 14637
+        }
+    ],
+    [
+        {
+            "query": "22207",
+            "call_details": [
+                {
+                    "call_no": 1,
+                    "details": {
+                        "input_tokens": 626,
+                        "output_tokens": 74,
+                        "total_tokens": 700,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 60
+                        },
+                        "call": 1
+                    }
+                },
+                {
+                    "call_no": 2,
+                    "details": {
+                        "input_tokens": 1683,
+                        "output_tokens": 177,
+                        "total_tokens": 1860,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 1680
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 96
+                        }
+                    }
+                },
+                {
+                    "call_no": 3,
+                    "details": {
+                        "input_tokens": 687,
+                        "output_tokens": 116,
+                        "total_tokens": 803,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 96
+                        }
+                    }
+                },
+                {
+                    "call_no": 4,
+                    "details": {
+                        "input_tokens": 6677,
+                        "output_tokens": 5463,
+                        "total_tokens": 12140,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 6674
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 239
+                        },
+                        "call": 2
+                    }
+                }
+            ],
+            "query_token_usage": 15503
+        }
+    ],
+    [
+        {
+            "query": "22207",
+            "call_details": [
+                {
+                    "call_no": 1,
+                    "details": {
+                        "input_tokens": 626,
+                        "output_tokens": 68,
+                        "total_tokens": 694,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 54
+                        },
+                        "call": 1
+                    }
+                },
+                {
+                    "call_no": 2,
+                    "details": {
+                        "input_tokens": 1683,
+                        "output_tokens": 155,
+                        "total_tokens": 1838,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 1680
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 90
+                        }
+                    }
+                },
+                {
+                    "call_no": 3,
+                    "details": {
+                        "input_tokens": 672,
+                        "output_tokens": 121,
+                        "total_tokens": 793,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 0
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 101
+                        }
+                    }
+                },
+                {
+                    "call_no": 4,
+                    "details": {
+                        "input_tokens": 6677,
+                        "output_tokens": 4398,
+                        "total_tokens": 11075,
+                        "input_token_details": {
+                            "audio": 0,
+                            "cache_read": 0,
+                            "cache_creation": 6674
+                        },
+                        "output_token_details": {
+                            "audio": 0,
+                            "reasoning": 262
+                        },
+                        "call": 2
+                    }
+                }
+            ],
+            "query_token_usage": 14400
+        }
+    ]
+]

@@ -1,0 +1,1665 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "bariatric-surgery-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application"
+        },
+        {
+            "id": "S1",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale"
+        },
+        {
+            "id": "S2",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S2"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "UnitedHealthcare \u00ae  Community Plan"
+            ],
+            "path": "Coverage Rationale > UnitedHealthcare \u00ae  Community Plan"
+        },
+        {
+            "id": "S3",
+            "title": "Bariatric Surgery",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b18"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Bariatric Surgery"
+            ],
+            "path": "Bariatric Surgery"
+        },
+        {
+            "id": "S4",
+            "title": "A planned two-stage procedure is proven and medically necessary when all the following criteria are met:",
+            "level": 6,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b45"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Bariatric Surgery",
+                "A planned two-stage procedure is proven and medically necessary when all the following criteria are met:"
+            ],
+            "path": "Bariatric Surgery > A planned two-stage procedure is proven and medically necessary when all the following criteria are met:"
+        },
+        {
+            "id": "S5",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b76"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5"
+            ],
+            "path_list": [
+                "Medical Records Documentation Used for Reviews"
+            ],
+            "path": "Medical Records Documentation Used for Reviews"
+        },
+        {
+            "id": "S6",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b78"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S6"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions"
+        },
+        {
+            "id": "S7",
+            "title": "Los Angeles Classification of Oesophagitis :",
+            "level": 6,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b92"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S6",
+                "S7"
+            ],
+            "path_list": [
+                "Definitions",
+                "Los Angeles Classification of Oesophagitis :"
+            ],
+            "path": "Definitions > Los Angeles Classification of Oesophagitis :"
+        },
+        {
+            "id": "S8",
+            "title": "Revisional Bariatric Surgery :",
+            "level": 5,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b110"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S6",
+                "S8"
+            ],
+            "path_list": [
+                "Definitions",
+                "Revisional Bariatric Surgery :"
+            ],
+            "path": "Definitions > Revisional Bariatric Surgery :"
+        },
+        {
+            "id": "S9",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b115"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes"
+        },
+        {
+            "id": "S10",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b119"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10"
+            ],
+            "path_list": [
+                "Description of Services"
+            ],
+            "path": "Description of Services"
+        },
+        {
+            "id": "S11",
+            "title": "Obesity",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b120"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S11"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Obesity"
+            ],
+            "path": "Description of Services > Obesity"
+        },
+        {
+            "id": "S12",
+            "title": "Bariatric Surgery in the Adolescent Population",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b124"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S12"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgery in the Adolescent Population"
+            ],
+            "path": "Description of Services > Bariatric Surgery in the Adolescent Population"
+        },
+        {
+            "id": "S13",
+            "title": "First-Line Treatments for Obesity",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b126"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S13"
+            ],
+            "path_list": [
+                "Description of Services",
+                "First-Line Treatments for Obesity"
+            ],
+            "path": "Description of Services > First-Line Treatments for Obesity"
+        },
+        {
+            "id": "S14",
+            "title": "Bariatric Surgical Procedures",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b128"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures"
+        },
+        {
+            "id": "S15",
+            "title": "Roux-en-Y Bypass/Gastric Bypass",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b131"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S15"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Roux-en-Y Bypass/Gastric Bypass"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Roux-en-Y Bypass/Gastric Bypass"
+        },
+        {
+            "id": "S16",
+            "title": "Laparoscopic Adjustable Gastric Banding",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b133"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S16"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Laparoscopic Adjustable Gastric Banding"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Laparoscopic Adjustable Gastric Banding"
+        },
+        {
+            "id": "S17",
+            "title": "Vertical Sleeve Gastrectomy",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b135"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S17"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Vertical Sleeve Gastrectomy"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Vertical Sleeve Gastrectomy"
+        },
+        {
+            "id": "S18",
+            "title": "Biliopancreatic Diversion With Duodenal Switch (Also Known as the Scopinaro Procedure)",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b138"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S18"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Biliopancreatic Diversion With Duodenal Switch (Also Known as the Scopinaro Procedure)"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Biliopancreatic Diversion With Duodenal Switch (Also Known as the Scopinaro Procedure)"
+        },
+        {
+            "id": "S19",
+            "title": "Robotic-Assisted Surgery",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b140"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S19"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Robotic-Assisted Surgery"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Robotic-Assisted Surgery"
+        },
+        {
+            "id": "S20",
+            "title": "Transoral Endoscopic Surgery",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b142"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S20"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Transoral Endoscopic Surgery"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Transoral Endoscopic Surgery"
+        },
+        {
+            "id": "S21",
+            "title": "Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b147"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S21"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass"
+        },
+        {
+            "id": "S22",
+            "title": "Implantable Gastric Stimulator",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S22"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Implantable Gastric Stimulator"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Implantable Gastric Stimulator"
+        },
+        {
+            "id": "S23",
+            "title": "Vagus Nerve Blocking Neurostimulation Therapy",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b151"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S23"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Vagus Nerve Blocking Neurostimulation Therapy"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Vagus Nerve Blocking Neurostimulation Therapy"
+        },
+        {
+            "id": "S24",
+            "title": "Intragastric Balloon",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S24"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Intragastric Balloon"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Intragastric Balloon"
+        },
+        {
+            "id": "S25",
+            "title": "Laparoscopic Greater Curvature Plication (Also Known as Total Gastric Vertical Plication)",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b156"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S25"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Laparoscopic Greater Curvature Plication (Also Known as Total Gastric Vertical Plication)"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Laparoscopic Greater Curvature Plication (Also Known as Total Gastric Vertical Plication)"
+        },
+        {
+            "id": "S26",
+            "title": "Bariatric Artery Embolization",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b158"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S26"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Bariatric Artery Embolization"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Bariatric Artery Embolization"
+        },
+        {
+            "id": "S27",
+            "title": "Gastrointestinal Liners",
+            "level": 4,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b160"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S26",
+                "S27"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Bariatric Artery Embolization",
+                "Gastrointestinal Liners"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Bariatric Artery Embolization > Gastrointestinal Liners"
+        },
+        {
+            "id": "S28",
+            "title": "Single-Anastomosis Duodenal Switch",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b162"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S14",
+                "S28"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Bariatric Surgical Procedures",
+                "Single-Anastomosis Duodenal Switch"
+            ],
+            "path": "Description of Services > Bariatric Surgical Procedures > Single-Anastomosis Duodenal Switch"
+        },
+        {
+            "id": "S29",
+            "title": "Revisional Surgery",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b164"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S10",
+                "S29"
+            ],
+            "path_list": [
+                "Description of Services",
+                "Revisional Surgery"
+            ],
+            "path": "Description of Services > Revisional Surgery"
+        },
+        {
+            "id": "S30",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b167"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence"
+        },
+        {
+            "id": "S31",
+            "title": "Biliopancreatic Diversion/Biliopancreatic Diversion With Duodenal Switch",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b177"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Biliopancreatic Diversion/Biliopancreatic Diversion With Duodenal Switch"
+            ],
+            "path": "Clinical Evidence > Biliopancreatic Diversion/Biliopancreatic Diversion With Duodenal Switch"
+        },
+        {
+            "id": "S32",
+            "title": "Gastric Bypass (Roux-en-Y; Gastrojejunal Anastomosis)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b180"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S32"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Gastric Bypass (Roux-en-Y; Gastrojejunal Anastomosis)"
+            ],
+            "path": "Clinical Evidence > Gastric Bypass (Roux-en-Y; Gastrojejunal Anastomosis)"
+        },
+        {
+            "id": "S33",
+            "title": "Robotic-Assisted Gastric Bypass Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b186"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S33"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Robotic-Assisted Gastric Bypass Surgery"
+            ],
+            "path": "Clinical Evidence > Robotic-Assisted Gastric Bypass Surgery"
+        },
+        {
+            "id": "S34",
+            "title": "Laparoscopic Adjustable Gastric Banding",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b189"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S34"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Laparoscopic Adjustable Gastric Banding"
+            ],
+            "path": "Clinical Evidence > Laparoscopic Adjustable Gastric Banding"
+        },
+        {
+            "id": "S35",
+            "title": "Sleeve Gastrectomy (Vertical Gastrectomy)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b196"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S35"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Sleeve Gastrectomy (Vertical Gastrectomy)"
+            ],
+            "path": "Clinical Evidence > Sleeve Gastrectomy (Vertical Gastrectomy)"
+        },
+        {
+            "id": "S36",
+            "title": "Revisional Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b203"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S36"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Revisional Surgery"
+            ],
+            "path": "Clinical Evidence > Revisional Surgery"
+        },
+        {
+            "id": "S37",
+            "title": "Pediatric and Adolescent Bariatric Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b219"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S37"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Pediatric and Adolescent Bariatric Surgery"
+            ],
+            "path": "Clinical Evidence > Pediatric and Adolescent Bariatric Surgery"
+        },
+        {
+            "id": "S38",
+            "title": "Bariatric Artery Embolization",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b231"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S38"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Bariatric Artery Embolization"
+            ],
+            "path": "Clinical Evidence > Bariatric Artery Embolization"
+        },
+        {
+            "id": "S39",
+            "title": "Gastric Electrical Stimulator",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b237"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S39"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Gastric Electrical Stimulator"
+            ],
+            "path": "Clinical Evidence > Gastric Electrical Stimulator"
+        },
+        {
+            "id": "S40",
+            "title": "Laparoscopic Greater Curvature Plication",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b243"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S40"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Laparoscopic Greater Curvature Plication"
+            ],
+            "path": "Clinical Evidence > Laparoscopic Greater Curvature Plication"
+        },
+        {
+            "id": "S41",
+            "title": "Mini-Gastric Bypass/Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b251"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S41"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Mini-Gastric Bypass/Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass"
+            ],
+            "path": "Clinical Evidence > Mini-Gastric Bypass/Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass"
+        },
+        {
+            "id": "S42",
+            "title": "Silastic Ring Vertical Gastric Bypass",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b259"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S42"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Silastic Ring Vertical Gastric Bypass"
+            ],
+            "path": "Clinical Evidence > Silastic Ring Vertical Gastric Bypass"
+        },
+        {
+            "id": "S43",
+            "title": "Single-Anastomosis Duodenal-Ileal Switch (SADI-S/SADI/SADS)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b262"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S43"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Single-Anastomosis Duodenal-Ileal Switch (SADI-S/SADI/SADS)"
+            ],
+            "path": "Clinical Evidence > Single-Anastomosis Duodenal-Ileal Switch (SADI-S/SADI/SADS)"
+        },
+        {
+            "id": "S44",
+            "title": "Transoral Endoscopic Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b273"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S44"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Transoral Endoscopic Surgery"
+            ],
+            "path": "Clinical Evidence > Transoral Endoscopic Surgery"
+        },
+        {
+            "id": "S45",
+            "title": "Endoscopic Sleeve Gastroplasty (OverStitch)",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b277"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S44",
+                "S45"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Transoral Endoscopic Surgery",
+                "Endoscopic Sleeve Gastroplasty (OverStitch)"
+            ],
+            "path": "Clinical Evidence > Transoral Endoscopic Surgery > Endoscopic Sleeve Gastroplasty (OverStitch)"
+        },
+        {
+            "id": "S46",
+            "title": "Gastrointestinal Liner (EndoBarrier)",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b287"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S44",
+                "S46"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Transoral Endoscopic Surgery",
+                "Gastrointestinal Liner (EndoBarrier)"
+            ],
+            "path": "Clinical Evidence > Transoral Endoscopic Surgery > Gastrointestinal Liner (EndoBarrier)"
+        },
+        {
+            "id": "S47",
+            "title": "Intragastric Balloon",
+            "level": 4,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b291"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S44",
+                "S46",
+                "S47"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Transoral Endoscopic Surgery",
+                "Gastrointestinal Liner (EndoBarrier)",
+                "Intragastric Balloon"
+            ],
+            "path": "Clinical Evidence > Transoral Endoscopic Surgery > Gastrointestinal Liner (EndoBarrier) > Intragastric Balloon"
+        },
+        {
+            "id": "S48",
+            "title": "TransPyloric Shuttle Device",
+            "level": 4,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b303"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S44",
+                "S46",
+                "S48"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Transoral Endoscopic Surgery",
+                "Gastrointestinal Liner (EndoBarrier)",
+                "TransPyloric Shuttle Device"
+            ],
+            "path": "Clinical Evidence > Transoral Endoscopic Surgery > Gastrointestinal Liner (EndoBarrier) > TransPyloric Shuttle Device"
+        },
+        {
+            "id": "S49",
+            "title": "Vagus Nerve Blocking",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b308"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking"
+        },
+        {
+            "id": "S50",
+            "title": "Clinical Practice Guidelines American Diabetes Association (ADA)",
+            "level": 3,
+            "parent_id": "S49",
+            "source_blocks": [
+                "b315"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA)"
+        },
+        {
+            "id": "S51",
+            "title": "American College of Gastroenterology (ACG)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b324"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S51"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American College of Gastroenterology (ACG)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American College of Gastroenterology (ACG)"
+        },
+        {
+            "id": "S52",
+            "title": "American Gastroenterological Association (AGA)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b328"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S52"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Gastroenterological Association (AGA)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Gastroenterological Association (AGA)"
+        },
+        {
+            "id": "S53",
+            "title": "American Society for Gastrointestinal Endoscopy (ASGE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b337"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S53"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Gastrointestinal Endoscopy (ASGE)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Gastrointestinal Endoscopy (ASGE)"
+        },
+        {
+            "id": "S54",
+            "title": "American Association of Clinical Endocrinologists (AACE)/The Obesity Society/American Society for Metabolic and Bariatric Surgery (ASMBS)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b342"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S54"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Association of Clinical Endocrinologists (AACE)/The Obesity Society/American Society for Metabolic and Bariatric Surgery (ASMBS)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Association of Clinical Endocrinologists (AACE)/The Obesity Society/American Society for Metabolic and Bariatric Surgery (ASMBS)"
+        },
+        {
+            "id": "S55",
+            "title": "American Association of Clinical Endocrinologists (AACE)/American College of Endocrinology (ACE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S55"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Association of Clinical Endocrinologists (AACE)/American College of Endocrinology (ACE)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Association of Clinical Endocrinologists (AACE)/American College of Endocrinology (ACE)"
+        },
+        {
+            "id": "S56",
+            "title": "American Heart Association (AHA)/American College of Cardiology (ACC)/The Obesity Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b358"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S56"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Heart Association (AHA)/American College of Cardiology (ACC)/The Obesity Society"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Heart Association (AHA)/American College of Cardiology (ACC)/The Obesity Society"
+        },
+        {
+            "id": "S57",
+            "title": "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS)"
+        },
+        {
+            "id": "S58",
+            "title": "Presurgical Evaluations",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b362"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S58"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Presurgical Evaluations"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Presurgical Evaluations"
+        },
+        {
+            "id": "S59",
+            "title": "Nutritional Impact of Bariatric Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b365"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S59"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Nutritional Impact of Bariatric Surgery"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Nutritional Impact of Bariatric Surgery"
+        },
+        {
+            "id": "S60",
+            "title": "Indications for Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b368"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S60"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Indications for Surgery"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Indications for Surgery"
+        },
+        {
+            "id": "S61",
+            "title": "Specific Bariatric Procedures",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b376"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S61"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Specific Bariatric Procedures"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Specific Bariatric Procedures"
+        },
+        {
+            "id": "S62",
+            "title": "Bariatric Surgery in Adolescents",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b410"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S62"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Bariatric Surgery in Adolescents"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Bariatric Surgery in Adolescents"
+        },
+        {
+            "id": "S63",
+            "title": "Impact of Obesity and Obesity Treatment on Fertility and Fertility Therapy",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b424"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S63"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Impact of Obesity and Obesity Treatment on Fertility and Fertility Therapy"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Impact of Obesity and Obesity Treatment on Fertility and Fertility Therapy"
+        },
+        {
+            "id": "S64",
+            "title": "Revisional Bariatric Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b429"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S57",
+                "S64"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+                "Revisional Bariatric Surgery"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS) > Revisional Bariatric Surgery"
+        },
+        {
+            "id": "S65",
+            "title": "American Academy of Pediatrics (AAP)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b443"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S65"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Academy of Pediatrics (AAP)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Academy of Pediatrics (AAP)"
+        },
+        {
+            "id": "S66",
+            "title": "Furthermore, the following is stated:",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b456"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S65",
+                "S66"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Academy of Pediatrics (AAP)",
+                "Furthermore, the following is stated:"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Academy of Pediatrics (AAP) > Furthermore, the following is stated:"
+        },
+        {
+            "id": "S67",
+            "title": "American Society for Metabolic and Bariatric Surgery (ASMBS)/National Lipid Association (NLA)/Obesity Medicine Association (OMA)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b460"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S67"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Society for Metabolic and Bariatric Surgery (ASMBS)/National Lipid Association (NLA)/Obesity Medicine Association (OMA)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Society for Metabolic and Bariatric Surgery (ASMBS)/National Lipid Association (NLA)/Obesity Medicine Association (OMA)"
+        },
+        {
+            "id": "S68",
+            "title": "Endocrine Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b463"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S68"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "Endocrine Society"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > Endocrine Society"
+        },
+        {
+            "id": "S69",
+            "title": "International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b477"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S69"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)"
+        },
+        {
+            "id": "S70",
+            "title": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b480"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S70"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)"
+        },
+        {
+            "id": "S71",
+            "title": "Multidisciplinary Care Task Group",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b484"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S71"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "Multidisciplinary Care Task Group"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > Multidisciplinary Care Task Group"
+        },
+        {
+            "id": "S72",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b486"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S72"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "National Institute for Health and Care Excellence (NICE)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > National Institute for Health and Care Excellence (NICE)"
+        },
+        {
+            "id": "S73",
+            "title": "American Academy of Sleep Medicine (AASM)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b493"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S73"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "American Academy of Sleep Medicine (AASM)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > American Academy of Sleep Medicine (AASM)"
+        },
+        {
+            "id": "S74",
+            "title": "Department of Veterans Affairs (VA)/Department of Defense (DOD)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b499"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S74"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "Department of Veterans Affairs (VA)/Department of Defense (DOD)"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > Department of Veterans Affairs (VA)/Department of Defense (DOD)"
+        },
+        {
+            "id": "S75",
+            "title": "Thoracic Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b507"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S49",
+                "S50",
+                "S75"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Vagus Nerve Blocking",
+                "Clinical Practice Guidelines American Diabetes Association (ADA)",
+                "Thoracic Society"
+            ],
+            "path": "Clinical Evidence > Vagus Nerve Blocking > Clinical Practice Guidelines American Diabetes Association (ADA) > Thoracic Society"
+        },
+        {
+            "id": "S76",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b513"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S76"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)"
+        },
+        {
+            "id": "S77",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b527"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S77"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References"
+        },
+        {
+            "id": "S78",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b771"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S78"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information"
+        },
+        {
+            "id": "S79",
+            "title": "Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b772"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S79"
+            ],
+            "path_list": [
+                "Instructions for Use"
+            ],
+            "path": "Instructions for Use"
+        }
+    ]
+}

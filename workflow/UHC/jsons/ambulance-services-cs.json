@@ -1,0 +1,2231 @@
+{
+    "document": {
+        "filename": "ambulance-services-cs"
+    },
+    "blocks": [
+        {
+            "id": "b1",
+            "page": 1,
+            "content": "UnitedHealthcare\u00ae Community Plan",
+            "bbox": [
+                346.5400085449219,
+                80.59603118896484,
+                574.677490234375,
+                94.06794738769531
+            ]
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "content": "Medical Policy",
+            "bbox": [
+                481.11077880859375,
+                94.2760238647461,
+                574.9623413085938,
+                107.74794006347656
+            ]
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "content": "Ambulance Services",
+            "bbox": [
+                207.1199951171875,
+                119.82328033447266,
+                410.3606262207031,
+                142.68472290039062
+            ]
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "content": "Commercial Policy\n\u2022\nAmbulance Services",
+            "bbox": [
+                329.95001220703125,
+                187.89761352539062,
+                441.9022521972656,
+                213.23727416992188
+            ]
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "content": "Policy Number: CS003.T\nEffective Date: June 1, 2026\n\uf0dc Instructions for Use\nTable of Contents\nPage\nApplication .......................................................................... 1\nCoverage Rationale ............................................................ 1\nMedical Records Documentation Used for Reviews ............. 2\nDefinitions ........................................................................... 2\nApplicable Codes ................................................................ 4\nDescription of Services........................................................ 5\nBenefit Considerations ........................................................ 5\nClinical Evidence ................................................................. 6\nU.S. Food and Drug Administration ................................... 11\nReferences ....................................................................... 11\nPolicy History/Revision Information ................................... 12\nInstructions for Use ........................................................... 12",
+            "bbox": [
+                36.02399826049805,
+                152.58761596679688,
+                574.822265625,
+                337.2200012207031
+            ]
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "content": "Application\nThis Medical Policy does not apply to the states listed below; refer to the state-specific policy/guideline, if noted:",
+            "bbox": [
+                36.02399826049805,
+                348.01531982421875,
+                532.312255859375,
+                386.78680419921875
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "content": "State\nPolicy/Guideline\nIdaho\nAmbulance Services (for Idaho Only)\nIndiana\nNone",
+            "bbox": [
+                62.6879997253418,
+                391.7475891113281,
+                390.7622375488281,
+                431.4267883300781
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "content": "Kansas\nAmbulance Services (for Kansas Only)\nKentucky\nAmbulance Services (for Kentucky Only)\nNebraska\nAmbulance Services (for Nebraska Only)",
+            "bbox": [
+                57.624000549316406,
+                435.33758544921875,
+                311.87225341796875,
+                476.456787109375
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "content": "New Jersey\nAmbulance Services (for New Jersey Only)\nNew Mexico\nAmbulance Services (for New Mexico Only)\nNorth Carolina\nAmbulance Services (for North Carolina Only)\nOhio\nAmbulance Services (for Ohio Only)\nPennsylvania\nAmbulance Services (for Pennsylvania Only)\nTennessee\nAmbulance Services (for Tennessee Only)\nCoverage Rationale",
+            "bbox": [
+                36.02399826049805,
+                480.35760498046875,
+                333.4722595214844,
+                595.8966674804688
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "content": "\uf0dc See Benefit Considerations\nEmergency Air Ambulance services are considered Medically Necessary when all of the following criteria are\npresent:",
+            "bbox": [
+                36.02399826049805,
+                607.8475952148438,
+                579.1422729492188,
+                653.3068237304688
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "content": "The member\u2019s medical condition requires immediate transportation that cannot be provided by ground ambulance and\na delay in transportation time may endanger the member\u2019s life or seriously endanger the member\u2019s health including:\no\nWhen ground transport times are excessive (i.e., 30-60 minutes or longer); or\no\nWhen weather or traffic conditions make ground ambulance transportation impractical, impossible, or overly time\nconsuming; or\no\nWhen the pickup point is inaccessible by ground ambulance",
+            "bbox": [
+                54.02399826049805,
+                654.3076171875,
+                577.8416137695312,
+                723.1728515625
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "content": "Ambulance Services\nPage 1 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b13",
+            "page": 2,
+            "content": "and",
+            "bbox": [
+                54.02399826049805,
+                36.257606506347656,
+                73.41024017333984,
+                47.496803283691406
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b14",
+            "page": 2,
+            "content": "The member\u2019s destination is the nearest acute care hospital that can meet the member\u2019s needs; and",
+            "bbox": [
+                54.02399826049805,
+                48.497596740722656,
+                500.25225830078125,
+                59.736793518066406
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b15",
+            "page": 2,
+            "content": "One of the following conditions exists:\no\nServices are requested by police or medical authorities at the site of an Emergency; or\no\nAdvanced or basic life support is required during transportation\nEmergency Air Ambulance services are not considered Medically Necessary for all other indications.\nEmergency ground ambulance services are considered Medically Necessary when all the following criteria are\npresent:\n\u2022\nThe member\u2019s medical condition requires immediate transportation:\no\nTo the nearest acute hospital that can provide services appropriate to the covered person's illness or injury; or\no\nTo the nearest neonatal special care unit for newborn infants\u2019 treatment of illness, injuries, congenital birth\ndefects; or complications of premature birth that require that level of care; or\no\nTo a hospital that provides a required higher level of care that was not available at the original hospital\nand\n\u2022\nA delay in transportation time may endanger the member\u2019s life or seriously endanger the member\u2019s health; and",
+            "bbox": [
+                36.02399826049805,
+                60.737586975097656,
+                562.3716430664062,
+                234.13729858398438
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b16",
+            "page": 2,
+            "content": "Advanced or basic life support is required during transportation\nEmergency ground ambulance services without ground transportation are considered Medically Necessary when\ntreatment is rendered by the Emergency ground ambulance personnel at the scene.\nEmergency ground ambulance transportation is not considered Medically Necessary for all other indications.\nMedical Records Documentation Used for Reviews",
+            "bbox": [
+                36.02399826049805,
+                235.07760620117188,
+                577.2173461914062,
+                331.5066833496094
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b17",
+            "page": 2,
+            "content": "Benefit coverage for health services is determined by federal, state, or contractual requirements, and applicable laws that\nmay require coverage for a specific service. Medical records documentation may be required to assess whether the\nmember meets the clinical criteria for coverage but does not guarantee coverage of the service requested; refer to the\nguidelines titled Medical Records Documentation Used for Reviews.\nDefinitions",
+            "bbox": [
+                36.02399826049805,
+                343.1275939941406,
+                573.4193725585938,
+                416.5166931152344
+            ],
+            "section_id": "S3"
+        },
+        {
+            "id": "b18",
+            "page": 2,
+            "content": "Check the federal, state, or contractual definitions that supersede the definitions below.\nAir Ambulance: Medical transport by rotary wing Air Ambulance or fixed wing Air Ambulance as defined in Code of\nFederal Regulations (CFR) 42 CFR 414.605:",
+            "bbox": [
+                36.02399826049805,
+                428.1376037597656,
+                548.5592651367188,
+                473.9367980957031
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b19",
+            "page": 2,
+            "content": "Rotary wing Air Ambulance (RW) means transportation by a helicopter that is certified as an ambulance and such\nservices and supplies as may be Medically Necessary.",
+            "bbox": [
+                54.02399826049805,
+                474.9375915527344,
+                557.037841796875,
+                497.3567810058594
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b20",
+            "page": 2,
+            "content": "Fixed wing Air Ambulance (FW) means transportation by a fixed wing aircraft that is certified as a fixed wing Air\nAmbulance and such services and supplies as may be Medically Necessary.\nCovered Health Care Service(s): Health care services, including supplies or pharmaceutical products, which\nUnitedHealthcare determines to be all of the following:",
+            "bbox": [
+                36.02399826049805,
+                498.35760498046875,
+                548.14501953125,
+                555.6968383789062
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b21",
+            "page": 2,
+            "content": "Provided for the purpose of preventing, evaluating, diagnosing, or treating a sickness, injury, mental illness,\nsubstance-related and addictive disorders, condition, disease, or its symptoms.",
+            "bbox": [
+                54.02399826049805,
+                556.6976318359375,
+                530.8722534179688,
+                579.456787109375
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b22",
+            "page": 2,
+            "content": "Medically Necessary (COC).\nEmergency: A medical condition manifesting itself by acute symptoms of sufficient severity (including severe pain) so that\na prudent layperson, who possesses an average knowledge of health and medicine, could reasonably expect the absence\nof immediate medical attention to result in:",
+            "bbox": [
+                36.02399826049805,
+                580.4876098632812,
+                578.1570434570312,
+                637.4468383789062
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b23",
+            "page": 2,
+            "content": "Placing the health of the covered person (or, with respect to a pregnant woman, the health of the woman or her\nunborn child) in serious jeopardy;",
+            "bbox": [
+                54.02399826049805,
+                638.4675903320312,
+                547.218505859375,
+                661.226806640625
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b24",
+            "page": 2,
+            "content": "Serious impairment to bodily functions; or",
+            "bbox": [
+                54.02399826049805,
+                662.2276000976562,
+                240.1822509765625,
+                673.466796875
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b25",
+            "page": 2,
+            "content": "Serious dysfunction of any bodily organ or part (COC).\nEmergency Health Care Services: With respect to an Emergency:",
+            "bbox": [
+                36.02399826049805,
+                674.4675903320312,
+                337.4322509765625,
+                708.7728271484375
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b26",
+            "page": 2,
+            "content": "An appropriate medical screening exam (as required under section 1867 of the Social Security Act or as would be\nrequired under such section if such section applied to an Independent Freestanding Emergency Department) that is",
+            "bbox": [
+                54.02399826049805,
+                709.4136352539062,
+                567.4786987304688,
+                732.1728515625
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b27",
+            "page": 2,
+            "content": "Ambulance Services\nPage 2 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b28",
+            "page": 3,
+            "content": "within the capability of the Emergency department of a hospital, or an Independent Freestanding Emergency\nDepartment, as applicable, including ancillary services routinely available to the Emergency department to evaluate\nsuch Emergency; and",
+            "bbox": [
+                54.02399826049805,
+                36.257606506347656,
+                565.9827880859375,
+                70.53678131103516
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b29",
+            "page": 3,
+            "content": "Such further medical exam and treatment, to the extent they are within the capabilities of the staff and facilities\navailable at the hospital or an Independent Freestanding Emergency Department, as applicable, as are required\nunder section 1867 of the Social Security Act, or as would be required under such section if such section applied to an\nIndependent Freestanding Emergency Department, to stabilize the patient (regardless of the department of the\nhospital in which such further exam or treatment is provided). For the purpose of this definition, \"to stabilize\" has the\nmeaning as given such term in section 1867(e)(3) of the Social Security Act [42 U.S.C. 1395dd(e)(3)].",
+            "bbox": [
+                54.02399826049805,
+                71.5676040649414,
+                578.5365600585938,
+                140.0668182373047
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b30",
+            "page": 3,
+            "content": "Emergency Health Care Services include items and services otherwise covered under the policy when provided by an\nout-of-network provider or facility (regardless of the department of the hospital in which the items and services are\nprovided) after the patient is stabilized and as part of outpatient observation, or an inpatient stay or outpatient stay\nthat is connected to the original Emergency, unless each of the following conditions are met:\na. The attending Emergency physician or treating provider determines the patient is able to travel using nonmedical",
+            "bbox": [
+                54.02399826049805,
+                141.06759643554688,
+                577.4855346679688,
+                198.4167938232422
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b31",
+            "page": 3,
+            "content": "transportation or non-Emergency medical transportation to an available network provider or facility located within\na reasonable distance taking into consideration the patient's medical condition.\nb. The provider furnishing the additional items and services satisfies notice and consent criteria in accordance with",
+            "bbox": [
+                54.02399826049805,
+                198.69760131835938,
+                571.96337890625,
+                232.99681091308594
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b32",
+            "page": 3,
+            "content": "applicable law.\nc. The patient is in such a condition to receive information as stated in b. above and to provide informed consent in",
+            "bbox": [
+                54.02399826049805,
+                233.27761840820312,
+                570.2080078125,
+                256.0367736816406
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b33",
+            "page": 3,
+            "content": "accordance with applicable law.\nd. The provider or facility satisfies any additional requirements or prohibitions as may be imposed by state law.\ne. Any other conditions as specified by the Secretary.",
+            "bbox": [
+                54.02399826049805,
+                256.3175964355469,
+                551.4222412109375,
+                290.2568054199219
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b34",
+            "page": 3,
+            "content": "The above conditions do not apply to unforeseen or urgent medical needs that arise at the time the service is provided\nregardless of whether notice and consent criteria has been satisfied (COC).\nIndependent Freestanding Emergency Department: A health care facility that:",
+            "bbox": [
+                36.02399826049805,
+                291.2575988769531,
+                578.1539916992188,
+                337.0867919921875
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b35",
+            "page": 3,
+            "content": "Is geographically separate and distinct and licensed separately from a hospital under applicable state law; and",
+            "bbox": [
+                54.02399826049805,
+                338.08758544921875,
+                544.1922607421875,
+                349.3267822265625
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b36",
+            "page": 3,
+            "content": "Provides Emergency Health Care Services.\nLong-Term Acute Care Facility (LTAC): A facility or hospital that provides care to people with complex medical needs\nrequiring long-term hospital stay in an acute or critical setting (COC).\nMedically Necessary: Health care services that are all of the following as determined by UnitedHealthcare or our\ndesignee:",
+            "bbox": [
+                36.02399826049805,
+                350.3276062011719,
+                565.6554565429688,
+                430.3468017578125
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b37",
+            "page": 3,
+            "content": "In accordance with Generally Accepted Standards of Medical Practice.",
+            "bbox": [
+                54.02399826049805,
+                431.3775939941406,
+                368.7822570800781,
+                442.6167907714844
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b38",
+            "page": 3,
+            "content": "Clinically appropriate, in terms of type, frequency, extent, service site, and duration, and considered effective for your\nsickness, injury, mental illness, substance-related and addictive disorders, disease, or its symptoms.",
+            "bbox": [
+                54.02399826049805,
+                443.6175842285156,
+                572.9844970703125,
+                466.3768005371094
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b39",
+            "page": 3,
+            "content": "Not mainly for the member\u2019s convenience or that of the member\u2019s doctor or other health care provider.",
+            "bbox": [
+                54.02399826049805,
+                467.3775939941406,
+                508.5322570800781,
+                478.6167907714844
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b40",
+            "page": 3,
+            "content": "Not more costly than an alternative drug, service(s), service site, or supply that is at least as likely to produce\nequivalent therapeutic or diagnostic results as to the diagnosis or treatment of the member\u2019s sickness, injury, disease,\nor symptoms.\nGenerally Accepted Standards of Medical Practice are standards that are based on credible scientific evidence published\nin peer-reviewed medical literature generally recognized by the relevant medical community, relying primarily on\ncontrolled clinical trials, or, if not available, observational studies from more than one institution that suggest a causal\nrelationship between the service or treatment and health outcomes.\nIf no credible scientific evidence is available, then standards that are based on physician specialty society\nrecommendations or professional standards of care may be considered. UnitedHealthcare has the right to consult expert\nopinion in determining whether health care services are Medically Necessary. The decision to apply physician specialty\nsociety recommendations, the choice of expert, and the determination of when to use any such expert opinion, shall be\ndetermined by UnitedHealthcare.\nUnitedHealthcare develops and maintains clinical policies that describe the generally accepted standards of medical\npractice scientific evidence, prevailing medical standards and clinical guidelines supporting UnitedHealthcare\u2019s\ndeterminations regarding specific services. These clinical policies (as developed by UnitedHealthcare and revised from\ntime to time) are available to covered persons through www.myuhc.com or the telephone number on the member\u2019s ID\ncard. They are also available to physicians and other health care professionals on UHCprovider.com (COC).",
+            "bbox": [
+                36.02399826049805,
+                479.6376037597656,
+                577.7022705078125,
+                709.1328125
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b41",
+            "page": 3,
+            "content": "Ambulance Services\nPage 3 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b42",
+            "page": 4,
+            "content": "Short-Term Acute Care Facility: A facility or hospital that provides care to people with medical needs requiring short-\nterm hospital stay in an acute or critical setting such as for recovery following a surgery, care following sudden sickness,\ninjury, or flare-up of a chronic sickness (COC).\nSub-Acute Facility: A facility that provides intermediate care on short-term or long-term basis (COC).",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                568.7118530273438,
+                93.6067886352539
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b43",
+            "page": 4,
+            "content": "Applicable Codes\nThe following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all\ninclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered\nhealth service. Benefit coverage for health services is determined by federal, state, or contractual requirements and\napplicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to\nreimbursement or guarantee claim payment. Other policies and guidelines may apply.",
+            "bbox": [
+                36.02399826049805,
+                105.25532531738281,
+                578.3447265625,
+                189.7767791748047
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b44",
+            "page": 4,
+            "content": "Modifier\nLocation\nAmbulance Modifiers\nAmbulance claims are billed with two of the following modifiers. The first modifier indicates the place of origin, and the\nsecond modifier indicates the destination. *Exception: QL must be billed in place of the origin/destination combination.",
+            "bbox": [
+                41.42399978637695,
+                202.29757690429688,
+                564.7422485351562,
+                251.35679626464844
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b45",
+            "page": 4,
+            "content": "D\nDiagnostic or therapeutic site other than p or H when these are used as origin codes\nE\nResidential, domiciliary, custodial facility (other than 1819 facility)\nG\nHospital-based ESRD facility\nH\nHospital\nI\nSite of transfer (e.g., airport or helicopter pad) between modes of ambulance transport\nJ\nFreestanding ESRD facility\nN\nSkilled nursing facility\nP\nPhysician\u2019s office\n   QL*\nPatient pronounced dead after ambulance called\nR\nResidence\nS\nScene of accident or acute event\nX\nIntermediate stop at physician\u2019s office on way to hospital (destination code only)\nNote: Modifier X can only be used as a destination code in the second position of a modifier.",
+            "bbox": [
+                66.28800201416016,
+                255.23757934570312,
+                539.5122680664062,
+                442.9767761230469
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b46",
+            "page": 4,
+            "content": "HCPCS Code\nDescription\nAir Ambulance (Also refer to Air Ambulance Revenue Code 0545 below)",
+            "bbox": [
+                41.784000396728516,
+                457.297607421875,
+                379.9422607421875,
+                481.8567810058594
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b47",
+            "page": 4,
+            "content": "A0430\nAmbulance service, conventional air services, transport, one way (fixed wing)\nA0431\nAmbulance service, conventional air services, transport, one way (rotary wing)\nA0435\nFixed wing air mileage, per statute mile",
+            "bbox": [
+                65.20800018310547,
+                485.7575988769531,
+                476.85223388671875,
+                526.8768310546875
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b48",
+            "page": 4,
+            "content": "A0436\nRotary wing air mileage, per statute mile\nS9960\nAmbulance service, conventional air services, nonemergency transport, one way (fixed wing)\nS9961\nAmbulance service, conventional air service, nonemergency transport, one way (rotary wing)\nT2007\nTransportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour\nincrements\nGround/Other Ambulance",
+            "bbox": [
+                41.784000396728516,
+                530.7776489257812,
+                541.312255859375,
+                613.6868286132812
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b49",
+            "page": 4,
+            "content": "A0140\nNonemergency transport and air travel (private or commercial) intra- or interstate",
+            "bbox": [
+                65.20800018310547,
+                617.2076416015625,
+                488.0122375488281,
+                628.4468383789062
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b50",
+            "page": 4,
+            "content": "A0225\nAmbulance service, neonatal transport, base rate, emergency transport, one way\nA0380\nBLS mileage (per mile)\nA0382\nBLS routine disposable supplies\nA0384\nBLS specialized service disposable supplies; defibrillation (used by ALS ambulances and BLS\nambulances in jurisdictions where defibrillation is permitted in BLS ambulances)\nA0390\nALS milage (per mile)",
+            "bbox": [
+                65.20800018310547,
+                632.3475952148438,
+                546.0060424804688,
+                715.2528076171875
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b51",
+            "page": 4,
+            "content": "Ambulance Services\nPage 4 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b52",
+            "page": 5,
+            "content": "HCPCS Code\nDescription\nGround/Other Ambulance",
+            "bbox": [
+                41.784000396728516,
+                36.617591857910156,
+                379.9422607421875,
+                61.536781311035156
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b53",
+            "page": 5,
+            "content": "A0392\nALS specialized service disposable supplies; defibrillation (to be used only in jurisdictions where\ndefibrillation cannot be performed in BLS ambulances)\nA0394\nALS specialized service disposable supplies; IV drug therapy\nA0396\nALS specialized service disposable supplies; esophageal intubation\nA0398\nALS routine disposable supplies\nA0420\nAmbulance waiting time (ALS or BLS), one-half (1/2) hour increments\nA0422\nAmbulance (ALS or BLS) oxygen and oxygen supplies, life sustaining situation\nA0424\nExtra ambulance attendant, ground (ALS or BLS) or air (fixed or rotary winged); (requires medical\nreview)\nA0425\nGround mileage, per statute mile\nA0426\nAmbulance service, advanced life support, nonemergency transport, level 1 (ALS 1)\nA0427\nAmbulance service, advanced life support, emergency transport, level 1\n(ALS 1 emergency)\nA0428\nAmbulance service, basic life support, nonemergency transport (BLS)\nA0429\nAmbulance service, basic life support, emergency transport (BLS, emergency)\nA0432\nParamedic intercept (PI), rural area, transport furnished by a volunteer ambulance company which\nis prohibited by state law from billing third-party payers\nA0433\nAdvanced life support, level 2 (ALS 2)\nA0434\nSpecialty care transport (SCT)\nA0998\nAmbulance response and treatment, no transport\nS0207\nParamedic intercept, nonhospital based ALS service (nonvoluntary), nontransport\nS0208\nParamedic intercept, hospital-based ALS service (nonvoluntary), nontransport",
+            "bbox": [
+                65.20800018310547,
+                65.0575942993164,
+                564.6238403320312,
+                379.206787109375
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b54",
+            "page": 5,
+            "content": "Revenue Code\nDescription\n0540\nAmbulance-General Classification\n0541\nAmbulance-Supplies\n0542\nAmbulance-Medical Transport\n0543\nAmbulance-Heart Mobile",
+            "bbox": [
+                44.66400146484375,
+                393.547607421875,
+                379.9422607421875,
+                463.13677978515625
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b55",
+            "page": 5,
+            "content": "0544\nAmbulance-Oxygen\n0545\nAmbulance-Air Ambulance\n0546\nAmbulance-Neonatal Ambulance Services",
+            "bbox": [
+                68.447998046875,
+                467.0176086425781,
+                318.35223388671875,
+                508.15679931640625
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b56",
+            "page": 5,
+            "content": "0547\nAmbulance-Pharmacy\n0548\nAmbulance-EKG Transmission",
+            "bbox": [
+                68.447998046875,
+                512.0376586914062,
+                267.9322509765625,
+                538.036865234375
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b57",
+            "page": 5,
+            "content": "0549\nAmbulance-Other Ambulance\nDescription of Services",
+            "bbox": [
+                36.02399826049805,
+                541.9376220703125,
+                262.1422424316406,
+                582.9066772460938
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b58",
+            "page": 5,
+            "content": "Ambulance services are required when it is the only safe way to transport a member to the nearest hospital or other care\nfacility due to the nature or severity of the injury or illness. Services may be provided via ground, air, or water. The mode\nof transportation is determined by the appropriate authorities (e.g., first responders, Emergency department physician).",
+            "bbox": [
+                36.02399826049805,
+                594.5276489257812,
+                570.5868530273438,
+                628.4468383789062
+            ],
+            "section_id": "S6"
+        },
+        {
+            "id": "b59",
+            "page": 5,
+            "content": "Benefit Considerations\nRefer to the federal, state, and contractual requirements for information regarding coverage, limitations, and exclusions\nthat may supersede those listed below.",
+            "bbox": [
+                36.02399826049805,
+                640.1152954101562,
+                564.2774658203125,
+                690.3868408203125
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b60",
+            "page": 5,
+            "content": "Ambulance Services\nPage 5 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b61",
+            "page": 6,
+            "content": "Non-Emergency Ambulance (Ground and Air)\nCoverage includes non-Emergency ambulance transportation by a licensed ambulance service (either ground or Air\nAmbulance, as UnitedHealthcare determines appropriate) between facilities only when the transport meets one of the\nfollowing:",
+            "bbox": [
+                36.02399826049805,
+                36.286033630371094,
+                556.192626953125,
+                86.04679107666016
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b62",
+            "page": 6,
+            "content": "From an out-of-network hospital to the closest network hospital when Covered Health Care Services are required",
+            "bbox": [
+                54.02399826049805,
+                87.0475845336914,
+                556.1022338867188,
+                98.28678131103516
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b63",
+            "page": 6,
+            "content": "To the closest network hospital or facility that provides the required Covered Health Care Services that were not\navailable at the original hospital or facility",
+            "bbox": [
+                54.02399826049805,
+                99.2875747680664,
+                551.2228393554688,
+                122.04679107666016
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b64",
+            "page": 6,
+            "content": "From a Short-Term Acute Care Facility to the closest network Long-Term Acute Care Facility (LTAC), network\ninpatient rehabilitation facility, or other network Sub-Acute Facility where the required Covered Health Care Services\ncan be delivered\nPrior Authorization Requirements for Non-Emergency Ambulance (Ground and Air)",
+            "bbox": [
+                36.02399826049805,
+                123.0676040649414,
+                570.0733032226562,
+                182.3179473876953
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b65",
+            "page": 6,
+            "content": "Ground Ambulance",
+            "bbox": [
+                36.02399826049805,
+                184.68605041503906,
+                161.1575164794922,
+                198.15797424316406
+            ],
+            "section_id": "S9"
+        },
+        {
+            "id": "b66",
+            "page": 6,
+            "content": "Certain plans may require prior authorization for non-Emergency ground ambulance transport. Refer to the federal, state,\nor contractual requirements.\nAir Ambulance",
+            "bbox": [
+                36.02399826049805,
+                200.13760375976562,
+                573.1483154296875,
+                248.2179718017578
+            ],
+            "section_id": "S10"
+        },
+        {
+            "id": "b67",
+            "page": 6,
+            "content": "Prior authorization is required for non-Emergency Air Ambulance transport.\nCoverage Limitations and Exclusions",
+            "bbox": [
+                36.02399826049805,
+                250.55758666992188,
+                373.10223388671875,
+                286.7579650878906
+            ],
+            "section_id": "S11"
+        },
+        {
+            "id": "b68",
+            "page": 6,
+            "content": "The following services are not eligible for coverage:",
+            "bbox": [
+                36.02399826049805,
+                289.09759521484375,
+                266.10223388671875,
+                300.3367919921875
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b69",
+            "page": 6,
+            "content": "Ambulance services from providers that are not properly licensed to be performing the ambulance services rendered",
+            "bbox": [
+                54.02399826049805,
+                301.33758544921875,
+                571.2222290039062,
+                312.5767822265625
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b70",
+            "page": 6,
+            "content": "Air Ambulance transportation that does not meet the covered indications in the Air Ambulance criteria listed above",
+            "bbox": [
+                54.02399826049805,
+                313.21759033203125,
+                560.7822265625,
+                324.456787109375
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b71",
+            "page": 6,
+            "content": "Ambulance transportation when other mode of transportation is appropriate; except as indicated under the Coverage\nRationale section above, ambulance services when transportation by other means would not endanger the member\u2019s\nhealth are not covered.",
+            "bbox": [
+                54.02399826049805,
+                325.4875793457031,
+                573.7531127929688,
+                359.76678466796875
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b72",
+            "page": 6,
+            "content": "Ambulance transportation for member convenience or other miscellaneous reasons for member and/or family;\nexamples include but are not limited to:\no\nMember wants to be at a certain hospital or facility for personal/preference reasons\no\nMember is going for a routine service and is medically able to use another mode of transportation",
+            "bbox": [
+                54.02399826049805,
+                360.7676086425781,
+                542.7523193359375,
+                406.5867919921875
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b73",
+            "page": 6,
+            "content": "Clinical Evidence\nFritz et al. (2025) conducted a systematic review and meta-analysis to assess the effectiveness of helicopter emergency\nmedical services (HEMS) vs that of ground emergency medical services (GEMS) in the survival of individuals with a\nsevere traumatic brain injury (TBI), defined by a Glasgow Coma Scale (GCS) score of < 9 or a Head Abbreviated Injury\nScale score of 3 or higher. Eligible studies included those with a comparison made for adults or children transported from\nthe scene via HEMS or GEMS, with some interfacility transfers also included (less than half of the study population). All\n21 studies were observational in nature, with a review of regional or national trauma databases (there was one\nrandomized controlled trial terminated early due to substantial nonadherence). Almost all the studies excluded individuals\nwho were in cardiac arrest at the scene. The results showed that there was statistically significant improved survival with\nHEMS transportation (odds ratio, 1.37; 95% CI, 15-28; number needed to treat, 19) in TBI. The results also showed an\noverall statistically significant favorability of HEMS for head injury despite high clinical heterogeneity. This may be due to\nadvanced interventions such as transfusion and intubation, which are more likely with HEMS transportation. The authors\nconcluded that within the limitations of the systematic review and meta-analysis, HEMS are associated with a lower\nmortality in individuals with TBI and head injury. These results are limited by confounding (including missing data), and\nselection bias exists due to the observational nature of the included studies.\nRhodes et al. (2023) conducted a retrospective study of the data from a single-center trauma registry on the clinical\nimpact of prolonged HEMS travel times in a rural trauma system. Overall, 242 patients were included, with 87 transported\nby HEMS and 155 by rendezvous (enhanced dispatch during which GEMS meet HEMS for transport to the level I trauma\ncenter). The results showed a decline in the GCS and shock index ratio in the patients who arrived at the emergency\ndepartment (ED) with prolonged transportation times despite similar injury patterns and severity. Full trauma activation\ntime was doubled for patients arriving via rendezvous, and a more than one-third increase in patient deaths occurred.\nThese results show the importance of helicopter autolaunch programs to take individuals directly to the nearest level I\ntrauma center, avoiding rendezvous transportation in rural areas, and this research can also be expanded to include all",
+            "bbox": [
+                36.02399826049805,
+                418.23529052734375,
+                573.8628540039062,
+                710.2128295898438
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b74",
+            "page": 6,
+            "content": "Ambulance Services\nPage 6 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b75",
+            "page": 7,
+            "content": "time-critical scenarios. This study is limited by potential data extraction errors and the fact that it represents a single\ntrauma center experience, which may not be generalizable to other areas with potentially more trauma resources.\nKunte et al. (2021) conducted a retrospective study in patients transferred to a single comprehensive stroke center for\nstroke treatment and reviewed the emergency medical services (EMS) and medical records of 205 patient transfers who\nreceived tissue plasminogen activator (TPA), thrombectomy, or both to determine whether HEMS or GEMS were faster in\nboth transfer circumstances. The study included 47 patients who were interhospital transfers by HEMS, 68 patients who\nwere interhospital transfers by ground, 40 patients who were scene transfers by HEMS, and 50 patients who were scene\ntransfers by ground. The authors reported that ground transfers had shorter alarm to EMS departure times (30 minutes vs\n40 minutes) and that air transfers had shorter EMS departure to arrival times when normalized by transfer distance. They\nalso found that in multivariate analyses, when controlling for TPA and mechanical thrombectomy, transfer GEMS had\nlower 90-day modified Rankin Scale (mRS) scores than transfer HEMS (indicating better functional outcomes), while\nscene HEMS had lower 90-day mRS scores than scene GEMS. The authors suspected that this may be due to the higher\nlevel of care available in a medical helicopter and the earlier recognition by EMS personnel of severe and treatable stroke\nsyndromes. The authors concluded that transfer mode had no significant effect on functional outcome when controlling for\nTPA, thrombectomy, and National Institutes of Health Stroke Scale and that transfer efficiency depends on logistics prior\nto EMS arrival as well as the speed of travel, as total interhospital transfer times are faster for air transportation only when\ntraveling more than 40 miles. The authors noted that the study is limited by the retrospective study design, small sample\nsize, and inclusion of only those patients who received TPA and/or mechanical thrombectomy, as the study excluded futile\ntransfers and untreated patients. They recommended larger, prospective studies to better assess the effects of transfer\nmodality on treatment times and functional outcomes.\nStewart et al. (2021) conducted a retrospective cohort study of interfacility transfers of trauma patients from nontertiary\ntrauma centers (NTCs; n = 106) to a tertiary trauma center (TTC; n = 3) by helicopter transport (HT) and ground transport\n(GT). The authors reviewed data from an inclusive statewide trauma registry for 9,880 patients to assess the association\nof HT on mortality at 72 hours and within the first 2 weeks of arrival at a TTC; then, they stratified the population by the\ndistance between the NTC and the TTC into two groups, which were 21 to 90 miles and > 90 miles. The authors found\nthat 34.7% (n = 3,424) of the study\u2019s eligible patients were transported to the TTC by HT and that these patients were\nslightly younger, more often male, and more frequently injured in a motor vehicle accident. They also found that HT\npatients were, on average, transferred from NTCs farther from the TTC and were more frequently injured in areas served\nby basic or intermediate GT services. The median times for arrival at the TTC from the NTC were 3.4 hours for HT and\n4.5 hours for GT. The data also showed that the HT patients had a higher incidence of intubation, arrived with a systolic\nblood pressure (SBP) of < 90 mm Hg, or had a GCS score of < 10. The HT group also had 24.6% with Injury Severity\nScores (ISSs) of 16 or higher vs 10.9% among the GT group and had higher percentages of patients with severe head\ninjury (26.6% vs 17.9%) and chest injury (18.2% vs 9.6%) than the GT group. The authors concluded that only in patients\ntransferred from an NTC < 90 miles from the receiving TTC was HT associated with a significantly decreased hazard of\nmortality in the first 72 hours and that there was no independent association observed between transport mode and 72-\nhour mortality in patients transferred from > 90 miles from a TTC. They found that many HT patients, particularly from the\nmost distant NTCs, had minor injuries and normal vital signs at both the NTC and the TTC, suggesting that the decision to\nuse HT was resource driven rather than clinical. The authors noted a few limitations of their study, including (1) bias and\nunmeasured factors associated with the retrospective design and (2) the lack of information on the level/experience of the\ncare provider or available treatments at the NTC, which may have affected survival; additionally, the location of the HT\nand GT bases was not considered and might have influenced time to definitive care, and the data were limited regarding\npatient stability and care rendered in transit between the NTC and the TTC.\nGilliam et al. (2020) conducted a retrospective chart review in all adult nonburn trauma patients who arrived directly from\nthe scene of an accident via air medical transport to one of two level I trauma centers in a single city. It was found that\n21.7% of 1,042 patients (n = 226) were discharged within 24 hours of HT. The purpose of the study was to determine\nimportant characteristics of trauma individuals who arrive via HEMS and are discharged within 24 hours so that overtriage\nof trauma individuals can be reduced and HEMS can be used more efficiently. The authors reported that the majority\n(93.8%) were Caucasian, 71.7% were male, and 96.9% had experienced blunt trauma; the most common mechanisms of\ninjury were motor vehicle accidents (44.7%) and falls (20.4%). The study showed that the early-discharge patients rarely\nhad prehospital hypotension, with an SBP of less than 90 mm Hg; rarely received more than 1 liter of crystalloids; and\nwere typically under 70 years of age, with only 1.8% (n = 4) aged 70 years or older. The authors noted that the limitations\nof their study include the retrospective cohort study design and possibility of documentation errors by EMS providers;\nadditionally, the impact of undertriage in the cohort could not be considered due to the lack of access to a regional trauma\ndatabase for the study. The authors recommended future research to validate prehospital triage factors in a prospective\nmanner to reduce overtriage to an acceptable level while not increasing undertriage.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.868896484375,
+                703.372802734375
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b76",
+            "page": 7,
+            "content": "Ambulance Services\nPage 7 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b77",
+            "page": 8,
+            "content": "Lau et al. (2018) conducted a prospective cohort study in 102 consecutive participants in a tertiary hospital to compare the\ntime delays experienced by participants with stroke arriving in the ED by ambulance vs those experienced by non-\nambulance users. The authors compared three phases of the episode of illness: phase 1 was the time between stroke\nonset and calling for help; phase 2 was the time between calling for help and arriving at the ED; and phase 3 was the time\nbetween arriving at the ED and receiving medical assistance. The authors noted that 47.1% of the participants (n = 48)\narrived by ambulance. After comparing participant demographic data, including age, sex, and comorbidities, between the\nambulance user group and the nonuser group, the authors found no statistical difference between the groups, other than\nhypertension. They also determined that the percentage of participants with stroke arriving in the ED within the\ntherapeutic window was significantly higher for ambulance users than for nonusers (64.6% vs 29.6%) and that for all three\nphases, the median times were significantly shorter for ambulance users (77.5 minutes in phase 1, 32 minutes in phase 2,\nand 8 minutes in phase 3) than for nonusers (720 minutes, 44.5 minutes, and 15 minutes, respectively). They noted that\n12 of the non-ambulance users visited a general practitioner before going to the ED, and only one of them arrived within\nthe therapeutic window to receive intravenous TPA compared with 15 of the 42 participants in the nonusers group.\nLimitations noted by the authors include the small sample size; use of a single center; and dependence on participant\nmemory to recall the time of stroke onset, time of calling for help, and time of arrival at the ED. The authors concluded that\nthe means of transport to the ED is important for effective stroke treatment and that individuals with stroke who arrive via\nan ambulance are more likely to be treated effectively with TPA within the therapeutic window.\nFunder et al. (2017) investigated the effect of transport mode on mortality, disability, and labor market affiliation in a\nprospective, single-center, observational study in 1,608 participants admitted to a stroke unit in a community with a\npopulation of 820,000. The study included 5.5 years of follow-up at a facility that implemented a physician-staffed HEMS\nsystem and that also had two levels of GT available: (1) GEMS that was staffed with two EMS providers and (2) a mobile\nemergency care unit staffed by a physician or a certified nurse anesthetist and a paramedic. Based on results of an initial\nstudy of HEMS, the dispatch protocol for the HEMS was changed in the third year of the enrollment period for the study to\nallocate HEMS only to the most distant parts of the catchment area. The primary outcome of the study was the mortality\nrate after admission to the stroke unit, and the secondary outcomes were 30-day mortality, mRS score at 3 months, time\nto involuntary early retirement, prevalence of reduced work ability after 2 years, and percentage of time on public\nassistance during the first 2 years after admission to the stroke center. There were 702 participants (66%) diagnosed with\nstroke [64% (587/916) of GEMS participants and 76% (115/152) of HEMS participants]. Thrombolysis was performed in\n36% of GEMS (n = 330) and 38% of HEMS participants. The authors reported that mortality rates were 9.04 per 100\nperson-years at risk (PYR) in GEMS participants and 9.71 per 100 PYR in HEMS overall and that the incidence rate of\ninvoluntary early retirement was 6.97 per 100 PYR in GEMS participants and 7.58 per 100 PYR in HEMS participants.\nThe work ability after 2 years and time on public assistance did not differ between groups, and the authors did not find any\nsignificant difference in mean mRS score after 3 months (2.21 GEMS vs 2.09 HEMS). The authors offered several\nlimitations of the study, including that the HEMS participants generally came from more distant parts of the catchment\narea and that time from contact with the triaging neurologist to arrival was longer in the HEMS participants. They also\nnoted that HEMS is dispatched secondarily to a ground unit on site and that their process showed improvements in time\nbetween contact with the triaging neurologist and arrival for both groups, as did the overall transport time for getting\nparticipants to their facility. The authors concluded that HT for participants with stroke was not associated with reduced\nmortality or disability and did not improve labor market affiliation compared with participants transported by GEMS.\nGalvagno et al. (2015) conducted a Cochrane Database systematic review of 38 published nonrandomized controlled\ntrials to determine if HEMS transport correlated with improved morbidity and mortality compared with GEMS for adults\nwith an ISS of at least 15 (or an equivalent measure for injury severity). Four of the studies involved interfacility transfer to\na higher-level trauma center by HEMS compared with GEMS. The authors were not able to find any randomized\ncontrolled trials to include in the review. They reviewed data from 282,258 people with an ISS of at least 15 from 28 of the\n35 studies to calculate unadjusted mortality; however, an accurate estimate of overall effect could not be determined due\nto considerable heterogeneity. When they reviewed data from six trials that focused on TBI, the authors did not find a\ndecreased risk of death with HEMS; however, the four studies that evaluated interfacility transfer did allude to a small to\nmoderate benefit when HEMS was used to transfer individuals to a higher-level trauma center for care. The authors also\nreported on 21 studies that used multivariate regression to adjust for confounding and noted that the results were varied,\nwith some studies showing a benefit of HEMS, while others did not. The authors noted that their search did not find any\nstudies evaluating the secondary outcome, morbidity, as measured by quality\u2010adjusted life-years and disability\u2010adjusted\nlife-years. They noted that the overall quality of evidence was low due to the nonrandomized design of the studies and\nthat all the studies had an unclear or high level of selection bias. The authors concluded that an accurate composite\nestimate of the benefit of HEMS could not be determined due to the methodological weaknesses of available literature\nand the heterogeneity of effects and study methodologies. They recommended large, multicenter studies to help\ndetermine estimates of treatment effects.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                578.7825317382812,
+                703.372802734375
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b78",
+            "page": 8,
+            "content": "Ambulance Services\nPage 8 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b79",
+            "page": 9,
+            "content": "Boothroyd et al. (2014) conducted a systematic evaluation of care and outcomes of ST elevation myocardial infarction\n(STEMI) in 1,956 individuals treated at one of 82 acute care hospitals in Quebec and examined whether a previously\ndocumented association between ambulance use and outcomes remained present after adjusting for important\nconfounding factors. The authors found that 62.5% of the individuals (n = 122) arrived via ambulance and that these\nindividuals were typically older, female, more likely to have had a previous myocardial infarction, and more likely to have\ncomorbidities, low systolic pressure, abnormal heart rate, and a higher Thrombolysis in Myocardial Infarction risk index at\npresentation compared with individuals who did not arrive by ambulance. They also found that ambulance users were less\nlikely to receive fibrinolysis (12.6% vs 19.2%) or to be sent for primary angioplasty (78.5% vs 83.2% for non-ambulance\nusers), although treatment delays were shorter for those who arrived via ambulance. Mortality (in hospital, at 30 days, and\nat 1 year) was significantly greater in ambulance users (9.1%, 12.4%, and 18.7%, respectively) than in nonusers (2.9%,\n3.7%, and 7.1%, respectively). The authors concluded that ambulance users with STEMI were older and sicker than\nnonusers and that mortality in users was substantially greater after adjusting for clinical risk factors despite having\nreceived faster treatment perfusion overall.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.9744262695312,
+                185.4568328857422
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b80",
+            "page": 9,
+            "content": "Clinical Practice Guidelines",
+            "bbox": [
+                36.02399826049805,
+                197.28602600097656,
+                209.41751098632812,
+                210.75794982910156
+            ],
+            "section_id": "S14"
+        },
+        {
+            "id": "b81",
+            "page": 9,
+            "content": "National Expert Panel on Field Triage\nIn 2022, the National Expert Panel on Field Triage (Newgard et al., 2022) updated the evidence-based field triage\nguidelines. These are intended for civilian trauma systems (not mass casualties or in-hospital trauma team responses) in\npatients for whom maximal resuscitative care is appropriate. This guideline breaks the field triage process down into four\ncategories, with criteria for assessing high- and moderate-risk scenarios for serious injury:",
+            "bbox": [
+                36.02399826049805,
+                213.1260528564453,
+                572.0209350585938,
+                274.3968200683594
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b82",
+            "page": 9,
+            "content": "Injury Patterns",
+            "bbox": [
+                54.02399826049805,
+                275.4176025390625,
+                121.31224060058594,
+                286.65679931640625
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b83",
+            "page": 9,
+            "content": "Mental Status and Vital Signs",
+            "bbox": [
+                54.02399826049805,
+                287.297607421875,
+                187.6022491455078,
+                298.53680419921875
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b84",
+            "page": 9,
+            "content": "Mechanism of Injury Criteria",
+            "bbox": [
+                54.02399826049805,
+                299.53759765625,
+                181.46224975585938,
+                310.77679443359375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b85",
+            "page": 9,
+            "content": "Emergency Medical Services Judgment\nCriteria for high and moderate risk for serious injury:\nHigh risk",
+            "bbox": [
+                36.02399826049805,
+                311.777587890625,
+                269.0122375488281,
+                369.1268005371094
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b86",
+            "page": 9,
+            "content": "Injury Patterns\no\nPenetrating injuries to head, neck, torso, and proximal extremities\no\nSkull deformity, suspected skull fracture\no\nSuspected spinal injury with new motor or sensory loss\no\nChest wall instability, deformity, or suspected flail chest\no\nSuspected pelvic fracture\no\nCrushed, degloved, mangled, or pulseless extremity\no\nAmputation proximal to wrist or ankle\no\nActive bleeding requiring a tourniquet or wound packing with continuous pressure",
+            "bbox": [
+                54.02399826049805,
+                370.1275939941406,
+                434.7022399902344,
+                473.216796875
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b87",
+            "page": 9,
+            "content": "Mental Status and Vital Signs\no\nAll patients\n\u25aa\nUnable to follow commands (motor GCS < 6)\n\u25aa\nRespiratory rate of < 10 or > 29 breaths per minute\n\u25aa\nRespiratory distress or need for respiratory support\n\u25aa\nRoom air pulse oximetry of < 90\no\nAge 0 to 9 years\n\u25aa\nSBP of < 70 mm Hg + (2 \uf0b4 age in years)\no\nAge 10 to 64 years\n\u25aa\nSBP of < 90 mm Hg; or\n\u25aa\nHeart rate greater than SBP\no\nAge \u2265 65 years\n\u25aa\nSBP of < 110 mm Hg; or\n\u25aa\nHeart rate greater than SBP\nModerate risk",
+            "bbox": [
+                36.02399826049805,
+                474.21759033203125,
+                318.7122497558594,
+                658.706787109375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b88",
+            "page": 9,
+            "content": "Mechanism of Injury\no\nHigh-risk auto crash (partial or complete ejection, significant intrusion, need for extrication, death of passenger,\nchild unrestrained or in unsecured car seat, or vehicle telemetry data are consistent with severe injury)\no\nRider is separated from mode of transport, with significant impact (e.g., motorcycle, ATV, horse)\no\nPedestrian or bike rider thrown, run over, or with significant impact\no\nFall from a height of > 10 feet",
+            "bbox": [
+                54.02399826049805,
+                659.7076416015625,
+                564.182861328125,
+                728.5728149414062
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b89",
+            "page": 9,
+            "content": "Ambulance Services\nPage 9 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b90",
+            "page": 10,
+            "content": "Emergency Medical Services Judgment should consider risk factors such as low-level falls in children and older\npatients, use of anticoagulants, suspected child abuse, pregnancy, burns, and high-resource health needs\nRegarding transportation, the guidelines state that when feasible, patients meeting the high-risk criteria should be triaged\nto the highest-level trauma center within the region, including consideration of air medical services. Injured patients\nmeeting the physiological criteria have lower mortality when cared for in level I trauma centers. Air medical services may\noffer advanced care clinicians, access to additional interventions, and more rapid transport, but there is not enough\nevidence to make specific recommendations regarding transport times and when air medical services should be activated.\nNational Association of EMS Physicians (NAEMSP)/American Academy of Pediatrics",
+            "bbox": [
+                36.02399826049805,
+                36.977577209472656,
+                578.062255859375,
+                153.8479766845703
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b91",
+            "page": 10,
+            "content": "(AAP)/American College of Surgeons Committee on Trauma (ACS COT)/Emergency\nMedical Services for Children Innovation and Improvement Center (EIIC)/Emergency\nNurses Association (ENA)/National Association of State EMS Officials (NASEMSO)/\nNational Association of Emergency Medical Technicians (NAEMT)\nIn an updated joint position statement coauthored by the NAEMSP, AAP, ACS COT, EIIC, ENA, and NASEMSO and\nendorsed by the NAEMT, Lyng et al. (2021b) states that the delivery of high-quality and effective EMS care is dependent\non several factors, including but not limited to:",
+            "bbox": [
+                36.02399826049805,
+                154.05604553222656,
+                574.8057861328125,
+                244.87681579589844
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b92",
+            "page": 10,
+            "content": "Credentialed providers who have demonstrated appropriate knowledge, ability, psychomotor skills, and critical\nthinking",
+            "bbox": [
+                54.02399826049805,
+                245.87759399414062,
+                542.1986083984375,
+                268.6368103027344
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b93",
+            "page": 10,
+            "content": "Clinical protocols or guidelines supported by the best-available scientific evidence",
+            "bbox": [
+                54.02399826049805,
+                269.6376037597656,
+                417.7622375488281,
+                280.8768005371094
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b94",
+            "page": 10,
+            "content": "Equipment and supplies necessary to deliver appropriate care, as indicated by clinical protocols/guidelines for\npatients of all ages\nThe purpose of this statement is to (1) review and revise the 2014 version of the joint position statement to include a\nreview of equipment lists established by individual state/territory rules and statutes for all 56 U.S. states and territories, (2)\nestablish recommended equipment standards to build consistency across the EMS system of care, and (3) facilitate\nadvances in the delivery of quality and cost-effective EMS care. The statement also establishes that EMS agencies\nshould include, in their routine quality assurance practices, efforts to assess that:",
+            "bbox": [
+                36.02399826049805,
+                281.53759765625,
+                577.3047485351562,
+                373.44677734375
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b95",
+            "page": 10,
+            "content": "Their EMS providers are outfitted with all necessary equipment for them to perform clinical care",
+            "bbox": [
+                54.02399826049805,
+                374.4476013183594,
+                477.5722351074219,
+                385.6867980957031
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b96",
+            "page": 10,
+            "content": "All equipment and supplies undergo appropriate preventive maintenance and routine function checks",
+            "bbox": [
+                54.02399826049805,
+                386.70758056640625,
+                502.7722473144531,
+                397.94677734375
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b97",
+            "page": 10,
+            "content": "Malfunctioning or missing equipment issues are quickly addressed to preserve readiness to respond and provide\npatient care continuously\nThe statement includes a list of required equipment for basic life support emergency ground ambulances and advanced\nlife support emergency ground ambulances, a list of optional equipment that should be used based on local needs and\nresources, and a list of optional medications.",
+            "bbox": [
+                36.02399826049805,
+                398.9476013183594,
+                565.6275024414062,
+                467.456787109375
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b98",
+            "page": 10,
+            "content": "National Association of EMS Physicians (NAEMSP)/American College of Emergency\nPhysicians (ACEP)/Air Medical Physician Association (AMPA)\nIn an updated joint position statement and resource document from the NAEMSP, ACEP, and AMPA, Lyng et al. (2021a)\nstates that air medical services must be used in a clinically effective, safe, and fiscally responsible manner. The statement\nindicates that emergency air ambulance transport should only be used for one of three primary patient-centered goals:",
+            "bbox": [
+                36.02399826049805,
+                479.3060607910156,
+                577.3422241210938,
+                542.73681640625
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b99",
+            "page": 10,
+            "content": "Initiation or continuation of advanced or specialty care that is not otherwise available locally from hospital EMS or\nGEMS resources;",
+            "bbox": [
+                54.02399826049805,
+                543.7376098632812,
+                555.4942626953125,
+                566.496826171875
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b100",
+            "page": 10,
+            "content": "Expedited delivery of a patient to definitive care for time-sensitive intervention; and/or",
+            "bbox": [
+                54.02399826049805,
+                567.4976196289062,
+                433.2622375488281,
+                578.73681640625
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b101",
+            "page": 10,
+            "content": "Extraction, evacuation, and/or rescue from environments that are difficult to access due to geography, weather,\nremote location, distance, and other factors that limit timely access to a patient or GEMS.\nThe statement also indicates that GEMS transport is preferred to air transport if a patient\u2019s clinical need for critical care\nexpertise and timely transport to definitive care can be met with GEMS resources and that GEMS clinicians on scene\nshould be empowered and encouraged to cancel air medical services response if/when it is determined that continuing\nthat response would:",
+            "bbox": [
+                36.02399826049805,
+                579.7676391601562,
+                562.9422607421875,
+                659.7868041992188
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b102",
+            "page": 10,
+            "content": "Place the air crew and aircraft at undue risk;",
+            "bbox": [
+                54.02399826049805,
+                660.7876586914062,
+                252.06224060058594,
+                672.02685546875
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b103",
+            "page": 10,
+            "content": "Place ground crews at undue risk; and/or",
+            "bbox": [
+                54.02399826049805,
+                673.0276489257812,
+                238.74224853515625,
+                684.266845703125
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b104",
+            "page": 10,
+            "content": "Not align with at least one of the three primary patient-centered goals noted above.",
+            "bbox": [
+                54.02399826049805,
+                685.2936401367188,
+                423.1622314453125,
+                696.5328369140625
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b105",
+            "page": 10,
+            "content": "Ambulance Services\nPage 10 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b106",
+            "page": 11,
+            "content": "Air Medical Physician Association (AMPA)\nIn a 2012 revised position statement, AMPA supports the following for acute coronary syndrome and STEMI:",
+            "bbox": [
+                36.02399826049805,
+                36.286033630371094,
+                518.9922485351562,
+                62.976783752441406
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b107",
+            "page": 11,
+            "content": "The use of air medical transport for patients with acute coronary syndrome requiring or potentially requiring\nurgent/time-sensitive intervention not available at the sending facility.",
+            "bbox": [
+                54.02399826049805,
+                63.977577209472656,
+                528.0966796875,
+                86.7668228149414
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b108",
+            "page": 11,
+            "content": "The use of air medical transport for patients with STEMI directly from the scene to percutaneous coronary\nintervention-capable hospitals as part of a system of prehospital STEMI care.\nAMPA acknowledges that scene air medical transport of patients with STEMI occurs routinely and supports that the\nmedical necessity is determined by the requesting authorized provider, based on regional policy and their best medical\njudgment at the time of the request for transport. AMPA supports that a receiving physician or the transport program\nmedical director may complete the Certificate of Medical Necessity on scene transports.\nIn a 2004 position statement, updated in 2012, AMPA supports the use of rapid medical transport for patients with acute\nstroke syndromes requiring or potentially requiring urgent/time-sensitive diagnosis and intervention to stroke treatment\ncenters.\nAMPA acknowledges that scene medical transport of acute stroke syndromes occurs routinely and supports the\nstandardized field identification of acute stroke syndromes by trained personnel, based on regional and national policy\nand their best medical judgment at the time of the request for medical transport, and that this method of determination is\nsufficient to certify the medical necessity of the medical transport.",
+            "bbox": [
+                36.02399826049805,
+                87.76761627197266,
+                568.2537841796875,
+                271.5168151855469
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b109",
+            "page": 11,
+            "content": "U.S. Food and Drug Administration (FDA)\nThis section is to be used for informational purposes only. FDA approval alone is not a basis for coverage.\nAmbulance transportation is a service and therefore not subject to regulation by the FDA.\nReferences",
+            "bbox": [
+                36.02399826049805,
+                283.185302734375,
+                507.812255859375,
+                372.5766906738281
+            ],
+            "section_id": "S19"
+        },
+        {
+            "id": "b110",
+            "page": 11,
+            "content": "Air Medical Physician Association (AMPA). Position Statement. Appropriateness of Air Medical Transport in Acute\nCoronary Syndrome (ACS). July 23, 2012. Available at: https://www.ampa.org/assets/docs/positionpapers/FinalAcute-\nCoronary-Syndrome-Dhinda-revised_07222012.pdf. Accessed January 28, 2026.",
+            "bbox": [
+                36.02399826049805,
+                383.46759033203125,
+                557.3766479492188,
+                417.7467956542969
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b111",
+            "page": 11,
+            "content": "Air Medical Physician Association (AMPA). Position Statement. Appropriateness of Medical Transport and Access to Care\nin Acute Stroke Syndromes. October 23, 2004. Updated August 16, 2012. Co-endorsed by the Association of Air Medical\nServices. Available at: https://www.ampa.org/assets/docs/positionpapers/position_statements_stroke.pdf. Accessed\nJanuary 28, 2026.",
+            "bbox": [
+                36.02399826049805,
+                423.0675964355469,
+                576.7557983398438,
+                468.53680419921875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b112",
+            "page": 11,
+            "content": "Boothroyd LJ, Lambert LJ, Segal E, et al. Comparison of outcomes of ambulance users and nonusers in ST elevation\nmyocardial infarction. Am J Cardiol. 2014 Nov;114(9):1289-1294.",
+            "bbox": [
+                36.02399826049805,
+                473.85760498046875,
+                556.9486694335938,
+                496.63677978515625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b113",
+            "page": 11,
+            "content": "Centers for Medicare and Medicaid Services (CMS) Data Navigator Glossary of Terms. Available at: CMS Data Navigator\nGlossary of Terms.",
+            "bbox": [
+                36.02399826049805,
+                501.95758056640625,
+                575.3445434570312,
+                524.716796875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b114",
+            "page": 11,
+            "content": "Code of Federal Regulations (CFR). Definitions, 42 CFR 414.605 (1995). Available at: https://www.ecfr.gov/current/title-\n42/chapter-IV/subchapter-B/part-414/subpart-H/section-414.605. Accessed January 28, 2026.",
+            "bbox": [
+                36.02399826049805,
+                530.0576171875,
+                564.9366455078125,
+                552.8168334960938
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b115",
+            "page": 11,
+            "content": "Code of Federal Regulations (CFR). Emergency Care, 42 CFR 460.100 (2002). Available at:\nhttps://www.ecfr.gov/current/title-42/chapter-IV/subchapter-E/part-460/subpart-F/section-460.100. Accessed January 28,\n2026.",
+            "bbox": [
+                36.02399826049805,
+                558.1376342773438,
+                570.6570434570312,
+                592.4468383789062
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b116",
+            "page": 11,
+            "content": "Fee Schedule for Ambulance Services, 42 CFR 414.605 (2002). Available at: https://www.govinfo.gov/content/pkg/CFR-\n2010-title42-vol3/pdf/CFR-2010-title42-vol3-sec414-605.pdf. Accessed January 28, 2026.",
+            "bbox": [
+                36.02399826049805,
+                597.4076538085938,
+                566.7366333007812,
+                620.1668090820312
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b117",
+            "page": 11,
+            "content": "Fritz CL, Rosen CL, Thomas CE, et al. Helicopter EMS for scene response to head-injured patients: systematic review &\nmeta-analysis. BMC Emerg Med. 2025 Nov;25(1):233.",
+            "bbox": [
+                36.02399826049805,
+                625.4876098632812,
+                570.9265747070312,
+                648.266845703125
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b118",
+            "page": 11,
+            "content": "Funder KS, Rasmussen LS, Lohse N, et al. The impact of a physician-staffed helicopter on outcome in patients admitted\nto a stroke unit: a prospective observational study. Scand J Trauma Resusc Emerg Med. 2017 Feb;25(1):18.",
+            "bbox": [
+                36.02399826049805,
+                653.587646484375,
+                570.098876953125,
+                676.3468017578125
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b119",
+            "page": 11,
+            "content": "Galvagno SM Jr, Thomas S, Stephens C, et al. Helicopter emergency medical services for adults with major trauma.\nCochrane Database Syst Rev. 2013 Mar;(3):CD009228.",
+            "bbox": [
+                36.02399826049805,
+                681.6976318359375,
+                551.9691162109375,
+                704.4528198242188
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b120",
+            "page": 11,
+            "content": "Gilliam C, Evans DC, Spalding C, et al. Characteristics of scene trauma patients discharged within 24-hours of air medical\ntransport. Int J Crit Illn Inj Sci. 2020 Jan-Mar;10(1):25-31.",
+            "bbox": [
+                36.02399826049805,
+                709.4136352539062,
+                577.87548828125,
+                732.1728515625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b121",
+            "page": 11,
+            "content": "Ambulance Services\nPage 11 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b122",
+            "page": 12,
+            "content": "Kunte SA, Anderson D, Brown-Espaillat K, et al. Total transfer time for ground vs. air transport for interhospital and scene\ntransfers of acute stroke patients. J Stroke Cerebrovasc Dis. 2021 Jun;30(6):105704.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                574.367919921875,
+                59.016822814941406
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b123",
+            "page": 12,
+            "content": "Lau KK, Yu EL, Lee MF, et al. Ambulance use affects timely emergency treatment of acute ischaemic stroke. Hong Kong\nMed J. 2018 Aug;24(4):335-339.",
+            "bbox": [
+                36.02399826049805,
+                64.3376235961914,
+                571.7158203125,
+                87.1268081665039
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b124",
+            "page": 12,
+            "content": "Lyng J, Adelgais K, Alter R, et al. Recommended essential equipment for basic life support and advanced life support\nground ambulances 2020: a joint position statement. Prehosp Emerg Care. 2021b May-Jun;25(3):451-459.",
+            "bbox": [
+                36.02399826049805,
+                92.0876235961914,
+                556.2431030273438,
+                114.8467788696289
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b125",
+            "page": 12,
+            "content": "Lyng JW, Braithwaite S, Abraham H, et al. Appropriate air medical services utilization and recommendations for\nintegration of air medical services resources into the EMS system of care: a joint position statement and resource\ndocument of NAEMSP, ACEP, and AMPA. Prehosp Emerg Care. 2021a Nov-Dec;25(6):854-873.",
+            "bbox": [
+                36.02399826049805,
+                120.1875991821289,
+                538.6332397460938,
+                154.46678161621094
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b126",
+            "page": 12,
+            "content": "Medicare Benefit Policy Manual, Chapter 10 \u2013 Ambulance Services. Available at: https://www.cms.gov/Regulations-and-\nGuidance/Guidance/Manuals/downloads/bp102c10.pdf. Accessed January 28, 2026.",
+            "bbox": [
+                36.02399826049805,
+                159.78756713867188,
+                567.4566040039062,
+                182.5768280029297
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b127",
+            "page": 12,
+            "content": "Newgard CD, Fischer PE, Gestring M, et al; Writing Group for the 2021 National Expert Panel on Field Triage. National\nguideline for the field triage of injured patients: recommendations of the National Expert Panel on Field Triage, 2021. J\nTrauma Acute Care Surg. 2022 Aug;93(2):e49-e60.",
+            "bbox": [
+                36.02399826049805,
+                187.89761352539062,
+                563.79296875,
+                222.1768035888672
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b128",
+            "page": 12,
+            "content": "Rhodes H, Poulin SR, Pepe A. Clinical impact of prolonged helicopter emergency travel times in a rural trauma system.\nAm Surg. 2023 Dec;89(12):5292-5296.",
+            "bbox": [
+                36.02399826049805,
+                227.15762329101562,
+                564.5387573242188,
+                249.9167938232422
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b129",
+            "page": 12,
+            "content": "Stewart K, Garwe T, Oluborode B, et al. Association of interfacility helicopter versus ground ambulance transport and in-\nhospital mortality among trauma patients. Prehosp Emerg Care. 2021 Sep-Oct;25(5):620-628.",
+            "bbox": [
+                36.02399826049805,
+                255.23757934570312,
+                567.4566040039062,
+                277.9967956542969
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b130",
+            "page": 12,
+            "content": "UnitedHealthcare Insurance Company Generic Certificate of Coverage (COC) 2018.",
+            "bbox": [
+                36.02399826049805,
+                283.33758544921875,
+                410.9222412109375,
+                294.5767822265625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b131",
+            "page": 12,
+            "content": "UnitedHealthcare Insurance Company Individual Exchange Health Benefit Plan Generic Certificate of Coverage (COC)\n2025.",
+            "bbox": [
+                36.02399826049805,
+                299.8975830078125,
+                563.0973510742188,
+                322.65679931640625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b132",
+            "page": 12,
+            "content": "Policy History/Revision Information",
+            "bbox": [
+                36.02399826049805,
+                333.61529541015625,
+                303.61614990234375,
+                349.53668212890625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b133",
+            "page": 12,
+            "content": "Date\nSummary of Changes\n06/01/2026\nDefinitions",
+            "bbox": [
+                54.38399887084961,
+                361.4875793457031,
+                404.0822448730469,
+                386.0668029785156
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b134",
+            "page": 12,
+            "content": "Added definition of \u201cIndependent Freestanding Emergency Department\u201d\nSupporting Information",
+            "bbox": [
+                128.22999572753906,
+                386.70758056640625,
+                466.74224853515625,
+                412.2135925292969
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b135",
+            "page": 12,
+            "content": "Updated Clinical Evidence and References sections to reflect the most current information",
+            "bbox": [
+                146.25999450683594,
+                413.34759521484375,
+                547.072265625,
+                424.5867919921875
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b136",
+            "page": 12,
+            "content": "Archived previous policy version CS003.S\nInstructions for Use",
+            "bbox": [
+                36.02399826049805,
+                425.22760009765625,
+                334.9122314453125,
+                464.78668212890625
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b137",
+            "page": 12,
+            "content": "This Medical Policy provides assistance in interpreting UnitedHealthcare standard benefit plans. When deciding coverage,\nthe federal, state or contractual requirements for benefit plan coverage must be referenced as the terms of the federal,\nstate or contractual requirements for benefit plan coverage may differ from the standard benefit plan. In the event of a\nconflict, the federal, state or contractual requirements for benefit plan coverage govern. Before using this guideline, check\nthe federal, state or contractual requirements for benefit plan coverage. UnitedHealthcare reserves the right to modify its\npolicies and guidelines as necessary. This Medical Policy is provided for informational purposes. It does not constitute\nmedical advice.\nUnitedHealthcare may also use tools developed by third parties, such as the InterQual\u00ae criteria, to assist us in\nadministering health benefits. The UnitedHealthcare Medical Policies are intended to be used in connection with the\nindependent professional medical judgment of a qualified health care provider and do not constitute the practice of\nmedicine or medical advice.",
+            "bbox": [
+                36.02399826049805,
+                476.3775939941406,
+                577.6255493164062,
+                614.0468139648438
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b138",
+            "page": 12,
+            "content": "Ambulance Services\nPage 12 of 12\nUnitedHealthcare Community Plan Medical Policy\nEffective 06/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S22"
+        }
+    ],
+    "sections": [
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 348.0,
+            "child_blocks": [
+                "b6",
+                "b7",
+                "b8",
+                "b9"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 580.0,
+            "child_blocks": [
+                "b10",
+                "b11",
+                "b12",
+                "b13",
+                "b14",
+                "b15",
+                "b16"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S3",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 316.0,
+            "child_blocks": [
+                "b17"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S4",
+            "title": "Definitions",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 401.0,
+            "child_blocks": [
+                "b18",
+                "b19",
+                "b20",
+                "b21",
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26",
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40",
+                "b41",
+                "b42"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S5",
+            "title": "Applicable Codes",
+            "level": 1,
+            "page": 4,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 105.0,
+            "child_blocks": [
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S6",
+            "title": "Description of Services",
+            "level": 1,
+            "page": 5,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 567.0,
+            "child_blocks": [
+                "b58"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S7",
+            "title": "Benefit Considerations",
+            "level": 1,
+            "page": 5,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 640.0,
+            "child_blocks": [
+                "b59",
+                "b60"
+            ],
+            "parent_id": null,
+            "children": [
+                "S8",
+                "S9",
+                "S12"
+            ]
+        },
+        {
+            "id": "S8",
+            "title": "Non-Emergency Ambulance (Ground and Air)",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 36.0,
+            "child_blocks": [
+                "b61",
+                "b62",
+                "b63",
+                "b64"
+            ],
+            "parent_id": "S7",
+            "children": []
+        },
+        {
+            "id": "S9",
+            "title": "Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air)",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 169.0,
+            "child_blocks": [
+                "b65"
+            ],
+            "parent_id": "S7",
+            "children": [
+                "S10",
+                "S11"
+            ]
+        },
+        {
+            "id": "S10",
+            "title": "Ground Ambulance",
+            "level": 3,
+            "page": 6,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 185.0,
+            "child_blocks": [
+                "b66"
+            ],
+            "parent_id": "S9",
+            "children": []
+        },
+        {
+            "id": "S11",
+            "title": "Air Ambulance",
+            "level": 3,
+            "page": 6,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 235.0,
+            "child_blocks": [
+                "b67"
+            ],
+            "parent_id": "S9",
+            "children": []
+        },
+        {
+            "id": "S12",
+            "title": "Coverage Limitations and Exclusions",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 274.0,
+            "child_blocks": [
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72"
+            ],
+            "parent_id": "S7",
+            "children": []
+        },
+        {
+            "id": "S13",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "page": 6,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 418.0,
+            "child_blocks": [
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79"
+            ],
+            "parent_id": null,
+            "children": [
+                "S14"
+            ]
+        },
+        {
+            "id": "S14",
+            "title": "Clinical Practice Guidelines",
+            "level": 2,
+            "page": 9,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 197.0,
+            "child_blocks": [
+                "b80"
+            ],
+            "parent_id": "S13",
+            "children": [
+                "S15",
+                "S16",
+                "S17",
+                "S18"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "National Expert Panel on Field Triage",
+            "level": 3,
+            "page": 9,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 213.0,
+            "child_blocks": [
+                "b81",
+                "b82",
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S16",
+            "title": "National Association of EMS Physicians (NAEMSP)/American Academy of Pediatrics (AAP)/American College of Surgeons Committee on Trauma (ACS COT)/Emergency Medical Services for Children Innovation and Improvement Center (EIIC)/Emergency Nurses Associati...",
+            "level": 3,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 141.0,
+            "child_blocks": [
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S17",
+            "title": "National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA)",
+            "level": 3,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 479.0,
+            "child_blocks": [
+                "b98",
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S18",
+            "title": "Air Medical Physician Association (AMPA)",
+            "level": 3,
+            "page": 11,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 36.0,
+            "child_blocks": [
+                "b106",
+                "b107",
+                "b108"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S19",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "page": 11,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 283.0,
+            "child_blocks": [
+                "b109"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S20",
+            "title": "References",
+            "level": 1,
+            "page": 11,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 357.0,
+            "child_blocks": [
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131",
+                "b132"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S21",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 334.0,
+            "child_blocks": [
+                "b133",
+                "b134",
+                "b135",
+                "b136"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S22",
+            "title": "Instructions for Use",
+            "level": 1,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 449.0,
+            "child_blocks": [
+                "b137",
+                "b138"
+            ],
+            "parent_id": null,
+            "children": []
+        }
+    ],
+    "CPT_codes": [
+        [
+            "Air Ambulance (Also refer to Air Ambulance Revenue Code 0545 below)",
+            ""
+        ],
+        [
+            "A0430",
+            "Ambulance service, conventional air services, transport, one way (fixed wing)"
+        ],
+        [
+            "A0431",
+            "Ambulance service, conventional air services, transport, one way (rotary wing)"
+        ],
+        [
+            "A0435",
+            "Fixed wing air mileage, per statute mile"
+        ],
+        [
+            "A0436",
+            "Rotary wing air mileage, per statute mile"
+        ],
+        [
+            "S9960",
+            "Ambulance service, conventional air services, nonemergency transport, one way (fixed wing)"
+        ],
+        [
+            "S9961",
+            "Ambulance service, conventional air service, nonemergency transport, one way (rotary wing)"
+        ],
+        [
+            "T2007",
+            "Transportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour \nincrements"
+        ],
+        [
+            "Ground/Other Ambulance",
+            ""
+        ],
+        [
+            "A0140",
+            "Nonemergency transport and air travel (private or commercial) intra- or interstate"
+        ],
+        [
+            "A0225",
+            "Ambulance service, neonatal transport, base rate, emergency transport, one way"
+        ],
+        [
+            "A0380",
+            "BLS mileage (per mile)"
+        ],
+        [
+            "A0382",
+            "BLS routine disposable supplies"
+        ],
+        [
+            "A0384",
+            "BLS specialized service disposable supplies; defibrillation (used by ALS ambulances and BLS \nambulances in jurisdictions where defibrillation is permitted in BLS ambulances)"
+        ],
+        [
+            "A0390",
+            "ALS milage (per mile)"
+        ],
+        [
+            "Ground/Other Ambulance",
+            ""
+        ],
+        [
+            "A0392",
+            "ALS specialized service disposable supplies; defibrillation (to be used only in jurisdictions where \ndefibrillation cannot be performed in BLS ambulances)"
+        ],
+        [
+            "A0394",
+            "ALS specialized service disposable supplies; IV drug therapy"
+        ],
+        [
+            "A0396",
+            "ALS specialized service disposable supplies; esophageal intubation"
+        ],
+        [
+            "A0398",
+            "ALS routine disposable supplies"
+        ],
+        [
+            "A0420",
+            "Ambulance waiting time (ALS or BLS), one-half (1/2) hour increments"
+        ],
+        [
+            "A0422",
+            "Ambulance (ALS or BLS) oxygen and oxygen supplies, life sustaining situation"
+        ],
+        [
+            "A0424",
+            "Extra ambulance attendant, ground (ALS or BLS) or air (fixed or rotary winged); (requires medical \nreview)"
+        ],
+        [
+            "A0425",
+            "Ground mileage, per statute mile"
+        ],
+        [
+            "A0426",
+            "Ambulance service, advanced life support, nonemergency transport, level 1 (ALS 1)"
+        ],
+        [
+            "A0427",
+            "Ambulance service, advanced life support, emergency transport, level 1  \n(ALS 1 emergency)"
+        ],
+        [
+            "A0428",
+            "Ambulance service, basic life support, nonemergency transport (BLS)"
+        ],
+        [
+            "A0429",
+            "Ambulance service, basic life support, emergency transport (BLS, emergency)"
+        ],
+        [
+            "A0432",
+            "Paramedic intercept (PI), rural area, transport furnished by a volunteer ambulance company which \nis prohibited by state law from billing third-party payers"
+        ],
+        [
+            "A0433",
+            "Advanced life support, level 2 (ALS 2)"
+        ],
+        [
+            "A0434",
+            "Specialty care transport (SCT)"
+        ],
+        [
+            "A0998",
+            "Ambulance response and treatment, no transport"
+        ],
+        [
+            "S0207",
+            "Paramedic intercept, nonhospital based ALS service (nonvoluntary), nontransport"
+        ],
+        [
+            "S0208",
+            "Paramedic intercept, hospital-based ALS service (nonvoluntary), nontransport"
+        ]
+    ]
+}

@@ -1,0 +1,474 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "ambulance-services-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application"
+        },
+        {
+            "id": "S1",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale"
+        },
+        {
+            "id": "S2",
+            "title": "Ambulance Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2"
+            ],
+            "path_list": [
+                "Ambulance Services"
+            ],
+            "path": "Ambulance Services"
+        },
+        {
+            "id": "S3",
+            "title": "Commercial Policy",
+            "level": 5,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2",
+                "S3"
+            ],
+            "path_list": [
+                "Ambulance Services",
+                "Commercial Policy"
+            ],
+            "path": "Ambulance Services > Commercial Policy"
+        },
+        {
+            "id": "S4",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b34"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S4"
+            ],
+            "path_list": [
+                "Medical Records Documentation Used for Reviews"
+            ],
+            "path": "Medical Records Documentation Used for Reviews"
+        },
+        {
+            "id": "S5",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b36"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions"
+        },
+        {
+            "id": "S6",
+            "title": "Independent Freestanding Emergency Department : A health care facility that:",
+            "level": 5,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b59"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5",
+                "S6"
+            ],
+            "path_list": [
+                "Definitions",
+                "Independent Freestanding Emergency Department : A health care facility that:"
+            ],
+            "path": "Definitions > Independent Freestanding Emergency Department : A health care facility that:"
+        },
+        {
+            "id": "S7",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b73"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes"
+        },
+        {
+            "id": "S8",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b75"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S8"
+            ],
+            "path_list": [
+                "Description of Services"
+            ],
+            "path": "Description of Services"
+        },
+        {
+            "id": "S9",
+            "title": "Benefit Considerations",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b77"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Benefit Considerations"
+            ],
+            "path": "Benefit Considerations"
+        },
+        {
+            "id": "S10",
+            "title": "Non-Emergency Ambulance (Ground and Air)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Benefit Considerations",
+                "Non-Emergency Ambulance (Ground and Air)"
+            ],
+            "path": "Benefit Considerations > Non-Emergency Ambulance (Ground and Air)"
+        },
+        {
+            "id": "S11",
+            "title": "Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b84"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11"
+            ],
+            "path_list": [
+                "Benefit Considerations",
+                "Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance"
+            ],
+            "path": "Benefit Considerations > Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance"
+        },
+        {
+            "id": "S12",
+            "title": "Air Ambulance",
+            "level": 3,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b86"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11",
+                "S12"
+            ],
+            "path_list": [
+                "Benefit Considerations",
+                "Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance",
+                "Air Ambulance"
+            ],
+            "path": "Benefit Considerations > Prior Authorization Requirements for Non-Emergency Ambulance (Ground and Air) Ground Ambulance > Air Ambulance"
+        },
+        {
+            "id": "S13",
+            "title": "Coverage Limitations and Exclusions",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b88"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S13"
+            ],
+            "path_list": [
+                "Benefit Considerations",
+                "Coverage Limitations and Exclusions"
+            ],
+            "path": "Benefit Considerations > Coverage Limitations and Exclusions"
+        },
+        {
+            "id": "S14",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b96"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence"
+        },
+        {
+            "id": "S15",
+            "title": "Clinical Practice Guidelines",
+            "level": 2,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b106"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines"
+        },
+        {
+            "id": "S16",
+            "title": "National Expert Panel on Field Triage",
+            "level": 3,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b107"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15",
+                "S16"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines",
+                "National Expert Panel on Field Triage"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines > National Expert Panel on Field Triage"
+        },
+        {
+            "id": "S17",
+            "title": "High risk",
+            "level": 5,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b114"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15",
+                "S16",
+                "S17"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines",
+                "National Expert Panel on Field Triage",
+                "High risk"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines > National Expert Panel on Field Triage > High risk"
+        },
+        {
+            "id": "S18",
+            "title": "Moderate risk",
+            "level": 5,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b138"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15",
+                "S16",
+                "S18"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines",
+                "National Expert Panel on Field Triage",
+                "Moderate risk"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines > National Expert Panel on Field Triage > Moderate risk"
+        },
+        {
+            "id": "S19",
+            "title": "National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA)",
+            "level": 3,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b156"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15",
+                "S19"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines",
+                "National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA)"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines > National Association of EMS Physicians (NAEMSP)/American College of Emergency Physicians (ACEP)/Air Medical Physician Association (AMPA)"
+        },
+        {
+            "id": "S20",
+            "title": "Air Medical Physician Association (AMPA)",
+            "level": 3,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b165"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S14",
+                "S15",
+                "S20"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Clinical Practice Guidelines",
+                "Air Medical Physician Association (AMPA)"
+            ],
+            "path": "Clinical Evidence > Clinical Practice Guidelines > Air Medical Physician Association (AMPA)"
+        },
+        {
+            "id": "S21",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b172"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S21"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)"
+        },
+        {
+            "id": "S22",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b175"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References"
+        },
+        {
+            "id": "S23",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S23"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information"
+        },
+        {
+            "id": "S24",
+            "title": "Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S24"
+            ],
+            "path_list": [
+                "Instructions for Use"
+            ],
+            "path": "Instructions for Use"
+        }
+    ]
+}

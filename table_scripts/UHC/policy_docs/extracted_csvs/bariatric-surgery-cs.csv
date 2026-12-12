@@ -1,0 +1,168 @@
+page,table,row,column_0,column_1
+1,1,0,Related Community Plan Policies,
+1,1,1,"Minimally Invasive Procedures for the Treatment 
+• 
+of Upper Gastrointestinal Diseases 
+Obstructive and Central Sleep Apnea Treatment 
+• 
+Robotic Assisted Surgery Policy, Professional 
+•",
+1,1,2,,
+1,1,3,"C
+ommercial Policy",
+1,1,4,"Bariatric Surgery 
+•",
+1,1,5,,
+1,2,0,State,Policy/Guideline
+1,2,1,Idaho,Bariatric Surgery (for Idaho Only)
+1,2,2,Indiana,None
+1,2,3,Kansas,Bariatric Surgery (for Kansas Only)
+1,2,4,Kentucky,Bariatric Surgery (for Kentucky Only)
+1,2,5,Nebraska,Bariatric Surgery (for Nebraska Only)
+1,2,6,New Jersey,Bariatric Surgery (for New Jersey Only)
+1,2,7,New Mexico,Bariatric Surgery (for New Mexico Only)
+1,2,8,North Carolina,Bariatric Surgery (for North Carolina Only)
+1,2,9,Ohio,Bariatric Surgery (for Ohio Only)
+1,2,10,Pennsylvania,Bariatric Surgery (for Pennsylvania Only)
+1,2,11,Tennessee,Bariatric Surgery (for Tennessee Only)
+5,3,0,CPT Code,Description
+5,3,1,0813T,"Esophagogastroduodenoscopy, flexible, transoral, with volume adjustment of intragastric bariatric 
+balloon"
+5,3,2,43290,"Esophagogastroduodenoscopy, flexible, transoral; with deployment of intragastric bariatric balloon"
+5,3,3,43291,"Esophagogastroduodenoscopy, flexible, transoral; with removal of intragastric bariatric balloon(s)"
+5,3,4,43644,"Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and Roux-en-Y 
+gastroenterostomy (roux limb 150 cm or less)"
+5,3,5,43645,"Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and small intestine 
+reconstruction to limit absorption"
+5,3,6,43647,"Laparoscopy, surgical; implantation or replacement of gastric neurostimulator electrodes, antrum"
+5,3,7,43648,"Laparoscopy, surgical; revision or removal of gastric neurostimulator electrodes, antrum"
+5,3,8,43659,"Unlisted laparoscopy procedure, stomach"
+5,3,9,43770,"Laparoscopy, surgical, gastric restrictive procedure; placement of adjustable gastric restrictive 
+device (e.g., gastric band and subcutaneous port components)"
+5,3,10,43771,"Laparoscopy, surgical, gastric restrictive procedure; revision of adjustable gastric restrictive device 
+component only"
+5,3,11,43772,"Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device 
+component only"
+5,3,12,43773,"Laparoscopy, surgical, gastric restrictive procedure; removal and replacement of adjustable gastric 
+restrictive device component only"
+5,3,13,43774,"Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device 
+and subcutaneous port components"
+5,3,14,43775,"Laparoscopy, surgical, gastric restrictive procedure; longitudinal gastrectomy (i.e., sleeve 
+gastrectomy)"
+5,3,15,43843,"Gastric restrictive procedure, without gastric bypass, for morbid obesity; other than vertical-banded 
+gastroplasty"
+5,3,16,43845,"Gastric restrictive procedure with partial gastrectomy, pylorus-preserving duodenoileostomy and 
+ileoileostomy (50 to 100 cm common channel) to limit absorption (biliopancreatic diversion with 
+duodenal switch)"
+5,3,17,43846,"Gastric restrictive procedure, with gastric bypass for morbid obesity; with short limb (150 cm or less) 
+Roux-en-Y gastroenterostomy"
+5,3,18,43847,"Gastric restrictive procedure, with gastric bypass for morbid obesity; with small intestine 
+reconstruction to limit absorption"
+5,3,19,43848,"Revision, open, of gastric restrictive procedure for morbid obesity, other than adjustable gastric 
+restrictive device (separate procedure)"
+5,3,20,43860,"Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without 
+partial gastrectomy or intestine resection; without vagotomy"
+5,3,21,43865,"Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without 
+partial gastrectomy or intestine resection; with vagotomy"
+5,3,22,43881,"Implantation or replacement of gastric neurostimulator electrodes, antrum, open"
+5,3,23,43882,"Revision or removal of gastric neurostimulator electrodes, antrum, open"
+5,3,24,43886,"Gastric restrictive procedure, open; revision of subcutaneous port component only"
+5,3,25,43887,"Gastric restrictive procedure, open; removal of subcutaneous port component only"
+5,3,26,43888,"Gastric restrictive procedure, open; removal and replacement of subcutaneous port component only"
+5,3,27,43889,"Gastric restrictive procedure, transoral, endoscopic sleeve gastroplasty (ESG), including argon 
+plasma coagulation, when performed"
+5,3,28,43999,"Unlisted procedure, stomach"
+6,4,0,CPT Code,Description
+6,4,1,64590,"Insertion or replacement of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, 
+requiring pocket creation and connection between electrode array and pulse generator or receiver"
+6,4,2,64595,"Revision or removal of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, 
+with detachable connection to electrode array"
+6,4,3,64999,"Unlisted procedure, nervous system"
+54,5,0,Date,Summary of Changes
+54,5,1,07/01/2026,"Coverage Rationale 
+ 
+Replaced references to “Nonalcoholic Fatty Liver Disease (NAFLD)” with “Metabolic 
+Dysfunction-Associated Steatotic Liver Disease (MASLD)” 
+ 
+Revised coverage criteria for a planned two-stage procedure; replaced criterion requiring the 
+“individual has been compliant with nutrition and exercise” with “individual has been adherent to 
+nutrition and exercise” 
+ 
+Revised list of unproven and not medically necessary procedures:"
+55,6,0,Date,Summary of Changes
+55,6,1,,"o 
+Added: 
+▪ 
+Silastic ring vertical gastric bypass 
+▪ 
+Transoral endoscopic surgery including transoral outlet reduction (TORe) 
+o 
+Removed “stomach aspiration therapy” 
+o 
+Replaced: 
+▪ 
+“Gastrointestinal liners” with “transoral endoscopic surgery including gastrointestinal 
+liners” 
+▪ 
+“Intragastric balloon” with “transoral endoscopic surgery including intragastric balloon” 
+▪ 
+“Transoral endoscopic surgery (includes endoscopic sleeve gastroplasty)” with 
+“transoral endoscopic surgery including endoscopic sleeve gastroplasty (includes 
+OverStitch™)” 
+Medical Records Documentation Used for Reviews 
+ 
+Updated list of Medical Records Documentation Used for Reviews: 
+o 
+Added: 
+▪ 
+Indicate procedure being requested and if this request is for initial, planned two stage 
+procedure, revision, or removal 
+▪ 
+Preoperative evaluation 
+▪ 
+Physical activity patterns 
+▪ 
+Results of recent relevant diagnostic testing 
+▪ 
+Physician’s treatment plan 
+▪ 
+For adolescents aged 12 to 17 years, in addition to the [listed required documentation], 
+also include obesity class 
+o 
+Replaced: 
+▪ 
+“Current and five-year history of Body Mass Index” with “current and two-year history of 
+Body Mass Index” 
+▪ 
+“Medical treatment tried and failed including diet and exercise” with “treatments tried, 
+failed, or contraindicated; include the dates, duration, and reason for discontinuation 
+(e.g., diet and exercise)” 
+▪ 
+“Psychological evaluation by a licensed behavioral health professional” with 
+“psychosocial behavioral evaluation” 
+▪ 
+“Nutritional consult” with “participation in a Multidisciplinary surgical preparatory 
+regimen, including nutritional consult” 
+▪ 
+“For subsequent bariatric surgery, provide medical notes documenting all of the 
+[required documentation] in addition to the following: previous unsuccessful medical 
+treatment and initial bariatric surgery performed and date and subsequent 
+complications that require further surgical intervention” with “for subsequent bariatric 
+surgery, in addition to the [required documentation], also include: date of initial surgery, 
+details of complications, if any, and complete (staged) surgical plan” 
+Definitions 
+ 
+Updated definition of: 
+o 
+Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) 
+o 
+Multidisciplinary 
+Applicable Codes 
+ 
+Updated list of applicable CPT codes to reflect annual edits; added 43889 
+Supporting Information 
+ 
+Updated Description of Services, Clinical Evidence, FDA, and References sections to reflect the 
+most current information 
+ 
+Archived previous policy version CS007.W"

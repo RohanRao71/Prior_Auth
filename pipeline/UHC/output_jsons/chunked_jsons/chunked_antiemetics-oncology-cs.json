@@ -1,0 +1,3918 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "antiemetics-oncology-cs.pdf"
+    },
+    "blocks": [
+        {
+            "id": "b0",
+            "page": 1,
+            "type": "section_header",
+            "text": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "bbox": [
+                346.39,
+                709.612,
+                574.588,
+                698.3931908396946
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b1",
+            "page": 1,
+            "type": "text",
+            "text": "Medical Benefit Drug Policy",
+            "bbox": [
+                398.9544685068702,
+                695.932,
+                574.34416,
+                684.7131908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S0"
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "type": "section_header",
+            "text": "Antiemetics for Oncology",
+            "level": 1,
+            "bbox": [
+                181.94,
+                669.1302400000001,
+                430.57627999999994,
+                650.39482870229
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "type": "text",
+            "text": "Policy Number",
+            "bbox": [
+                36.0,
+                637.4708800000001,
+                105.92916000000002,
+                628.537475359116
+            ],
+            "parent": "#/groups/0",
+            "parent_section_id": "S1"
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "type": "text",
+            "text": ": CS2026D0093O",
+            "bbox": [
+                105.98,
+                637.4708800000001,
+                187.70888,
+                628.537475359116
+            ],
+            "parent": "#/groups/0",
+            "parent_section_id": "S1"
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "type": "text",
+            "text": "Effective Date",
+            "bbox": [
+                36.0,
+                625.9508800000001,
+                102.02724000000002,
+                617.017475359116
+            ],
+            "parent": "#/groups/0",
+            "parent_section_id": "S1"
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "type": "text",
+            "text": ": April 1, 2026",
+            "bbox": [
+                102.02,
+                625.9508800000001,
+                163.83776,
+                617.017475359116
+            ],
+            "parent": "#/groups/0",
+            "parent_section_id": "S1"
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "type": "section_header",
+            "text": "Application",
+            "level": 1,
+            "bbox": [
+                36.0,
+                464.88424,
+                123.22616,
+                451.75823328244275
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "type": "text",
+            "text": "This Medical Benefit Drug Policy does not apply to the states listed below; refer to the state-specific policy/guideline, if noted:",
+            "bbox": [
+                36.0,
+                437.52088,
+                559.3872400000004,
+                417.06747535911603
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S2"
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "type": "section_header",
+            "text": "Coverage Rationale",
+            "level": 1,
+            "bbox": [
+                36.0,
+                176.47424,
+                179.38616,
+                163.34823328244272
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "type": "text",
+            "text": "This policy refers to the following products used as antiemetics for oncology use:",
+            "bbox": [
+                36.0,
+                149.11087999999995,
+                395.11888000000005,
+                140.177475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Akynzeo \u00ae  (palonosetron/netupitant) capsule",
+            "text": "Akynzeo \u00ae  (palonosetron/netupitant) capsule",
+            "marker": "",
+            "bbox": [
+                54.0,
+                136.87087999999994,
+                251.21887999999998,
+                127.93747535911598
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Akynzeo \u00ae  (palonosetron/fosnetupitant) injection",
+            "text": "Akynzeo \u00ae  (palonosetron/fosnetupitant) injection",
+            "marker": "",
+            "bbox": [
+                54.0,
+                124.75088000000005,
+                266.69888000000003,
+                115.81747535911597
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b13",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Aloxi \u00ae  (palonosetron) injection",
+            "text": "Aloxi \u00ae  (palonosetron) injection",
+            "marker": "",
+            "bbox": [
+                54.0,
+                112.51088000000004,
+                189.98888,
+                103.57747535911608
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b14",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Cinvanti \u2122 (aprepitant) injectable emulsion",
+            "text": "Cinvanti \u2122 (aprepitant) injectable emulsion",
+            "marker": "",
+            "bbox": [
+                54.0,
+                100.39488000000006,
+                239.69888,
+                91.46147535911598
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b15",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Emend \u00ae  (fosaprepitant) injection, capsule",
+            "text": "Emend \u00ae  (fosaprepitant) injection, capsule",
+            "marker": "",
+            "bbox": [
+                54.0,
+                88.15488000000005,
+                240.05888,
+                79.22147535911597
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b16",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Focinvez \u2122 (fosaprepitant) injection",
+            "text": "Focinvez \u2122 (fosaprepitant) injection",
+            "marker": "",
+            "bbox": [
+                54.0,
+                76.50144,
+                210.05888,
+                67.10147535911597
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b17",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Posfrea \u2122 (palonosetron) injection",
+            "text": "Posfrea \u2122 (palonosetron) injection",
+            "marker": "",
+            "bbox": [
+                342.07,
+                137.33744000000002,
+                492.46888,
+                127.93747535911598
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b18",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Sustol \u00ae  (granisetron extended release) injection",
+            "text": "Sustol \u00ae  (granisetron extended release) injection",
+            "marker": "",
+            "bbox": [
+                342.07,
+                124.75088000000005,
+                555.9488799999999,
+                115.81747535911597
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b19",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Kytril \u00ae  (granisetron) injection, tablets",
+            "text": "Kytril \u00ae  (granisetron) injection, tablets",
+            "marker": "",
+            "bbox": [
+                342.07,
+                112.51088000000004,
+                505.78888,
+                103.57747535911608
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b20",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Varubi \u00ae  (rolapitant) tablet",
+            "text": "Varubi \u00ae  (rolapitant) tablet",
+            "marker": "",
+            "bbox": [
+                342.07,
+                100.39488000000006,
+                456.34888,
+                91.46147535911598
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b21",
+            "page": 1,
+            "type": "list_item",
+            "orig": "Zofran \u00ae  (ondansetron) injection, tablets",
+            "text": "Zofran \u00ae  (ondansetron) injection, tablets",
+            "marker": "",
+            "bbox": [
+                342.07,
+                88.15488000000005,
+                518.02888,
+                79.22147535911597
+            ],
+            "parent": "#/groups/1",
+            "parent_section_id": "S3"
+        },
+        {
+            "id": "b22",
+            "page": 1,
+            "type": "section_header",
+            "text": "Commercial Policy",
+            "level": 4,
+            "bbox": [
+                329.83,
+                602.43088,
+                419.22196,
+                593.4974753591159
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b23",
+            "page": 1,
+            "type": "list_item",
+            "orig": "\u00b7 Oncology Medication Clinical Coverage",
+            "text": "Oncology Medication Clinical Coverage",
+            "marker": "\u00b7",
+            "bbox": [
+                329.83,
+                588.27088,
+                525.10888,
+                579.337475359116
+            ],
+            "parent": "#/groups/2",
+            "parent_section_id": "S4"
+        },
+        {
+            "id": "b24",
+            "page": 2,
+            "type": "text",
+            "text": "Inclusion of oral antiemetics in this policy and application of the preferred product criteria to them is limited to when these are administered prior to the chemotherapy infusion and not when they are self-administered by the patient outside of the infusion.",
+            "bbox": [
+                36.0,
+                753.89088,
+                573.4050400000001,
+                722.037475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S4"
+        },
+        {
+            "id": "b25",
+            "page": 2,
+            "type": "text",
+            "text": "Coverage for antiemetics will be provided contingent on the coverage criteria in the Diagnosis-Specific Criteria section. Any U.S. Food and Drug Administration (FDA) - approved product that may belong to UnitedHealthcare Preferred or NonPreferred Product categories but not listed by name in this policy will be considered non-preferred until reviewed by UnitedHealthcare P&T committee.",
+            "bbox": [
+                36.0,
+                492.36088,
+                569.69668,
+                448.98747535911605
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S4"
+        },
+        {
+            "id": "b26",
+            "page": 2,
+            "type": "section_header",
+            "text": "Preferred Product Criteria",
+            "level": 2,
+            "bbox": [
+                36.0,
+                435.022,
+                206.498,
+                423.80319083969465
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b27",
+            "page": 2,
+            "type": "text",
+            "text": "Treatment with non-preferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination product is medically necessary for the indications specified in the policy when one of the following is met:",
+            "bbox": [
+                36.0,
+                419.28087999999997,
+                527.0217200000003,
+                398.827475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b28",
+            "page": 2,
+            "type": "list_item",
+            "orig": "Both of the following:",
+            "text": "Both of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                395.52088,
+                151.82888,
+                386.587475359116
+            ],
+            "parent": "#/groups/3",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b29",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o History of a trial of adequate dose and duration to one of the preferred NK1 RA or 5HT3 RA products, resulting in minimal clinical response; and",
+            "text": "o History of a trial of adequate dose and duration to one of the preferred NK1 RA or 5HT3 RA products, resulting in minimal clinical response; and",
+            "marker": "",
+            "bbox": [
+                54.0,
+                384.12088,
+                573.9026800000003,
+                363.647475359116
+            ],
+            "parent": "#/groups/3",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b30",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o Physician attests that, in their clinical opinion, the clinical response would be expected to be superior with nonpreferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination product than experienced with preferred NK1 RA or 5HT3 RA product",
+            "text": "o Physician attests that, in their clinical opinion, the clinical response would be expected to be superior with nonpreferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination product than experienced with preferred NK1 RA or 5HT3 RA product",
+            "marker": "",
+            "bbox": [
+                54.0,
+                361.06088,
+                572.8426799999999,
+                329.087475359116
+            ],
+            "parent": "#/groups/3",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b31",
+            "page": 2,
+            "type": "text",
+            "text": "or",
+            "bbox": [
+                54.0,
+                326.62088,
+                66.72888,
+                317.68747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b32",
+            "page": 2,
+            "type": "list_item",
+            "orig": "Both of the following:",
+            "text": "Both of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                314.38088,
+                151.82888,
+                305.447475359116
+            ],
+            "parent": "#/groups/4",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b33",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o History of intolerance, contraindication, or adverse event to one of the preferred NK1 RA or 5HT3 RA products; and",
+            "text": "o History of intolerance, contraindication, or adverse event to one of the preferred NK1 RA or 5HT3 RA products; and",
+            "marker": "",
+            "bbox": [
+                54.0,
+                302.86088,
+                564.5888799999999,
+                282.407475359116
+            ],
+            "parent": "#/groups/4",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b34",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o Physician attests that, in their clinical opinion, the same intolerance, contraindication, or adverse event would not be expected to occur with non-preferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination products",
+            "text": "o Physician attests that, in their clinical opinion, the same intolerance, contraindication, or adverse event would not be expected to occur with non-preferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination products",
+            "marker": "",
+            "bbox": [
+                54.0,
+                279.94088,
+                571.8068400000001,
+                259.48747535911605
+            ],
+            "parent": "#/groups/4",
+            "parent_section_id": "S5"
+        },
+        {
+            "id": "b35",
+            "page": 2,
+            "type": "section_header",
+            "text": "Diagnosis-Specific Criteria",
+            "level": 2,
+            "bbox": [
+                36.0,
+                245.52199999999993,
+                204.338,
+                234.3031908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b36",
+            "page": 2,
+            "type": "text",
+            "text": "For the coverage criteria below, in absence of specified drug products, the term 'antiemetics' will be used in this policy where the coverage criteria apply to all products listed above.",
+            "bbox": [
+                36.0,
+                229.78088000000002,
+                561.2306400000002,
+                209.32747535911608
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b37",
+            "page": 2,
+            "type": "text",
+            "text": "Antiemetics are proven and medically necessary for the following indications:",
+            "bbox": [
+                36.0,
+                195.19088,
+                409.51888,
+                186.25747535911603
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b38",
+            "page": 2,
+            "type": "list_item",
+            "orig": "NK1 RA (Cinvanti, Emend, Focinvez, Varubi) may be indicated when one of following are present:",
+            "text": "NK1 RA (Cinvanti, Emend, Focinvez, Varubi) may be indicated when one of following are present:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                182.95087999999998,
+                515.5516400000002,
+                174.01747535911602
+            ],
+            "parent": "#/groups/5",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b39",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o Both of the following:",
+            "text": "o Both of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                171.55088,
+                169.82888,
+                162.61747535911604
+            ],
+            "parent": "#/groups/5",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b40",
+            "page": 2,
+            "type": "list_item",
+            "orig": "\u25aa Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 10 and",
+            "text": "Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 10 and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                160.45916,
+                557.4024400000002,
+                139.57747535911608
+            ],
+            "parent": "#/groups/5",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b41",
+            "page": 2,
+            "type": "list_item",
+            "orig": "\u25aa In combination with a 5HT3 RA",
+            "text": "In combination with a 5HT3 RA",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                137.53916000000004,
+                230.69888,
+                128.177475359116
+            ],
+            "parent": "#/groups/5",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b42",
+            "page": 2,
+            "type": "text",
+            "text": "or",
+            "bbox": [
+                72.024,
+                125.59087999999997,
+                84.75287999999999,
+                116.657475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b43",
+            "page": 2,
+            "type": "list_item",
+            "orig": "o All of the following:",
+            "text": "o All of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                114.07087999999999,
+                159.86888,
+                105.13747535911602
+            ],
+            "parent": "#/groups/6",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b44",
+            "page": 2,
+            "type": "list_item",
+            "orig": "\u25aa Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; and",
+            "text": "Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                102.98316,
+                530.2387600000001,
+                82.10147535911597
+            ],
+            "parent": "#/groups/6",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b45",
+            "page": 2,
+            "type": "list_item",
+            "orig": "\u25aa In combination with a 5HT3 RA; and",
+            "text": "In combination with a 5HT3 RA; and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                80.06316000000004,
+                251.15887999999995,
+                70.70147535911599
+            ],
+            "parent": "#/groups/6",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b46",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "text": "One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                754.31916,
+                399.07888,
+                744.957475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b47",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Younger age (< 55 years); or",
+            "text": "Younger age (< 55 years); or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                742.37088,
+                237.3244,
+                733.437475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b48",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Female sex; or",
+            "text": "Female sex; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                730.9708800000001,
+                175.13439999999997,
+                722.037475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b49",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Previous history of chemotherapy-induced nausea or vomiting; or",
+            "text": "Previous history of chemotherapy-induced nausea or vomiting; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                719.4508800000001,
+                397.5444,
+                710.517475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b50",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Little or no previous alcohol use; or",
+            "text": "Little or no previous alcohol use; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                707.91088,
+                264.2044,
+                698.9774753591159
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b51",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- History of motion sickness or morning sickness during pregnancy; or",
+            "text": "History of motion sickness or morning sickness during pregnancy; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                696.39088,
+                411.4644,
+                687.457475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b52",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- High anxiety",
+            "text": "High anxiety",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                684.87088,
+                165.86888,
+                675.937475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b53",
+            "page": 3,
+            "type": "list_item",
+            "orig": "5HT3 RA (Aloxi, Kytril, Posfrea, Sustol, Zofran) may be indicated when one of the following are present:",
+            "text": "5HT3 RA (Aloxi, Kytril, Posfrea, Sustol, Zofran) may be indicated when one of the following are present:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                661.1108800000001,
+                545.2754000000002,
+                652.177475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b54",
+            "page": 3,
+            "type": "list_item",
+            "orig": "o Both of the following:",
+            "text": "o Both of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                649.7108800000001,
+                169.82888,
+                640.777475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b55",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 12 and",
+            "text": "Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 12 and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                638.6191600000001,
+                557.4024400000002,
+                617.7374753591159
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b56",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa In combination with a NK1 RA",
+            "text": "In combination with a NK1 RA",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                615.69916,
+                225.65887999999998,
+                606.337475359116
+            ],
+            "parent": "#/groups/7",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b57",
+            "page": 3,
+            "type": "text",
+            "text": "or",
+            "bbox": [
+                72.024,
+                603.75088,
+                84.75287999999999,
+                594.817475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b58",
+            "page": 3,
+            "type": "list_item",
+            "orig": "o Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 or",
+            "text": "o Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 or",
+            "marker": "",
+            "bbox": [
+                54.0,
+                592.2308800000001,
+                561.2419600000003,
+                571.777475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b59",
+            "page": 3,
+            "type": "list_item",
+            "orig": "o All of the following:",
+            "text": "o All of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                569.1908800000001,
+                159.86888,
+                560.257475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b60",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and",
+            "text": "Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                558.21916,
+                530.2387600000001,
+                537.307475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b61",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa In combination with a NK1 RA; and",
+            "text": "In combination with a NK1 RA; and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                535.14916,
+                245.99887999999996,
+                525.787475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b62",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "text": "One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                523.6291600000001,
+                399.07888,
+                514.267475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b63",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Younger age (< 55 years); or",
+            "text": "Younger age (< 55 years); or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                511.68088,
+                237.3244,
+                502.74747535911604
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b64",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Female sex; or",
+            "text": "Female sex; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                500.16088,
+                175.13439999999997,
+                491.22747535911606
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b65",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Previous history of chemotherapy-induced nausea or vomiting; or",
+            "text": "Previous history of chemotherapy-induced nausea or vomiting; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                488.76088,
+                397.5444,
+                479.827475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b66",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Little or no previous alcohol use; or",
+            "text": "Little or no previous alcohol use; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                477.24088,
+                264.2044,
+                468.30747535911604
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b67",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- History of motion sickness or morning sickness during pregnancy; or",
+            "text": "History of motion sickness or morning sickness during pregnancy; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                465.72088,
+                411.4644,
+                456.78747535911606
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b68",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- High anxiety",
+            "text": "High anxiety",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                454.20088,
+                165.86888,
+                445.267475359116
+            ],
+            "parent": "#/groups/8",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b69",
+            "page": 3,
+            "type": "text",
+            "text": "or",
+            "bbox": [
+                90.024,
+                442.68088,
+                102.75287999999999,
+                433.74747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b70",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa Treatment of breakthrough nausea and/or vomiting due to anticancer agent(s)",
+            "text": "Treatment of breakthrough nausea and/or vomiting due to anticancer agent(s)",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                431.58916000000005,
+                433.74359999999996,
+                422.22747535911606
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b71",
+            "page": 3,
+            "type": "list_item",
+            "orig": "NK1 RA/5HT3 RA combination product (Akynzeo) may be indicated when one of the following are present: o All of the following:",
+            "text": "NK1 RA/5HT3 RA combination product (Akynzeo) may be indicated when one of the following are present: o All of the following:",
+            "marker": "",
+            "bbox": [
+                54.0,
+                407.52088,
+                557.6066000000004,
+                387.06747535911603
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b72",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and",
+            "text": "Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                385.02916000000005,
+                530.2387600000001,
+                364.12747535911603
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b73",
+            "page": 3,
+            "type": "list_item",
+            "orig": "\u25aa One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "text": "One of the risk factors for anticancer agent-induced nausea/vomiting:",
+            "marker": "\u25aa",
+            "bbox": [
+                72.024,
+                361.96916000000004,
+                401.95888,
+                352.60747535911605
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b74",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Younger age (< 55 years); or",
+            "text": "Younger age (< 55 years); or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                350.02088,
+                237.3244,
+                341.087475359116
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b75",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Female sex; or",
+            "text": "Female sex; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                338.50088,
+                175.13439999999997,
+                329.56747535911603
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b76",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Previous history of chemotherapy-induced nausea or vomiting; or",
+            "text": "Previous history of chemotherapy-induced nausea or vomiting; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                326.98088,
+                397.5444,
+                318.04747535911605
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b77",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- Little or no previous alcohol use; or",
+            "text": "Little or no previous alcohol use; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                315.58088,
+                264.2044,
+                306.647475359116
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b78",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- History of motion sickness or morning sickness during pregnancy; or",
+            "text": "History of motion sickness or morning sickness during pregnancy; or",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                304.06088,
+                411.4644,
+                295.12747535911603
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b79",
+            "page": 3,
+            "type": "list_item",
+            "orig": "- High anxiety",
+            "text": "High anxiety",
+            "marker": "-",
+            "bbox": [
+                90.024,
+                292.54088,
+                165.86888,
+                283.60747535911605
+            ],
+            "parent": "#/groups/9",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b80",
+            "page": 3,
+            "type": "text",
+            "text": "or",
+            "bbox": [
+                72.024,
+                281.02088,
+                84.75287999999999,
+                272.08747535911607
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b81",
+            "page": 3,
+            "type": "list_item",
+            "orig": "o Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents 12",
+            "text": "o Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents 12",
+            "marker": "",
+            "bbox": [
+                54.0,
+                269.50088000000005,
+                539.3724400000001,
+                249.047475359116
+            ],
+            "parent": "#/groups/10",
+            "parent_section_id": "S6"
+        },
+        {
+            "id": "b82",
+            "page": 3,
+            "type": "section_header",
+            "text": "Definitions",
+            "level": 1,
+            "bbox": [
+                36.0,
+                234.94424000000004,
+                120.58615999999999,
+                221.81823328244275
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b83",
+            "page": 3,
+            "type": "text",
+            "text": "Acute Emesis : Nausea and/or vomiting that occurs within a few minutes to several hours after administration of certain anticancer agents and commonly resolves with the first 24 hours.",
+            "bbox": [
+                36.0,
+                207.55088,
+                565.2178400000001,
+                187.21747535911607
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b84",
+            "page": 3,
+            "type": "text",
+            "text": "Delayed Emesis : Nausea and/or vomiting that occurs more than 24 hours after anticancer agents.",
+            "bbox": [
+                36.0,
+                173.11087999999995,
+                474.70888,
+                164.177475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b85",
+            "page": 3,
+            "type": "text",
+            "text": "High Emetic Risk : More than 90% of patients experience Acute Emesis.",
+            "bbox": [
+                36.0,
+                150.07088,
+                361.27888,
+                141.13747535911602
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b86",
+            "page": 3,
+            "type": "text",
+            "text": "Low Emetic Risk : 10-30% of patients experience Acute Emesis.",
+            "bbox": [
+                36.0,
+                127.15088000000003,
+                325.61888000000005,
+                118.21747535911607
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b87",
+            "page": 3,
+            "type": "text",
+            "text": "Minimal Emetic Risk : Fewer than 10% of patients experience Acute Emesis.",
+            "bbox": [
+                36.0,
+                104.11487999999997,
+                381.31888000000004,
+                95.181475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b88",
+            "page": 3,
+            "type": "text",
+            "text": "Moderate Emetic Risk : More than 30% to 90% of patients experience Acute Emesis.",
+            "bbox": [
+                36.0,
+                81.07488000000001,
+                417.31888000000004,
+                72.14147535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S7"
+        },
+        {
+            "id": "b89",
+            "page": 4,
+            "type": "section_header",
+            "text": "Applicable Codes",
+            "level": 1,
+            "bbox": [
+                36.0,
+                753.77424,
+                162.94616,
+                740.6482332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b90",
+            "page": 4,
+            "type": "text",
+            "text": "The following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all inclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered health service. Benefit coverage for health services is determined by federal, state, or contractual requirements and applicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to reimbursement or guarantee claim payment. Other policies and guidelines may apply.",
+            "bbox": [
+                36.0,
+                726.53088,
+                577.8962800000003,
+                671.4974753591159
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S8"
+        },
+        {
+            "id": "b91",
+            "page": 4,
+            "type": "section_header",
+            "text": "Background",
+            "level": 1,
+            "bbox": [
+                36.0,
+                218.38423999999998,
+                127.54616,
+                205.2582332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b92",
+            "page": 4,
+            "type": "text",
+            "text": "Anticancer relatedemesis can significantly affect patient's quality of life and lead to poor compliance of therapy. 1,2  The incidence and severity of nausea and/or vomiting in patients receiving anticancer agents and/or radiation therapy (RT) can be affected by many factors, including: 1) the specific therapeutic agents used; 2) dosage of the agents; 3) schedule and the route of administration of the agents; 4) target of the RT (e.g., whole body, upper abdomen); 5) individual patient variability (e.g., younger age, female sex, prior anticancer agents, history of alcohol use, morning sickness, motion sickness, anxiety). 3,4",
+            "bbox": [
+                36.0,
+                191.45744000000002,
+                578.0929200000002,
+                124.57747535911608
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S9"
+        },
+        {
+            "id": "b93",
+            "page": 4,
+            "type": "section_header",
+            "text": "Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "level": 2,
+            "bbox": [
+                36.0,
+                110.61199999999997,
+                310.418,
+                99.39319083969463
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b94",
+            "page": 4,
+            "type": "text",
+            "text": "Aprepitant is a highly selective antagonist of neurokinin 1 (NK1) receptors. 6,8,9  By blocking the activity of substance p at neurokinin 1 receptors, aprepitant is thought to prevent the onset of nausea and vomiting. Fosaprepitant is a prodrug of aprepitant that is rapidly converted to aprepitant. 5,6,7,8",
+            "bbox": [
+                36.0,
+                94.87487999999996,
+                564.09992,
+                63.02147535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S10"
+        },
+        {
+            "id": "b95",
+            "page": 5,
+            "type": "section_header",
+            "text": "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "level": 2,
+            "bbox": [
+                36.0,
+                754.032,
+                372.238,
+                742.8131908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b96",
+            "page": 5,
+            "type": "text",
+            "text": "Palonosetron, granisetron, and ondansetron are 5-hydroxytryptamine (5HT3) receptor antagonist. By blocking the activity of serotonin at 5HT3 receptors in the central nervous system and gastrointestinal tract, these agents are thought to prevent the onset of nausea and vomiting. 14,15,16,17,18,19,20",
+            "bbox": [
+                36.0,
+                738.29088,
+                573.2324000000003,
+                706.297475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S11"
+        },
+        {
+            "id": "b97",
+            "page": 5,
+            "type": "section_header",
+            "text": "NK1 RA and 5HT3 RA Combination",
+            "level": 2,
+            "bbox": [
+                36.0,
+                692.332,
+                255.458,
+                681.1131908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b98",
+            "page": 5,
+            "type": "text",
+            "text": "Akynzeo is a combination product of a 5HT3 receptor antagonist (palonosetron) and an NK1 receptor antagonist (netupitant or fosnetupitant). 21,22,23",
+            "bbox": [
+                36.0,
+                676.5908800000001,
+                534.2788800000001,
+                656.137475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S12"
+        },
+        {
+            "id": "b99",
+            "page": 5,
+            "type": "section_header",
+            "text": "Clinical Evidence",
+            "level": 1,
+            "bbox": [
+                36.0,
+                642.03424,
+                163.54616,
+                628.9082332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b100",
+            "page": 5,
+            "type": "section_header",
+            "text": "National Comprehensive Cancer Network",
+            "level": 2,
+            "bbox": [
+                36.0,
+                614.812,
+                295.418,
+                603.5931908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b101",
+            "page": 5,
+            "type": "text",
+            "text": "The National Comprehensive Cancer Network (NCCN) publishes clinical practice guidelines for Oncology (NCCN Guidelines \u00ae ) specific to antiemesis related to cancer treatments. 25  National Comprehensive Cancer Network (NCCN) provides recommendations for antiemetic therapy regimens based on the emetogenic risk of the chemotherapy and if it is intravenous or oral. The emetogenic risk of intravenous anticancer agents is based on the frequency of emesis.",
+            "bbox": [
+                36.0,
+                599.0708800000001,
+                573.7204800000002,
+                555.697475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b102",
+            "page": 5,
+            "type": "text",
+            "text": "High emetic risk agents have a greater than 90% frequency of emesis. Moderate emetic risk has a 30-90% frequency of emesis while low emetic risk has 10-30% frequency of emesis, and minimal emetic risk have less than 10% frequency of emesis. For oral antineoplastic agents, the levels are divided into those with moderate to high emetic risk (greater than or equal to 30% frequency of emesis) and minimal to low emetic risk (less than 30% frequency of emesis). (NCCN, 2020.)",
+            "bbox": [
+                36.0,
+                541.56088,
+                572.9037600000001,
+                498.18747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b103",
+            "page": 5,
+            "type": "text",
+            "text": "For high emetic risk parenteral (IV) anticancer agents, NCCN recommends several options as category 1 for acute and delayed emesis prevention. Regimens recommended include either aprepitant oral or IV, fosaprepitant IV, or rolapitant oral in combination with a 5-HT3 receptor antagonist [palonosetron IV; granisetron subcutaneous (SQ), oral, IV or transdermal; or ondansetron oral or IV] with dexamethasone oral or IV. Other options include netupitant/palonosetron oral or fosnetupitant/palonosetron IV in combination with dexamethasone; olanzapine oral with palonosetron IV and dexamethasone oral or IV; or aprepitant oral or IV, fosaprepitant IV, or rolapitant oral in combination with a 5-HT3 receptor antagonist, dexamethasone oral or IV, and olanzapine. (NCCN, 2023). For moderate emetic risk parenteral anti-cancer agents, several options are recommended without preference for acute and delayed emesis prevention. One option recommends a 5-HT3 receptor antagonist in combination with dexamethasone oral or IV. NCCN notes a preference for palonosetron IV or granisetron extended-release injection when an NK1 antagonist is not used in combination with 5-HT3 antagonist. Other options include use of aprepitant oral or IV, fosaprepitant IV, rolapitant oral in combination with a 5-HT3 receptor antagonist and dexamethasone oral or IV; netupitant/palonosetron oral or fosnetupitant/palonosetron IV in combination with dexamethasone; or olanzapine oral with palonosetron IV and dexamethasone oral or IV (NCCN, 2023). For low emetic risk parenteral anticancer agents, NCCN recommends dexamethasone oral or IV; metoclopramide oral or IV; prochlorperazine oral or IV; or an oral 5-HT3 receptor antagonist. Routine prophylaxis is not recommended for minimal emetic risk parenteral anticancer agents (NCCN, 2023). For high to moderate emetic risk with oral anticancer agents, NCCN recommends a 5-HT3 receptor antagonist (dolasetron oral, granisetron oral or transdermal, or ondansetron oral). For low to minimal risk with oral anticancer agents, as needed treatment is recommended initially with recommendations to use either metoclopramide oral as needed, prochlorperazine oral as needed, or an oral 5-HT3 antagonist as needed provided when nausea/vomiting is experienced (NCCN, 2023). If breakthrough chemotherapy-induced nausea and vomiting occurs, recommendations for subsequent chemotherapy cycles include changing the antiemetic regimen to a higher level for primary treatment (NCCN, 2023).",
+            "bbox": [
+                36.0,
+                484.08088,
+                577.9853200000001,
+                233.68747535911598
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b104",
+            "page": 5,
+            "type": "text",
+            "text": "NCCN listed high emetic risk regimens (> 90% frequency of emesis):",
+            "bbox": [
+                36.0,
+                219.58087999999998,
+                345.91888,
+                210.64747535911602
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b105",
+            "page": 5,
+            "type": "list_item",
+            "orig": "AC combination defined as any chemotherapy regimen that contains anthracycline and cyclophosphamide",
+            "text": "AC combination defined as any chemotherapy regimen that contains anthracycline and cyclophosphamide",
+            "marker": "",
+            "bbox": [
+                54.0,
+                207.31088,
+                526.66888,
+                198.37747535911603
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b106",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Carboplatin AUC \u2265 4",
+            "text": "Carboplatin AUC \u2265 4",
+            "marker": "",
+            "bbox": [
+                54.0,
+                195.07088,
+                148.46887999999998,
+                186.13747535911602
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b107",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Carmustine > 250 mg/m 2",
+            "text": "Carmustine > 250 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                182.95087999999998,
+                167.42888,
+                174.01747535911602
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b108",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Cisplatin",
+            "text": "Cisplatin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                170.83087999999998,
+                95.19288,
+                161.89747535911602
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b109",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Cyclophosphamide > 1,500 mg/m 2",
+            "text": "Cyclophosphamide > 1,500 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                158.59087999999997,
+                209.69888,
+                149.657475359116
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b110",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Dacarbazine",
+            "text": "Dacarbazine",
+            "marker": "",
+            "bbox": [
+                54.0,
+                146.47087999999997,
+                112.94888,
+                137.537475359116
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b111",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Doxorubicin \u2265 60 mg/m 2",
+            "text": "Doxorubicin \u2265 60 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                134.23088000000007,
+                163.10888,
+                125.29747535911599
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b112",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Epirubicin > 90 mg/m 2",
+            "text": "Epirubicin > 90 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                122.11087999999995,
+                154.58888,
+                113.17747535911599
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b113",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Fam-trastuzumab deruxtecan-nxki",
+            "text": "Fam-trastuzumab deruxtecan-nxki",
+            "marker": "",
+            "bbox": [
+                54.0,
+                109.87087999999994,
+                208.61888,
+                100.93747535911598
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b114",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Ifosfamide \u2265 2 g/m 2  per dose",
+            "text": "Ifosfamide \u2265 2 g/m 2  per dose",
+            "marker": "",
+            "bbox": [
+                54.0,
+                97.75487999999996,
+                184.22888,
+                88.821475359116
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b115",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Mechlorethamine",
+            "text": "Mechlorethamine",
+            "marker": "",
+            "bbox": [
+                54.0,
+                85.63487999999995,
+                133.46887999999998,
+                76.70147535911599
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b116",
+            "page": 5,
+            "type": "list_item",
+            "orig": "Melphalan \u2265 140 mg/m 2",
+            "text": "Melphalan \u2265 140 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                73.39488000000006,
+                162.02888,
+                64.46147535911598
+            ],
+            "parent": "#/groups/11",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b117",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Streptozocin",
+            "text": "Streptozocin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                753.17088,
+                112.34888,
+                744.2374753591159
+            ],
+            "parent": "#/groups/12",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b118",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Sacituzumab govitecan-hziy",
+            "text": "Sacituzumab govitecan-hziy",
+            "marker": "",
+            "bbox": [
+                54.0,
+                741.05088,
+                181.34888,
+                732.1174753591159
+            ],
+            "parent": "#/groups/12",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b119",
+            "page": 6,
+            "type": "text",
+            "text": "NCCN listed moderate emetic risk regimens (> 30-90% frequency of emesis):",
+            "bbox": [
+                36.0,
+                718.01088,
+                383.71888,
+                709.077475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b120",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Aldesleukin > 12-15 million IU/m 2",
+            "text": "Aldesleukin > 12-15 million IU/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                705.75088,
+                203.57888,
+                696.817475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b121",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Amifostine > 300 mg/m 2",
+            "text": "Amifostine > 300 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                693.63088,
+                162.98888,
+                684.697475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b122",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Bendamustine",
+            "text": "Bendamustine",
+            "marker": "",
+            "bbox": [
+                54.0,
+                681.51088,
+                120.74888,
+                672.577475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b123",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Busulfan",
+            "text": "Busulfan",
+            "marker": "",
+            "bbox": [
+                54.0,
+                669.27088,
+                95.67287999999999,
+                660.337475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b124",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Carboplatin AUC < 4",
+            "text": "Carboplatin AUC < 4",
+            "marker": "",
+            "bbox": [
+                54.0,
+                657.15088,
+                148.82888,
+                648.217475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b125",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Carmustine \u2264 250 mg/m 2",
+            "text": "Carmustine \u2264 250 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                644.91088,
+                167.06888,
+                635.9774753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b126",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Clofarabine",
+            "text": "Clofarabine",
+            "marker": "",
+            "bbox": [
+                54.0,
+                632.79088,
+                107.90888,
+                623.8574753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b127",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Cyclophosphamide \u2264 1,500 mg/m 2",
+            "text": "Cyclophosphamide \u2264 1,500 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                620.55088,
+                209.33888,
+                611.6174753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b128",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Cytarabine > 200 mg/m 2",
+            "text": "Cytarabine > 200 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                608.43088,
+                164.66888,
+                599.4974753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b129",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Dactinomycin",
+            "text": "Dactinomycin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                596.31088,
+                116.78887999999999,
+                587.3774753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b130",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Daunorubicin",
+            "text": "Daunorubicin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                584.0708800000001,
+                115.70888,
+                575.137475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b131",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Dual-drug liposomal encapsulation of cytarabine and daunorubicin",
+            "text": "Dual-drug liposomal encapsulation of cytarabine and daunorubicin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                571.9508800000001,
+                349.75888000000003,
+                563.017475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b132",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Dinutuximab",
+            "text": "Dinutuximab",
+            "marker": "",
+            "bbox": [
+                54.0,
+                559.7108800000001,
+                112.34888,
+                550.777475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b133",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Doxorubicin < 60 mg/m 2",
+            "text": "Doxorubicin < 60 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                547.56088,
+                163.46887999999998,
+                538.6274753591159
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b134",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Epirubicin \u2264 90 mg/m 2",
+            "text": "Epirubicin \u2264 90 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                535.3208800000001,
+                156.98888,
+                526.387475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b135",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Idarubicin",
+            "text": "Idarubicin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                523.2008800000001,
+                100.11287999999999,
+                514.267475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b136",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Ifosfamide < 2 g/m 2  per dose",
+            "text": "Ifosfamide < 2 g/m 2  per dose",
+            "marker": "",
+            "bbox": [
+                54.0,
+                510.96088,
+                184.58888,
+                502.027475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b137",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Irinotecan",
+            "text": "Irinotecan",
+            "marker": "",
+            "bbox": [
+                54.0,
+                498.84087999999997,
+                100.71288,
+                489.907475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b138",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Irinotecan (liposomal)",
+            "text": "Irinotecan (liposomal)",
+            "marker": "",
+            "bbox": [
+                54.0,
+                486.72088,
+                152.42888,
+                477.78747535911606
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b139",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Lurbinectedin",
+            "text": "Lurbinectedin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                474.48088,
+                116.78887999999999,
+                465.54747535911605
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b140",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Melphalan < 140 mg/m 2",
+            "text": "Melphalan < 140 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                462.36088,
+                162.38888,
+                453.42747535911604
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b141",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Methotrexate \u2265 250 mg/m 2",
+            "text": "Methotrexate \u2265 250 mg/m 2",
+            "marker": "",
+            "bbox": [
+                54.0,
+                450.12088,
+                174.26888,
+                441.18747535911604
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b142",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Mirvetuximab soravtansine-gynx",
+            "text": "Mirvetuximab soravtansine-gynx",
+            "marker": "",
+            "bbox": [
+                54.0,
+                438.00088,
+                200.21887999999998,
+                429.06747535911603
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b143",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Naxitamab-gqgk",
+            "text": "Naxitamab-gqgk",
+            "marker": "",
+            "bbox": [
+                54.0,
+                425.76088,
+                129.62888,
+                416.827475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b144",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Oxaliplatin",
+            "text": "Oxaliplatin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                413.64088,
+                103.46888,
+                404.707475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b145",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Romidepsin",
+            "text": "Romidepsin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                401.40088,
+                109.58887999999999,
+                392.467475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b146",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Temozolomide",
+            "text": "Temozolomide",
+            "marker": "",
+            "bbox": [
+                54.0,
+                389.28087999999997,
+                122.42887999999999,
+                380.347475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b147",
+            "page": 6,
+            "type": "list_item",
+            "orig": "Trabectedin",
+            "text": "Trabectedin",
+            "marker": "",
+            "bbox": [
+                54.0,
+                377.14088,
+                109.58887999999999,
+                368.207475359116
+            ],
+            "parent": "#/groups/13",
+            "parent_section_id": "S14"
+        },
+        {
+            "id": "b148",
+            "page": 6,
+            "type": "section_header",
+            "text": "American Society of Clinical Oncology (ASCO) 28",
+            "level": 2,
+            "bbox": [
+                36.0,
+                354.24824,
+                328.6018,
+                343.0231908396947
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b149",
+            "page": 6,
+            "type": "text",
+            "text": "The ASCO has published guidelines for antiemetics in oncology after conducting a systematic review by an expert panel of forty-one publications (35 randomized control trials and 6 meta-analysis). The guideline addresses the prevention and management and nausea and vomiting due to antineoplastic agents and/or radiation therapy in patients with cancer.",
+            "bbox": [
+                36.0,
+                338.50088,
+                569.62888,
+                306.647475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S15"
+        },
+        {
+            "id": "b150",
+            "page": 6,
+            "type": "text",
+            "text": "For high emetic risk antineoplastic agents, ASCO guidelines recommend a four-drug combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, dexamethasone, and olanzapine) with dexamethasone and olanzapine to be continued on days 2-4; high quality of evidence and strong strength of recommendations. In addition, patients who are treated with anthracycline and cyclophosphamide combination should be offered four-drug antiemetic combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, dexamethasone, and olanzapine) with olanzapine continued on days 2-4; high quality of evidence and strong strength of recommendations.",
+            "bbox": [
+                36.0,
+                292.54088,
+                561.9540400000001,
+                226.12747535911603
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S15"
+        },
+        {
+            "id": "b151",
+            "page": 6,
+            "type": "text",
+            "text": "For moderate emetic risk antineoplastic agents, especially those treated with carboplatin area under the curve (AUC) \u2265 4 mg/ml per minute, ASCO guidelines recommend a 3-drug combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, and dexamethasone). Those treated with moderate emetic risk antineoplastic agents excluding carboplatin AUC \u2265 4 mg/ml per minute, ASCO guidelines recommend 2-drug combination (a 5-HT3 receptor antagonist and dexamethasone); high quality of evidence and strong strength of recommendations.",
+            "bbox": [
+                36.0,
+                211.99088000000006,
+                571.18864,
+                157.09747535911606
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S15"
+        },
+        {
+            "id": "b152",
+            "page": 6,
+            "type": "text",
+            "text": "For low emetic risk antineoplastic agents, ASCO guidelines recommend single agents (a 5-HT3 receptor antagonist or dexamethasone); low quality of evidence and moderate strength of recommendations. For minimal emetic risk antineoplastic agents, ASCO guidelines recommend no routine antiemetic prophylaxis; low quality of evidence and moderate strength of recommendation.",
+            "bbox": [
+                36.0,
+                142.99088000000006,
+                559.8718000000002,
+                99.61747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S15"
+        },
+        {
+            "id": "b153",
+            "page": 6,
+            "type": "text",
+            "text": "For breakthrough nausea and vomiting, ASCO guidelines recommend evaluating emetic risk, disease status, concurrent illnesses, and medications, and ascertain that the best regimen is being administered for the emetic risk. Those who experience nausea or vomiting despite optimal prophylaxis, and who did not receive olanzapine prophylactically, should be offered olanzapine in addition to continuing the standard antiemetic regimen; intermediate quality of evidence and moderate strength of recommendation. Additionally, those who experience nausea or vomiting despite optimal prophylaxis, and who have already received olanzapine, may be offered a drug of a different class - for example, an NK1 receptor antagonist, lorazepam or alprazolam, a dopamine receptor antagonist, dronabinol, or nabilone - in addition to continuing the standard antiemetic regimen; intermediate quality of evidence for dronabinol and nabilone and low otherwise and moderate strength of recommendation. (ASCO, 2017.)",
+            "bbox": [
+                36.0,
+                85.51487999999995,
+                568.3221600000003,
+                65.061475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S15"
+        },
+        {
+            "id": "b154",
+            "page": 7,
+            "type": "section_header",
+            "text": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "bbox": [
+                36.0,
+                661.83424,
+                342.99616000000003,
+                648.7082332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b155",
+            "page": 7,
+            "type": "text",
+            "text": "This section is to be used for informational purposes only. FDA approval alone is not a basis for coverage.",
+            "bbox": [
+                36.0,
+                634.4708800000001,
+                507.58888,
+                625.537475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b156",
+            "page": 7,
+            "type": "text",
+            "text": "Akynzeo \u00ae  (palonosetron/netupitant) capsule is a combination of selective 5-HT3 receptor antagonist and substance P/neurokinin-1 (NK 1) receptor antagonist indicated in combination with dexamethasone in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of cancer chemotherapy, including but not limited to highly emetogenic chemotherapy.",
+            "bbox": [
+                36.0,
+                611.55088,
+                571.7982000000004,
+                568.057475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b157",
+            "page": 7,
+            "type": "text",
+            "text": "Akynzeo \u00ae  (palonosetron/fosnetupitant) injection is a combination of selective 5-HT3 receptor antagonist and substance P/neurokinin-1 (NK 1) receptor antagonist indicated in combination with dexamethasone in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy. Akynzeo injection has not been studied for the prevention of nausea and vomiting associated with anthracycline plus cyclophosphamide chemotherapy.",
+            "bbox": [
+                36.0,
+                553.9508800000001,
+                563.1062800000003,
+                499.027475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b158",
+            "page": 7,
+            "type": "text",
+            "text": "Cinvanti \u00ae  (aprepitant) emulsion is a substance P/neurokinin-1 (NK 1) receptor antagonist, indicated in adults, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high dose cisplatin and nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). CINVANTI has not been studied for treatment of established nausea and vomiting.",
+            "bbox": [
+                36.0,
+                484.92088,
+                575.1903200000004,
+                430.027475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b159",
+            "page": 7,
+            "type": "text",
+            "text": "EMEND \u00ae  (fosaprepitant) injection is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in adults and pediatric patients 6 months of age and older, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). EMEND has not been studied for treatment of established nausea and vomiting.",
+            "bbox": [
+                36.0,
+                416.04088,
+                577.53284,
+                349.48747535911605
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b160",
+            "page": 7,
+            "type": "text",
+            "text": "Emend \u00ae  (aprepitant) capsules is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in combination with other antiemetic agents, in patients 12 years of age and older for prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC).",
+            "bbox": [
+                36.0,
+                335.50088,
+                572.9357200000005,
+                292.00747535911603
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b161",
+            "page": 7,
+            "type": "text",
+            "text": "Focinvez (fosaprepitant injection) is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in adults and pediatric patients 6 months of age and older, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). Focinvez has not been studied for treatment of established nausea and vomiting.",
+            "bbox": [
+                36.0,
+                278.02088000000003,
+                577.50464,
+                211.48747535911605
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b162",
+            "page": 7,
+            "type": "text",
+            "text": "Varubi \u00ae  (rolapitant) tablet is a substance P/neurokinin-1 (NK1) receptor antagonist indicated in combination with other antiemetic agents in adults for the prevention of delayed nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy, including but not limited to highly emetogenic chemotherapy.",
+            "bbox": [
+                36.0,
+                197.47087999999997,
+                577.2961199999999,
+                165.49747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b163",
+            "page": 7,
+            "type": "text",
+            "text": "Aloxi \u00ae  (palonosetron) injection is a serotonin subtype 3 (5-HT3) receptor antagonist indicated in adults for moderately emetogenic cancer chemotherapy - prevention of acute and delayed nausea and vomiting associated with initial and repeat courses, highly emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses, and prevention of postoperative nausea and vomiting (PONV) for up to 24 hours following surgery. Efficacy beyond 24 hours has not been demonstrated. Aloxi is also indicated in pediatric patients aged 1 month to less than 17 years for prevention of acute nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy, including highly emetogenic cancer chemotherapy.",
+            "bbox": [
+                36.0,
+                151.51088000000004,
+                577.5886400000003,
+                73.58147535911598
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b164",
+            "page": 8,
+            "type": "text",
+            "text": "Aloxi \u00ae  (palonosetron) capsule is a serotonin subtype 3 (5-HT3) receptor antagonist, indicated for moderately emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses.",
+            "bbox": [
+                36.0,
+                753.89088,
+                570.3260000000004,
+                733.437475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b165",
+            "page": 8,
+            "type": "text",
+            "text": "Posfrea \u2122 (palonosetron) injection is a serotonin subtype 3 (5-HT3) receptor antagonist indicated in adults for moderately emetogenic cancer chemotherapy - prevention of acute and delayed nausea and vomiting associated with initial and repeat courses, highly emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses, and prevention of postoperative nausea and vomiting (PONV) for up to 24 hours following surgery. Efficacy beyond 24 hours has not been demonstrated.",
+            "bbox": [
+                36.0,
+                719.91744,
+                577.5886400000003,
+                664.417475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b166",
+            "page": 8,
+            "type": "text",
+            "text": "Sustol \u00ae  (granisetron extended release) injection is a serotonin-3 (5-HT3) receptor antagonist indicated in combination with other antiemetics in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic chemotherapy (MEC) or anthracycline and cyclophosphamide (AC) combination chemotherapy regimens.",
+            "bbox": [
+                36.0,
+                650.43088,
+                576.9610000000005,
+                606.937475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b167",
+            "page": 8,
+            "type": "text",
+            "text": "Kytril \u00ae  (granisetron) injection is a serotonin-3 (5-HT3) receptor antagonist indicated for the prevention of nausea and/or vomiting associated with initial and repeat courses of emetogenic cancer therapy, including high-dose cisplatin and for the prevention and treatment of postoperative nausea and vomiting in adults.",
+            "bbox": [
+                36.0,
+                592.9508800000001,
+                576.7429600000002,
+                560.9774753591159
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b168",
+            "page": 8,
+            "type": "text",
+            "text": "Zofran \u00ae  (ondansetron) oral solution, tablets, and orally disintegrating tablets are 5-HT3 receptor antagonists indicated for the prevention of nausea and vomiting associated with highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m 2 , nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy, nausea and vomiting associated with radiotherapy in patients receiving either total body irradiation, single high-dose fraction to the abdomen, or daily fractions to the abdomen, or postoperative nausea and/or vomiting.",
+            "bbox": [
+                36.0,
+                546.8408800000001,
+                570.9904000000004,
+                480.42747535911604
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b169",
+            "page": 8,
+            "type": "text",
+            "text": "Zofran \u00ae  (ondansetron) injection is a 5-HT3 receptor antagonist indicated for prevention of nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy and prevention of postoperative nausea and/or vomiting.",
+            "bbox": [
+                36.0,
+                466.44088,
+                577.3911200000003,
+                434.467475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S16"
+        },
+        {
+            "id": "b170",
+            "page": 8,
+            "type": "section_header",
+            "text": "References",
+            "level": 1,
+            "bbox": [
+                36.0,
+                420.36424,
+                119.86616,
+                407.23823328244276
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b171",
+            "page": 8,
+            "type": "list_item",
+            "orig": "1. Navari RM, Aapro M. Antiemetic Prophylaxis for Chemotherapy-Induced Nausea and Vomiting. n Engl J Med. 2016;374(14):1356-1367. doi:10.1056/NEJMra1515442.",
+            "text": "Navari RM, Aapro M. Antiemetic Prophylaxis for Chemotherapy-Induced Nausea and Vomiting. n Engl J Med. 2016;374(14):1356-1367. doi:10.1056/NEJMra1515442.",
+            "marker": "1.",
+            "bbox": [
+                36.0,
+                393.84087999999997,
+                540.907,
+                373.267475359116
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b172",
+            "page": 8,
+            "type": "list_item",
+            "orig": "2. McDonagh M, Peterson K, Thakurta S. Consideration of Evidence on Antiemetic Drugs for Nausea and Vomiting Associated with Chemotherapy or Radiation Therapy in Adults. Rockville (MD): Agency for Healthcare Research and Quality (US); 2010.",
+            "text": "McDonagh M, Peterson K, Thakurta S. Consideration of Evidence on Antiemetic Drugs for Nausea and Vomiting Associated with Chemotherapy or Radiation Therapy in Adults. Rockville (MD): Agency for Healthcare Research and Quality (US); 2010.",
+            "marker": "2.",
+            "bbox": [
+                36.0,
+                365.74088,
+                571.4220000000006,
+                333.767475359116
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b173",
+            "page": 8,
+            "type": "list_item",
+            "orig": "3. Herrstedt J. Antiemetics: an update and the MASCC guidelines applied in clinical practice. Nat Clin Pract Oncol. 2008;5(1):32-43. doi:10.1038/ncponc1021.",
+            "text": "Herrstedt J. Antiemetics: an update and the MASCC guidelines applied in clinical practice. Nat Clin Pract Oncol. 2008;5(1):32-43. doi:10.1038/ncponc1021.",
+            "marker": "3.",
+            "bbox": [
+                36.0,
+                326.26088,
+                550.8238000000002,
+                305.80747535911604
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b174",
+            "page": 8,
+            "type": "list_item",
+            "orig": "4. Hesketh PJ, Grunberg SM, Herrstedt J, et al. Combined data from two phase III trials of the NK1 antagonist aprepitant plus a 5HT 3 antagonist and a corticosteroid for prevention of chemotherapy-induced nausea and vomiting: effect of gender on treatment response. Support Care Cancer. 2006;14(4):354-360. doi:10.1007/s00520-005-0914-4.",
+            "text": "Hesketh PJ, Grunberg SM, Herrstedt J, et al. Combined data from two phase III trials of the NK1 antagonist aprepitant plus a 5HT 3 antagonist and a corticosteroid for prevention of chemotherapy-induced nausea and vomiting: effect of gender on treatment response. Support Care Cancer. 2006;14(4):354-360. doi:10.1007/s00520-005-0914-4.",
+            "marker": "4.",
+            "bbox": [
+                36.0,
+                298.18088,
+                577.6370400000004,
+                266.3274753591161
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b175",
+            "page": 8,
+            "type": "list_item",
+            "orig": "5. Emend (fosaprepitant) for injection. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. May 2022 Accessed at: https://www.merck.com/product/oncology/home.html. Created 2008; Accessed April 10, 2023.",
+            "text": "Emend (fosaprepitant) for injection. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. May 2022 Accessed at: https://www.merck.com/product/oncology/home.html. Created 2008; Accessed April 10, 2023.",
+            "marker": "5.",
+            "bbox": [
+                36.0,
+                258.70088,
+                558.70324,
+                238.24747535911604
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b176",
+            "page": 8,
+            "type": "list_item",
+            "orig": "6. Rapoport B, Smit T. Clinical pharmacology of neurokinin-1 receptor antagonists for the treatment of nausea and vomiting associated with chemotherapy. Expert Opinion on Drug Safety 2017;16(6):697-710. DOI: 10.1080/14740338.2017.1325868.",
+            "text": "Rapoport B, Smit T. Clinical pharmacology of neurokinin-1 receptor antagonists for the treatment of nausea and vomiting associated with chemotherapy. Expert Opinion on Drug Safety 2017;16(6):697-710. DOI: 10.1080/14740338.2017.1325868.",
+            "marker": "6.",
+            "bbox": [
+                36.0,
+                230.74088000000006,
+                549.5909600000001,
+                198.73747535911605
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b177",
+            "page": 8,
+            "type": "list_item",
+            "orig": "7. Candelario N, Lu ML. Fosaprepitant dimeglumine for the management of chemotherapy-induced nausea and vomiting: patient selection and perspectives. Cancer Management and Research 2016;8:77-82. DOI: 10.2147/CMAR.S93620.",
+            "text": "Candelario N, Lu ML. Fosaprepitant dimeglumine for the management of chemotherapy-induced nausea and vomiting: patient selection and perspectives. Cancer Management and Research 2016;8:77-82. DOI: 10.2147/CMAR.S93620.",
+            "marker": "7.",
+            "bbox": [
+                36.0,
+                191.23087999999996,
+                537.6072399999999,
+                159.25747535911603
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b178",
+            "page": 8,
+            "type": "list_item",
+            "orig": "8. Garnock-Jones KP. Fosaprepitant dimeglumine: a review in the prevention of nausea and vomiting associated with chemotherapy. Drugs 2016;76(14):1365-72. DOI: 10.1007/s40265-016-0627-7.",
+            "text": "Garnock-Jones KP. Fosaprepitant dimeglumine: a review in the prevention of nausea and vomiting associated with chemotherapy. Drugs 2016;76(14):1365-72. DOI: 10.1007/s40265-016-0627-7.",
+            "marker": "8.",
+            "bbox": [
+                36.0,
+                151.75088000000005,
+                563.28408,
+                131.297475359116
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b179",
+            "page": 8,
+            "type": "list_item",
+            "orig": "9. Emend (aprepitant) capsules. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. November 2022; Accessed at: https://www.merck.com/product/oncology/home.html. Accessed April 11, 2023.",
+            "text": "Emend (aprepitant) capsules. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. November 2022; Accessed at: https://www.merck.com/product/oncology/home.html. Accessed April 11, 2023.",
+            "marker": "9.",
+            "bbox": [
+                36.0,
+                123.67088000000001,
+                560.7139600000002,
+                103.21747535911607
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b180",
+            "page": 8,
+            "type": "list_item",
+            "orig": "10. Aapro M, Carides A, Rapoport BL, Schmoll HJ, Zhang L, Warr D. Aprepitant and fosaprepitant: a 10-year review of efficacy and safety. Oncologist 2015;20(4):450-8. DOI: 10.1634/theoncologist.2014-0229.",
+            "text": "Aapro M, Carides A, Rapoport BL, Schmoll HJ, Zhang L, Warr D. Aprepitant and fosaprepitant: a 10-year review of efficacy and safety. Oncologist 2015;20(4):450-8. DOI: 10.1634/theoncologist.2014-0229.",
+            "marker": "10.",
+            "bbox": [
+                36.0,
+                95.71488,
+                563.089,
+                75.26147535911605
+            ],
+            "parent": "#/groups/14",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b181",
+            "page": 9,
+            "type": "list_item",
+            "orig": "11. Jordan K, Jahn F, Aapro M. Recent developments in the prevention of chemotherapy-induced nausea and vomiting (CINV): a comprehensive review. Annals of Oncology 2015;26(6):1081-1090. DOI: 10.1093/annonc/mdv138.",
+            "text": "Jordan K, Jahn F, Aapro M. Recent developments in the prevention of chemotherapy-induced nausea and vomiting (CINV): a comprehensive review. Annals of Oncology 2015;26(6):1081-1090. DOI: 10.1093/annonc/mdv138.",
+            "marker": "11.",
+            "bbox": [
+                36.0,
+                753.89088,
+                565.8774400000003,
+                733.437475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b182",
+            "page": 9,
+            "type": "list_item",
+            "orig": "12. Inui N. Antiemetic therapy for non-anthracycline and cyclophosphamide moderately emetogenic chemotherapy. Medical Oncology 2017;34(5):77. DOI: 10.1007/s12032-017-0937-y.",
+            "text": "Inui N. Antiemetic therapy for non-anthracycline and cyclophosphamide moderately emetogenic chemotherapy. Medical Oncology 2017;34(5):77. DOI: 10.1007/s12032-017-0937-y.",
+            "marker": "12.",
+            "bbox": [
+                36.0,
+                725.93088,
+                547.8161599999997,
+                705.457475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b183",
+            "page": 9,
+            "type": "list_item",
+            "orig": "13. Isoda A, et al. Palonosetron, aprepitant, and dexamethasone for prevention of nausea and vomiting after high dose melphalan in autologous transplantation for multiple myeloma: A phase II study. International Journal of Hematology 2017;105(4):478-84. DOI: 10.1007/s12185-016-2152-6.",
+            "text": "Isoda A, et al. Palonosetron, aprepitant, and dexamethasone for prevention of nausea and vomiting after high dose melphalan in autologous transplantation for multiple myeloma: A phase II study. International Journal of Hematology 2017;105(4):478-84. DOI: 10.1007/s12185-016-2152-6.",
+            "marker": "13.",
+            "bbox": [
+                36.0,
+                697.9508800000001,
+                568.7228400000001,
+                665.9774753591159
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b184",
+            "page": 9,
+            "type": "list_item",
+            "orig": "14. Aloxi (palonosetron HCl) injection. Physician Prescribing Information [Internet] Helsinn, April 2020. Accessed April 11, 2023. Accessed April 11, 2023.",
+            "text": "Aloxi (palonosetron HCl) injection. Physician Prescribing Information [Internet] Helsinn, April 2020. Accessed April 11, 2023. Accessed April 11, 2023.",
+            "marker": "14.",
+            "bbox": [
+                36.0,
+                658.3508800000001,
+                575.4259200000004,
+                637.897475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b185",
+            "page": 9,
+            "type": "list_item",
+            "orig": "15. Navari RM. 5-HT3 receptors as important mediators of nausea and vomiting due to chemotherapy. Biochimica et Biophysica Acta 2015;1848(10 Pt B):2738-46. DOI: 10.1016/j.bbamem.2015.03.020.",
+            "text": "Navari RM. 5-HT3 receptors as important mediators of nausea and vomiting due to chemotherapy. Biochimica et Biophysica Acta 2015;1848(10 Pt B):2738-46. DOI: 10.1016/j.bbamem.2015.03.020.",
+            "marker": "15.",
+            "bbox": [
+                36.0,
+                630.39088,
+                553.8399199999999,
+                609.937475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b186",
+            "page": 9,
+            "type": "list_item",
+            "orig": "16. Zhou M, et al. Update on the management of chemotherapy-induced nausea and vomiting - focus on palonosetron. Therapeutics and Clinical Risk Management 2015;11:713-29. DOI: 10.2147/TCRM.S68130.",
+            "text": "Zhou M, et al. Update on the management of chemotherapy-induced nausea and vomiting - focus on palonosetron. Therapeutics and Clinical Risk Management 2015;11:713-29. DOI: 10.2147/TCRM.S68130.",
+            "marker": "16.",
+            "bbox": [
+                36.0,
+                602.43088,
+                565.3927600000003,
+                581.9774753591159
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b187",
+            "page": 9,
+            "type": "list_item",
+            "orig": "17. Zofran (ondansetron) injection [prescribing information]. Research Triangle Park, NC: GlaxoSmithKline; March 2017 Accessed April 11, 2023.",
+            "text": "Zofran (ondansetron) injection [prescribing information]. Research Triangle Park, NC: GlaxoSmithKline; March 2017 Accessed April 11, 2023.",
+            "marker": "17.",
+            "bbox": [
+                36.0,
+                574.3508800000001,
+                567.5176800000002,
+                553.897475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b188",
+            "page": 9,
+            "type": "list_item",
+            "orig": "18. Zofran (ondansetron) tablets [prescribing information]. East Hanover, NJ: Novartis Pharmaceuticals Corporation; October 2017. Accessed April 11, 2023.",
+            "text": "Zofran (ondansetron) tablets [prescribing information]. East Hanover, NJ: Novartis Pharmaceuticals Corporation; October 2017. Accessed April 11, 2023.",
+            "marker": "18.",
+            "bbox": [
+                36.0,
+                546.3608800000001,
+                552.5677200000003,
+                525.907475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b189",
+            "page": 9,
+            "type": "list_item",
+            "orig": "19. Granisetron injection [prescribing information]. Lake Zurich, IL: Fresenius Kabl; November 2022. Accessed April 11, 2023.",
+            "text": "Granisetron injection [prescribing information]. Lake Zurich, IL: Fresenius Kabl; November 2022. Accessed April 11, 2023.",
+            "marker": "19.",
+            "bbox": [
+                36.0,
+                518.40088,
+                566.9819200000003,
+                497.947475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b190",
+            "page": 9,
+            "type": "list_item",
+            "orig": "20. Granisetron tablet [prescribing information]. Berlin, CT: Breckenridge Pharmaceuticals; May 2022. Accessed April 11, 2023.",
+            "text": "Granisetron tablet [prescribing information]. Berlin, CT: Breckenridge Pharmaceuticals; May 2022. Accessed April 11, 2023.",
+            "marker": "20.",
+            "bbox": [
+                36.0,
+                490.32088,
+                574.7918800000002,
+                469.86747535911604
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b191",
+            "page": 9,
+            "type": "list_item",
+            "orig": "21. Akynzeo (netupitant/palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (U.S.) Inc.; June 2021. Accessed April 11, 2023.",
+            "text": "Akynzeo (netupitant/palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (U.S.) Inc.; June 2021. Accessed April 11, 2023.",
+            "marker": "21.",
+            "bbox": [
+                36.0,
+                462.36088,
+                567.5888799999999,
+                441.907475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b192",
+            "page": 9,
+            "type": "list_item",
+            "orig": "22. Akynzeo (fosnetupitant and palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (US), Inc; June 2021. Accessed April 11, 2023.",
+            "text": "Akynzeo (fosnetupitant and palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (US), Inc; June 2021. Accessed April 11, 2023.",
+            "marker": "22.",
+            "bbox": [
+                36.0,
+                434.40088,
+                567.1121200000001,
+                413.947475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b193",
+            "page": 9,
+            "type": "list_item",
+            "orig": "23. Aapro M, Rugo H, Rossi G, et al. A randomized phase III study evaluating the efficacy and safety of NEPA, a fixeddose combination of netupitant and palonosetron, for prevention of chemotherapy-induced nausea and vomiting following moderately emetogenic chemotherapy. Ann Oncol. 2014;25(7):1328-1333. doi:10.1093/annonc/mdu101.",
+            "text": "Aapro M, Rugo H, Rossi G, et al. A randomized phase III study evaluating the efficacy and safety of NEPA, a fixeddose combination of netupitant and palonosetron, for prevention of chemotherapy-induced nausea and vomiting following moderately emetogenic chemotherapy. Ann Oncol. 2014;25(7):1328-1333. doi:10.1093/annonc/mdu101.",
+            "marker": "23.",
+            "bbox": [
+                36.0,
+                406.44088,
+                562.1366800000001,
+                374.467475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b194",
+            "page": 9,
+            "type": "list_item",
+            "orig": "24. National Comprehensive Cancer Network (NCCN) Clinical Practice Guidelines in Oncology. Antiemesis. v.1.2023. Accessed May 2, 2024.",
+            "text": "National Comprehensive Cancer Network (NCCN) Clinical Practice Guidelines in Oncology. Antiemesis. v.1.2023. Accessed May 2, 2024.",
+            "marker": "24.",
+            "bbox": [
+                36.0,
+                366.82088,
+                559.78888,
+                346.36747535911604
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b195",
+            "page": 9,
+            "type": "list_item",
+            "orig": "25. Hesketh PJ, Kris MG, Basch E, et al: Antiemetics: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 38:2782-2792, 2020.",
+            "text": "Hesketh PJ, Kris MG, Basch E, et al: Antiemetics: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 38:2782-2792, 2020.",
+            "marker": "25.",
+            "bbox": [
+                36.0,
+                338.86088,
+                566.9001600000005,
+                318.407475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b196",
+            "page": 9,
+            "type": "list_item",
+            "orig": "26. Focinvez (fosaprepitant injection) [prescribing information]. North Brunswick, NJ: Spes Pharmaceuticals Inc.; August 2023.",
+            "text": "Focinvez (fosaprepitant injection) [prescribing information]. North Brunswick, NJ: Spes Pharmaceuticals Inc.; August 2023.",
+            "marker": "26.",
+            "bbox": [
+                36.0,
+                310.90088,
+                569.1212400000002,
+                290.447475359116
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b197",
+            "page": 9,
+            "type": "list_item",
+            "orig": "27. Posfrea (palonosetron injection) [prescribing information]. New Jersey: Avyxa Pharma, LLC; July 2024. Accessed January 10, 2025.",
+            "text": "Posfrea (palonosetron injection) [prescribing information]. New Jersey: Avyxa Pharma, LLC; July 2024. Accessed January 10, 2025.",
+            "marker": "27.",
+            "bbox": [
+                36.0,
+                282.82088,
+                556.5517200000003,
+                262.36747535911604
+            ],
+            "parent": "#/groups/15",
+            "parent_section_id": "S17"
+        },
+        {
+            "id": "b198",
+            "page": 9,
+            "type": "section_header",
+            "text": "Policy History/Revision Information",
+            "level": 1,
+            "bbox": [
+                36.0,
+                248.98424,
+                303.61616000000004,
+                235.8582332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b199",
+            "page": 10,
+            "type": "section_header",
+            "text": "Instructions for Use",
+            "level": 2,
+            "bbox": [
+                36.0,
+                753.77424,
+                184.30616,
+                740.6482332824427
+            ],
+            "parent": "#/body",
+            "parent_section_id": null
+        },
+        {
+            "id": "b200",
+            "page": 10,
+            "type": "text",
+            "text": "This Medical Benefit Drug Policy provides assistance in interpreting UnitedHealthcare standard benefit plans. When deciding coverage, the federal, state or contractual requirements for benefit plan coverage must be referenced as the terms of the federal, state or contractual requirements for benefit plan coverage may differ from the standard benefit plan. In the event of a conflict, the federal, state or contractual requirements for benefit plan coverage govern. Before using this policy, check the federal, state or contractual requirements for benefit plan coverage. UnitedHealthcare reserves the right to modify its policies and guidelines as necessary. This Medical Benefit Drug Policy is provided for informational purposes. It does not constitute medical advice.",
+            "bbox": [
+                36.0,
+                726.53088,
+                575.26888,
+                648.577475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S19"
+        },
+        {
+            "id": "b201",
+            "page": 10,
+            "type": "text",
+            "text": "UnitedHealthcare may also use tools developed by third parties, such as the InterQual \u00ae  criteria, to assist us in administering health benefits. The UnitedHealthcare Medical Benefit Drug Policies are intended to be used in connection with the independent professional medical judgment of a qualified health care provider and do not constitute the practice of medicine or medical advice.",
+            "bbox": [
+                36.0,
+                634.4708800000001,
+                570.6129600000002,
+                591.097475359116
+            ],
+            "parent": "#/body",
+            "parent_section_id": "S19"
+        }
+    ],
+    "sections": [
+        {
+            "id": "S0",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "UnitedHealthcare \u00ae  Community Plan"
+            ],
+            "path": "UnitedHealthcare \u00ae  Community Plan",
+            "child_blocks": [
+                "b1"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C1"
+            ]
+        },
+        {
+            "id": "S1",
+            "title": "Antiemetics for Oncology",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Antiemetics for Oncology"
+            ],
+            "path": "Antiemetics for Oncology",
+            "child_blocks": [
+                "b3",
+                "b4",
+                "b5",
+                "b6"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C2"
+            ]
+        },
+        {
+            "id": "S2",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application",
+            "child_blocks": [
+                "b8"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C3"
+            ]
+        },
+        {
+            "id": "S3",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale",
+            "child_blocks": [
+                "b10",
+                "b11",
+                "b12",
+                "b13",
+                "b14",
+                "b15",
+                "b16",
+                "b17",
+                "b18",
+                "b19",
+                "b20",
+                "b21"
+            ],
+            "child_sections": [
+                "S4",
+                "S5",
+                "S6"
+            ],
+            "child_chunks": [
+                "C4"
+            ]
+        },
+        {
+            "id": "S4",
+            "title": "Commercial Policy",
+            "level": 4,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b22"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Commercial Policy"
+            ],
+            "path": "Coverage Rationale > Commercial Policy",
+            "child_blocks": [
+                "b23",
+                "b24",
+                "b25"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C5"
+            ]
+        },
+        {
+            "id": "S5",
+            "title": "Preferred Product Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Preferred Product Criteria"
+            ],
+            "path": "Coverage Rationale > Preferred Product Criteria",
+            "child_blocks": [
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C6"
+            ]
+        },
+        {
+            "id": "S6",
+            "title": "Diagnosis-Specific Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b35"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S6"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Diagnosis-Specific Criteria"
+            ],
+            "path": "Coverage Rationale > Diagnosis-Specific Criteria",
+            "child_blocks": [
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40",
+                "b41",
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63",
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72",
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C7"
+            ]
+        },
+        {
+            "id": "S7",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b82"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions",
+            "child_blocks": [
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C8"
+            ]
+        },
+        {
+            "id": "S8",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b89"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S8"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes",
+            "child_blocks": [
+                "b90"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C9"
+            ]
+        },
+        {
+            "id": "S9",
+            "title": "Background",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b91"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Background"
+            ],
+            "path": "Background",
+            "child_blocks": [
+                "b92"
+            ],
+            "child_sections": [
+                "S10",
+                "S11",
+                "S12"
+            ],
+            "child_chunks": [
+                "C10"
+            ]
+        },
+        {
+            "id": "S10",
+            "title": "Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Background",
+                "Neurokinin 1 Receptor Antagonist (NK1 RA)"
+            ],
+            "path": "Background > Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "child_blocks": [
+                "b94"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C11"
+            ]
+        },
+        {
+            "id": "S11",
+            "title": "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b95"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11"
+            ],
+            "path_list": [
+                "Background",
+                "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)"
+            ],
+            "path": "Background > 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "child_blocks": [
+                "b96"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C12"
+            ]
+        },
+        {
+            "id": "S12",
+            "title": "NK1 RA and 5HT3 RA Combination",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S12"
+            ],
+            "path_list": [
+                "Background",
+                "NK1 RA and 5HT3 RA Combination"
+            ],
+            "path": "Background > NK1 RA and 5HT3 RA Combination",
+            "child_blocks": [
+                "b98"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C13"
+            ]
+        },
+        {
+            "id": "S13",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b99"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence",
+            "child_blocks": [],
+            "child_sections": [
+                "S14",
+                "S15"
+            ],
+            "child_chunks": []
+        },
+        {
+            "id": "S14",
+            "title": "National Comprehensive Cancer Network",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b100"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "National Comprehensive Cancer Network"
+            ],
+            "path": "Clinical Evidence > National Comprehensive Cancer Network",
+            "child_blocks": [
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131",
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C14",
+                "C15"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "American Society of Clinical Oncology (ASCO) 28",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b148"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "American Society of Clinical Oncology (ASCO) 28"
+            ],
+            "path": "Clinical Evidence > American Society of Clinical Oncology (ASCO) 28",
+            "child_blocks": [
+                "b149",
+                "b150",
+                "b151",
+                "b152",
+                "b153"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C16"
+            ]
+        },
+        {
+            "id": "S16",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S16"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "child_blocks": [
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160",
+                "b161",
+                "b162",
+                "b163",
+                "b164",
+                "b165",
+                "b166",
+                "b167",
+                "b168",
+                "b169"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C17",
+                "C18",
+                "C19"
+            ]
+        },
+        {
+            "id": "S17",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References",
+            "child_blocks": [
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175",
+                "b176",
+                "b177",
+                "b178",
+                "b179",
+                "b180",
+                "b181",
+                "b182",
+                "b183",
+                "b184",
+                "b185",
+                "b186",
+                "b187",
+                "b188",
+                "b189",
+                "b190",
+                "b191",
+                "b192",
+                "b193",
+                "b194",
+                "b195",
+                "b196",
+                "b197"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C20",
+                "C21"
+            ]
+        },
+        {
+            "id": "S18",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information",
+            "child_blocks": [],
+            "child_sections": [
+                "S19"
+            ],
+            "child_chunks": []
+        },
+        {
+            "id": "S19",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18",
+                "S19"
+            ],
+            "path_list": [
+                "Policy History/Revision Information",
+                "Instructions for Use"
+            ],
+            "path": "Policy History/Revision Information > Instructions for Use",
+            "child_blocks": [
+                "b200",
+                "b201"
+            ],
+            "child_sections": [],
+            "child_chunks": [
+                "C22"
+            ]
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C1",
+            "parent_section_id": "S0",
+            "path": "UnitedHealthcare \u00ae  Community Plan",
+            "content": "UnitedHealthcare \u00ae  Community Plan\nUnitedHealthcare \u00ae  Community Plan\nMedical Benefit Drug Policy"
+        },
+        {
+            "id": "C2",
+            "parent_section_id": "S1",
+            "path": "Antiemetics for Oncology",
+            "content": "Antiemetics for Oncology\nAntiemetics for Oncology\nPolicy Number\n: CS2026D0093O\nEffective Date\n: April 1, 2026"
+        },
+        {
+            "id": "C3",
+            "parent_section_id": "S2",
+            "path": "Application",
+            "content": "Application\nApplication\nThis Medical Benefit Drug Policy does not apply to the states listed below; refer to the state-specific policy/guideline, if noted:"
+        },
+        {
+            "id": "C4",
+            "parent_section_id": "S3",
+            "path": "Coverage Rationale",
+            "content": "Coverage Rationale\nCoverage Rationale\nThis policy refers to the following products used as antiemetics for oncology use:\nAkynzeo \u00ae  (palonosetron/netupitant) capsule\nAkynzeo \u00ae  (palonosetron/fosnetupitant) injection\nAloxi \u00ae  (palonosetron) injection\nCinvanti \u2122 (aprepitant) injectable emulsion\nEmend \u00ae  (fosaprepitant) injection, capsule\nFocinvez \u2122 (fosaprepitant) injection\nPosfrea \u2122 (palonosetron) injection\nSustol \u00ae  (granisetron extended release) injection\nKytril \u00ae  (granisetron) injection, tablets\nVarubi \u00ae  (rolapitant) tablet\nZofran \u00ae  (ondansetron) injection, tablets"
+        },
+        {
+            "id": "C5",
+            "parent_section_id": "S4",
+            "path": "Coverage Rationale > Commercial Policy",
+            "content": "Coverage Rationale > Commercial Policy\nCommercial Policy\nOncology Medication Clinical Coverage\nInclusion of oral antiemetics in this policy and application of the preferred product criteria to them is limited to when these are administered prior to the chemotherapy infusion and not when they are self-administered by the patient outside of the infusion. Coverage for antiemetics will be provided contingent on the coverage criteria in the Diagnosis-Specific Criteria section. Any U.S. Food and Drug Administration (FDA) - approved product that may belong to UnitedHealthcare Preferred or NonPreferred Product categories but not listed by name in this policy will be considered non-preferred until reviewed by UnitedHealthcare P&T committee."
+        },
+        {
+            "id": "C6",
+            "parent_section_id": "S5",
+            "path": "Coverage Rationale > Preferred Product Criteria",
+            "content": "Coverage Rationale > Preferred Product Criteria\nPreferred Product Criteria\nTreatment with non-preferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination product is medically necessary for the indications specified in the policy when one of the following is met:\nBoth of the following:\no History of a trial of adequate dose and duration to one of the preferred NK1 RA or 5HT3 RA products, resulting in minimal clinical response; and\no Physician attests that, in their clinical opinion, the clinical response would be expected to be superior with nonpreferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination product than experienced with preferred NK1 RA or 5HT3 RA product\nor\nBoth of the following:\no History of intolerance, contraindication, or adverse event to one of the preferred NK1 RA or 5HT3 RA products; and\no Physician attests that, in their clinical opinion, the same intolerance, contraindication, or adverse event would not be expected to occur with non-preferred NK1 RA, 5HT3 RA, or NK1 RA/5HT3 RA combination products"
+        },
+        {
+            "id": "C7",
+            "parent_section_id": "S6",
+            "path": "Coverage Rationale > Diagnosis-Specific Criteria",
+            "content": "Coverage Rationale > Diagnosis-Specific Criteria\nDiagnosis-Specific Criteria\nFor the coverage criteria below, in absence of specified drug products, the term 'antiemetics' will be used in this policy where the coverage criteria apply to all products listed above. Antiemetics are proven and medically necessary for the following indications:\nNK1 RA (Cinvanti, Emend, Focinvez, Varubi) may be indicated when one of following are present:\no Both of the following:\nPrevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 10 and\nIn combination with a 5HT3 RA\nor\no All of the following:\nPrevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; and\nIn combination with a 5HT3 RA; and\nOne of the risk factors for anticancer agent-induced nausea/vomiting:\nYounger age (< 55 years); or\nFemale sex; or\nPrevious history of chemotherapy-induced nausea or vomiting; or\nLittle or no previous alcohol use; or\nHistory of motion sickness or morning sickness during pregnancy; or\nHigh anxiety\n5HT3 RA (Aloxi, Kytril, Posfrea, Sustol, Zofran) may be indicated when one of the following are present:\no Both of the following:\nPrevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents; 12 and\nIn combination with a NK1 RA\nor\no Prevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 or\no All of the following:\nPrevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and\nIn combination with a NK1 RA; and\nOne of the risk factors for anticancer agent-induced nausea/vomiting:\nYounger age (< 55 years); or\nFemale sex; or\nPrevious history of chemotherapy-induced nausea or vomiting; or\nLittle or no previous alcohol use; or\nHistory of motion sickness or morning sickness during pregnancy; or\nHigh anxiety\nor\nTreatment of breakthrough nausea and/or vomiting due to anticancer agent(s)\nNK1 RA/5HT3 RA combination product (Akynzeo) may be indicated when one of the following are present: o All of the following:\nPrevention of chemotherapy-induced nausea and vomiting due to Moderate Emetic Risk parenteral anticancer agents; 11 and\nOne of the risk factors for anticancer agent-induced nausea/vomiting:\nYounger age (< 55 years); or\nFemale sex; or\nPrevious history of chemotherapy-induced nausea or vomiting; or\nLittle or no previous alcohol use; or\nHistory of motion sickness or morning sickness during pregnancy; or\nHigh anxiety\nor\no Prevention of chemotherapy-induced nausea and vomiting due to High Emetic Risk parenteral anticancer agents 12"
+        },
+        {
+            "id": "C8",
+            "parent_section_id": "S7",
+            "path": "Definitions",
+            "content": "Definitions\nDefinitions\nAcute Emesis : Nausea and/or vomiting that occurs within a few minutes to several hours after administration of certain anticancer agents and commonly resolves with the first 24 hours. Delayed Emesis : Nausea and/or vomiting that occurs more than 24 hours after anticancer agents. High Emetic Risk : More than 90% of patients experience Acute Emesis. Low Emetic Risk : 10-30% of patients experience Acute Emesis. Minimal Emetic Risk : Fewer than 10% of patients experience Acute Emesis. Moderate Emetic Risk : More than 30% to 90% of patients experience Acute Emesis."
+        },
+        {
+            "id": "C9",
+            "parent_section_id": "S8",
+            "path": "Applicable Codes",
+            "content": "Applicable Codes\nApplicable Codes\nThe following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all inclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered health service. Benefit coverage for health services is determined by federal, state, or contractual requirements and applicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to reimbursement or guarantee claim payment. Other policies and guidelines may apply."
+        },
+        {
+            "id": "C10",
+            "parent_section_id": "S9",
+            "path": "Background",
+            "content": "Background\nBackground\nAnticancer relatedemesis can significantly affect patient's quality of life and lead to poor compliance of therapy. 1,2  The incidence and severity of nausea and/or vomiting in patients receiving anticancer agents and/or radiation therapy (RT) can be affected by many factors, including: 1) the specific therapeutic agents used; 2) dosage of the agents; 3) schedule and the route of administration of the agents; 4) target of the RT (e.g., whole body, upper abdomen); 5) individual patient variability (e.g., younger age, female sex, prior anticancer agents, history of alcohol use, morning sickness, motion sickness, anxiety). 3,4"
+        },
+        {
+            "id": "C11",
+            "parent_section_id": "S10",
+            "path": "Background > Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "content": "Background > Neurokinin 1 Receptor Antagonist (NK1 RA)\nNeurokinin 1 Receptor Antagonist (NK1 RA)\nAprepitant is a highly selective antagonist of neurokinin 1 (NK1) receptors. 6,8,9  By blocking the activity of substance p at neurokinin 1 receptors, aprepitant is thought to prevent the onset of nausea and vomiting. Fosaprepitant is a prodrug of aprepitant that is rapidly converted to aprepitant. 5,6,7,8"
+        },
+        {
+            "id": "C12",
+            "parent_section_id": "S11",
+            "path": "Background > 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "content": "Background > 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)\n5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)\nPalonosetron, granisetron, and ondansetron are 5-hydroxytryptamine (5HT3) receptor antagonist. By blocking the activity of serotonin at 5HT3 receptors in the central nervous system and gastrointestinal tract, these agents are thought to prevent the onset of nausea and vomiting. 14,15,16,17,18,19,20"
+        },
+        {
+            "id": "C13",
+            "parent_section_id": "S12",
+            "path": "Background > NK1 RA and 5HT3 RA Combination",
+            "content": "Background > NK1 RA and 5HT3 RA Combination\nNK1 RA and 5HT3 RA Combination\nAkynzeo is a combination product of a 5HT3 receptor antagonist (palonosetron) and an NK1 receptor antagonist (netupitant or fosnetupitant). 21,22,23"
+        },
+        {
+            "id": "C14",
+            "parent_section_id": "S14",
+            "path": "Clinical Evidence > National Comprehensive Cancer Network",
+            "content": "Clinical Evidence > National Comprehensive Cancer Network\nNational Comprehensive Cancer Network\nThe National Comprehensive Cancer Network (NCCN) publishes clinical practice guidelines for Oncology (NCCN Guidelines \u00ae ) specific to antiemesis related to cancer treatments. 25  National Comprehensive Cancer Network (NCCN) provides recommendations for antiemetic therapy regimens based on the emetogenic risk of the chemotherapy and if it is intravenous or oral. The emetogenic risk of intravenous anticancer agents is based on the frequency of emesis. High emetic risk agents have a greater than 90% frequency of emesis. Moderate emetic risk has a 30-90% frequency of emesis while low emetic risk has 10-30% frequency of emesis, and minimal emetic risk have less than 10% frequency of emesis. For oral antineoplastic agents, the levels are divided into those with moderate to high emetic risk (greater than or equal to 30% frequency of emesis) and minimal to low emetic risk (less than 30% frequency of emesis). (NCCN, 2020.)\nFor high emetic risk parenteral (IV) anticancer agents, NCCN recommends several options as category 1 for acute and delayed emesis prevention. Regimens recommended include either aprepitant oral or IV, fosaprepitant IV, or rolapitant oral in combination with a 5-HT3 receptor antagonist [palonosetron IV; granisetron subcutaneous (SQ), oral, IV or transdermal; or ondansetron oral or IV] with dexamethasone oral or IV. Other options include netupitant/palonosetron oral or fosnetupitant/palonosetron IV in combination with dexamethasone; olanzapine oral with palonosetron IV and dexamethasone oral or IV; or aprepitant oral or IV, fosaprepitant IV, or rolapitant oral in combination with a 5-HT3 receptor antagonist, dexamethasone oral or IV, and olanzapine. (NCCN, 2023). For moderate emetic risk parenteral anti-cancer agents, several options are recommended without preference for acute and delayed emesis prevention. One option recommends a 5-HT3 receptor antagonist in combination with dexamethasone oral or IV. NCCN notes a preference for palonosetron IV or granisetron extended-release injection when an NK1 antagonist is not used in combination with 5-HT3 antagonist. Other options include use of aprepitant oral or IV, fosaprepitant IV, rolapitant oral in combination with a 5-HT3 receptor antagonist and dexamethasone oral or IV; netupitant/palonosetron oral or fosnetupitant/palonosetron IV in combination with dexamethasone; or olanzapine oral with palonosetron IV and dexamethasone oral or IV (NCCN, 2023). For low emetic risk parenteral anticancer agents, NCCN recommends dexamethasone oral or IV; metoclopramide oral or IV; prochlorperazine oral or IV; or an oral 5-HT3 receptor antagonist. Routine prophylaxis is not recommended for minimal emetic risk parenteral anticancer agents (NCCN, 2023). For high to moderate emetic risk with oral anticancer agents, NCCN recommends a 5-HT3 receptor antagonist (dolasetron oral, granisetron oral or transdermal, or ondansetron oral)."
+        },
+        {
+            "id": "C15",
+            "parent_section_id": "S14",
+            "path": "Clinical Evidence > National Comprehensive Cancer Network",
+            "content": "Clinical Evidence > National Comprehensive Cancer Network\nNational Comprehensive Cancer Network\ntor antagonist. Routine prophylaxis is not recommended for minimal emetic risk parenteral anticancer agents (NCCN, 2023). For high to moderate emetic risk with oral anticancer agents, NCCN recommends a 5-HT3 receptor antagonist (dolasetron oral, granisetron oral or transdermal, or ondansetron oral). For low to minimal risk with oral anticancer agents, as needed treatment is recommended initially with recommendations to use either metoclopramide oral as needed, prochlorperazine oral as needed, or an oral 5-HT3 antagonist as needed provided when nausea/vomiting is experienced (NCCN, 2023). If breakthrough chemotherapy-induced nausea and vomiting occurs, recommendations for subsequent chemotherapy cycles include changing the antiemetic regimen to a higher level for primary treatment (NCCN, 2023). NCCN listed high emetic risk regimens (> 90% frequency of emesis):\nAC combination defined as any chemotherapy regimen that contains anthracycline and cyclophosphamide\nCarboplatin AUC \u2265 4\nCarmustine > 250 mg/m 2\nCisplatin\nCyclophosphamide > 1,500 mg/m 2\nDacarbazine\nDoxorubicin \u2265 60 mg/m 2\nEpirubicin > 90 mg/m 2\nFam-trastuzumab deruxtecan-nxki\nIfosfamide \u2265 2 g/m 2  per dose\nMechlorethamine\nMelphalan \u2265 140 mg/m 2\nStreptozocin\nSacituzumab govitecan-hziy\nNCCN listed moderate emetic risk regimens (> 30-90% frequency of emesis):\nAldesleukin > 12-15 million IU/m 2\nAmifostine > 300 mg/m 2\nBendamustine\nBusulfan\nCarboplatin AUC < 4\nCarmustine \u2264 250 mg/m 2\nClofarabine\nCyclophosphamide \u2264 1,500 mg/m 2\nCytarabine > 200 mg/m 2\nDactinomycin\nDaunorubicin\nDual-drug liposomal encapsulation of cytarabine and daunorubicin\nDinutuximab\nDoxorubicin < 60 mg/m 2\nEpirubicin \u2264 90 mg/m 2\nIdarubicin\nIfosfamide < 2 g/m 2  per dose\nIrinotecan\nIrinotecan (liposomal)\nLurbinectedin\nMelphalan < 140 mg/m 2\nMethotrexate \u2265 250 mg/m 2\nMirvetuximab soravtansine-gynx\nNaxitamab-gqgk\nOxaliplatin\nRomidepsin\nTemozolomide\nTrabectedin"
+        },
+        {
+            "id": "C16",
+            "parent_section_id": "S15",
+            "path": "Clinical Evidence > American Society of Clinical Oncology (ASCO) 28",
+            "content": "Clinical Evidence > American Society of Clinical Oncology (ASCO) 28\nAmerican Society of Clinical Oncology (ASCO) 28\nThe ASCO has published guidelines for antiemetics in oncology after conducting a systematic review by an expert panel of forty-one publications (35 randomized control trials and 6 meta-analysis). The guideline addresses the prevention and management and nausea and vomiting due to antineoplastic agents and/or radiation therapy in patients with cancer. For high emetic risk antineoplastic agents, ASCO guidelines recommend a four-drug combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, dexamethasone, and olanzapine) with dexamethasone and olanzapine to be continued on days 2-4; high quality of evidence and strong strength of recommendations. In addition, patients who are treated with anthracycline and cyclophosphamide combination should be offered four-drug antiemetic combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, dexamethasone, and olanzapine) with olanzapine continued on days 2-4; high quality of evidence and strong strength of recommendations. For moderate emetic risk antineoplastic agents, especially those treated with carboplatin area under the curve (AUC) \u2265 4 mg/ml per minute, ASCO guidelines recommend a 3-drug combination (an NK1 receptor antagonist, a 5-HT3 receptor antagonist, and dexamethasone). Those treated with moderate emetic risk antineoplastic agents excluding carboplatin AUC \u2265 4 mg/ml per minute, ASCO guidelines recommend 2-drug combination (a 5-HT3 receptor antagonist and dexamethasone); high quality of evidence and strong strength of recommendations. For low emetic risk antineoplastic agents, ASCO guidelines recommend single agents (a 5-HT3 receptor antagonist or dexamethasone); low quality of evidence and moderate strength of recommendations. For minimal emetic risk antineoplastic agents, ASCO guidelines recommend no routine antiemetic prophylaxis; low quality of evidence and moderate strength of recommendation. For breakthrough nausea and vomiting, ASCO guidelines recommend evaluating emetic risk, disease status, concurrent illnesses, and medications, and ascertain that the best regimen is being administered for the emetic risk. Those who experience nausea or vomiting despite optimal prophylaxis, and who did not receive olanzapine prophylactically, should be offered olanzapine in addition to continuing the standard antiemetic regimen; intermediate quality of evidence and moderate strength of recommendation. Additionally, those who experience nausea or vomiting despite optimal prophylaxis, and who have already received olanzapine, may be offered a drug of a different class - for example, an NK1 receptor antagonist, lorazepam or alprazolam, a dopamine receptor antagonist, dronabinol, or nabilone - in addition to continuing the standard antiemetic regimen; intermediate quality of evidence for dronabinol and nabilone and low otherwise and moderate strength of recommendation. (ASCO, 2017.)"
+        },
+        {
+            "id": "C17",
+            "parent_section_id": "S16",
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "content": "U.S. Food and Drug Administration (FDA)\nU.S. Food and Drug Administration (FDA)\nThis section is to be used for informational purposes only. FDA approval alone is not a basis for coverage. Akynzeo \u00ae  (palonosetron/netupitant) capsule is a combination of selective 5-HT3 receptor antagonist and substance P/neurokinin-1 (NK 1) receptor antagonist indicated in combination with dexamethasone in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of cancer chemotherapy, including but not limited to highly emetogenic chemotherapy. Akynzeo \u00ae  (palonosetron/fosnetupitant) injection is a combination of selective 5-HT3 receptor antagonist and substance P/neurokinin-1 (NK 1) receptor antagonist indicated in combination with dexamethasone in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy. Akynzeo injection has not been studied for the prevention of nausea and vomiting associated with anthracycline plus cyclophosphamide chemotherapy. Cinvanti \u00ae  (aprepitant) emulsion is a substance P/neurokinin-1 (NK 1) receptor antagonist, indicated in adults, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high dose cisplatin and nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). CINVANTI has not been studied for treatment of established nausea and vomiting. EMEND \u00ae  (fosaprepitant) injection is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in adults and pediatric patients 6 months of age and older, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). EMEND has not been studied for treatment of established nausea and vomiting. Emend \u00ae  (aprepitant) capsules is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in combination with other antiemetic agents, in patients 12 years of age and older for prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC)."
+        },
+        {
+            "id": "C18",
+            "parent_section_id": "S16",
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "content": "U.S. Food and Drug Administration (FDA)\nU.S. Food and Drug Administration (FDA)\nand older for prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). Focinvez (fosaprepitant injection) is a substance P/neurokinin-1 (NK1) receptor antagonist, indicated in adults and pediatric patients 6 months of age and older, in combination with other antiemetic agents, for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of highly emetogenic cancer chemotherapy (HEC) including high-dose cisplatin and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy (MEC). Focinvez has not been studied for treatment of established nausea and vomiting. Varubi \u00ae  (rolapitant) tablet is a substance P/neurokinin-1 (NK1) receptor antagonist indicated in combination with other antiemetic agents in adults for the prevention of delayed nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy, including but not limited to highly emetogenic chemotherapy. Aloxi \u00ae  (palonosetron) injection is a serotonin subtype 3 (5-HT3) receptor antagonist indicated in adults for moderately emetogenic cancer chemotherapy - prevention of acute and delayed nausea and vomiting associated with initial and repeat courses, highly emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses, and prevention of postoperative nausea and vomiting (PONV) for up to 24 hours following surgery. Efficacy beyond 24 hours has not been demonstrated. Aloxi is also indicated in pediatric patients aged 1 month to less than 17 years for prevention of acute nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy, including highly emetogenic cancer chemotherapy. Aloxi \u00ae  (palonosetron) capsule is a serotonin subtype 3 (5-HT3) receptor antagonist, indicated for moderately emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses. Posfrea \u2122 (palonosetron) injection is a serotonin subtype 3 (5-HT3) receptor antagonist indicated in adults for moderately emetogenic cancer chemotherapy - prevention of acute and delayed nausea and vomiting associated with initial and repeat courses, highly emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses, and prevention of postoperative nausea and vomiting (PONV) for up to 24 hours following surgery. Efficacy beyond 24 hours has not been demonstrated."
+        },
+        {
+            "id": "C19",
+            "parent_section_id": "S16",
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "content": "U.S. Food and Drug Administration (FDA)\nU.S. Food and Drug Administration (FDA)\ninitial and repeat courses, highly emetogenic cancer chemotherapy - prevention of acute nausea and vomiting associated with initial and repeat courses, and prevention of postoperative nausea and vomiting (PONV) for up to 24 hours following surgery. Efficacy beyond 24 hours has not been demonstrated. Sustol \u00ae  (granisetron extended release) injection is a serotonin-3 (5-HT3) receptor antagonist indicated in combination with other antiemetics in adults for the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of moderately emetogenic chemotherapy (MEC) or anthracycline and cyclophosphamide (AC) combination chemotherapy regimens. Kytril \u00ae  (granisetron) injection is a serotonin-3 (5-HT3) receptor antagonist indicated for the prevention of nausea and/or vomiting associated with initial and repeat courses of emetogenic cancer therapy, including high-dose cisplatin and for the prevention and treatment of postoperative nausea and vomiting in adults. Zofran \u00ae  (ondansetron) oral solution, tablets, and orally disintegrating tablets are 5-HT3 receptor antagonists indicated for the prevention of nausea and vomiting associated with highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m 2 , nausea and vomiting associated with initial and repeat courses of moderately emetogenic cancer chemotherapy, nausea and vomiting associated with radiotherapy in patients receiving either total body irradiation, single high-dose fraction to the abdomen, or daily fractions to the abdomen, or postoperative nausea and/or vomiting. Zofran \u00ae  (ondansetron) injection is a 5-HT3 receptor antagonist indicated for prevention of nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy and prevention of postoperative nausea and/or vomiting."
+        },
+        {
+            "id": "C20",
+            "parent_section_id": "S17",
+            "path": "References",
+            "content": "References\nReferences\nNavari RM, Aapro M. Antiemetic Prophylaxis for Chemotherapy-Induced Nausea and Vomiting. n Engl J Med. 2016;374(14):1356-1367. doi:10.1056/NEJMra1515442. McDonagh M, Peterson K, Thakurta S. Consideration of Evidence on Antiemetic Drugs for Nausea and Vomiting Associated with Chemotherapy or Radiation Therapy in Adults. Rockville (MD): Agency for Healthcare Research and Quality (US); 2010. Herrstedt J. Antiemetics: an update and the MASCC guidelines applied in clinical practice. Nat Clin Pract Oncol. 2008;5(1):32-43. doi:10.1038/ncponc1021. Hesketh PJ, Grunberg SM, Herrstedt J, et al. Combined data from two phase III trials of the NK1 antagonist aprepitant plus a 5HT 3 antagonist and a corticosteroid for prevention of chemotherapy-induced nausea and vomiting: effect of gender on treatment response. Support Care Cancer. 2006;14(4):354-360. doi:10.1007/s00520-005-0914-4. Emend (fosaprepitant) for injection. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. May 2022 Accessed at: https://www.merck.com/product/oncology/home.html. Created 2008; Accessed April 10, 2023. Rapoport B, Smit T. Clinical pharmacology of neurokinin-1 receptor antagonists for the treatment of nausea and vomiting associated with chemotherapy. Expert Opinion on Drug Safety 2017;16(6):697-710. DOI: 10.1080/14740338.2017.1325868. Candelario N, Lu ML. Fosaprepitant dimeglumine for the management of chemotherapy-induced nausea and vomiting: patient selection and perspectives. Cancer Management and Research 2016;8:77-82. DOI: 10.2147/CMAR.S93620. Garnock-Jones KP. Fosaprepitant dimeglumine: a review in the prevention of nausea and vomiting associated with chemotherapy. Drugs 2016;76(14):1365-72. DOI: 10.1007/s40265-016-0627-7. Emend (aprepitant) capsules. Physician Prescribing Information [Internet] Merck Sharp & Dohme Corp. November 2022; Accessed at: https://www.merck.com/product/oncology/home.html. Accessed April 11, 2023. Aapro M, Carides A, Rapoport BL, Schmoll HJ, Zhang L, Warr D. Aprepitant and fosaprepitant: a 10-year review of efficacy and safety. Oncologist 2015;20(4):450-8. DOI: 10.1634/theoncologist.2014-0229. Jordan K, Jahn F, Aapro M. Recent developments in the prevention of chemotherapy-induced nausea and vomiting (CINV): a comprehensive review. Annals of Oncology 2015;26(6):1081-1090. DOI: 10.1093/annonc/mdv138. Inui N. Antiemetic therapy for non-anthracycline and cyclophosphamide moderately emetogenic chemotherapy. Medical Oncology 2017;34(5):77. DOI: 10.1007/s12032-017-0937-y. Isoda A, et al. Palonosetron, aprepitant, and dexamethasone for prevention of nausea and vomiting after high dose melphalan in autologous transplantation for multiple myeloma: A phase II study. International Journal of Hematology 2017;105(4):478-84. DOI: 10.1007/s12185-016-2152-6. Aloxi (palonosetron HCl) injection. Physician Prescribing Information [Internet] Helsinn, April 2020. Accessed April 11, 2023. Accessed April 11, 2023. Navari RM."
+        },
+        {
+            "id": "C21",
+            "parent_section_id": "S17",
+            "path": "References",
+            "content": "References\nReferences\nlantation for multiple myeloma: A phase II study. International Journal of Hematology 2017;105(4):478-84. DOI: 10.1007/s12185-016-2152-6. Aloxi (palonosetron HCl) injection. Physician Prescribing Information [Internet] Helsinn, April 2020. Accessed April 11, 2023. Accessed April 11, 2023. Navari RM. 5-HT3 receptors as important mediators of nausea and vomiting due to chemotherapy. Biochimica et Biophysica Acta 2015;1848(10 Pt B):2738-46. DOI: 10.1016/j.bbamem.2015.03.020. Zhou M, et al. Update on the management of chemotherapy-induced nausea and vomiting - focus on palonosetron. Therapeutics and Clinical Risk Management 2015;11:713-29. DOI: 10.2147/TCRM.S68130. Zofran (ondansetron) injection [prescribing information]. Research Triangle Park, NC: GlaxoSmithKline; March 2017 Accessed April 11, 2023. Zofran (ondansetron) tablets [prescribing information]. East Hanover, NJ: Novartis Pharmaceuticals Corporation; October 2017. Accessed April 11, 2023. Granisetron injection [prescribing information]. Lake Zurich, IL: Fresenius Kabl; November 2022. Accessed April 11, 2023. Granisetron tablet [prescribing information]. Berlin, CT: Breckenridge Pharmaceuticals; May 2022. Accessed April 11, 2023. Akynzeo (netupitant/palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (U.S.) Inc.; June 2021. Accessed April 11, 2023. Akynzeo (fosnetupitant and palonosetron) [prescribing information]. Iselin, NJ: Helsinn Therapeutics (US), Inc; June 2021. Accessed April 11, 2023. Aapro M, Rugo H, Rossi G, et al. A randomized phase III study evaluating the efficacy and safety of NEPA, a fixeddose combination of netupitant and palonosetron, for prevention of chemotherapy-induced nausea and vomiting following moderately emetogenic chemotherapy. Ann Oncol. 2014;25(7):1328-1333. doi:10.1093/annonc/mdu101. National Comprehensive Cancer Network (NCCN) Clinical Practice Guidelines in Oncology. Antiemesis. v.1.2023. Accessed May 2, 2024. Hesketh PJ, Kris MG, Basch E, et al: Antiemetics: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 38:2782-2792, 2020. Focinvez (fosaprepitant injection) [prescribing information]. North Brunswick, NJ: Spes Pharmaceuticals Inc.; August 2023. Posfrea (palonosetron injection) [prescribing information]. New Jersey: Avyxa Pharma, LLC; July 2024. Accessed January 10, 2025."
+        },
+        {
+            "id": "C22",
+            "parent_section_id": "S19",
+            "path": "Policy History/Revision Information > Instructions for Use",
+            "content": "Policy History/Revision Information > Instructions for Use\nInstructions for Use\nThis Medical Benefit Drug Policy provides assistance in interpreting UnitedHealthcare standard benefit plans. When deciding coverage, the federal, state or contractual requirements for benefit plan coverage must be referenced as the terms of the federal, state or contractual requirements for benefit plan coverage may differ from the standard benefit plan. In the event of a conflict, the federal, state or contractual requirements for benefit plan coverage govern. Before using this policy, check the federal, state or contractual requirements for benefit plan coverage. UnitedHealthcare reserves the right to modify its policies and guidelines as necessary. This Medical Benefit Drug Policy is provided for informational purposes. It does not constitute medical advice. UnitedHealthcare may also use tools developed by third parties, such as the InterQual \u00ae  criteria, to assist us in administering health benefits. The UnitedHealthcare Medical Benefit Drug Policies are intended to be used in connection with the independent professional medical judgment of a qualified health care provider and do not constitute the practice of medicine or medical advice."
+        }
+    ]
+}

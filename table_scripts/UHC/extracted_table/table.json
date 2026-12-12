@@ -1,0 +1,3063 @@
+{
+  "response_type": "extract",
+  "job_id": "5ed32a04-96a0-4650-87f5-9be01211ddaf",
+  "usage": {
+    "num_pages": 32,
+    "num_fields": 3,
+    "credits": null,
+    "extract_mode": null
+  },
+  "duration": 188.207819,
+  "studio_link": null,
+  "result": [
+    {
+      "document_title": "Prior authorization requirements for UnitedHealthcare commercial plans",
+      "effective_date": "2026-09-01",
+      "tables": [
+        {
+          "page": 1,
+          "table_id": "1",
+          "columns": [
+            {
+              "col_index": 1,
+              "name": "Procedures and services"
+            },
+            {
+              "col_index": 2,
+              "name": "Additional Information"
+            },
+            {
+              "col_index": 3,
+              "name": "CPT or HCPCS codes and how to obtain prior authorization"
+            }
+          ],
+          "col3_subcolumns": 4,
+          "rows": [
+            {
+              "row_index": 1,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "23470"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "23472"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "23473"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "23474"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 2,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "24360"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "24361"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "24362"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "24363"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 3,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "24365"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "25441"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "25442"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "25443"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 4,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "25444"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "25446"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "27120"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "27125"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 5,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "27130"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "27132"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "27134"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "27137"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 6,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "27138"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "27437"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "27438"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "27440"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 7,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "27441"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "27442"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "27443"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "27446"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 8,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroplasty"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "27447"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "27486"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "27487"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "27702"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 9,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Prior authorization is required for all states."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 10,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29826"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29843"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29871"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 11,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Prior authorization is required for all states. In addition, site of service will be reviewed as part of the prior authorization process for the following codes except in Alaska, Guam, Illinois, Massachusetts, Puerto Rico, Rhode Island, Texas, Utah, the Virgin Islands and Wisconsin."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 12,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29806"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29807"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29819"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29820"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 13,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29821"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29822"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29823"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29824"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 14,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29825"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29827"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29828"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29834"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 15,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29835"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29836"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29837"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29838"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 16,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29844"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29845"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29846"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29847"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 17,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29848"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29861"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29862"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29863"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 18,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29870"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29873"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29874"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29875"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "table_id": "2",
+          "columns": [
+            {
+              "col_index": 1,
+              "name": "Procedures and services"
+            },
+            {
+              "col_index": 2,
+              "name": "Additional Information"
+            },
+            {
+              "col_index": 3,
+              "name": "CPT or HCPCS codes and how to obtain prior authorization"
+            }
+          ],
+          "col3_subcolumns": 4,
+          "rows": [
+            {
+              "row_index": 1,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29876"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29877"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29879"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29880"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 2,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29881"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29882"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29883"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29884"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 3,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29885"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29886"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29887"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29888"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 4,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29889"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29891"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29892"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29893"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 5,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29894"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29895"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29897"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29898"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 6,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Arthroscopy (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "29899"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "29914"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "29915"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "29916"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 7,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "43644"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "43645"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "43659"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "43770"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 8,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "43771"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "43772"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "43773"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "43774"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 9,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "43775"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "43842"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "43843"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "43845"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 10,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "43846"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "43847"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "43848"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "43860*"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 11,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "43865*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "43886"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "43887"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "43888"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 12,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bariatric surgery\nBariatric surgery and\nspecific obesity-related\nservices"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required.\nThere is a Center of Excellence requirement for coverage of bariatric surgery and services.\nIn certain situations, bariatric surgery and other obesity-related services aren’t covered by some benefit plans. For more information, you can also connect with us through chat 24/7 using our Contact us page."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "*Notification/prior authorization required for the following diagnosis codes: E66.01, E66.09, E66.1-E66.3, E66.8, E66.9, Z68.1, Z68.20 - Z68.22, Z68.30-Z68.39, Z68.41- Z68.45"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 13,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Behavioral health services"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Many of our benefit plans only provide coverage for behavioral health services through a designated behavioral health network."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "For specific codes requiring prior authorization, please call the number on the member’s health plan ID card to refer for mental health and substance abuse/substance services."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 14,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Bone growth stimulator\nElectronic stimulation or ultrasound to heal fractures"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "20974"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "20975"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "20979"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 15,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "15771"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "19300"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "19316"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "19318"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 16,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "19325"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "19328"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "19330"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "19340"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 17,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "19342"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "19350"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "19357"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "19361"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 18,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "19364"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "19367"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "19368"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "19369"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 19,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy)\nReconstruction of the breast except when following mastectomy"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "19370"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "19371"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "19396"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "L8600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "table_id": "3",
+          "columns": [
+            {
+              "col_index": 1,
+              "name": "Procedures and services"
+            },
+            {
+              "col_index": 2,
+              "name": "Additional Information"
+            },
+            {
+              "col_index": 3,
+              "name": "CPT or HCPCS codes and how to obtain prior authorization"
+            }
+          ],
+          "col3_subcolumns": 4,
+          "rows": [
+            {
+              "row_index": 1,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "C50.422"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "C50.429"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "C50.521"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "C50.522"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 2,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "C50.529"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "C50.621"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "C50.622"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "C50.629"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 3,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "C50.821"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "C50.822"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "C50.829"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "C50.921"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 4,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "C50.922"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "C50.929"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "C79.81"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "D05.90"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 5,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "D05.00"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "D05.01"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "D05.02"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "D05.10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 6,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "D05.11"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "D05.12"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "D05.80"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "D05.81"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 7,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "D05.82"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "D05.91"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "D05.92"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "Z85.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 8,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Z90.10"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "Z90.11"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "Z90.12"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "Z90.13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 9,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Breast reconstruction (non-mastectomy) (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Z42.1"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 10,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required for colony-stimulating factor drugs and bone-modifying agent administered in an outpatient setting for a cancer diagnosis.\n*Codes J1442, J1447, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122 and Q5125 also require prior authorization for non-oncology DX. See Injectable medications section below."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Q5136"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "Q5157"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "Q5158"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "Q5159"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 11,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Anti-Emetics that require prior authorization:"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 12,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Akynzeo (palonosetron/fosnetupitant)\nJ1454"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 13,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "J2469"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 14,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Emend (fosaprepitant)\nJ1453 J1456"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 15,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Sustol (granisetron extended release)\nJ1627"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 16,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Bone-modifying agent that requires prior authorization:"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 17,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Denosumab (Prolia, Xgeva)\nJ0897"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 18,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Erythropoiesis-Stimulating Agents"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 19,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Epoetin Alfa\nJ0885"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 20,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Injectable colony-stimulating factor drugs that require prior authorization:"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 21,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Eflapegrastim-xnst (Rolvedon)\nJ1449"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 22,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Filgrastim (Neupogen)\nJ1442*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 23,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Filgrastim-aafi (Nivestym)\nQ5110*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 24,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Filgrastim-ayow (Releuko)\nQ5125*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 25,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Filgrastim-sndz (Zarxio)\nQ5101*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 26,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Filgrasatim-txid (Nypozi)\nQ5148"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 27,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Pegfilgrastim (Neulasta)\nJ2506*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "table_id": "4",
+          "columns": [
+            {
+              "col_index": 1,
+              "name": "Procedures and services"
+            },
+            {
+              "col_index": 2,
+              "name": "Additional Information"
+            },
+            {
+              "col_index": 3,
+              "name": "CPT or HCPCS codes and how to obtain prior authorization"
+            }
+          ],
+          "col3_subcolumns": 4,
+          "rows": [
+            {
+              "row_index": 1,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Pegfilgrastim-apgf (Nyvepria)\nQ5122*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 2,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Pegfilgrastim-bmez (Ziextenzo)\nQ5120*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 3,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Pegfilgrastim-cbqv (UDENYCA)\nQ5111*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 4,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Pegfilgrastim-jmdb (Fulphila)\nQ5108*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 5,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Sargramostim (Leukine)\nJ2820"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 6,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Tbo-filgrastim (Granix)\nJ1447*"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 7,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Trilaciclib (Cosela)\nJ1448"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 8,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Medical Benefit Therapeutic Equivalent Medications1"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 9,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Cinvanti (aprepitant)\nJ0185"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 10,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Focinvez (fosaprepitant)\nJ1434"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 11,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Posfrea (Palonosetron, avyxa)\nJ2468"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 12,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Please submit prior authorization requests online using the Prior Authorization and Notification tool on the Provider Portal. Go to UHCprovider.com and log in by clicking Sign In at the top-right corner. Or, you can call 888-397-8129."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 13,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cancer supportive care (cont.)"
+                },
+                {
+                  "col_index": 2,
+                  "value": null
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "1 Some members may not have coverage for these drugs."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 14,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiology"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required for participating physicians for outpatient and office-based diagnostic catheterizations, echocardiograms, electrophysiology implants and stress echocardiograms prior to performance."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "For prior authorization, please submit requests online using the UnitedHealthcare Provider Portal. Or, you can call 866-889-8054."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 15,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiology"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required for participating physicians for outpatient and office-based diagnostic catheterizations, echocardiograms, electrophysiology implants and stress echocardiograms prior to performance."
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "For more details and the CPT codes that require prior authorization, please visit Cardiology Prior Authorization and Notification > Commercial."
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 16,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "Cardiology"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": null
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 17,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "33285"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37254"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37256 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "37258 *"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 18,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "37260 *"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37263 *"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37265 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "37267 *"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 19,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "37269 *"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37271 *"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37273 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "37275 *"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 20,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "37277 *"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37280 *"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37282 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "37284 *"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 21,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "37286 *"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37288 *"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37290 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "37292 *"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 22,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "37294 *"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "37296 *"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "37298 *"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "93580**"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "row_index": 23,
+              "cells": [
+                {
+                  "col_index": 1,
+                  "value": "Cardiovascular"
+                },
+                {
+                  "col_index": 2,
+                  "value": "Prior authorization required"
+                },
+                {
+                  "col_index": 3,
+                  "values": [
+                    {
+                      "subcol_index": 1,
+                      "value": "93653 0570T"
+                    },
+                    {
+                      "subcol_index": 2,
+                      "value": "93656"
+                    },
+                    {
+                      "subcol_index": 3,
+                      "value": "E0616"
+                    },
+                    {
+                      "subcol_index": 4,
+                      "value": "0569T"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "citations": null
+}

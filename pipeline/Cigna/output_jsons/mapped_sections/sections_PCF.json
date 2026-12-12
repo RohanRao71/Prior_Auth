@@ -1,0 +1,1384 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_PCF.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion"
+        },
+        {
+            "id": "S1",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S1"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion",
+                "Effective Date: August 04, 2026"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion > Effective Date: August 04, 2026"
+        },
+        {
+            "id": "S2",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S0",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0",
+                "S2"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion",
+                "Instructions for use"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-604: Posterior Cervical Fusion > Instructions for use"
+        },
+        {
+            "id": "S3",
+            "title": "Table of Contents",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Table of Contents"
+            ],
+            "path": "Table of Contents"
+        },
+        {
+            "id": "S4",
+            "title": "CMM-604.1: General Guidelines",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines"
+        },
+        {
+            "id": "S5",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b24"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S5"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > Guideline Page"
+        },
+        {
+            "id": "S6",
+            "title": "General Guidelines.......................................................................................................... 4",
+            "level": 6,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b25"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S6"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "General Guidelines.......................................................................................................... 4"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > General Guidelines.......................................................................................................... 4"
+        },
+        {
+            "id": "S7",
+            "title": "Application of Guideline",
+            "level": 6,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S7"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "Application of Guideline"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > Application of Guideline"
+        },
+        {
+            "id": "S8",
+            "title": "Urgent/Emergent Indications/Conditions",
+            "level": 6,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b29"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S8"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "Urgent/Emergent Indications/Conditions"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > Urgent/Emergent Indications/Conditions"
+        },
+        {
+            "id": "S9",
+            "title": "General Guidelines",
+            "level": 3,
+            "parent_id": "S4",
+            "source_blocks": [
+                "b54"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S9"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "General Guidelines"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > General Guidelines"
+        },
+        {
+            "id": "S10",
+            "title": "Health Equity Considerations",
+            "level": 6,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b63"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4",
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.1: General Guidelines",
+                "General Guidelines",
+                "Health Equity Considerations"
+            ],
+            "path": "Table of Contents > CMM-604.1: General Guidelines > General Guidelines > Health Equity Considerations"
+        },
+        {
+            "id": "S11",
+            "title": "CMM-604.2: Osteotomy",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b65"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy"
+        },
+        {
+            "id": "S12",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b66"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S12"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy",
+                "Guideline Page"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy > Guideline Page"
+        },
+        {
+            "id": "S13",
+            "title": "CMM-604.2: Osteotomy...................................................................................................7",
+            "level": 6,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b67"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S13"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy",
+                "CMM-604.2: Osteotomy...................................................................................................7"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy > CMM-604.2: Osteotomy...................................................................................................7"
+        },
+        {
+            "id": "S14",
+            "title": "Posterior Column Osteotomy (PCO)",
+            "level": 6,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b68"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S14"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy",
+                "Posterior Column Osteotomy (PCO)"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy > Posterior Column Osteotomy (PCO)"
+        },
+        {
+            "id": "S15",
+            "title": "Three-Column Osteotomy or Vertebral Column Resection",
+            "level": 6,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b76"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S15"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy",
+                "Three-Column Osteotomy or Vertebral Column Resection"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy > Three-Column Osteotomy or Vertebral Column Resection"
+        },
+        {
+            "id": "S16",
+            "title": "CMM-604.2: Osteotomy",
+            "level": 3,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b82"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S11",
+                "S16"
+            ],
+            "path_list": [
+                "Table of Contents",
+                "CMM-604.2: Osteotomy",
+                "CMM-604.2: Osteotomy"
+            ],
+            "path": "Table of Contents > CMM-604.2: Osteotomy > CMM-604.2: Osteotomy"
+        },
+        {
+            "id": "S17",
+            "title": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b89"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S18",
+            "title": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+            "level": 2,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b99"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S19",
+            "title": "Symptomatic Cervical Spondylosis with Instability",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b103"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S19"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Spondylosis with Instability"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Symptomatic Cervical Spondylosis with Instability"
+        },
+        {
+            "id": "S20",
+            "title": "Instability Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b104"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S19",
+                "S20"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Spondylosis with Instability",
+                "Instability Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Symptomatic Cervical Spondylosis with Instability > Instability Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S21",
+            "title": "Instability Not Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b108"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S19",
+                "S21"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Spondylosis with Instability",
+                "Instability Not Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Symptomatic Cervical Spondylosis with Instability > Instability Not Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S22",
+            "title": "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b116"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S22"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability"
+        },
+        {
+            "id": "S23",
+            "title": "Instability Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b117"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S22",
+                "S23"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+                "Instability Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability > Instability Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S24",
+            "title": "Rheumatoid Arthritis or Condition with Increased Incidence of Instability",
+            "level": 6,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b121"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18",
+                "S22",
+                "S24"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+                "Rheumatoid Arthritis or Condition with Increased Incidence of Instability"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability > Rheumatoid Arthritis or Condition with Increased Incidence of Instability"
+        },
+        {
+            "id": "S25",
+            "title": "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+            "level": 2,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b132"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S26",
+            "title": "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+            "level": 3,
+            "parent_id": "S25",
+            "source_blocks": [
+                "b137"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S27",
+            "title": "Radiculopathy",
+            "level": 6,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b141"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S27"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Radiculopathy"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Radiculopathy"
+        },
+        {
+            "id": "S28",
+            "title": "Myelopathy",
+            "level": 6,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b147"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S28"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Myelopathy"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Myelopathy"
+        },
+        {
+            "id": "S29",
+            "title": "Concurrent Stabilization Procedure",
+            "level": 6,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b150"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S29"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Concurrent Stabilization Procedure"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Concurrent Stabilization Procedure"
+        },
+        {
+            "id": "S30",
+            "title": "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+            "level": 4,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b162"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S30"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability"
+        },
+        {
+            "id": "S31",
+            "title": "Instability Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b163"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+                "Instability Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability > Instability Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S32",
+            "title": "Rheumatoid Arthritis or Condition with Increased Incidence of Instability",
+            "level": 6,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b167"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S30",
+                "S32"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability",
+                "Rheumatoid Arthritis or Condition with Increased Incidence of Instability"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Clinical Conditions with an Increased Incidence of Congenital and/or Acquired Cervical Spinal Instability > Rheumatoid Arthritis or Condition with Increased Incidence of Instability"
+        },
+        {
+            "id": "S33",
+            "title": "Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion",
+            "level": 4,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b178"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S33"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion"
+        },
+        {
+            "id": "S34",
+            "title": "Instability Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b179"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S33",
+                "S34"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion",
+                "Instability Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion > Instability Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S35",
+            "title": "Instability Not Meeting Urgent/Emergent Criteria",
+            "level": 6,
+            "parent_id": "S33",
+            "source_blocks": [
+                "b183"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S25",
+                "S26",
+                "S33",
+                "S35"
+            ],
+            "path_list": [
+                "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis",
+                "Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion",
+                "Instability Not Meeting Urgent/Emergent Criteria"
+            ],
+            "path": "CMM-604.3: Initial Primary Posterior Cervical Fusion for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > CMM-604.4: Initial Primary Posterior Cervical Fusion with Posterior Cervical Decompression for Conditions other than Pseudoarthrosis > Symptomatic Cervical Instability or Spinal Cord/Root Compression Requiring Posterior Fusion > Instability Not Meeting Urgent/Emergent Criteria"
+        },
+        {
+            "id": "S36",
+            "title": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b194"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis"
+        },
+        {
+            "id": "S37",
+            "title": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b205"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S37"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis"
+        },
+        {
+            "id": "S38",
+            "title": "Unremitting Neck Pain with Pseudoarthrosis",
+            "level": 6,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b209"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S37",
+                "S38"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Unremitting Neck Pain with Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Unremitting Neck Pain with Pseudoarthrosis"
+        },
+        {
+            "id": "S39",
+            "title": "Radiculopathy with Pseudoarthrosis",
+            "level": 6,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b222"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S37",
+                "S39"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Radiculopathy with Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Radiculopathy with Pseudoarthrosis"
+        },
+        {
+            "id": "S40",
+            "title": "Myelopathy with Pseudoarthrosis",
+            "level": 6,
+            "parent_id": "S37",
+            "source_blocks": [
+                "b254"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S37",
+                "S40"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Myelopathy with Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Myelopathy with Pseudoarthrosis"
+        },
+        {
+            "id": "S41",
+            "title": "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b279"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S41"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S42",
+            "title": "Guideline",
+            "level": 6,
+            "parent_id": "S41",
+            "source_blocks": [
+                "b280"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S41",
+                "S42"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+                "Guideline"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis > Guideline"
+        },
+        {
+            "id": "S43",
+            "title": "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+            "level": 3,
+            "parent_id": "S41",
+            "source_blocks": [
+                "b289"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S41",
+                "S43"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis"
+        },
+        {
+            "id": "S44",
+            "title": "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+            "level": 6,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b293"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S41",
+                "S43",
+                "S44"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+                "CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis",
+                "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis > CMM-604.6: Repeat Posterior Cervical Fusion at the Same Level for Conditions other than Pseudoarthrosis > Malposition or Failure of Implant/Instrumentation or Structural Bone Graft"
+        },
+        {
+            "id": "S45",
+            "title": "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b295"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery"
+        },
+        {
+            "id": "S46",
+            "title": "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+            "level": 3,
+            "parent_id": "S45",
+            "source_blocks": [
+                "b304"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45",
+                "S46"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery"
+        },
+        {
+            "id": "S47",
+            "title": "Failed Cervical Disc Arthroplasty Implant",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b308"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45",
+                "S46",
+                "S47"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "Failed Cervical Disc Arthroplasty Implant"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > Failed Cervical Disc Arthroplasty Implant"
+        },
+        {
+            "id": "S48",
+            "title": "Unremitting Neck Pain",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b310"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45",
+                "S46",
+                "S48"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "Unremitting Neck Pain"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > Unremitting Neck Pain"
+        },
+        {
+            "id": "S49",
+            "title": "Radiculopathy",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b326"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45",
+                "S46",
+                "S49"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "Radiculopathy"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > Radiculopathy"
+        },
+        {
+            "id": "S50",
+            "title": "Myelopathy",
+            "level": 6,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b353"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S45",
+                "S46",
+                "S50"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery",
+                "Myelopathy"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > CMM-604.7: Posterior Cervical Fusion (with or without Decompression) Following Failed Cervical Disc Arthroplasty Surgery > Myelopathy"
+        },
+        {
+            "id": "S51",
+            "title": "CMM-604.8: Non-Indications",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b377"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S51"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.8: Non-Indications"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.8: Non-Indications"
+        },
+        {
+            "id": "S52",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S51",
+            "source_blocks": [
+                "b378"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S51",
+                "S52"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.8: Non-Indications",
+                "Guideline Page"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.8: Non-Indications > Guideline Page"
+        },
+        {
+            "id": "S53",
+            "title": "Not Medically Necessary",
+            "level": 3,
+            "parent_id": "S51",
+            "source_blocks": [
+                "b380"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S51",
+                "S53"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.8: Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.8: Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S54",
+            "title": "Posterior Cervical Fusion (with or without Posterior Cervical Decompression)",
+            "level": 6,
+            "parent_id": "S53",
+            "source_blocks": [
+                "b382"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S51",
+                "S53",
+                "S54"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.8: Non-Indications",
+                "Not Medically Necessary",
+                "Posterior Cervical Fusion (with or without Posterior Cervical Decompression)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.8: Non-Indications > Not Medically Necessary > Posterior Cervical Fusion (with or without Posterior Cervical Decompression)"
+        },
+        {
+            "id": "S55",
+            "title": "Osteotomy",
+            "level": 6,
+            "parent_id": "S53",
+            "source_blocks": [
+                "b392"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S51",
+                "S53",
+                "S55"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "CMM-604.8: Non-Indications",
+                "Not Medically Necessary",
+                "Osteotomy"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > CMM-604.8: Non-Indications > Not Medically Necessary > Osteotomy"
+        },
+        {
+            "id": "S56",
+            "title": "Codes (CMM-604)",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b395"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S56"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Codes (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Codes (CMM-604)"
+        },
+        {
+            "id": "S57",
+            "title": "Codes (CMM-604)",
+            "level": 3,
+            "parent_id": "S56",
+            "source_blocks": [
+                "b399"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S56",
+                "S57"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Codes (CMM-604)",
+                "Codes (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Codes (CMM-604) > Codes (CMM-604)"
+        },
+        {
+            "id": "S58",
+            "title": "Evidence Discussion (CMM-604)",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b490"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S58"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Evidence Discussion (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Evidence Discussion (CMM-604)"
+        },
+        {
+            "id": "S59",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S58",
+            "source_blocks": [
+                "b491"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S58",
+                "S59"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Evidence Discussion (CMM-604)",
+                "Guideline Page"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Evidence Discussion (CMM-604) > Guideline Page"
+        },
+        {
+            "id": "S60",
+            "title": "Evidence Discussion (CMM-604)",
+            "level": 3,
+            "parent_id": "S58",
+            "source_blocks": [
+                "b494"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S58",
+                "S60"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Evidence Discussion (CMM-604)",
+                "Evidence Discussion (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Evidence Discussion (CMM-604) > Evidence Discussion (CMM-604)"
+        },
+        {
+            "id": "S61",
+            "title": "Posterior Cervical Fusion",
+            "level": 6,
+            "parent_id": "S60",
+            "source_blocks": [
+                "b497"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S58",
+                "S60",
+                "S61"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "Evidence Discussion (CMM-604)",
+                "Evidence Discussion (CMM-604)",
+                "Posterior Cervical Fusion"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > Evidence Discussion (CMM-604) > Evidence Discussion (CMM-604) > Posterior Cervical Fusion"
+        },
+        {
+            "id": "S62",
+            "title": "References (CMM-604)",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b505"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S62"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "References (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > References (CMM-604)"
+        },
+        {
+            "id": "S63",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S62",
+            "source_blocks": [
+                "b506"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S62",
+                "S63"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "References (CMM-604)",
+                "Guideline Page"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > References (CMM-604) > Guideline Page"
+        },
+        {
+            "id": "S64",
+            "title": "References (CMM-604)",
+            "level": 3,
+            "parent_id": "S62",
+            "source_blocks": [
+                "b508"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S62",
+                "S64"
+            ],
+            "path_list": [
+                "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis",
+                "References (CMM-604)",
+                "References (CMM-604)"
+            ],
+            "path": "CMM-604.5: Posterior Cervical Fusion (Initial or Repeat) for Symptomatic Pseudoarthrosis > References (CMM-604) > References (CMM-604)"
+        }
+    ]
+}

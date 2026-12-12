@@ -1,0 +1,809 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "bariatric-surgery-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b4"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "Bariatric Surgery",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b18"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "A planned two-stage procedure is proven and medically necessary when all the following criteria are met:",
+            "level": 6,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b45"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b76"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b78"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Los Angeles Classification of Oesophagitis :",
+            "level": 6,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b92"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Revisional Bariatric Surgery :",
+            "level": 5,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b110"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b115"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b119"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Obesity",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b120"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "Bariatric Surgery in the Adolescent Population",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b124"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "First-Line Treatments for Obesity",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b126"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Bariatric Surgical Procedures",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b128"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Roux-en-Y Bypass/Gastric Bypass",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b131"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "Laparoscopic Adjustable Gastric Banding",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b133"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "Vertical Sleeve Gastrectomy",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b135"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "Biliopancreatic Diversion With Duodenal Switch (Also Known as the Scopinaro Procedure)",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b138"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "Robotic-Assisted Surgery",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b140"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "Transoral Endoscopic Surgery",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b142"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b147"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Implantable Gastric Stimulator",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "Vagus Nerve Blocking Neurostimulation Therapy",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b151"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "Intragastric Balloon",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "Laparoscopic Greater Curvature Plication (Also Known as Total Gastric Vertical Plication)",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b156"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Bariatric Artery Embolization",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b158"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "Gastrointestinal Liners",
+            "level": 4,
+            "parent_id": "S26",
+            "source_blocks": [
+                "b160"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "Single-Anastomosis Duodenal Switch",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b162"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "Revisional Surgery",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b164"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b167"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "Biliopancreatic Diversion/Biliopancreatic Diversion With Duodenal Switch",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b177"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "Gastric Bypass (Roux-en-Y; Gastrojejunal Anastomosis)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b180"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "Robotic-Assisted Gastric Bypass Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b186"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "Laparoscopic Adjustable Gastric Banding",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b189"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "Sleeve Gastrectomy (Vertical Gastrectomy)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b196"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S36",
+            "title": "Revisional Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b203"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S37",
+            "title": "Pediatric and Adolescent Bariatric Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b219"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S38",
+            "title": "Bariatric Artery Embolization",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b231"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S39",
+            "title": "Gastric Electrical Stimulator",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b237"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S40",
+            "title": "Laparoscopic Greater Curvature Plication",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b243"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S41",
+            "title": "Mini-Gastric Bypass/Laparoscopic Mini-Gastric Bypass/One-Anastomosis Gastric Bypass",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b251"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S42",
+            "title": "Silastic Ring Vertical Gastric Bypass",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b259"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S43",
+            "title": "Single-Anastomosis Duodenal-Ileal Switch (SADI-S/SADI/SADS)",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b262"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S44",
+            "title": "Transoral Endoscopic Surgery",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b273"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S45",
+            "title": "Endoscopic Sleeve Gastroplasty (OverStitch)",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b277"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S46",
+            "title": "Gastrointestinal Liner (EndoBarrier)",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b287"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S47",
+            "title": "Intragastric Balloon",
+            "level": 4,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b291"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S48",
+            "title": "TransPyloric Shuttle Device",
+            "level": 4,
+            "parent_id": "S46",
+            "source_blocks": [
+                "b303"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S49",
+            "title": "Vagus Nerve Blocking",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b308"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S50",
+            "title": "Clinical Practice Guidelines American Diabetes Association (ADA)",
+            "level": 3,
+            "parent_id": "S49",
+            "source_blocks": [
+                "b315"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S51",
+            "title": "American College of Gastroenterology (ACG)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b324"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S52",
+            "title": "American Gastroenterological Association (AGA)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b328"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S53",
+            "title": "American Society for Gastrointestinal Endoscopy (ASGE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b337"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S54",
+            "title": "American Association of Clinical Endocrinologists (AACE)/The Obesity Society/American Society for Metabolic and Bariatric Surgery (ASMBS)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b342"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S55",
+            "title": "American Association of Clinical Endocrinologists (AACE)/American College of Endocrinology (ACE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S56",
+            "title": "American Heart Association (AHA)/American College of Cardiology (ACC)/The Obesity Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b358"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S57",
+            "title": "American Society for Metabolic and Bariatric Surgery (ASMBS)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S58",
+            "title": "Presurgical Evaluations",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b362"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S59",
+            "title": "Nutritional Impact of Bariatric Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b365"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S60",
+            "title": "Indications for Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b368"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S61",
+            "title": "Specific Bariatric Procedures",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b376"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S62",
+            "title": "Bariatric Surgery in Adolescents",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b410"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S63",
+            "title": "Impact of Obesity and Obesity Treatment on Fertility and Fertility Therapy",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b424"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S64",
+            "title": "Revisional Bariatric Surgery",
+            "level": 5,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b429"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S65",
+            "title": "American Academy of Pediatrics (AAP)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b443"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S66",
+            "title": "Furthermore, the following is stated:",
+            "level": 6,
+            "parent_id": "S65",
+            "source_blocks": [
+                "b456"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S67",
+            "title": "American Society for Metabolic and Bariatric Surgery (ASMBS)/National Lipid Association (NLA)/Obesity Medicine Association (OMA)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b460"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S68",
+            "title": "Endocrine Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b463"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S69",
+            "title": "International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b477"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S70",
+            "title": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b480"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S71",
+            "title": "Multidisciplinary Care Task Group",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b484"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S72",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b486"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S73",
+            "title": "American Academy of Sleep Medicine (AASM)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b493"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S74",
+            "title": "Department of Veterans Affairs (VA)/Department of Defense (DOD)",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b499"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S75",
+            "title": "Thoracic Society",
+            "level": 4,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b507"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S76",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b513"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S77",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b527"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S78",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b771"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S79",
+            "title": "Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b772"
+            ],
+            "visible": true
+        }
+    ]
+}

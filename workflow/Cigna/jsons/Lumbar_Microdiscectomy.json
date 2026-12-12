@@ -1,0 +1,2261 @@
+{
+    "document": {
+        "filename": "Lumbar_Microdiscectomy"
+    },
+    "blocks": [
+        {
+            "id": "b1",
+            "page": 1,
+            "content": "CIGNA MEDICAL COVERAGE\nPOLICIES - MUSCULOSKELETAL\nCMM-606: Lumbar Microdiscectomy\n(Laminotomy, Laminectomy, or Hemilaminectomy)\n",
+            "bbox": [
+                91.46699523925781,
+                86.48200225830078,
+                520.532958984375,
+                187.02999877929688
+            ]
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "content": "Effective Date: August 04, 2026\n",
+            "bbox": [
+                221.802001953125,
+                187.64801025390625,
+                390.1980285644531,
+                203.59600830078125
+            ]
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "content": "Instructions for use\n",
+            "bbox": [
+                73.0,
+                300.1739807128906,
+                166.25,
+                314.03399658203125
+            ]
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "content": "The following coverage policy applies to health benefit plans administered by Cigna. Coverage policies\nare intended to provide guidance in interpreting certain standard Cigna benefit plans and are used by\nmedical directors and other health care professionals in making medical necessity and other coverage\ndeterminations. Please note the terms of a customer's particular benefit plan document may differ\nsignificantly from the standard benefit plans upon which these coverage policies are based. For example,\na customer's benefit plan document may contain a specific exclusion related to a topic addressed in a\ncoverage policy.\n",
+            "bbox": [
+                73.0,
+                320.2239990234375,
+                536.849853515625,
+                417.51397705078125
+            ]
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "content": "In the event of a conflict, a customer's benefit plan document always supersedes the information in\nthe coverage policy. In the absence of federal or state coverage mandates, benefits are ultimately\ndetermined by the terms of the applicable benefit plan document. Coverage determinations in each\nspecific instance require consideration of:\n",
+            "bbox": [
+                73.0,
+                424.2239990234375,
+                509.6397705078125,
+                479.51397705078125
+            ]
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "content": "1. The terms of the applicable benefit plan document in effect on the date of service\n",
+            "bbox": [
+                76.00900268554688,
+                481.7239990234375,
+                444.6928405761719,
+                495.01397705078125
+            ]
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "content": "2. Any applicable laws and regulations\n",
+            "bbox": [
+                76.00900268554688,
+                497.2239990234375,
+                246.07298278808594,
+                510.51397705078125
+            ]
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "content": "3. Any relevant collateral source materials including coverage policies\n",
+            "bbox": [
+                76.00900268554688,
+                512.7239990234375,
+                383.8329772949219,
+                526.0139770507812
+            ]
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "content": "4. The specific facts of the particular situation\n",
+            "bbox": [
+                76.00900268554688,
+                528.2239990234375,
+                275.99298095703125,
+                541.5139770507812
+            ]
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "content": "Coverage policies relate exclusively to the administration of health benefit plans. Coverage policies are\nnot recommendations for treatment and should never be used as treatment guidelines.\n",
+            "bbox": [
+                73.0,
+                543.7239990234375,
+                526.8497924804688,
+                571.0139770507812
+            ]
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "content": "This evidence-based medical coverage policy has been developed by EviCore, Inc. Some information in\nthis coverage policy may not apply to all benefit plans administered by Cigna.\n",
+            "bbox": [
+                73.0,
+                577.7239990234375,
+                532.4297485351562,
+                605.0139770507812
+            ]
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "content": "These guidelines include procedures EviCore does not review for Cigna. Please refer to the  Cigna CPT\ncode list  for the current list of high-tech imaging procedures that EviCore reviews for Cigna.\n",
+            "bbox": [
+                73.0,
+                611.6740112304688,
+                533.43994140625,
+                639.5339965820312
+            ]
+        },
+        {
+            "id": "b13",
+            "page": 1,
+            "content": "CPT\u00ae (Current Procedural Terminology) is a registered trademark of the American Medical Association\n(AMA). CPT\u00ae five-digit codes, nomenclature and other data are copyright 2026 American Medical\nAssociation. All Rights Reserved. No fee schedules, basic units, relative values or related listings are\nincluded in the CPT book. AMA does not directly or indirectly practice medicine or dispense medical\nservices. AMA assumes no liability for the data contained herein or not contained herein.\n",
+            "bbox": [
+                73.0,
+                645.4365234375,
+                526.1998291015625,
+                715.0139770507812
+            ]
+        },
+        {
+            "id": "b14",
+            "page": 1,
+            "content": "\u00a9 Copyright 2026 EviCore healthcare\n",
+            "bbox": [
+                73.0,
+                721.7239990234375,
+                238.69000244140625,
+                735.0139770507812
+            ]
+        },
+        {
+            "id": "b15",
+            "page": 2,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b16",
+            "page": 2,
+            "content": "Table of Contents\n",
+            "bbox": [
+                210.87600708007812,
+                100.69598388671875,
+                397.5240173339844,
+                132.59197998046875
+            ]
+        },
+        {
+            "id": "b17",
+            "page": 2,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                148.0479736328125,
+                538.8379516601562,
+                163.9959716796875
+            ]
+        },
+        {
+            "id": "b18",
+            "page": 2,
+            "content": "CMM-606.1: General Guidelines.................................................................................... 3\nCMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy,\n",
+            "bbox": [
+                69.79998779296875,
+                171.88800048828125,
+                538.9979248046875,
+                202.92001342773438
+            ]
+        },
+        {
+            "id": "b19",
+            "page": 2,
+            "content": "Laminectomy or Hemilaminectomy).........................................................................6\nCMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy)\n",
+            "bbox": [
+                69.79998779296875,
+                200.68798828125,
+                538.9978637695312,
+                231.72000122070312
+            ]
+        },
+        {
+            "id": "b20",
+            "page": 2,
+            "content": "at the Same Level.......................................................................................................9\nCMM-606.4: Non-Indications........................................................................................12\nCodes (CMM-606)..........................................................................................................14\nEvidence Discussion (CMM-606).................................................................................17\nReferences (CMM-606)..................................................................................................19\n",
+            "bbox": [
+                69.79998779296875,
+                229.48797607421875,
+                538.9979858398438,
+                303.7200012207031
+            ]
+        },
+        {
+            "id": "b21",
+            "page": 2,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 2 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b22",
+            "page": 3,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b23",
+            "page": 3,
+            "content": "CMM-606.1:\nGeneral Guidelines\n",
+            "bbox": [
+                133.0800018310547,
+                152.4259796142578,
+                475.3199462890625,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b24",
+            "page": 3,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b25",
+            "page": 3,
+            "content": "General Guidelines..........................................................................................................4\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b26",
+            "page": 3,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b27",
+            "page": 3,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 3 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b28",
+            "page": 4,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b29",
+            "page": 4,
+            "content": "General Guidelines\n",
+            "bbox": [
+                320.5039978027344,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b30",
+            "page": 4,
+            "content": "CMM.SP.IN.606.1\n",
+            "bbox": [
+                428.0780029296875,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b31",
+            "page": 4,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b32",
+            "page": 4,
+            "content": "Application of Guideline\n\u2022\nThe determination of medical necessity for the performance of lumbar\nmicrodiscectomy and excision of extradural lesion other than neoplasm is always\nmade on a case-by-case basis.\n\u2022\nFor additional timing and documentation requirements, see CMM-600.1: Prior\nAuthorization Requirements.\n",
+            "bbox": [
+                69.39999389648438,
+                170.5880126953125,
+                512.2130126953125,
+                262.2200012207031
+            ]
+        },
+        {
+            "id": "b33",
+            "page": 4,
+            "content": "Urgent/Emergent Indications/Conditions\n\u2022\nThe presence of urgent/emergent indications/conditions warrants definitive surgical\ntreatment. Imaging findings noted in the applicable procedure section(s) are\nrequired.\n\u25e6\nThe following criteria are NOT required for confirmed urgent/emergent conditions:\n\u25aa\nprovider-directed non-surgical management\n\u25aa\nabsence of unmanaged significant mental and/or behavioral health disorders\n(e.g., major depressive disorder, chronic pain syndrome, secondary gain, opioid\nand alcohol use disorders)\n\u25aa\ntime frame for repeat procedure\n\u2022\nUrgent/emergent conditions for lumbar microdiscectomy and/or excision of extradural\nlesion other than neoplasm include ANY of the following:\n\u25e6\ncauda equina syndrome (CES)\n\u25e6\nprogressive neurological deficit documented on two separate physical exams\n\u25e6\nneurocompressive pathology with ANY of the following:\n\u25aa\nmotor weakness of grade 3/5 or less of specified muscle(s)\n\u25aa\nrapidly progressive symptoms of motor loss\n\u25aa\nbowel incontinence\n\u25aa\nbladder incontinence/retention\n\u25e6\nepidural hematoma\n\u25e6\ninfection (e.g., discitis, epidural abscess, osteomyelitis)\n\u25e6\nprimary or metastatic neoplastic disease causing pathologic fracture, cord\ncompression, or instability\n\u25e6\na condition otherwise meeting criteria listed in the applicable procedure section(s)\nwith documentation of severe debilitating pain and/or dysfunction to the point of\nbeing incapacitated\n",
+            "bbox": [
+                69.39999389648438,
+                274.9880065917969,
+                534.8569946289062,
+                676.4959106445312
+            ]
+        },
+        {
+            "id": "b34",
+            "page": 4,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b35",
+            "page": 4,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 4 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b36",
+            "page": 5,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b37",
+            "page": 5,
+            "content": "Credentialed Spine Surgeon Required\n\u2022\nEndoscopic lumbar discectomy requires the procedure be performed by a spine\nsurgeon with surgical privileges at a hospital, hospital outpatient department,\nor ambulatory surgery center to perform open surgical approach(es) for lumbar\ndiscectomy.\n",
+            "bbox": [
+                69.4000015258789,
+                85.58800506591797,
+                505.5769958496094,
+                160.696044921875
+            ]
+        },
+        {
+            "id": "b38",
+            "page": 5,
+            "content": "Health Equity Considerations\n",
+            "bbox": [
+                69.4000015258789,
+                174.0880126953125,
+                236.58404541015625,
+                190.72000122070312
+            ]
+        },
+        {
+            "id": "b39",
+            "page": 5,
+            "content": "Health equity is the highest level of health for all individuals; health inequity is the\navoidable difference in health status or distribution of health resources due to the social\nconditions in which individuals are born, grow, live, work, and age. Social determinants\nof health are the conditions in the environment that affect a wide range of health,\nfunctioning, and quality of life outcomes and risks. Examples include the following:\nsafe housing, transportation, and neighborhoods; racism, discrimination, and violence;\neducation, job opportunities, and income; access to nutritious foods and physical activity\nopportunities; access to clean air and water; and language and literacy skills.\n",
+            "bbox": [
+                69.4000015258789,
+                195.74798583984375,
+                536.679931640625,
+                312.49609375
+            ]
+        },
+        {
+            "id": "b40",
+            "page": 5,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b41",
+            "page": 5,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 5 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b42",
+            "page": 6,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b43",
+            "page": 6,
+            "content": "CMM-606.2: Initial\n",
+            "bbox": [
+                142.0399932861328,
+                152.4259796142578,
+                466.3598937988281,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b44",
+            "page": 6,
+            "content": "Primary Lumbar\nMicrodiscectomy\n",
+            "bbox": [
+                155.32000732421875,
+                200.4259796142578,
+                453.08001708984375,
+                301.5859680175781
+            ]
+        },
+        {
+            "id": "b45",
+            "page": 6,
+            "content": "(Laminotomy,\nLaminectomy or\nHemilaminectomy)\n",
+            "bbox": [
+                138.66000366210938,
+                296.42596435546875,
+                469.7400207519531,
+                445.5859680175781
+            ]
+        },
+        {
+            "id": "b46",
+            "page": 6,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                463.3139953613281,
+                538.8379516601562,
+                479.2619934082031
+            ]
+        },
+        {
+            "id": "b47",
+            "page": 6,
+            "content": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or\nHemilaminectomy)........................................................................................................... 7\n",
+            "bbox": [
+                69.39999389648438,
+                501.2139892578125,
+                533.9999389648438,
+                531.56201171875
+            ]
+        },
+        {
+            "id": "b48",
+            "page": 6,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b49",
+            "page": 6,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 6 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b50",
+            "page": 7,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b51",
+            "page": 7,
+            "content": "CMM-606.2: Initial Primary Lumbar\n",
+            "bbox": [
+                145.9040069580078,
+                83.77599334716797,
+                539.0001220703125,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b52",
+            "page": 7,
+            "content": "Microdiscectomy (Laminotomy,\nLaminectomy or Hemilaminectomy)\n",
+            "bbox": [
+                133.8560028076172,
+                112.57598114013672,
+                539.0001220703125,
+                174.6399688720703
+            ]
+        },
+        {
+            "id": "b53",
+            "page": 7,
+            "content": "CMM.SP.IN.606.2\n",
+            "bbox": [
+                428.0780029296875,
+                181.6859893798828,
+                538.9999389648438,
+                201.08999633789062
+            ]
+        },
+        {
+            "id": "b54",
+            "page": 7,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                198.7879638671875,
+                539.0,
+                215.41995239257812
+            ]
+        },
+        {
+            "id": "b55",
+            "page": 7,
+            "content": "Initial primary lumbar microdiscectomy (laminotomy, laminectomy, or hemilaminectomy)\nis considered medically necessary when performed for EITHER of the following\nconditions when ALL of the associated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                220.44793701171875,
+                532.1799926757812,
+                265.196044921875
+            ]
+        },
+        {
+            "id": "b56",
+            "page": 7,
+            "content": "Neurogenic Claudication\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\npain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s)\nbrought about by walking or positions that cause thecal sac or nerve root\ncompression (e.g., standing, extension) and EITHER of the following:\n\u25aa\nsymptoms worsen with standing and/or walking\n\u25aa\nsymptoms are alleviated with sitting and/or forward flexion\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nMRI/CT shows neural structure compression at the requested level(s) that is\nconcordant with the individual's symptoms and physical exam findings and that is\ncaused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n",
+            "bbox": [
+                69.39999389648438,
+                278.5879821777344,
+                537.053955078125,
+                691.4959716796875
+            ]
+        },
+        {
+            "id": "b57",
+            "page": 7,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b58",
+            "page": 7,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 7 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b59",
+            "page": 8,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b60",
+            "page": 8,
+            "content": "Radiculopathy\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\npersistent radiating pain into the buttock(s) and/or lower extremity(ies)\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\npositive straight leg raise\n\u25e6\npositive crossed straight leg raise\n\u25e6\npositive femoral stretch test\n\u25e6\ndermatomal sensory deficit\n\u25e6\nfunctionally limiting motor weakness (e.g., foot drop, quadriceps weakness)\n\u25e6\nreflex changes\n\u25e6\nunremitting radicular pain into the lower extremity(ies) without concordant objective\nexam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nMRI/CT shows neural structure compression at the requested level(s) that is\nconcordant with the individual's symptoms and physical exam findings and that is\ncaused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n",
+            "bbox": [
+                69.39999389648438,
+                85.58800506591797,
+                537.0540161132812,
+                579.4959106445312
+            ]
+        },
+        {
+            "id": "b61",
+            "page": 8,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b62",
+            "page": 8,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 8 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b63",
+            "page": 9,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b64",
+            "page": 9,
+            "content": "CMM-606.3: Repeat\nLumbar Microdiscectomy\n",
+            "bbox": [
+                81.97999572753906,
+                152.4259796142578,
+                526.4199829101562,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b65",
+            "page": 9,
+            "content": "(Laminotomy or\nLaminectomy) at\n",
+            "bbox": [
+                156.4399871826172,
+                248.4259796142578,
+                451.9599609375,
+                349.5859680175781
+            ]
+        },
+        {
+            "id": "b66",
+            "page": 9,
+            "content": "the Same Level\n",
+            "bbox": [
+                165.3199920654297,
+                344.42596435546875,
+                443.0799560546875,
+                397.5859680175781
+            ]
+        },
+        {
+            "id": "b67",
+            "page": 9,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                415.3139953613281,
+                538.8379516601562,
+                431.2619934082031
+            ]
+        },
+        {
+            "id": "b68",
+            "page": 9,
+            "content": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the\nSame Level....................................................................................................................10\n",
+            "bbox": [
+                69.39999389648438,
+                453.2139892578125,
+                533.9979248046875,
+                483.56201171875
+            ]
+        },
+        {
+            "id": "b69",
+            "page": 9,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b70",
+            "page": 9,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 9 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.194976806640625,
+                715.0899658203125,
+                574.3950805664062,
+                753.25
+            ]
+        },
+        {
+            "id": "b71",
+            "page": 10,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b72",
+            "page": 10,
+            "content": "CMM-606.3: Repeat Lumbar\nMicrodiscectomy (Laminotomy or\n",
+            "bbox": [
+                155.239990234375,
+                83.77599334716797,
+                539.0000610351562,
+                145.83998107910156
+            ]
+        },
+        {
+            "id": "b73",
+            "page": 10,
+            "content": "Laminectomy) at the Same Level\n",
+            "bbox": [
+                167.16798400878906,
+                141.37596130371094,
+                539.0000610351562,
+                174.6399688720703
+            ]
+        },
+        {
+            "id": "b74",
+            "page": 10,
+            "content": "CMM.SP.IN.606.3\n",
+            "bbox": [
+                428.0780029296875,
+                181.6859893798828,
+                538.9999389648438,
+                201.08999633789062
+            ]
+        },
+        {
+            "id": "b75",
+            "page": 10,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                198.7879638671875,
+                539.0,
+                215.41995239257812
+            ]
+        },
+        {
+            "id": "b76",
+            "page": 10,
+            "content": "Repeat lumbar microdiscectomy (laminotomy or laminectomy) at the same levelis\nconsidered medically necessary when performed for EITHER of the following\nconditions when ALL of the associated criteria have been met:\n",
+            "bbox": [
+                69.39999389648438,
+                220.44793701171875,
+                500.656005859375,
+                265.196044921875
+            ]
+        },
+        {
+            "id": "b77",
+            "page": 10,
+            "content": "Neurogenic Claudication\n\u2022\nGreater than 12 weeks since the prior lumbar microdiscectomy\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\npain, cramping, weakness, or tingling in the lower back, buttock(s), and leg(s)\nbrought about by walking or positions that cause thecal sac or nerve root\ncompression (e.g., standing, extension) and EITHER of the following:\n\u25aa\nsymptoms worsen with standing and/or walking\n\u25aa\nsymptoms are alleviated with sitting and/or forward flexion\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPost-operative MRI/CT shows neural structure compression at the requested level(s)\nthat is concordant with the individual's symptoms and physical exam findings and that\nis caused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n",
+            "bbox": [
+                69.39997863769531,
+                278.5879821777344,
+                537.053955078125,
+                662.6959838867188
+            ]
+        },
+        {
+            "id": "b78",
+            "page": 10,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b79",
+            "page": 10,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 10 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b80",
+            "page": 11,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b81",
+            "page": 11,
+            "content": "\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n",
+            "bbox": [
+                69.4000015258789,
+                85.64801025390625,
+                521.5609741210938,
+                130.39605712890625
+            ]
+        },
+        {
+            "id": "b82",
+            "page": 11,
+            "content": "Radiculopathy\n\u2022\nGreater than 12 weeks since the prior lumbar microdiscectomy\n\u2022\nSymptoms include BOTH of the following:\n\u25e6\nsignificant level of pain on a daily basis defined as clinically significant functional\nimpairment (e.g., inability to perform household chores, prolonged standing, etc.)\n\u25e6\npersistent radiating pain into the buttock(s) and/or lower extremity(ies)\n\u2022\nPhysical exam findings include ANY of the following:\n\u25e6\npositive straight leg raise\n\u25e6\npositive crossed straight leg raise\n\u25e6\npositive femoral stretch test\n\u25e6\ndermatomal sensory deficit\n\u25e6\nfunctionally limiting motor weakness (e.g., foot drop, quadriceps weakness)\n\u25e6\nreflex changes\n\u25e6\nunremitting radicular pain into the lower extremity(ies) without concordant objective\nexam findings\n\u2022\nLess than clinically meaningful improvement with at least TWO of the following\n(unless contraindicated):\n\u25e6\nprescription strength analgesics, steroids, gabapentinoids, and/or nonsteroidal\nanti-inflammatory drugs (NSAIDs) for six (6) weeks\n\u25e6\nprovider-directed exercise program (prescribed by a physical therapist, chiropractic\nprovider, osteopathic or allopathic physician) for six (6) weeks\n\u25e6\nepidural steroid injection(s) or selective nerve root block(s) performed at the same\nlevel(s) as the requested surgery\n\u2022\nPost-operative MRI/CT shows neural structure compression at the requested level(s)\nthat is concordant with the individual's symptoms and physical exam findings and that\nis caused by ANY of the following:\n\u25e6\nherniated disc(s) (retained disc material or a recurrent disc herniation)\n\u25e6\nsynovial cyst or arachnoid cyst\n\u25e6\ncentral/lateral/foraminal stenosis\n\u25e6\nosteophytes\n\u2022\nAbsence of unmanaged significant mental and/or behavioral health disorders (e.g.,\nmajor depressive disorder, chronic pain syndrome, secondary gain, opioid and\nalcohol use disorders)\n",
+            "bbox": [
+                69.39997863769531,
+                143.7880859375,
+                537.0540161132812,
+                653.595947265625
+            ]
+        },
+        {
+            "id": "b83",
+            "page": 11,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b84",
+            "page": 11,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 11 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b85",
+            "page": 12,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b86",
+            "page": 12,
+            "content": "CMM-606.4:\nNon-Indications\n",
+            "bbox": [
+                165.3000030517578,
+                152.4259796142578,
+                443.0999450683594,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b87",
+            "page": 12,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b88",
+            "page": 12,
+            "content": "CMM-606.4: Non-Indications.........................................................................................13\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979248046875,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b89",
+            "page": 12,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b90",
+            "page": 12,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 12 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b91",
+            "page": 13,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b92",
+            "page": 13,
+            "content": "CMM-606.4: Non-Indications\n",
+            "bbox": [
+                217.9040069580078,
+                83.77599334716797,
+                539.0001220703125,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b93",
+            "page": 13,
+            "content": "CMM.SP.NI.606.4\n",
+            "bbox": [
+                428.0780029296875,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b94",
+            "page": 13,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b95",
+            "page": 13,
+            "content": "Not Medically Necessary\n\u2022\nLumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty)\nperformed without meeting the criteria in the General Guidelines (Credentialed\nSpine Surgeon Required); and, when applicable, Urgent/Emergent Indications/\nConditions) and the criteria in the applicable procedure-specific section (initial\nmicrodiscectomy or repeat microdiscectomy) is considered not medically\nnecessary.\n\u2022\nInitial and repeat lumbar microdiscectomy (laminectomy, hemilaminectomy, and\nlaminoplasty) is considered not medically necessary when performed for ANY of the\nfollowing sole indications:\n\u25e6\nannular tears\n\u25e6\ndegenerative disc disease\n\u25e6\nconcordant discography\n\u25e6\nMR Spectroscopy results\n\u2022\nLumbar microdiscectomy (laminectomy, hemilaminectomy, and laminoplasty)\nperformed with laser technique is considered not medically necessary.\n",
+            "bbox": [
+                69.39999389648438,
+                170.5880126953125,
+                538.79296875,
+                413.7200012207031
+            ]
+        },
+        {
+            "id": "b96",
+            "page": 13,
+            "content": "Experimental, Investigational, or Unproven (EIU)\n\u2022\nPercutaneous lumbar discectomy (i.e., performed with indirect visualization of the\nspine) is considered experimental, investigational, or unproven.\n",
+            "bbox": [
+                69.39999389648438,
+                426.4880065917969,
+                514.1450805664062,
+                473.41998291015625
+            ]
+        },
+        {
+            "id": "b97",
+            "page": 13,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b98",
+            "page": 13,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 13 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b99",
+            "page": 14,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b100",
+            "page": 14,
+            "content": "Codes (CMM-606)\n",
+            "bbox": [
+                139.75999450683594,
+                152.4259796142578,
+                468.6400146484375,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b101",
+            "page": 14,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                223.31402587890625,
+                538.8379516601562,
+                239.26202392578125
+            ]
+        },
+        {
+            "id": "b102",
+            "page": 14,
+            "content": "Codes (CMM-606)......................................................................................................... 15\n",
+            "bbox": [
+                69.39999389648438,
+                261.2139892578125,
+                533.9979858398438,
+                277.16204833984375
+            ]
+        },
+        {
+            "id": "b103",
+            "page": 14,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b104",
+            "page": 14,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 14 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b105",
+            "page": 15,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b106",
+            "page": 15,
+            "content": "Codes (CMM-606)\n",
+            "bbox": [
+                337.7359924316406,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b107",
+            "page": 15,
+            "content": "CMM.SP.PC.606\n",
+            "bbox": [
+                434.29400634765625,
+                124.08601379394531,
+                539.0,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b108",
+            "page": 15,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b109",
+            "page": 15,
+            "content": "The inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\n",
+            "bbox": [
+                69.4000244140625,
+                162.84796142578125,
+                528.6520385742188,
+                236.39605712890625
+            ]
+        },
+        {
+            "id": "b110",
+            "page": 15,
+            "content": "Code\nCode Description/Definition\n",
+            "bbox": [
+                88.78399658203125,
+                249.68798828125,
+                417.4900817871094,
+                266.3199768066406
+            ]
+        },
+        {
+            "id": "b111",
+            "page": 15,
+            "content": "62380\nEndoscopic decompression of spinal cord, nerve root(s), including\nlaminotomy, partial facetectomy, foraminotomy, discectomy and/or excision\nof herniated intervertebral disc, 1 interspace, lumbar\n",
+            "bbox": [
+                87.09200286865234,
+                279.5480041503906,
+                534.56005859375,
+                324.2959899902344
+            ]
+        },
+        {
+            "id": "b112",
+            "page": 15,
+            "content": "63030\nLaminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; 1 interspace, lumbar\n",
+            "bbox": [
+                87.09200286865234,
+                338.14801025390625,
+                519.0440673828125,
+                382.89599609375
+            ]
+        },
+        {
+            "id": "b113",
+            "page": 15,
+            "content": "+63035\n",
+            "bbox": [
+                83.59400177001953,
+                418.2879943847656,
+                123.94999694824219,
+                434.91998291015625
+            ]
+        },
+        {
+            "id": "b114",
+            "page": 15,
+            "content": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; each additional interspace, cervical or lumbar (List\nseparately in addition to code for primary procedure)\n",
+            "bbox": [
+                138.6439971923828,
+                396.7480163574219,
+                519.0440673828125,
+                455.89599609375
+            ]
+        },
+        {
+            "id": "b115",
+            "page": 15,
+            "content": "63042\nLaminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; lumbar\n",
+            "bbox": [
+                87.09200286865234,
+                469.7480163574219,
+                519.0440673828125,
+                514.4959716796875
+            ]
+        },
+        {
+            "id": "b116",
+            "page": 15,
+            "content": "+63044\n",
+            "bbox": [
+                83.59400177001953,
+                549.8880004882812,
+                123.94999694824219,
+                566.52001953125
+            ]
+        },
+        {
+            "id": "b117",
+            "page": 15,
+            "content": "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; each additional lumbar\ninterspace (List separately in addition to code for primary procedure)\n",
+            "bbox": [
+                138.6439971923828,
+                528.3480224609375,
+                533.2879638671875,
+                587.4959716796875
+            ]
+        },
+        {
+            "id": "b118",
+            "page": 15,
+            "content": "63056\n",
+            "bbox": [
+                87.09200286865234,
+                622.8880004882812,
+                120.45199584960938,
+                639.52001953125
+            ]
+        },
+        {
+            "id": "b119",
+            "page": 15,
+            "content": "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; lumbar\n(including transfacet, or lateral extraforaminal approach) (e.g. far lateral\nherniated intervertebral disc)\n",
+            "bbox": [
+                138.6439971923828,
+                601.3480224609375,
+                533.9000244140625,
+                660.4959716796875
+            ]
+        },
+        {
+            "id": "b120",
+            "page": 15,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b121",
+            "page": 15,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 15 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b122",
+            "page": 16,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b123",
+            "page": 16,
+            "content": "Code\nCode Description/Definition\n",
+            "bbox": [
+                88.78399658203125,
+                93.28801727294922,
+                417.4900817871094,
+                109.9200210571289
+            ]
+        },
+        {
+            "id": "b124",
+            "page": 16,
+            "content": "+63057\n",
+            "bbox": [
+                83.59400177001953,
+                144.68798828125,
+                123.94999694824219,
+                161.31997680664062
+            ]
+        },
+        {
+            "id": "b125",
+            "page": 16,
+            "content": "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; each\nadditional segment, thoracic or lumbar (List separately in addition to code\nfor primary procedure)\n",
+            "bbox": [
+                138.6439971923828,
+                123.14801025390625,
+                527.2640380859375,
+                182.29608154296875
+            ]
+        },
+        {
+            "id": "b126",
+            "page": 16,
+            "content": "S2350\nDiskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, single interspace\n",
+            "bbox": [
+                86.43199920654297,
+                196.14801025390625,
+                504.3800048828125,
+                226.49603271484375
+            ]
+        },
+        {
+            "id": "b127",
+            "page": 16,
+            "content": "+S2351\n",
+            "bbox": [
+                82.93399810791016,
+                254.68798828125,
+                124.6099853515625,
+                271.3199768066406
+            ]
+        },
+        {
+            "id": "b128",
+            "page": 16,
+            "content": "Diskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, each additional interspace (list\nseparately in addition to code for primary procedure)\n",
+            "bbox": [
+                138.6439971923828,
+                240.3480224609375,
+                531.9319458007812,
+                285.0960388183594
+            ]
+        },
+        {
+            "id": "b129",
+            "page": 16,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b130",
+            "page": 16,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 16 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b131",
+            "page": 17,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b132",
+            "page": 17,
+            "content": "Evidence Discussion\n",
+            "bbox": [
+                119.73999786376953,
+                152.4259796142578,
+                488.6600036621094,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b133",
+            "page": 17,
+            "content": "(CMM-606)\n",
+            "bbox": [
+                203.10000610351562,
+                200.4259796142578,
+                405.3000183105469,
+                253.5859832763672
+            ]
+        },
+        {
+            "id": "b134",
+            "page": 17,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                271.3139953613281,
+                538.8379516601562,
+                287.2619934082031
+            ]
+        },
+        {
+            "id": "b135",
+            "page": 17,
+            "content": "Evidence Discussion (CMM-606).................................................................................. 18\n",
+            "bbox": [
+                69.39999389648438,
+                309.2139892578125,
+                533.9979858398438,
+                325.1619873046875
+            ]
+        },
+        {
+            "id": "b136",
+            "page": 17,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b137",
+            "page": 17,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 17 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b138",
+            "page": 18,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b139",
+            "page": 18,
+            "content": "Evidence Discussion (CMM-606)\n",
+            "bbox": [
+                171.17599487304688,
+                83.77599334716797,
+                539.0000610351562,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b140",
+            "page": 18,
+            "content": "CMM.SP.ED.606\n",
+            "bbox": [
+                434.29400634765625,
+                124.08601379394531,
+                539.0,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b141",
+            "page": 18,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.64801025390625,
+                141.18798828125,
+                539.0,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b142",
+            "page": 18,
+            "content": "Lumbar Microdiscectomy (Laminotomy, Laminectomy, or Hemilaminectomy)\n",
+            "bbox": [
+                69.4000244140625,
+                170.5880126953125,
+                504.02813720703125,
+                187.22000122070312
+            ]
+        },
+        {
+            "id": "b143",
+            "page": 18,
+            "content": "Risks of lumbar microdiscectomy surgery include, but are not limited to, the following:\ninfection; neurovascular injury; persistent or incomplete relief of symptoms; possible\nneed for more surgery; dural tear; deep vein thrombosis; pulmonary embolus; paralysis;\nand death. Given the potential possibility for significant complications, proper patient\nselection is critical to minimize the risk benefit ratio.\n",
+            "bbox": [
+                69.4000244140625,
+                192.24798583984375,
+                534.0160522460938,
+                265.79608154296875
+            ]
+        },
+        {
+            "id": "b144",
+            "page": 18,
+            "content": "As recommended by the North American Spine Society (NASS) Coverage Policy\nRecommendations: Lumbar Discectomy,54 symptoms, physical exam findings, and\nimaging findings should support lumbar discectomy surgery. Subjective symptoms and\nexamination findings need to be concordant with imaging as it is not uncommon for\nasymptomatic individuals to have abnormalities on MRI.38\n",
+            "bbox": [
+                69.39999389648438,
+                271.4480895996094,
+                527.1519775390625,
+                344.9959716796875
+            ]
+        },
+        {
+            "id": "b145",
+            "page": 18,
+            "content": "Multiple studies and reports have shown most cases of acute back pain and sciatica\nare self-limited and typically improve within six (6) weeks with conservative care.13,33\n",
+            "bbox": [
+                69.4000015258789,
+                350.64801025390625,
+                517.801025390625,
+                380.9960021972656
+            ]
+        },
+        {
+            "id": "b146",
+            "page": 18,
+            "content": "Therefore, a six (6) week course of non-operative treatment is recommended prior to\nsurgical intervention.54 However, the presence of an urgent/emergent condition (e.g.,\ncauda equina syndrome, infection, epidural hematoma) would obviate the need for\nconservative treatment.\n",
+            "bbox": [
+                69.39999389648438,
+                379.447998046875,
+                518.6919555664062,
+                438.5959777832031
+            ]
+        },
+        {
+            "id": "b147",
+            "page": 18,
+            "content": "Jackson et al. (2020) noted higher rates of postoperative complications and worse\nfunctional outcomes in individuals with psychological disorders undergoing spinal\nsurgery.34 It was concluded that proper identification and treatment of these conditions\nprior to surgery may significantly improve many outcome measures in this population.\n",
+            "bbox": [
+                69.39999389648438,
+                444.24798583984375,
+                526.4440307617188,
+                503.39599609375
+            ]
+        },
+        {
+            "id": "b148",
+            "page": 18,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b149",
+            "page": 18,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 18 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b150",
+            "page": 19,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b151",
+            "page": 19,
+            "content": "References (CMM-606)\n",
+            "bbox": [
+                95.31999969482422,
+                152.4259796142578,
+                513.0800170898438,
+                205.5859832763672
+            ]
+        },
+        {
+            "id": "b152",
+            "page": 19,
+            "content": "Guideline\nPage\n",
+            "bbox": [
+                69.4000015258789,
+                223.31402587890625,
+                538.8379516601562,
+                239.26202392578125
+            ]
+        },
+        {
+            "id": "b153",
+            "page": 19,
+            "content": "References (CMM-606)................................................................................................. 20\n",
+            "bbox": [
+                69.39999389648438,
+                261.2139892578125,
+                533.9979858398438,
+                277.16204833984375
+            ]
+        },
+        {
+            "id": "b154",
+            "page": 19,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b155",
+            "page": 19,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 19 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b156",
+            "page": 20,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b157",
+            "page": 20,
+            "content": "References (CMM-606)\n",
+            "bbox": [
+                281.6719970703125,
+                83.77599334716797,
+                539.0,
+                117.03999328613281
+            ]
+        },
+        {
+            "id": "b158",
+            "page": 20,
+            "content": "CMM.SP.RF.606\n",
+            "bbox": [
+                436.61798095703125,
+                124.08601379394531,
+                538.9999389648438,
+                143.49002075195312
+            ]
+        },
+        {
+            "id": "b159",
+            "page": 20,
+            "content": "v1.0.2026\n",
+            "bbox": [
+                485.6479797363281,
+                141.18798828125,
+                538.9999389648438,
+                157.81997680664062
+            ]
+        },
+        {
+            "id": "b160",
+            "page": 20,
+            "content": "1. Ahn Y, Youn M, Heo D. Endoscopic transforaminal lumbar interbody fusion: a comprehensive review. Expert\nRev Med Devices. 2019;16(5):373-380. doi:10.1080/17434440.2019.1610388.\n2. Arts MP, Brand R, van den Akker ME, et al. Tubular diskectomy vs conventional microdiskectomy for sciatica: a\nrandomized controlled trial. JAMA. 2009;302(2):149-158. doi:10.1001/jama.2009.972.\n3. Albert R, Lange M, Brawanski A, et al. Urgent discectomy: clinical features and neurological outcome. Surgical\nNeurol Int. 2016;7:17.\n4. Bailey C, Glennie A, Rasoulinejad P, et al. Discectomy compared with standardized nonoperative care for\nchronic sciatica due to a lumbar disc herniation. JBJS. 2021;103(23):2161-2169. doi:10.2106/jbjs.21.00448.\n5. Best NM, Sasso RC. Success and safety in outpatient microlumbar discectomy. J Spinal Disord Tech.\n2006;19(5):334-337.\n6. Boonstra AM, Schiphorst Preuper HR, Balk GA, Stewart RE. Cut-off points for mild, moderate, and\nsevere pain on the visual analogue scale for pain in patients with chronic musculoskeletal pain. Pain.\n2014;155(12):2545-2550. doi:10.1016/j.pain.2014.09.014.\n7. Boonstra, AM, Stewart RE, Koke AJA, Oosterwijk RFA, Swann JL, Schreurs KMG, Sciphorst Preuper HR.\nCut-off Points for mild, moderate, and severe pain on the numeric rating scale for pain in patients with chronic\nmusculoskeletal pain: variability and influence of sex and catastrophizing. Front Psychol. 2016;(7)1466:1-9.\n8. Brouwer PA, Brand R, Elske van den Akker-van Marle M, et al. Percutaneous laser disc decompression\nversus conventional microdiscectomy in sciatica: a randomized controlled trial. Spine J. 2015:(15) 857-865.\ndoi:10.1016/j.spinee.2015.01.020.\n9. Carragee, EJ, Don AS, Hurwitz EL Cuellar JM, Carrino JA, Herzog R. 2009 ISSLS prize winner: does\ndiscography cause accelerated progression of degeneration changes in the lumbar Disc: a ten-year Matched\nCohort Study. Spine. 2009;34(21):2338-2345. doi:10.1097/BRS.0b013e3181ab5432.\n10. Carragee, J, Lincoln T, Parmar VS, Alamin T. A gold standard evaluation of the \u201cdiscogenic\npain\u201d diagnosis as determined by provocative discography. Spine. 2006;31(18):2115-2123.\ndoi:10.1097/01.brs.0000231436.30262.dd.\n11. Chen Z, Zhang L, Dong J, et al. Percutaneous transforaminal endoscopic discectomy versus microendoscopic\ndiscectomy for lumbar disc herniation: 5-year long-term results of a randomized controlled trial. Spine (Phila Pa\n1976). 2023;48(2):79-88. doi:10.1097/brs.0000000000004468.\n12. Chin BZ, Yong JH, Wang E, et al. Full-endoscopic versus microscopic spinal decompression for lumbar\nspinal stenosis: a systematic review & meta-analysis. Spine J. 2024;24(6):1022-1033. doi:10.1016/\nj.spinee.2023.12.009.\n13. Chou R, Huffman LH. Medications for acute and chronic low back pain: a review of the evidence for\nan American Pain Society/American College of Physicians clinical practice guideline. Ann Int Med.\n2007;147(7):505-514. doi:10.7326/0003-4819-147-7-200710020-00008.\n14. Chou R, Loeser JD, Owens DK, et al. Interventional therapies, surgery, and interdisciplinary rehabilitation\nfor low back pain: an evidence-based clinical practice guideline from the American Pain Society. Spine.\n2009;34(10):1066-1077. doi:10.1097/BRS.0b013e3181a1390d.\n15. Chou R, Qaseem A, Snow V, et al. Diagnosis and treatment of low back pain: a joint clinical practice guideline\nfrom the American College of Physicians and the American Pain Society. Ann Int Med. 2007;147(7):478-491.\ndoi: 10.7326/0003-4819-147-7-200710020-00006.\n16. Clark R, Weber RP, Kahwati L. Surgical management of lumbar radiculopathy: a systematic review. J Gen Intern\nMed. 2020;35(3):855\u2011864. doi:10.1007/s11606-019-05476-8.\n17. Cohen SP, Hanling S, Bicket MC, et al. Epidural steroid injections compared with gabapentin for lumbosacral\nradicular pain: multicenter randomized double blind comparative efficacy study. BMJ. 2015;350:h1748.\ndoi:10.1136/bmj.h1748.\n18. Conn A, Buenaventura RM, Datta S, Abdi S, Diwan S. Systematic review of caudal epidural injections in the\nmanagement of chronic low back pain. Pain Physician. 2009;12(1):109-135.\n",
+            "bbox": [
+                74.89899444580078,
+                163.28599548339844,
+                538.9451293945312,
+                697.5469970703125
+            ]
+        },
+        {
+            "id": "b161",
+            "page": 20,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b162",
+            "page": 20,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 20 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b163",
+            "page": 21,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b164",
+            "page": 21,
+            "content": "19. Desai A, Ball PA, Bekelis K, et al. Outcomes after incidental durotomy during first-time lumbar discectomy. J\nNeurosurg Spine. 2011;14(5):647-653. doi:10.3171/2011.1.SPINE10426.\n20. Eliyas JK, Karahalios D. Surgery for degenerative lumbar spine disease. Dis Mon. 2011;57(10):592-606.\ndoi:10.1016/j.disamonth.2011.09.001\n21. Fallah A, Massicotte EM, Fehlings MG, et al. Admission and acute complication rate for outpatient lumbar\nmicrodiscectomy. Can J Neurol Sci. 2010;37(1):49-53. doi:10.1017/s0317167100009641.\n22. Farshad M, Burgstaller JM, Held U, et al. Do preoperative corticosteroid injections increase the risk for\ninfections or wound healing problems after spine surgery? Spine. 2018;43(15):1089-1094.\n23. Gadjradj P, Harhangi B, Amelink J, et al. Percutaneous transforaminal endoscopic discectomy versus\nopen microdiscectomy for lumbar disc herniation. Spine (Phila Pa 1976). 2020;46(8):538-549. doi:10.1097/\nbrs.0000000000003843.\n24. Gadjradj PS, Rubinstein SM, Peul WC, et al. Full endoscopic versus open discectomy for sciatica: randomised\ncontrolled non-inferiority trial. BMJ. 2022;376:e065846. doi:10.1136/bmj-2021-065846.\n25. Gebara, NV, Meltzer DE. Extraspinal findings on lumbar spine MR imaging. Radiol Case. 2009;3(8):5-13.\n26. Gerbershagen HJ, Rothaug J, Kalkman CJ, Meissner W. Determination of moderate-to-severe postoperative\npain on the numeric rating scale: a cut-off point analysis applying four different methods. Br J Aneaesth.\n2011;107(4):619-626. doi:10.1093/bja/aer195.\n27. German JW, Adamo MA, Hoppenot RG, Blossom JH, Nagle HA. Perioperative results following lumbar\ndiscectomy: comparison of minimally invasive discectomy and standard microdiscectomy. Neurosurg Focus.\n2008;25(2):E20.\n28. Gibson JN, Waddell G. Surgical interventions for lumbar disc prolapse. Cochrane Database of Syst Rev.\n2007;2007(2):CD001350. doi:10.1002/14651858.CD001350.pub4.\n29. Goldberg H, Firtch W, Tyburski M, et al. Oral steroids for acute radiculopathy due to a herniated lumbar disk: a\nrandomized clinical trial. JAMA. 2015:(313)19:1915-1923. doi:10.1001/jama.2015.4468.\n30. Hahne AJ, Ford JJ, McMeeken JM. Conservative management of lumbar disc herniation with associated\nradiculopathy: a systematic review. Spine. 2010;35(11):E488-E504.\n31. Harrington JF, French P. Open versus minimally invasive lumbar microdiscectomy: comparison of operative\ntimes, length of hospital stay, narcotic use and complications. Minim Invasive Neurosurg. 2008;51(1):30-35.\n32. Heo D, Son S, Eum J, Park C. Fully endoscopic lumbar interbody fusion using a percutaneous unilateral\nbiportal endoscopic technique: technical note and preliminary clinical results. Neurosurg Focus. 2017;43(2):E8.\ndoi:10.3171/2017.5.focus17146.\n33. Hutchins TA, Peckham M, Shah LM, et al. ACR Appropriateness Criteria\u00ae: Low back pain. American College of\nRadiology (ACR). Revised 2021. Available at: https://acsearch.acr.org/docs/69483/narrative/.\n34. Jackson KL, Rumley J, Griffith M, Agochukwu U, DeVine J. Correlating psychological comorbidities and\noutcomes after spine surgery. Global Spine J. 2020;10(7):929-939. doi:10.1177/2192568219886595.\n35. Jacobs WCH, Van Tulder M, Arts M, et al. Surgery versus conservative management of sciatica due to a lumbar\nherniated disc: a systematic review. Eur Spine J. 2011;20(4):513-522. doi:10.1001/jama.2009.972.\n36. Jarvik JG, Hollingworth W, Heagerty PJ, et al. Three-year incidence of low back pain in an initially asymptomatic\ncohort: clinical and imaging risk factors. Spine (Phila Pa 1976). 2005;30:1541.\n37. Jarvik JJ, Hollingworth W, Heagerty P, et al. The longitudinal assessment of imaging and disability of the back\n(LAIDBack) study: baseline data. Spine (Phila Pa 1976). 2001;26:1158.\n38. Jensen MC, Brant-Zawadzki MN, Obuchowski N, Modic MT, Malkasian D, Ross JS. Magnetic resonance\nimaging of the lumbar spine in people without back pain. N Engl J Med. 1994;331(2):69-73. doi:10.1056/\nNEJM199407143310201.\n39. Kamson S, Lu D, Sampson P, Zhang Y. Full-endoscopic lumbar fusion outcomes in patients with\nminimal deformities: a retrospective study of data collected between 2011 and 2015. Pain Physician.\n2019;1(22;1):75-88. doi: 0.36076/ppj/2019.22.75.\n40. Kanayama M, Hashimoto T, Shigenobu K, Oha F, Togawa D. Effective prevention of surgical site infection\nusing a Centers for Disease Control and Prevention guideline-based antimicrobial prophylaxis in lumbar spine\nsurgery. J Neurosurg Spine. 2007;6(4):327-329.\n41. Kim J, Yoo H, Choi D, Park E, Jee S. Comparison of minimal invasive versus biportal endoscopic transforaminal\nlumbar interbody fusion for single-level lumbar disease. Clin Spine Surg. 2020;34(2):E64-E71. doi:10.1097/\nbsd.0000000000001024.\n",
+            "bbox": [
+                74.89898681640625,
+                86.08598327636719,
+                538.2609252929688,
+                693.1690063476562
+            ]
+        },
+        {
+            "id": "b165",
+            "page": 21,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b166",
+            "page": 21,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 21 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b167",
+            "page": 22,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b168",
+            "page": 22,
+            "content": "42. Koc Z, Ozcakir S, Sivrioglu K, Gurbet A, Kucukoglu S. Effectiveness of physical therapy and epidural steroid\ninjections in lumbar spinal stenosis. Spine. 2009;34(10):985-989.\n43. Kushchayev SV, Glushko T, Jarraya M, et al. ABCs of the degenerative spine. Insights Imaging.\n2018;9(2):253-274. doi:10.1007/s13244-017-0584-z.\n44. Lee BS, Nault R, Grabowski M, et al. Utility of repeat magnetic resonance imaging in surgical patients with\nlumbar stenosis without disc herniation. Spine J. 2019;19(2):191-198. doi:10.1016/j.spinee.2018.06.357.\n45. Lee J, Choi K, Kang S, et al. Nonsurgical treatments for patients with radicular pain from lumbosacral disc\nherniation. Spine J. 2019;19(9):1478-1489. doi:10.1016/j.spinee.2019.06.004.\n46. Lequin Ml B, Verbaan D, Jacobs, WCH, Brand R, Bouma GJ, Vandertop WP, Peul, WC for the Leiden-The\nHague Spine Intervention Prognostic Study Group. Surgery versus prolonged conservative treatment for\nsciatica: 5-year results of a randomized controlled trial. BMJ Open. 2013;3:e002534.\n47. Leyendecker J, Mahan M, Findlay MC, et al. Full-endoscopic spinal decompression or discectomy show\nbenefits regarding 30-day readmission rates when compared to other spine surgery techniques: a propensity\nscore matched analysis. Spine J. 2025;25(5):996-1005. doi:10.1016/j.spinee.2024.11.007.\n48. Lurie JD, Tosteson TD, Tosteson ANA, Zhao W, Morgan TS, Abdu WA, Herkowitz H, Weinstein JN. Surgical\nversus Non-Operative Treatment for Lumbar Disc Herniation: Eight-year results for the spine patient outcomes\nresearch trial (SPORT). Spine. 2014;39(1):3-16.\n49. McGill, C.M. Industrial back problems. J Occup Med. 1968;10:1740-1748.\n50. Munter FM, Wasserman BA, Wu HM, Yousem DM. Serial MR imaging of annular tears in lumbar intervertebral\ndisks. AJNR. 2002;23:1105.\n51. North American Spine Society (NASS) Coverage Policy Recommendations. Endsocopic Decompression. Feb\n2019. Burr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.\n52. North American Spine Society (NASS) Coverage Policy Recommendations. Laser Spine Surgery. May 2014.\nBurr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.\n53. North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Decompression:\nLaminectomy, Laminotomy & Foraminotomy. Jan 2022. Burr Ridge, IL. North American Spine Society (NASS).\nAvailable at: https://www.spine.org/coverage.\n54. North American Spine Society (NASS) Coverage Policy Recommendations. Lumbar Discectomy. Dec 2019.\nBurr Ridge, IL. North American Spine Society (NASS). Available at: https://www.spine.org/coverage.\n55. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of\nspine patient outcomes research trial (SPORT) for degenerative spondylolisthesis. Spine. 2020;45(12):820-824.\ndoi:10.1097/brs.0000000000003485.\n56. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark\nof spine patient outcomes research trial for intervertebral disc herniation. Spine. 2020;45(12):825-831.\ndoi:10.1097/brs.0000000000003400.\n57. Oster BA, Kikanloo SR, Levine NL, Lian J, Cho W. Systematic review of outcomes following 10-year mark of\nspine patient outcomes research trial (SPORT) for spinal stenosis. Spine. 2019;45(12):832-836. doi:10.1097/\nbrs.0000000000003323.\n58. Panagopoulos J, Hush J, Steffens D, Hancock MJ. Do MRI findings change over a period of up to 1 year in\npatients with low back pain and/or sciatica? Spine. 2017;42(7):504-512. doi:10.1097/brs.0000000000001790.\n59. Park SM, Park J, Jang HS, et al. Biportal endoscopic versus microscopic lumbar decompressive laminectomy\nin patients with spinal stenosis: a randomized controlled trial. Spine J. 2020;20(2):156-165. doi:10.1016/\nj.spinee.2019.09.015.\n60. Peul WC, van De Hout WB, Brand R, et al. Prolonged conservative care versus early surgery in patients\nwith sciatica caused by lumbar disc herniation: two year results of a randomised controlled trial. BMJ.\n2008;336(7657):1355-1358. doi:10.1136/bmj.a143.\n61. Peul WC, van houwelingen HC, van De Hout WB, et al. Surgery versus prolonged conservative treatment for\nsciatica. NEJM. 2007;356(22):2245-2256. doi:10.1056/NEJMoa064039.\n62. Podichetty VK, Spears J, Isaacs RE, Booher J, Biscup RS. Complications associated with minimally invasive\ndecompression for lumbar spinal stenosis. J Spinal Disord Tech. 2006;19(3):161-166.\n63. Rampersaud YR, Moro ERP, Neary MA, et al. Intraoperative adverse events and related postoperative\ncomplications in spine surgery: implications for enhancing patient safety founded on evidence-based protocols.\nSpine. 2006;31(13):1503-1510. doi:10.1097/01.brs.0000220652.39970.c2.\n",
+            "bbox": [
+                74.89898681640625,
+                86.08598327636719,
+                537.1900024414062,
+                691.1470336914062
+            ]
+        },
+        {
+            "id": "b169",
+            "page": 22,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b170",
+            "page": 22,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 22 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        },
+        {
+            "id": "b171",
+            "page": 23,
+            "content": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\n",
+            "bbox": [
+                68.4000015258789,
+                41.05900955200195,
+                543.5989990234375,
+                54.3490104675293
+            ]
+        },
+        {
+            "id": "b172",
+            "page": 23,
+            "content": "64. Ries ZG, Glassman SD, Vasilyev I, Metcalfe L, Carreon LY. Updated imaging does not affect revision rates in\nadults undergoing spine surgery for lumbar degenerative disease. J Neurosurg Spine. 2019;30(2):228-223.\ndoi:10.3171/2018.8.spine18586.\n65. Shafshak TS, Elnemr R. The visual analogue scale versus numerical rating scale in measuring pain severity\nand predicting disability in low back pain. J Clin Rheumatol. 2020;27(7):1. doi:10.1097/rhu.0000000000001320.\n66. Simpson A, Lightsey H, Xiong G, Crawford A, Minamide A, Schoenfeld A. Spinal endoscopy: evidence,\ntechniques, global trends, and future projections. Spine J. 2022;22(1):64-74. doi:10.1016/j.spinee.2021.07.004.\n67. Song Q, Zhu B, Zhao W, Liang C, Hai B, Liu X. Full-endoscopic lumbar decompression versus open\ndecompression and fusion surgery for the lumbar spinal stenosis: a 3-year follow-up study. J Pain Res. 2021;\n(14):1331-1338. doi:10.2147/jpr.s309693.\n68. Thomas JG, Hwang SW, Whitehead WE, Curry DJ, Luerssen TG, Jea A. Minimally invasive lumbar\nmicrodiscectomy in pediatric patients: a series of 6 patients. J Neurosurg. Pediatrics. 2011;7(6):616-619.\ndoi:10.3171/2011.3.PEDS10570.\n69. Tran de QH, Duong S, Finlayson RJ. Lumbar spinal stenosis: a brief review of the nonsurgical management.\nCan J Anaesth. 2010;57(7):694-703. doi:10.1007/s12630-010-9315-3.\n70. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical versus nonoperative treatment for lumbar disc herniation:\nfour-year results for the spine patient outcomes research trial (SPORT). Spine. 2008;33(25):2789-800.\ndoi:10.1097/BRS.0b013e31818ed8f4.\n71. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs nonoperative treatment for lumbar disk herniation:\nthe Spine Patient Outcomes Research Trial (SPORT): a randomized trial. JAMA. 2006;296(20):2441-2450.\ndoi:10.1001/jama.296.20.2441.\n72. Weinstein JN, Lurie JD, Tosteson TD, et al. Surgical vs Nonoperative treatment for lumbar disk herniation:\nthe spine patient outcomes research trial (SPORT) observational cohort. JAMA. 2006:296(20):2451-2459.\ndoi:10.1001/jama.296.20.2451.\n73. Wilby M, Best A, Wood E, et al. Microdiscectomy compared with transforaminal epidural steroid injection for\npersistent radicular pain caused by prolapsed intervertebral disc: the NERVES RCT. Health Technol Assess.\n2021;25(24):1-86. doi:10.3310/hta25240.\n74. Williams KD, Park AL. Lower back pain and disorders of intervertebral discs. In: Canale ST, Beaty JH, eds.\n",
+            "bbox": [
+                74.89896392822266,
+                86.08598327636719,
+                535.4171142578125,
+                404.64697265625
+            ]
+        },
+        {
+            "id": "b173",
+            "page": 23,
+            "content": "Campbell's Operative Orthopaedics. 11th ed. Philadelphia, PA. Mosby Elsevier. 2008:2159-236.\n75. Winters ME, Kluetz P, Zilberstein J. Back pain emergencies. Med Clin North Am. 2006;90(3):505-523.\n76. Yaksi A, \u00d6zg\u00f6nenel L, \u00d6zg\u00f6nenel B. The efficiency of gabapentin therapy in patients with lumbar spinal\nstenosis. Spine. 2007;32(9):939-942. doi:10.1097/01.brs.0000261029.29170.e6.\n77. Young K, Brown R, Kaufmann L. Clinical inquiries. when is discectomy indicated for lumbar disc disease? J\nFamily Pract. 2011;60(8):490.\n",
+            "bbox": [
+                74.89895629882812,
+                404.1092529296875,
+                518.4878540039062,
+                476.9709167480469
+            ]
+        },
+        {
+            "id": "b174",
+            "page": 23,
+            "content": "CMM-606: Lumbar Microdiscectomy\n",
+            "bbox": [
+                544.1799926757812,
+                377.9200134277344,
+                571.9000244140625,
+                720.0
+            ]
+        },
+        {
+            "id": "b175",
+            "page": 23,
+            "content": "\u00a92026 EviCore by EVERNORTH \nPage 23 of 23\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nwww.EviCore.com\nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.\n",
+            "bbox": [
+                38.195037841796875,
+                715.0899658203125,
+                574.3951416015625,
+                753.25
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "id": "S1",
+            "title": "CMM-606: Lumbar Microdiscectomy Table of Contents",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "child_blocks": [
+                "b15",
+                "b16",
+                "b17",
+                "b18",
+                "b19",
+                "b20",
+                "b21"
+            ]
+        },
+        {
+            "id": "S2",
+            "title": "CMM-606.1: General Guidelines",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "child_blocks": [
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26",
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40",
+                "b41"
+            ]
+        },
+        {
+            "id": "S3",
+            "title": "General Guidelines",
+            "level": 3,
+            "page": 4,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S4",
+            "title": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "child_blocks": [
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62"
+            ]
+        },
+        {
+            "id": "S5",
+            "title": "CMM-606.2: Initial Primary Lumbar Microdiscectomy (Laminotomy, Laminectomy or Hemilaminectomy)",
+            "level": 3,
+            "page": 7,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S6",
+            "title": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 2,
+            "page": 9,
+            "visible": true,
+            "child_blocks": [
+                "b63",
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72",
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81",
+                "b82",
+                "b83",
+                "b84"
+            ]
+        },
+        {
+            "id": "S7",
+            "title": "CMM-606.3: Repeat Lumbar Microdiscectomy (Laminotomy or Laminectomy) at the Same Level",
+            "level": 3,
+            "page": 10,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S8",
+            "title": "CMM-606.4: Non-Indications",
+            "level": 2,
+            "page": 12,
+            "visible": true,
+            "child_blocks": [
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90",
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97",
+                "b98"
+            ]
+        },
+        {
+            "id": "S9",
+            "title": "CMM-606.4: Non-Indications",
+            "level": 3,
+            "page": 13,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S10",
+            "title": "Codes (CMM-606)",
+            "level": 2,
+            "page": 14,
+            "visible": true,
+            "child_blocks": [
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130"
+            ]
+        },
+        {
+            "id": "S11",
+            "title": "Codes (CMM-606)",
+            "level": 3,
+            "page": 15,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S12",
+            "title": "Evidence Discussion (CMM-606)",
+            "level": 2,
+            "page": 17,
+            "visible": true,
+            "child_blocks": [
+                "b131",
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147",
+                "b148",
+                "b149"
+            ]
+        },
+        {
+            "id": "S13",
+            "title": "Evidence Discussion (CMM-606)",
+            "level": 3,
+            "page": 18,
+            "visible": false,
+            "child_blocks": []
+        },
+        {
+            "id": "S14",
+            "title": "References (CMM-606)",
+            "level": 2,
+            "page": 19,
+            "visible": true,
+            "child_blocks": [
+                "b150",
+                "b151",
+                "b152",
+                "b153",
+                "b154",
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160",
+                "b161",
+                "b162",
+                "b163",
+                "b164",
+                "b165",
+                "b166",
+                "b167",
+                "b168",
+                "b169",
+                "b170",
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "References (CMM-606)",
+            "level": 3,
+            "page": 20,
+            "visible": false,
+            "child_blocks": []
+        }
+    ],
+    "CPT_codes": [
+        [
+            "62380",
+            "Endoscopic decompression of spinal cord, nerve root(s), including\nlaminotomy, partial facetectomy, foraminotomy, discectomy and/or excision\nof herniated intervertebral disc, 1 interspace, lumbar"
+        ],
+        [
+            "63030",
+            "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; 1 interspace, lumbar"
+        ],
+        [
+            "+63035",
+            "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc; each additional interspace, cervical or lumbar (List\nseparately in addition to code for primary procedure)"
+        ],
+        [
+            "63042",
+            "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; lumbar"
+        ],
+        [
+            "+63044",
+            "Laminotomy (hemilaminectomy), with decompression of nerve root(s),\nincluding partial facetectomy, foraminotomy and/or excision of herniated\nintervertebral disc, reexploration, single interspace; each additional lumbar\ninterspace (List separately in addition to code for primary procedure)"
+        ],
+        [
+            "63056",
+            "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; lumbar\n(including transfacet, or lateral extraforaminal approach) (e.g. far lateral\nherniated intervertebral disc)"
+        ],
+        [
+            "+63057",
+            "Transpedicular approach with decompression of spinal cord, equina and/\nor nerve root(s) (e.g. herniated intervertebral disc), single segment; each\nadditional segment, thoracic or lumbar (List separately in addition to code\nfor primary procedure)"
+        ],
+        [
+            "S2350",
+            "Diskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, single interspace"
+        ],
+        [
+            "+S2351",
+            "Diskectomy, anterior, with decompression of spinal cord and/or nerve\nroot(s), including osteophytectomy; lumbar, each additional interspace (list\nseparately in addition to code for primary procedure)"
+        ]
+    ]
+}

@@ -1,0 +1,447 @@
+{
+    "Air Ambulance (Also refer to Air Ambulance Revenue Code 0545 below)": {
+        "CPT Code": "Air Ambulance (Also refer to Air Ambulance Revenue Code 0545 below)",
+        "Description": "",
+        "source": "ambulance-services-cs"
+    },
+    "A0430": {
+        "CPT Code": "A0430",
+        "Description": "Ambulance service, conventional air services, transport, one way (fixed wing)",
+        "source": "ambulance-services-cs"
+    },
+    "A0431": {
+        "CPT Code": "A0431",
+        "Description": "Ambulance service, conventional air services, transport, one way (rotary wing)",
+        "source": "ambulance-services-cs"
+    },
+    "A0435": {
+        "CPT Code": "A0435",
+        "Description": "Fixed wing air mileage, per statute mile",
+        "source": "ambulance-services-cs"
+    },
+    "A0436": {
+        "CPT Code": "A0436",
+        "Description": "Rotary wing air mileage, per statute mile",
+        "source": "ambulance-services-cs"
+    },
+    "S9960": {
+        "CPT Code": "S9960",
+        "Description": "Ambulance service, conventional air services, nonemergency transport, one way (fixed wing)",
+        "source": "ambulance-services-cs"
+    },
+    "S9961": {
+        "CPT Code": "S9961",
+        "Description": "Ambulance service, conventional air service, nonemergency transport, one way (rotary wing)",
+        "source": "ambulance-services-cs"
+    },
+    "T2007": {
+        "CPT Code": "T2007",
+        "Description": "Transportation waiting time, air ambulance and nonemergency vehicle, one-half (1/2) hour \nincrements",
+        "source": "ambulance-services-cs"
+    },
+    "Ground/Other Ambulance": {
+        "CPT Code": "Ground/Other Ambulance",
+        "Description": "",
+        "source": "ambulance-services-cs"
+    },
+    "A0140": {
+        "CPT Code": "A0140",
+        "Description": "Nonemergency transport and air travel (private or commercial) intra- or interstate",
+        "source": "ambulance-services-cs"
+    },
+    "A0225": {
+        "CPT Code": "A0225",
+        "Description": "Ambulance service, neonatal transport, base rate, emergency transport, one way",
+        "source": "ambulance-services-cs"
+    },
+    "A0380": {
+        "CPT Code": "A0380",
+        "Description": "BLS mileage (per mile)",
+        "source": "ambulance-services-cs"
+    },
+    "A0382": {
+        "CPT Code": "A0382",
+        "Description": "BLS routine disposable supplies",
+        "source": "ambulance-services-cs"
+    },
+    "A0384": {
+        "CPT Code": "A0384",
+        "Description": "BLS specialized service disposable supplies; defibrillation (used by ALS ambulances and BLS \nambulances in jurisdictions where defibrillation is permitted in BLS ambulances)",
+        "source": "ambulance-services-cs"
+    },
+    "A0390": {
+        "CPT Code": "A0390",
+        "Description": "ALS milage (per mile)",
+        "source": "ambulance-services-cs"
+    },
+    "A0392": {
+        "CPT Code": "A0392",
+        "Description": "ALS specialized service disposable supplies; defibrillation (to be used only in jurisdictions where \ndefibrillation cannot be performed in BLS ambulances)",
+        "source": "ambulance-services-cs"
+    },
+    "A0394": {
+        "CPT Code": "A0394",
+        "Description": "ALS specialized service disposable supplies; IV drug therapy",
+        "source": "ambulance-services-cs"
+    },
+    "A0396": {
+        "CPT Code": "A0396",
+        "Description": "ALS specialized service disposable supplies; esophageal intubation",
+        "source": "ambulance-services-cs"
+    },
+    "A0398": {
+        "CPT Code": "A0398",
+        "Description": "ALS routine disposable supplies",
+        "source": "ambulance-services-cs"
+    },
+    "A0420": {
+        "CPT Code": "A0420",
+        "Description": "Ambulance waiting time (ALS or BLS), one-half (1/2) hour increments",
+        "source": "ambulance-services-cs"
+    },
+    "A0422": {
+        "CPT Code": "A0422",
+        "Description": "Ambulance (ALS or BLS) oxygen and oxygen supplies, life sustaining situation",
+        "source": "ambulance-services-cs"
+    },
+    "A0424": {
+        "CPT Code": "A0424",
+        "Description": "Extra ambulance attendant, ground (ALS or BLS) or air (fixed or rotary winged); (requires medical \nreview)",
+        "source": "ambulance-services-cs"
+    },
+    "A0425": {
+        "CPT Code": "A0425",
+        "Description": "Ground mileage, per statute mile",
+        "source": "ambulance-services-cs"
+    },
+    "A0426": {
+        "CPT Code": "A0426",
+        "Description": "Ambulance service, advanced life support, nonemergency transport, level 1 (ALS 1)",
+        "source": "ambulance-services-cs"
+    },
+    "A0427": {
+        "CPT Code": "A0427",
+        "Description": "Ambulance service, advanced life support, emergency transport, level 1  \n(ALS 1 emergency)",
+        "source": "ambulance-services-cs"
+    },
+    "A0428": {
+        "CPT Code": "A0428",
+        "Description": "Ambulance service, basic life support, nonemergency transport (BLS)",
+        "source": "ambulance-services-cs"
+    },
+    "A0429": {
+        "CPT Code": "A0429",
+        "Description": "Ambulance service, basic life support, emergency transport (BLS, emergency)",
+        "source": "ambulance-services-cs"
+    },
+    "A0432": {
+        "CPT Code": "A0432",
+        "Description": "Paramedic intercept (PI), rural area, transport furnished by a volunteer ambulance company which \nis prohibited by state law from billing third-party payers",
+        "source": "ambulance-services-cs"
+    },
+    "A0433": {
+        "CPT Code": "A0433",
+        "Description": "Advanced life support, level 2 (ALS 2)",
+        "source": "ambulance-services-cs"
+    },
+    "A0434": {
+        "CPT Code": "A0434",
+        "Description": "Specialty care transport (SCT)",
+        "source": "ambulance-services-cs"
+    },
+    "A0998": {
+        "CPT Code": "A0998",
+        "Description": "Ambulance response and treatment, no transport",
+        "source": "ambulance-services-cs"
+    },
+    "S0207": {
+        "CPT Code": "S0207",
+        "Description": "Paramedic intercept, nonhospital based ALS service (nonvoluntary), nontransport",
+        "source": "ambulance-services-cs"
+    },
+    "S0208": {
+        "CPT Code": "S0208",
+        "Description": "Paramedic intercept, hospital-based ALS service (nonvoluntary), nontransport",
+        "source": "ambulance-services-cs"
+    },
+    "0342T": {
+        "CPT Code": "0342T",
+        "Description": "Therapeutic apheresis with selective HDL delipidation and plasma reinfusion",
+        "source": "apheresis-cs"
+    },
+    "36511": {
+        "CPT Code": "36511",
+        "Description": "Therapeutic apheresis; for white blood cells",
+        "source": "apheresis-cs"
+    },
+    "36512": {
+        "CPT Code": "36512",
+        "Description": "Therapeutic apheresis; for red blood cells",
+        "source": "apheresis-cs"
+    },
+    "36513": {
+        "CPT Code": "36513",
+        "Description": "Therapeutic apheresis; for platelets",
+        "source": "apheresis-cs"
+    },
+    "36514": {
+        "CPT Code": "36514",
+        "Description": "Therapeutic apheresis; for plasma pheresis",
+        "source": "apheresis-cs"
+    },
+    "36516": {
+        "CPT Code": "36516",
+        "Description": "Therapeutic apheresis; with extracorporeal immunoadsorption, selective adsorption or selective \nfiltration and plasma reinfusion",
+        "source": "apheresis-cs"
+    },
+    "36522": {
+        "CPT Code": "36522",
+        "Description": "Photopheresis, extracorporeal",
+        "source": "apheresis-cs"
+    },
+    "S2120": {
+        "CPT Code": "S2120",
+        "Description": "Low density lipoprotein (LDL) apheresis using heparin-induced extracorporeal LDL precipitation",
+        "source": "apheresis-cs"
+    },
+    "22899": {
+        "CPT Code": "22899",
+        "Description": "Unlisted procedure, spine [when used to report the Intracept procedure or cooled radiofrequency \nablation]",
+        "source": "ablative-treatment-spinal-pain-cs"
+    },
+    "27299": {
+        "CPT Code": "27299",
+        "Description": "Unlisted procedure, pelvis or hip joint",
+        "source": "ablative-treatment-spinal-pain-cs"
+    },
+    "64625": {
+        "CPT Code": "64625",
+        "Description": "Radiofrequency ablation, nerves innervating the sacroiliac joint, with image guidance (i.e., \nfluoroscopy or computed tomography)",
+        "source": "ablative-treatment-spinal-pain-cs"
+    },
+    "64628": {
+        "CPT Code": "64628",
+        "Description": "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; first 2 \nvertebral bodies, lumbar or sacral",
+        "source": "ablative-treatment-spinal-pain-cs"
+    },
+    "64629": {
+        "CPT Code": "64629",
+        "Description": "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; each \nadditional vertebral body, lumbar or sacral (List separately in addition to code for primary procedure)",
+        "source": "ablative-treatment-spinal-pain-cs"
+    },
+    "64999": {
+        "CPT Code": "64999",
+        "Description": "Unlisted procedure, nervous system",
+        "source": "bariatric-surgery-cs"
+    },
+    "Uterine Fibroids": {
+        "CPT Code": "Uterine Fibroids",
+        "Description": "",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "0071T": {
+        "CPT Code": "0071T",
+        "Description": "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume less than 200 cc of tissue",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "0072T": {
+        "CPT Code": "0072T",
+        "Description": "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume greater or equal to 200 cc of tissue",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "37243": {
+        "CPT Code": "37243",
+        "Description": "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, \nintraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for \ntumors, organ ischemia, or infarction",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "58563": {
+        "CPT Code": "58563",
+        "Description": "Hysteroscopy, surgical; with endometrial ablation (e.g., endometrial resection, electrosurgical \nablation, thermoablation)",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "Levonorgestrel-Releasing Intrauterine Device": {
+        "CPT Code": "Levonorgestrel-Releasing Intrauterine Device",
+        "Description": "",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "J7296": {
+        "CPT Code": "J7296",
+        "Description": "Levonorgestrel-releasing intrauterine contraceptive system, (Kyleena), 19.5 mg",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "J7297": {
+        "CPT Code": "J7297",
+        "Description": "Levonorgestrel-releasing intrauterine contraceptive system (Liletta), 52 mg",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "J7298": {
+        "CPT Code": "J7298",
+        "Description": "Levonorgestrel-releasing intrauterine contraceptive system (Mirena), 52 mg",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "J7301": {
+        "CPT Code": "J7301",
+        "Description": "Levonorgestrel-releasing intrauterine contraceptive system (Skyla), 13.5 mg",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "J7306": {
+        "CPT Code": "J7306",
+        "Description": "Levonorgestrel (contraceptive) implant system, including implants and supplies",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "S4981": {
+        "CPT Code": "S4981",
+        "Description": "Insertion of levonorgestrel-releasing intrauterine system",
+        "source": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "0813T": {
+        "CPT Code": "0813T",
+        "Description": "Esophagogastroduodenoscopy, flexible, transoral, with volume adjustment of intragastric bariatric \nballoon",
+        "source": "bariatric-surgery-cs"
+    },
+    "43290": {
+        "CPT Code": "43290",
+        "Description": "Esophagogastroduodenoscopy, flexible, transoral; with deployment of intragastric bariatric balloon",
+        "source": "bariatric-surgery-cs"
+    },
+    "43291": {
+        "CPT Code": "43291",
+        "Description": "Esophagogastroduodenoscopy, flexible, transoral; with removal of intragastric bariatric balloon(s)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43644": {
+        "CPT Code": "43644",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and Roux-en-Y \ngastroenterostomy (roux limb 150 cm or less)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43645": {
+        "CPT Code": "43645",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and small intestine \nreconstruction to limit absorption",
+        "source": "bariatric-surgery-cs"
+    },
+    "43647": {
+        "CPT Code": "43647",
+        "Description": "Laparoscopy, surgical; implantation or replacement of gastric neurostimulator electrodes, antrum",
+        "source": "bariatric-surgery-cs"
+    },
+    "43648": {
+        "CPT Code": "43648",
+        "Description": "Laparoscopy, surgical; revision or removal of gastric neurostimulator electrodes, antrum",
+        "source": "bariatric-surgery-cs"
+    },
+    "43659": {
+        "CPT Code": "43659",
+        "Description": "Unlisted laparoscopy procedure, stomach",
+        "source": "bariatric-surgery-cs"
+    },
+    "43770": {
+        "CPT Code": "43770",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; placement of adjustable gastric restrictive \ndevice (e.g., gastric band and subcutaneous port components)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43771": {
+        "CPT Code": "43771",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; revision of adjustable gastric restrictive device \ncomponent only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43772": {
+        "CPT Code": "43772",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device \ncomponent only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43773": {
+        "CPT Code": "43773",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; removal and replacement of adjustable gastric \nrestrictive device component only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43774": {
+        "CPT Code": "43774",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device \nand subcutaneous port components",
+        "source": "bariatric-surgery-cs"
+    },
+    "43775": {
+        "CPT Code": "43775",
+        "Description": "Laparoscopy, surgical, gastric restrictive procedure; longitudinal gastrectomy (i.e., sleeve \ngastrectomy)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43843": {
+        "CPT Code": "43843",
+        "Description": "Gastric restrictive procedure, without gastric bypass, for morbid obesity; other than vertical-banded \ngastroplasty",
+        "source": "bariatric-surgery-cs"
+    },
+    "43845": {
+        "CPT Code": "43845",
+        "Description": "Gastric restrictive procedure with partial gastrectomy, pylorus-preserving duodenoileostomy and \nileoileostomy (50 to 100 cm common channel) to limit absorption (biliopancreatic diversion with \nduodenal switch)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43846": {
+        "CPT Code": "43846",
+        "Description": "Gastric restrictive procedure, with gastric bypass for morbid obesity; with short limb (150 cm or less) \nRoux-en-Y gastroenterostomy",
+        "source": "bariatric-surgery-cs"
+    },
+    "43847": {
+        "CPT Code": "43847",
+        "Description": "Gastric restrictive procedure, with gastric bypass for morbid obesity; with small intestine \nreconstruction to limit absorption",
+        "source": "bariatric-surgery-cs"
+    },
+    "43848": {
+        "CPT Code": "43848",
+        "Description": "Revision, open, of gastric restrictive procedure for morbid obesity, other than adjustable gastric \nrestrictive device (separate procedure)",
+        "source": "bariatric-surgery-cs"
+    },
+    "43860": {
+        "CPT Code": "43860",
+        "Description": "Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without \npartial gastrectomy or intestine resection; without vagotomy",
+        "source": "bariatric-surgery-cs"
+    },
+    "43865": {
+        "CPT Code": "43865",
+        "Description": "Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without \npartial gastrectomy or intestine resection; with vagotomy",
+        "source": "bariatric-surgery-cs"
+    },
+    "43881": {
+        "CPT Code": "43881",
+        "Description": "Implantation or replacement of gastric neurostimulator electrodes, antrum, open",
+        "source": "bariatric-surgery-cs"
+    },
+    "43882": {
+        "CPT Code": "43882",
+        "Description": "Revision or removal of gastric neurostimulator electrodes, antrum, open",
+        "source": "bariatric-surgery-cs"
+    },
+    "43886": {
+        "CPT Code": "43886",
+        "Description": "Gastric restrictive procedure, open; revision of subcutaneous port component only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43887": {
+        "CPT Code": "43887",
+        "Description": "Gastric restrictive procedure, open; removal of subcutaneous port component only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43888": {
+        "CPT Code": "43888",
+        "Description": "Gastric restrictive procedure, open; removal and replacement of subcutaneous port component only",
+        "source": "bariatric-surgery-cs"
+    },
+    "43889": {
+        "CPT Code": "43889",
+        "Description": "Gastric restrictive procedure, transoral, endoscopic sleeve gastroplasty (ESG), including argon \nplasma coagulation, when performed",
+        "source": "bariatric-surgery-cs"
+    },
+    "43999": {
+        "CPT Code": "43999",
+        "Description": "Unlisted procedure, stomach",
+        "source": "bariatric-surgery-cs"
+    },
+    "64590": {
+        "CPT Code": "64590",
+        "Description": "Insertion or replacement of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, \nrequiring pocket creation and connection between electrode array and pulse generator or receiver",
+        "source": "bariatric-surgery-cs"
+    },
+    "64595": {
+        "CPT Code": "64595",
+        "Description": "Revision or removal of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, \nwith detachable connection to electrode array",
+        "source": "bariatric-surgery-cs"
+    }
+}

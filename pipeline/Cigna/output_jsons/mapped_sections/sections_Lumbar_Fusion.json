@@ -1,0 +1,1240 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Lumbar_Fusion.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL"
+            ],
+            "path": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL"
+        },
+        {
+            "id": "S1",
+            "title": "CMM-609: Lumbar Fusion (Arthrodesis)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis)"
+        },
+        {
+            "id": "S2",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S2"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "Effective Date: August 04, 2026"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > Effective Date: August 04, 2026"
+        },
+        {
+            "id": "S3",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b3"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S3"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "Instructions for use"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > Instructions for use"
+        },
+        {
+            "id": "S4",
+            "title": "Table of Contents",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S4"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "Table of Contents"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > Table of Contents"
+        },
+        {
+            "id": "S5",
+            "title": "CMM-609.1: General Guidelines",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines"
+        },
+        {
+            "id": "S6",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S6"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "Guideline Page"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > Guideline Page"
+        },
+        {
+            "id": "S7",
+            "title": "CMM-609.1: General Guidelines..................................................................................... 4",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S7"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "CMM-609.1: General Guidelines..................................................................................... 4"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > CMM-609.1: General Guidelines..................................................................................... 4"
+        },
+        {
+            "id": "S8",
+            "title": "CMM-609.1: General Guidelines",
+            "level": 3,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S8"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "CMM-609.1: General Guidelines"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > CMM-609.1: General Guidelines"
+        },
+        {
+            "id": "S9",
+            "title": "Application of Guideline",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b11"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S8",
+                "S9"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "CMM-609.1: General Guidelines",
+                "Application of Guideline"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > CMM-609.1: General Guidelines > Application of Guideline"
+        },
+        {
+            "id": "S10",
+            "title": "Urgent/Emergent Indications/Conditions",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S8",
+                "S10"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "CMM-609.1: General Guidelines",
+                "Urgent/Emergent Indications/Conditions"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > CMM-609.1: General Guidelines > Urgent/Emergent Indications/Conditions"
+        },
+        {
+            "id": "S11",
+            "title": "Health Equity Considerations",
+            "level": 6,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S5",
+                "S8",
+                "S11"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.1: General Guidelines",
+                "CMM-609.1: General Guidelines",
+                "Health Equity Considerations"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.1: General Guidelines > CMM-609.1: General Guidelines > Health Equity Considerations"
+        },
+        {
+            "id": "S12",
+            "title": "CMM-609.2: Osteotomy",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b30"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S12"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.2: Osteotomy"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.2: Osteotomy"
+        },
+        {
+            "id": "S13",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b31"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S12",
+                "S13"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.2: Osteotomy",
+                "Guideline Page"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.2: Osteotomy > Guideline Page"
+        },
+        {
+            "id": "S14",
+            "title": "Posterior Column Osteotomy (PCO)",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b33"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S12",
+                "S14"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.2: Osteotomy",
+                "Posterior Column Osteotomy (PCO)"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.2: Osteotomy > Posterior Column Osteotomy (PCO)"
+        },
+        {
+            "id": "S15",
+            "title": "Three-Column Osteotomy",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b42"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S12",
+                "S15"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.2: Osteotomy",
+                "Three-Column Osteotomy"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.2: Osteotomy > Three-Column Osteotomy"
+        },
+        {
+            "id": "S16",
+            "title": "CMM-609.2: Osteotomy",
+            "level": 3,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b48"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1",
+                "S12",
+                "S16"
+            ],
+            "path_list": [
+                "CMM-609: Lumbar Fusion (Arthrodesis)",
+                "CMM-609.2: Osteotomy",
+                "CMM-609.2: Osteotomy"
+            ],
+            "path": "CMM-609: Lumbar Fusion (Arthrodesis) > CMM-609.2: Osteotomy > CMM-609.2: Osteotomy"
+        },
+        {
+            "id": "S17",
+            "title": "CMM-609.3: Pediatric Spinal Deformity",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b53"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17"
+            ],
+            "path_list": [
+                "CMM-609.3: Pediatric Spinal Deformity"
+            ],
+            "path": "CMM-609.3: Pediatric Spinal Deformity"
+        },
+        {
+            "id": "S18",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b54"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S18"
+            ],
+            "path_list": [
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "Guideline Page"
+            ],
+            "path": "CMM-609.3: Pediatric Spinal Deformity > Guideline Page"
+        },
+        {
+            "id": "S19",
+            "title": "CMM-609.3: Pediatric Spinal Deformity",
+            "level": 2,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b56"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S19"
+            ],
+            "path_list": [
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "CMM-609.3: Pediatric Spinal Deformity"
+            ],
+            "path": "CMM-609.3: Pediatric Spinal Deformity > CMM-609.3: Pediatric Spinal Deformity"
+        },
+        {
+            "id": "S20",
+            "title": "Pediatric Lumbar Fusion",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b58"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S19",
+                "S20"
+            ],
+            "path_list": [
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "Pediatric Lumbar Fusion"
+            ],
+            "path": "CMM-609.3: Pediatric Spinal Deformity > CMM-609.3: Pediatric Spinal Deformity > Pediatric Lumbar Fusion"
+        },
+        {
+            "id": "S21",
+            "title": "Pediatric Osteotomy",
+            "level": 6,
+            "parent_id": "S19",
+            "source_blocks": [
+                "b65"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17",
+                "S19",
+                "S21"
+            ],
+            "path_list": [
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "CMM-609.3: Pediatric Spinal Deformity",
+                "Pediatric Osteotomy"
+            ],
+            "path": "CMM-609.3: Pediatric Spinal Deformity > CMM-609.3: Pediatric Spinal Deformity > Pediatric Osteotomy"
+        },
+        {
+            "id": "S22",
+            "title": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b69"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)"
+        },
+        {
+            "id": "S23",
+            "title": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+            "level": 2,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)"
+        },
+        {
+            "id": "S24",
+            "title": "Actual Instability",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b83"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S24"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Actual Instability"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Actual Instability"
+        },
+        {
+            "id": "S25",
+            "title": "Anticipated Iatrogenic Instability",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b104"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S25"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Anticipated Iatrogenic Instability"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Anticipated Iatrogenic Instability"
+        },
+        {
+            "id": "S26",
+            "title": "Adult Symptomatic Degenerative Spinal Deformity",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b114"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S26"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Adult Symptomatic Degenerative Spinal Deformity"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Adult Symptomatic Degenerative Spinal Deformity"
+        },
+        {
+            "id": "S27",
+            "title": "Initial Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b130"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S27"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Initial Disc Herniation"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Initial Disc Herniation"
+        },
+        {
+            "id": "S28",
+            "title": "Recurrent Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b141"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S28"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Recurrent Disc Herniation"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Recurrent Disc Herniation"
+        },
+        {
+            "id": "S29",
+            "title": "Second or Greater Recurrent Disc Herniation",
+            "level": 6,
+            "parent_id": "S23",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23",
+                "S29"
+            ],
+            "path_list": [
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct)",
+                "Second or Greater Recurrent Disc Herniation"
+            ],
+            "path": "CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > CMM-609.4: Lumbar Fusion (Arthrodesis) with Decompression (Indirect or Direct) > Second or Greater Recurrent Disc Herniation"
+        },
+        {
+            "id": "S30",
+            "title": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b157"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression"
+        },
+        {
+            "id": "S31",
+            "title": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+            "level": 2,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b166"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression"
+        },
+        {
+            "id": "S32",
+            "title": "Degenerative Spondylolisthesis without Spondylolysis",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31",
+                "S32"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "Degenerative Spondylolisthesis without Spondylolysis"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > Degenerative Spondylolisthesis without Spondylolysis"
+        },
+        {
+            "id": "S33",
+            "title": "Spondylolisthesis with Spondylolysis (e.g., Isthmic Spondylolisthesis)",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b182"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31",
+                "S33"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "Spondylolisthesis with Spondylolysis (e.g., Isthmic Spondylolisthesis)"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > Spondylolisthesis with Spondylolysis (e.g., Isthmic Spondylolisthesis)"
+        },
+        {
+            "id": "S34",
+            "title": "Discogenic Lower Back Pain/Degenerative Disc Disease",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31",
+                "S34"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "Discogenic Lower Back Pain/Degenerative Disc Disease"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > Discogenic Lower Back Pain/Degenerative Disc Disease"
+        },
+        {
+            "id": "S35",
+            "title": "Adult Symptomatic Degenerative Spinal Deformity",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b215"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S30",
+                "S31",
+                "S35"
+            ],
+            "path_list": [
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression",
+                "Adult Symptomatic Degenerative Spinal Deformity"
+            ],
+            "path": "CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > CMM-609.5: Lumbar Fusion (Arthrodesis) without Decompression > Adult Symptomatic Degenerative Spinal Deformity"
+        },
+        {
+            "id": "S36",
+            "title": "CMM-609.6: Adjacent Segment Disease",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b236"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease"
+        },
+        {
+            "id": "S37",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b237"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S37"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "Guideline Page"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > Guideline Page"
+        },
+        {
+            "id": "S38",
+            "title": "CMM-609.6: Adjacent Segment Disease",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b239"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S38"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "CMM-609.6: Adjacent Segment Disease"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > CMM-609.6: Adjacent Segment Disease"
+        },
+        {
+            "id": "S39",
+            "title": "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+            "level": 2,
+            "parent_id": "S36",
+            "source_blocks": [
+                "b248"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S39"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery"
+        },
+        {
+            "id": "S40",
+            "title": "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+            "level": 3,
+            "parent_id": "S39",
+            "source_blocks": [
+                "b253"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S39",
+                "S40"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery"
+        },
+        {
+            "id": "S41",
+            "title": "Failed Lumbar Disc Arthroplasty Implant",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b257"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S39",
+                "S40",
+                "S41"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+                "Failed Lumbar Disc Arthroplasty Implant"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery > Failed Lumbar Disc Arthroplasty Implant"
+        },
+        {
+            "id": "S42",
+            "title": "Evidence of Neural Structure Compression",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b259"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S36",
+                "S39",
+                "S40",
+                "S42"
+            ],
+            "path_list": [
+                "CMM-609.6: Adjacent Segment Disease",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+                "CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery",
+                "Evidence of Neural Structure Compression"
+            ],
+            "path": "CMM-609.6: Adjacent Segment Disease > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery > CMM-609.7: Lumbar Fusion (with or without Decompression) Following Failed Lumbar Disc Arthroplasty Surgery > Evidence of Neural Structure Compression"
+        },
+        {
+            "id": "S43",
+            "title": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b267"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level"
+        },
+        {
+            "id": "S44",
+            "title": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b277"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S44"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level"
+        },
+        {
+            "id": "S45",
+            "title": "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft",
+            "level": 6,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b281"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S44",
+                "S45"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Malposition or Failure of Implant/Instrumentation or Structural Bone Graft"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Malposition or Failure of Implant/Instrumentation or Structural Bone Graft"
+        },
+        {
+            "id": "S46",
+            "title": "Symptomatic Pseudoarthrosis",
+            "level": 6,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b283"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S44",
+                "S46"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Symptomatic Pseudoarthrosis"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Symptomatic Pseudoarthrosis"
+        },
+        {
+            "id": "S47",
+            "title": "CMM-609.9: Non-Indications",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b301"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S47"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.9: Non-Indications"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.9: Non-Indications"
+        },
+        {
+            "id": "S48",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b302"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S47",
+                "S48"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.9: Non-Indications",
+                "Guideline Page"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.9: Non-Indications > Guideline Page"
+        },
+        {
+            "id": "S49",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b308"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S47",
+                "S49"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.9: Non-Indications",
+                "Not Medically Necessary"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.9: Non-Indications > Not Medically Necessary"
+        },
+        {
+            "id": "S50",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b311"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S47",
+                "S50"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.9: Non-Indications",
+                "Experimental, Investigational, or Unproven (EIU)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.9: Non-Indications > Experimental, Investigational, or Unproven (EIU)"
+        },
+        {
+            "id": "S51",
+            "title": "CMM-609.9: Non-Indications",
+            "level": 3,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b325"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S47",
+                "S51"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "CMM-609.9: Non-Indications",
+                "CMM-609.9: Non-Indications"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > CMM-609.9: Non-Indications > CMM-609.9: Non-Indications"
+        },
+        {
+            "id": "S52",
+            "title": "Codes (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b330"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S52"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Codes (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Codes (CMM-609)"
+        },
+        {
+            "id": "S53",
+            "title": "Codes (CMM-609)",
+            "level": 3,
+            "parent_id": "S52",
+            "source_blocks": [
+                "b340"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S52",
+                "S53"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Codes (CMM-609)",
+                "Codes (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Codes (CMM-609) > Codes (CMM-609)"
+        },
+        {
+            "id": "S54",
+            "title": "Evidence Discussion (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b349"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S54"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Evidence Discussion (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Evidence Discussion (CMM-609)"
+        },
+        {
+            "id": "S55",
+            "title": "Evidence Discussion (CMM-609)",
+            "level": 3,
+            "parent_id": "S54",
+            "source_blocks": [
+                "b352"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S54",
+                "S55"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Evidence Discussion (CMM-609)",
+                "Evidence Discussion (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Evidence Discussion (CMM-609) > Evidence Discussion (CMM-609)"
+        },
+        {
+            "id": "S56",
+            "title": "Lumbar Fusion (Arthrodesis)",
+            "level": 6,
+            "parent_id": "S55",
+            "source_blocks": [
+                "b354"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S54",
+                "S55",
+                "S56"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "Evidence Discussion (CMM-609)",
+                "Evidence Discussion (CMM-609)",
+                "Lumbar Fusion (Arthrodesis)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > Evidence Discussion (CMM-609) > Evidence Discussion (CMM-609) > Lumbar Fusion (Arthrodesis)"
+        },
+        {
+            "id": "S57",
+            "title": "References (CMM-609)",
+            "level": 2,
+            "parent_id": "S43",
+            "source_blocks": [
+                "b361"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S57"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "References (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > References (CMM-609)"
+        },
+        {
+            "id": "S58",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b362"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S57",
+                "S58"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "References (CMM-609)",
+                "Guideline Page"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > References (CMM-609) > Guideline Page"
+        },
+        {
+            "id": "S59",
+            "title": "References (CMM-609)................................................................................................. 40",
+            "level": 6,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b363"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S57",
+                "S59"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "References (CMM-609)",
+                "References (CMM-609)................................................................................................. 40"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > References (CMM-609) > References (CMM-609)................................................................................................. 40"
+        },
+        {
+            "id": "S60",
+            "title": "References (CMM-609)",
+            "level": 3,
+            "parent_id": "S57",
+            "source_blocks": [
+                "b371"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S43",
+                "S57",
+                "S60"
+            ],
+            "path_list": [
+                "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level",
+                "References (CMM-609)",
+                "References (CMM-609)"
+            ],
+            "path": "CMM-609.8: Repeat Lumbar Fusion (Arthrodesis) at the Same Level > References (CMM-609) > References (CMM-609)"
+        }
+    ]
+}

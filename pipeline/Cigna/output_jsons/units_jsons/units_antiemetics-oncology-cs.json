@@ -1,0 +1,620 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "antiemetics-oncology-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "UnitedHealthcare \u00ae  Community Plan"
+            ],
+            "path": "UnitedHealthcare \u00ae  Community Plan",
+            "child_blocks": [
+                "b1"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S1",
+            "title": "Antiemetics for Oncology",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Antiemetics for Oncology"
+            ],
+            "path": "Antiemetics for Oncology",
+            "child_blocks": [
+                "b3",
+                "b4",
+                "b5",
+                "b6"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S2",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application",
+            "child_blocks": [
+                "b8"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S3",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale",
+            "child_blocks": [
+                "b10",
+                "b11",
+                "b12",
+                "b13",
+                "b14",
+                "b15",
+                "b16",
+                "b17",
+                "b18",
+                "b19",
+                "b20",
+                "b21"
+            ],
+            "child_sections": [
+                "S4",
+                "S5",
+                "S6"
+            ]
+        },
+        {
+            "id": "S4",
+            "title": "Commercial Policy",
+            "level": 4,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b22"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Commercial Policy"
+            ],
+            "path": "Coverage Rationale > Commercial Policy",
+            "child_blocks": [
+                "b23",
+                "b24",
+                "b25"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S5",
+            "title": "Preferred Product Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Preferred Product Criteria"
+            ],
+            "path": "Coverage Rationale > Preferred Product Criteria",
+            "child_blocks": [
+                "b27",
+                "b28",
+                "b29",
+                "b30",
+                "b31",
+                "b32",
+                "b33",
+                "b34"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S6",
+            "title": "Diagnosis-Specific Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b35"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S6"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Diagnosis-Specific Criteria"
+            ],
+            "path": "Coverage Rationale > Diagnosis-Specific Criteria",
+            "child_blocks": [
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40",
+                "b41",
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50",
+                "b51",
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57",
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63",
+                "b64",
+                "b65",
+                "b66",
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72",
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S7",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b82"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions",
+            "child_blocks": [
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S8",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b89"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S8"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes",
+            "child_blocks": [
+                "b90"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S9",
+            "title": "Background",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b91"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Background"
+            ],
+            "path": "Background",
+            "child_blocks": [
+                "b92"
+            ],
+            "child_sections": [
+                "S10",
+                "S11",
+                "S12"
+            ]
+        },
+        {
+            "id": "S10",
+            "title": "Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Background",
+                "Neurokinin 1 Receptor Antagonist (NK1 RA)"
+            ],
+            "path": "Background > Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "child_blocks": [
+                "b94"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S11",
+            "title": "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b95"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11"
+            ],
+            "path_list": [
+                "Background",
+                "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)"
+            ],
+            "path": "Background > 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "child_blocks": [
+                "b96"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S12",
+            "title": "NK1 RA and 5HT3 RA Combination",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S12"
+            ],
+            "path_list": [
+                "Background",
+                "NK1 RA and 5HT3 RA Combination"
+            ],
+            "path": "Background > NK1 RA and 5HT3 RA Combination",
+            "child_blocks": [
+                "b98"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S13",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b99"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence",
+            "child_blocks": [],
+            "child_sections": [
+                "S14",
+                "S15"
+            ]
+        },
+        {
+            "id": "S14",
+            "title": "National Comprehensive Cancer Network",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b100"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "National Comprehensive Cancer Network"
+            ],
+            "path": "Clinical Evidence > National Comprehensive Cancer Network",
+            "child_blocks": [
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131",
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136",
+                "b137",
+                "b138",
+                "b139",
+                "b140",
+                "b141",
+                "b142",
+                "b143",
+                "b144",
+                "b145",
+                "b146",
+                "b147"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S15",
+            "title": "American Society of Clinical Oncology (ASCO) 28",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b148"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "American Society of Clinical Oncology (ASCO) 28"
+            ],
+            "path": "Clinical Evidence > American Society of Clinical Oncology (ASCO) 28",
+            "child_blocks": [
+                "b149",
+                "b150",
+                "b151",
+                "b152",
+                "b153"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S16",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S16"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)",
+            "child_blocks": [
+                "b155",
+                "b156",
+                "b157",
+                "b158",
+                "b159",
+                "b160",
+                "b161",
+                "b162",
+                "b163",
+                "b164",
+                "b165",
+                "b166",
+                "b167",
+                "b168",
+                "b169"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S17",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References",
+            "child_blocks": [
+                "b171",
+                "b172",
+                "b173",
+                "b174",
+                "b175",
+                "b176",
+                "b177",
+                "b178",
+                "b179",
+                "b180",
+                "b181",
+                "b182",
+                "b183",
+                "b184",
+                "b185",
+                "b186",
+                "b187",
+                "b188",
+                "b189",
+                "b190",
+                "b191",
+                "b192",
+                "b193",
+                "b194",
+                "b195",
+                "b196",
+                "b197"
+            ],
+            "child_sections": []
+        },
+        {
+            "id": "S18",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information",
+            "child_blocks": [],
+            "child_sections": [
+                "S19"
+            ]
+        },
+        {
+            "id": "S19",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18",
+                "S19"
+            ],
+            "path_list": [
+                "Policy History/Revision Information",
+                "Instructions for Use"
+            ],
+            "path": "Policy History/Revision Information > Instructions for Use",
+            "child_blocks": [
+                "b200",
+                "b201"
+            ],
+            "child_sections": []
+        }
+    ]
+}

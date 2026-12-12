@@ -1,0 +1,463 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "ablative-treatment-spinal-pain-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Ablative Treatment for Spinal Pain",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "Ablative Treatment for Spinal Pain"
+            ],
+            "path": "Ablative Treatment for Spinal Pain"
+        },
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application"
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale"
+        },
+        {
+            "id": "S3",
+            "title": "\uf0dc Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "\uf0dc Instructions for Use"
+            ],
+            "path": "\uf0dc Instructions for Use"
+        },
+        {
+            "id": "S4",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b17"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S4"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions"
+        },
+        {
+            "id": "S5",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b20"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S5"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes"
+        },
+        {
+            "id": "S6",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S6"
+            ],
+            "path_list": [
+                "Description of Services"
+            ],
+            "path": "Description of Services"
+        },
+        {
+            "id": "S7",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b30"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence"
+        },
+        {
+            "id": "S8",
+            "title": "Pulsed Radiofrequency Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b31"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S8"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Pulsed Radiofrequency Ablation"
+            ],
+            "path": "Clinical Evidence > Pulsed Radiofrequency Ablation"
+        },
+        {
+            "id": "S9",
+            "title": "Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy",
+            "level": 3,
+            "parent_id": "S8",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S8",
+                "S9"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Pulsed Radiofrequency Ablation",
+                "Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy"
+            ],
+            "path": "Clinical Evidence > Pulsed Radiofrequency Ablation > Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy"
+        },
+        {
+            "id": "S10",
+            "title": "Cryoablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b45"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S10"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Cryoablation"
+            ],
+            "path": "Clinical Evidence > Cryoablation"
+        },
+        {
+            "id": "S11",
+            "title": "Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b50"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S11"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints"
+            ],
+            "path": "Clinical Evidence > Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints"
+        },
+        {
+            "id": "S12",
+            "title": "Chemical Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b58"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S12"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Chemical Ablation"
+            ],
+            "path": "Clinical Evidence > Chemical Ablation"
+        },
+        {
+            "id": "S13",
+            "title": "Laser Ablation",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b61"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S13"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Laser Ablation"
+            ],
+            "path": "Clinical Evidence > Laser Ablation"
+        },
+        {
+            "id": "S14",
+            "title": "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+            "level": 2,
+            "parent_id": "S7",
+            "source_blocks": [
+                "b64"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve"
+        },
+        {
+            "id": "S15",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b79"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+                "Clinical Practice Guidelines"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve > Clinical Practice Guidelines"
+        },
+        {
+            "id": "S16",
+            "title": "American Society of Interventional Pain Physicians (ASIPP)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b80"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14",
+                "S15",
+                "S16"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+                "Clinical Practice Guidelines",
+                "American Society of Interventional Pain Physicians (ASIPP)"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve > Clinical Practice Guidelines > American Society of Interventional Pain Physicians (ASIPP)"
+        },
+        {
+            "id": "S17",
+            "title": "American Society of Regional Anesthesia (ASRA) Pain Medicine",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b88"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14",
+                "S15",
+                "S17"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+                "Clinical Practice Guidelines",
+                "American Society of Regional Anesthesia (ASRA) Pain Medicine"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve > Clinical Practice Guidelines > American Society of Regional Anesthesia (ASRA) Pain Medicine"
+        },
+        {
+            "id": "S18",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14",
+                "S15",
+                "S18"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+                "Clinical Practice Guidelines",
+                "National Institute for Health and Care Excellence (NICE)"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve > Clinical Practice Guidelines > National Institute for Health and Care Excellence (NICE)"
+        },
+        {
+            "id": "S19",
+            "title": "North American Spine Society (NASS)",
+            "level": 4,
+            "parent_id": "S15",
+            "source_blocks": [
+                "b101"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7",
+                "S14",
+                "S15",
+                "S19"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+                "Clinical Practice Guidelines",
+                "North American Spine Society (NASS)"
+            ],
+            "path": "Clinical Evidence > Intraosseous Radiofrequency Ablation of the Basivertebral Nerve > Clinical Practice Guidelines > North American Spine Society (NASS)"
+        },
+        {
+            "id": "S20",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b106"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S20"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)"
+        },
+        {
+            "id": "S21",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b112"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S21"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References"
+        },
+        {
+            "id": "S22",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b163"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information"
+        },
+        {
+            "id": "S23",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b164"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S22",
+                "S23"
+            ],
+            "path_list": [
+                "Policy History/Revision Information",
+                "Instructions for Use"
+            ],
+            "path": "Policy History/Revision Information > Instructions for Use"
+        }
+    ]
+}

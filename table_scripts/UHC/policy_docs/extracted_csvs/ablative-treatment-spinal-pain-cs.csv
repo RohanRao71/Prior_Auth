@@ -1,0 +1,49 @@
+page,table,row,column_0,column_1
+1,1,0,Related Community Plan Policies,
+1,1,1,"Discogenic Pain Treatment 
+• 
+Epidural Steroid Injections for Spinal Pain 
+• 
+Facet Joint and Medial Branch Block Injections for 
+• 
+Spinal Pain 
+Occipital Nerve Injections and Ablation (Including 
+• 
+Occipital Neuralgia and Headache)",
+1,1,2,,
+1,1,3,"C
+ommercial Policy",
+1,1,4,"Ablative Treatment for Spinal Pain 
+•",
+1,2,0,State,Policy/Guideline
+1,2,1,Idaho,Ablative Treatment for Spinal Pain (for Idaho Only)
+1,2,2,Indiana,None
+1,2,3,Kansas,Ablative Treatment for Spinal Pain (for Kansas Only)
+1,2,4,Kentucky,Ablative Treatment for Spinal Pain (for Kentucky Only)
+1,2,5,Nebraska,Ablative Treatment for Spinal Pain (for Nebraska Only)
+1,2,6,New Jersey,Ablative Treatment for Spinal Pain (for New Jersey Only)
+1,2,7,New Mexico,Ablative Treatment for Spinal Pain (for New Mexico Only)
+1,2,8,North Carolina,Ablative Treatment for Spinal Pain (for North Carolina Only)
+1,2,9,Ohio,Ablative Treatment for Spinal Pain (for Ohio Only)
+1,2,10,Pennsylvania,Ablative Treatment for Spinal Pain (for Pennsylvania Only)
+1,2,11,Tennessee,Ablative Treatment for Spinal Pain (for Tennessee Only)
+2,3,0,CPT Code,Description
+2,3,1,22899,"Unlisted procedure, spine [when used to report the Intracept procedure or cooled radiofrequency 
+ablation]"
+2,3,2,27299,"Unlisted procedure, pelvis or hip joint"
+2,3,3,64625,"Radiofrequency ablation, nerves innervating the sacroiliac joint, with image guidance (i.e., 
+fluoroscopy or computed tomography)"
+2,3,4,64628,"Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; first 2 
+vertebral bodies, lumbar or sacral"
+2,3,5,64629,"Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; each 
+additional vertebral body, lumbar or sacral (List separately in addition to code for primary procedure)"
+2,3,6,64999,"Unlisted procedure, nervous system"
+14,4,0,Date,Summary of Changes
+14,4,1,04/01/2026,"Template Update 
+ 
+Removed content/language pertaining to the state of Louisiana"
+14,4,2,03/01/2026,"Supporting Information 
+ 
+Updated Clinical Evidence and References sections to reflect the most current information 
+ 
+Archived previous policy version CS001.S"

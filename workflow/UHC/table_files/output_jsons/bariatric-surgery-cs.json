@@ -1,0 +1,246 @@
+[
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "Related Community Plan Policies"
+            },
+            {
+                "0": "Minimally Invasive Procedures for the Treatment \n• \nof Upper Gastrointestinal Diseases \nObstructive and Central Sleep Apnea Treatment \n• \nRobotic Assisted Surgery Policy, Professional \n•"
+            },
+            {
+                "0": ""
+            },
+            {
+                "0": "C\nommercial Policy"
+            },
+            {
+                "0": "Bariatric Surgery \n•"
+            },
+            {
+                "0": ""
+            }
+        ]
+    },
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "State",
+                "1": "Policy/Guideline"
+            },
+            {
+                "0": "Idaho",
+                "1": "Bariatric Surgery (for Idaho Only)"
+            },
+            {
+                "0": "Indiana",
+                "1": "None"
+            },
+            {
+                "0": "Kansas",
+                "1": "Bariatric Surgery (for Kansas Only)"
+            },
+            {
+                "0": "Kentucky",
+                "1": "Bariatric Surgery (for Kentucky Only)"
+            },
+            {
+                "0": "Nebraska",
+                "1": "Bariatric Surgery (for Nebraska Only)"
+            },
+            {
+                "0": "New Jersey",
+                "1": "Bariatric Surgery (for New Jersey Only)"
+            },
+            {
+                "0": "New Mexico",
+                "1": "Bariatric Surgery (for New Mexico Only)"
+            },
+            {
+                "0": "North Carolina",
+                "1": "Bariatric Surgery (for North Carolina Only)"
+            },
+            {
+                "0": "Ohio",
+                "1": "Bariatric Surgery (for Ohio Only)"
+            },
+            {
+                "0": "Pennsylvania",
+                "1": "Bariatric Surgery (for Pennsylvania Only)"
+            },
+            {
+                "0": "Tennessee",
+                "1": "Bariatric Surgery (for Tennessee Only)"
+            }
+        ]
+    },
+    {
+        "page": 5,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "0813T",
+                "1": "Esophagogastroduodenoscopy, flexible, transoral, with volume adjustment of intragastric bariatric \nballoon"
+            },
+            {
+                "0": "43290",
+                "1": "Esophagogastroduodenoscopy, flexible, transoral; with deployment of intragastric bariatric balloon"
+            },
+            {
+                "0": "43291",
+                "1": "Esophagogastroduodenoscopy, flexible, transoral; with removal of intragastric bariatric balloon(s)"
+            },
+            {
+                "0": "43644",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and Roux-en-Y \ngastroenterostomy (roux limb 150 cm or less)"
+            },
+            {
+                "0": "43645",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and small intestine \nreconstruction to limit absorption"
+            },
+            {
+                "0": "43647",
+                "1": "Laparoscopy, surgical; implantation or replacement of gastric neurostimulator electrodes, antrum"
+            },
+            {
+                "0": "43648",
+                "1": "Laparoscopy, surgical; revision or removal of gastric neurostimulator electrodes, antrum"
+            },
+            {
+                "0": "43659",
+                "1": "Unlisted laparoscopy procedure, stomach"
+            },
+            {
+                "0": "43770",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; placement of adjustable gastric restrictive \ndevice (e.g., gastric band and subcutaneous port components)"
+            },
+            {
+                "0": "43771",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; revision of adjustable gastric restrictive device \ncomponent only"
+            },
+            {
+                "0": "43772",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device \ncomponent only"
+            },
+            {
+                "0": "43773",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; removal and replacement of adjustable gastric \nrestrictive device component only"
+            },
+            {
+                "0": "43774",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; removal of adjustable gastric restrictive device \nand subcutaneous port components"
+            },
+            {
+                "0": "43775",
+                "1": "Laparoscopy, surgical, gastric restrictive procedure; longitudinal gastrectomy (i.e., sleeve \ngastrectomy)"
+            },
+            {
+                "0": "43843",
+                "1": "Gastric restrictive procedure, without gastric bypass, for morbid obesity; other than vertical-banded \ngastroplasty"
+            },
+            {
+                "0": "43845",
+                "1": "Gastric restrictive procedure with partial gastrectomy, pylorus-preserving duodenoileostomy and \nileoileostomy (50 to 100 cm common channel) to limit absorption (biliopancreatic diversion with \nduodenal switch)"
+            },
+            {
+                "0": "43846",
+                "1": "Gastric restrictive procedure, with gastric bypass for morbid obesity; with short limb (150 cm or less) \nRoux-en-Y gastroenterostomy"
+            },
+            {
+                "0": "43847",
+                "1": "Gastric restrictive procedure, with gastric bypass for morbid obesity; with small intestine \nreconstruction to limit absorption"
+            },
+            {
+                "0": "43848",
+                "1": "Revision, open, of gastric restrictive procedure for morbid obesity, other than adjustable gastric \nrestrictive device (separate procedure)"
+            },
+            {
+                "0": "43860",
+                "1": "Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without \npartial gastrectomy or intestine resection; without vagotomy"
+            },
+            {
+                "0": "43865",
+                "1": "Revision of gastrojejunal anastomosis (gastrojejunostomy) with reconstruction, with or without \npartial gastrectomy or intestine resection; with vagotomy"
+            },
+            {
+                "0": "43881",
+                "1": "Implantation or replacement of gastric neurostimulator electrodes, antrum, open"
+            },
+            {
+                "0": "43882",
+                "1": "Revision or removal of gastric neurostimulator electrodes, antrum, open"
+            },
+            {
+                "0": "43886",
+                "1": "Gastric restrictive procedure, open; revision of subcutaneous port component only"
+            },
+            {
+                "0": "43887",
+                "1": "Gastric restrictive procedure, open; removal of subcutaneous port component only"
+            },
+            {
+                "0": "43888",
+                "1": "Gastric restrictive procedure, open; removal and replacement of subcutaneous port component only"
+            },
+            {
+                "0": "43889",
+                "1": "Gastric restrictive procedure, transoral, endoscopic sleeve gastroplasty (ESG), including argon \nplasma coagulation, when performed"
+            },
+            {
+                "0": "43999",
+                "1": "Unlisted procedure, stomach"
+            }
+        ]
+    },
+    {
+        "page": 6,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "64590",
+                "1": "Insertion or replacement of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, \nrequiring pocket creation and connection between electrode array and pulse generator or receiver"
+            },
+            {
+                "0": "64595",
+                "1": "Revision or removal of peripheral, sacral, or gastric neurostimulator pulse generator or receiver, \nwith detachable connection to electrode array"
+            },
+            {
+                "0": "64999",
+                "1": "Unlisted procedure, nervous system"
+            }
+        ]
+    },
+    {
+        "page": 54,
+        "data": [
+            {
+                "0": "Date",
+                "1": "Summary of Changes"
+            },
+            {
+                "0": "07/01/2026",
+                "1": "Coverage Rationale \n \nReplaced references to “Nonalcoholic Fatty Liver Disease (NAFLD)” with “Metabolic \nDysfunction-Associated Steatotic Liver Disease (MASLD)” \n \nRevised coverage criteria for a planned two-stage procedure; replaced criterion requiring the \n“individual has been compliant with nutrition and exercise” with “individual has been adherent to \nnutrition and exercise” \n \nRevised list of unproven and not medically necessary procedures:"
+            }
+        ]
+    },
+    {
+        "page": 55,
+        "data": [
+            {
+                "0": "Date",
+                "1": "Summary of Changes"
+            },
+            {
+                "0": "",
+                "1": "o \nAdded: \n▪ \nSilastic ring vertical gastric bypass \n▪ \nTransoral endoscopic surgery including transoral outlet reduction (TORe) \no \nRemoved “stomach aspiration therapy” \no \nReplaced: \n▪ \n“Gastrointestinal liners” with “transoral endoscopic surgery including gastrointestinal \nliners” \n▪ \n“Intragastric balloon” with “transoral endoscopic surgery including intragastric balloon” \n▪ \n“Transoral endoscopic surgery (includes endoscopic sleeve gastroplasty)” with \n“transoral endoscopic surgery including endoscopic sleeve gastroplasty (includes \nOverStitch™)” \nMedical Records Documentation Used for Reviews \n \nUpdated list of Medical Records Documentation Used for Reviews: \no \nAdded: \n▪ \nIndicate procedure being requested and if this request is for initial, planned two stage \nprocedure, revision, or removal \n▪ \nPreoperative evaluation \n▪ \nPhysical activity patterns \n▪ \nResults of recent relevant diagnostic testing \n▪ \nPhysician’s treatment plan \n▪ \nFor adolescents aged 12 to 17 years, in addition to the [listed required documentation], \nalso include obesity class \no \nReplaced: \n▪ \n“Current and five-year history of Body Mass Index” with “current and two-year history of \nBody Mass Index” \n▪ \n“Medical treatment tried and failed including diet and exercise” with “treatments tried, \nfailed, or contraindicated; include the dates, duration, and reason for discontinuation \n(e.g., diet and exercise)” \n▪ \n“Psychological evaluation by a licensed behavioral health professional” with \n“psychosocial behavioral evaluation” \n▪ \n“Nutritional consult” with “participation in a Multidisciplinary surgical preparatory \nregimen, including nutritional consult” \n▪ \n“For subsequent bariatric surgery, provide medical notes documenting all of the \n[required documentation] in addition to the following: previous unsuccessful medical \ntreatment and initial bariatric surgery performed and date and subsequent \ncomplications that require further surgical intervention” with “for subsequent bariatric \nsurgery, in addition to the [required documentation], also include: date of initial surgery, \ndetails of complications, if any, and complete (staged) surgical plan” \nDefinitions \n \nUpdated definition of: \no \nMetabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) \no \nMultidisciplinary \nApplicable Codes \n \nUpdated list of applicable CPT codes to reflect annual edits; added 43889 \nSupporting Information \n \nUpdated Description of Services, Clinical Evidence, FDA, and References sections to reflect the \nmost current information \n \nArchived previous policy version CS007.W"
+            }
+        ]
+    }
+]

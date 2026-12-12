@@ -1,0 +1,673 @@
+[
+    {
+        "page": 8,
+        "data": [
+            {
+                "0": "Radiation Oncology Guidelines\nV1.0.2025\nAbbreviations and Definitions for\nRadiation Oncology Guidelines\nRO.AD.101.C\nv2.0.2024\n©2024 EviCore by EVERNORTH\nPage 8 of 316\n400 Buckwalter Place Boulevard, Bluffton, SC 29910 (800) 918-8924\nwww.EviCore.com",
+                "1": "",
+                "2": "",
+                "3": "Abbreviations and Definitions for Radiation Oncology Guidelines"
+            },
+            {
+                "0": "",
+                "1": "Abbreviation",
+                "2": "Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "3D",
+                "2": "Three-dimensional",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "3DCRT",
+                "2": "Three-dimensional conformal radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "ACR",
+                "2": "American College of Radiology",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "ADT",
+                "2": "Androgen deprivation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "AJCC",
+                "2": "American Joint Committee on Cancer",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "AML",
+                "2": "Acute myeloid leukemia",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "APBI",
+                "2": "Accelerated partial breast irradiation",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "AP-PA",
+                "2": "Anteroposterior-posteroanterior",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "ASTRO",
+                "2": "American Society for Radiation Oncology",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "BgRT",
+                "2": "Biology-guided radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "Brachy",
+                "2": "Brachytherapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "BUN",
+                "2": "Blood urea nitrogen",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "CALGB",
+                "2": "Cancer and Leukemia Group B",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "CBC",
+                "2": "Complete blood count",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "CNS",
+                "2": "Central nervous system",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "CRA",
+                "2": "Cardiac radioablation",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "CT",
+                "2": "Computed tomography",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "DES",
+                "2": "Drug-eluting stent",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "DIBH",
+                "2": "Deep inspiration breath hold",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "DLBCL",
+                "2": "Diffuse large B cell lymphoma",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "EBRT",
+                "2": "External beam radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "ECOG",
+                "2": "Eastern Cooperative Oncology Group",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 9,
+        "data": [
+            {
+                "0": "Radiation Oncology Guidelines\nV1.0.2025\n©2024 EviCore by EVERNORTH\nPage 9 of 316\n400 Buckwalter Place Boulevard, Bluffton, SC 29910 (800) 918-8924\nwww.EviCore.com",
+                "1": "",
+                "2": "",
+                "3": "Abbreviations and Definitions for Radiation Oncology Guidelines"
+            },
+            {
+                "0": "",
+                "1": "Abbreviation",
+                "2": "Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "EORTC",
+                "2": "European Organisation for Research and\nTreatment of Cancer",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "EIU",
+                "2": "Experimental, investigational or unproven",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "FDA",
+                "2": "Food and Drug Administration",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "FIGO",
+                "2": "International Federation of Gynecology and\nObstetrics",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "GOG",
+                "2": "Gynecologic Oncology Group",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "GS",
+                "2": "Gleason score",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "Gy",
+                "2": "Gray",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "HA-WBRT",
+                "2": "Hippocampal-avoidance whole brain radiation\ntherapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "HDR",
+                "2": "High-dose rate",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "IGRT",
+                "2": "Image-guided radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "ILROG",
+                "2": "International Lymphoma Radiation Oncology Group",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "IMRT",
+                "2": "Intensity-modulated radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "IORT",
+                "2": "Intraoperative radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "IRF",
+                "2": "Intermediate risk factor",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "KPS",
+                "2": "Karnofsky performance status",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "LDH",
+                "2": "Lactate dehydrogenase",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "LDR",
+                "2": "Low-dose rate",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "MDS",
+                "2": "Myelodysplastic syndrome",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "MRI",
+                "2": "Magnetic resonance imaging",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "NCCN®",
+                "2": "National Comprehensive Cancer Network",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "NK",
+                "2": "Natural killer",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "NSABP",
+                "2": "National Surgical Adjuvant Breast and Bowel\nProject",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "NSCLC",
+                "2": "Non-small cell lung cancer",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "OS",
+                "2": "Overall survival",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 10,
+        "data": [
+            {
+                "0": "Radiation Oncology Guidelines\nV1.0.2025\nDefinitions\nThe Karnofsky Performance Status and the ECOG Performance Status are commonly\nused to assess the functional status of an individual. These two commonly accepted\nscales help: a.) classify an individual according to their functional impairment, b.)\ncompare the effectiveness of therapies, and c.) assess the prognosis of an individual.\n©2024 EviCore by EVERNORTH\nPage 10 of 316\n400 Buckwalter Place Boulevard, Bluffton, SC 29910 (800) 918-8924\nwww.EviCore.com",
+                "1": "",
+                "2": "",
+                "3": "Abbreviations and Definitions for Radiation Oncology Guidelines"
+            },
+            {
+                "0": "",
+                "1": "Abbreviation",
+                "2": "Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PBT",
+                "2": "Proton beam therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PCI",
+                "2": "Prophylactic cranial irradiation",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PET",
+                "2": "Positron emission tomography",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PFS",
+                "2": "Progression free survival",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PSA",
+                "2": "Prostate specific antigen",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "PTV",
+                "2": "Planning target volume",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "QUANTEC",
+                "2": "Quantitative Analysis of Normal Tissue Effects in\nthe Clinic",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "RECIST",
+                "2": "Response Evaluation Criteria in Solid Tumors",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "RFS",
+                "2": "Relapse-free survival",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "RTOG",
+                "2": "Radiation Therapy Oncology Group",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "SBRT",
+                "2": "Stereotactic body radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "SCLC",
+                "2": "Small cell lung cancer",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "SEER",
+                "2": "Surveillance, Epidemiology, and End Results\nProgram",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "SRS",
+                "2": "Stereotactic radiosurgery",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "SWOG",
+                "2": "Southwest Oncology Group",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "TBI",
+                "2": "Total body irradiation",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "VMAT",
+                "2": "Volumetric modulated arc therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "WBRT",
+                "2": "Whole brain radiation therapy",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "WHO",
+                "2": "World Health Organization",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 11,
+        "data": [
+            {
+                "0": "Radiation Oncology Guidelines\nV1.0.2025\nKarnofsky scale\nThe Karnofsky Performance Scale Index is a scale used to classify an individual\naccording to functional impairment to assess their prognosis. The scale is scored using\npercentages for functional capacity ranging from normal health to death. The scale\nincludes the following:\n©2024 EviCore by EVERNORTH\nPage 11 of 316\n400 Buckwalter Place Boulevard, Bluffton, SC 29910 (800) 918-8924\nwww.EviCore.com",
+                "1": "",
+                "2": "",
+                "3": "",
+                "4": "Abbreviations and Definitions for Radiation Oncology Guidelines"
+            },
+            {
+                "0": "",
+                "1": "Index",
+                "2": "Specific criteria",
+                "3": "General category",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "100",
+                "2": "Normal, no complaints, no\nevidence of disease.",
+                "3": "Able to carry on normal\nactivity; no special care\nneeded.",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "90",
+                "2": "Able to carry on normal\nactivity, minor signs or\nsymptoms of disease.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "80",
+                "2": "Normal activity with effort,\nsome signs or symptoms of\ndisease.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "70",
+                "2": "Cares for self, unable to\ncarry on normal activity or\nto do active work.",
+                "3": "Unable to work, able to live\nat home and care for most\npersonal needs, varying\namount of assistance\nneeded.",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "60",
+                "2": "Requires occasional\nassistance from others but\nable to care for most needs.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "50",
+                "2": "Requires considerable\nassistance from others and\nfrequent medical care.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "40",
+                "2": "Disabled, requires special\ncare and assistance.",
+                "3": "Unable to care for self,\nrequires institutional or\nhospital care or equivalent,\ndisease may be rapidly\nprogressing.",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "30",
+                "2": "Severely disabled,\nhospitalization indicated,\ndeath not imminent.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "20",
+                "2": "Very sick, hospitalization\nnecessary, active\nsupportive treatment\nnecessary.",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "10",
+                "2": "Moribund",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "0",
+                "2": "Dead",
+                "3": "",
+                "4": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": "",
+                "4": ""
+            }
+        ]
+    },
+    {
+        "page": 12,
+        "data": [
+            {
+                "0": "Radiation Oncology Guidelines\nV1.0.2025\nEastern Cooperative Oncology Group (ECOG) performance scale\nThe ECOG performance scale is used to measure an individual’s level of functioning,\nspecifically their: a.) ability to care for themselves, b.) daily activity, and c.) physical\nability. The ECOG scale includes the following grades:\nReferences\n1.\nECOG performance status. ECOG-ACRIN.org. https://ecog-acrin.org/resources/ecog-performance-status.\n2.\nKarnofsky Scale. Cancer.gov. https://training.seer.cancer.gov/followup/procedures/dataset/karnofsky.html\n3. Mor V, Laliberte L, Morris JN, Wiemann M. The Karnofsky Performance Status Scale. An\nexamination of its reliability and validity in a research setting. Cancer. 1984;53(9):2002-2007.\ndoi:10.1002/1097-0142(19840501)53:9<2002::aid-cncr2820530933>3.0.co;2-w\n©2024 EviCore by EVERNORTH\nPage 12 of 316\n400 Buckwalter Place Boulevard, Bluffton, SC 29910 (800) 918-8924\nwww.EviCore.com",
+                "1": "",
+                "2": "",
+                "3": "",
+                "4": "",
+                "5": "Abbreviations and Definitions for Radiation Oncology Guidelines"
+            },
+            {
+                "0": "",
+                "1": "Index",
+                "2": "Specific criteria",
+                "3": "",
+                "4": "General category",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "Mor V, Laliberte L, Morris JN, Wiemann M. The Karnofsky Performance Status\nScale. An examination of its reliability and validity in a research setting. Cancer.\n1984;53(9):2002-2007. doi:10.1002/1097-0142(19840501)53:9<2002::aid-\ncncr2820530933>3.0.co;2-w",
+                "2": "",
+                "3": "",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": "",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "GRADE",
+                "2": "",
+                "3": "ECOG PERFORMANCE STATUS",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "0",
+                "2": "",
+                "3": "Fully active, able to carry on all pre-\ndisease performance without restriction",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "1",
+                "2": "",
+                "3": "Restricted in physically strenuous activity\nbut ambulatory and able to carry out work\nof a light or sedentary nature, e.g., light\nhouse work, office work",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "2",
+                "2": "",
+                "3": "Ambulatory and capable of all selfcare but\nunable to carry out any work activities; up\nand about more than 50% of waking hours",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "3",
+                "2": "",
+                "3": "Capable of only limited selfcare; confined\nto bed or chair more than 50% of waking\nhours",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "4",
+                "2": "",
+                "3": "Completely disabled; cannot carry on any\nselfcare; totally confined to bed or chair",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "5",
+                "2": "",
+                "3": "Dead",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "ECOG performance status. ECOG-ACRIN.org. https://ecog-acrin.org/resources/ecog-\nperformance-status.",
+                "2": "",
+                "3": "",
+                "4": "",
+                "5": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": "",
+                "4": "",
+                "5": ""
+            }
+        ]
+    }
+]

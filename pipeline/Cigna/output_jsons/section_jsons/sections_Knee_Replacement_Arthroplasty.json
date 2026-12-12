@@ -1,0 +1,539 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "Cigna_Knee_Replacement_Arthroplasty.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "CIGNA MEDICAL COVERAGE POLICIES - MUSCULOSKELETAL CMM-311: Knee Replacement/",
+            "level": 4,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "Arthroplasty",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "Effective Date: August 04, 2026",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "Instructions for use",
+            "level": 6,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b3"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "Table of Contents",
+            "level": 3,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b5"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "Definitions",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Focal Articular Resurfacing",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b11"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Kellgren-Lawrence Grading System",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b12"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Knee Arthroplasty",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b13"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Knee Replacement",
+            "level": 6,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b14"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Definitions",
+            "level": 3,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "CMM.JT.DF.311",
+            "level": 5,
+            "parent_id": "S11",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Modified Outerbridge Classification",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Non-Surgical Management (with regard to the treatment of lower extremity joint pain)",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b27"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Outerbridge Classification",
+            "level": 6,
+            "parent_id": "S12",
+            "source_blocks": [
+                "b28"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "General Guidelines",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b40"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b41"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "General Guidelines.......................................................................................................... 8",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b42"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "Application of Guideline",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b43"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "Health Equity Considerations",
+            "level": 6,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b46"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "General Guidelines",
+            "level": 3,
+            "parent_id": "S16",
+            "source_blocks": [
+                "b48"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Partial Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b51"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b52"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "Partial Knee Replacement Indications",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b53"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "Partial Knee Replacement - Unicompartmental (Medial, Lateral, or Patellofemoral)",
+            "level": 6,
+            "parent_id": "S24",
+            "source_blocks": [
+                "b55"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Patellofemoral Unicompartmental Replacement Following a Total Knee Replacement",
+            "level": 6,
+            "parent_id": "S24",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "Partial Knee Replacement NonIndications",
+            "level": 3,
+            "parent_id": "S22",
+            "source_blocks": [
+                "b84"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b87"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "Experimental, Investigational, or Unproven (EIU)",
+            "level": 6,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b111"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "Total Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b117"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b118"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "Total Knee Replacement Indications",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b120"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "Fracture of Distal Femur",
+            "level": 6,
+            "parent_id": "S32",
+            "source_blocks": [
+                "b123"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "Osteoarthritis (OA) or Avascular Necrosis (AVN)",
+            "level": 6,
+            "parent_id": "S32",
+            "source_blocks": [
+                "b126"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "Total Knee Replacement Non-Indications",
+            "level": 3,
+            "parent_id": "S30",
+            "source_blocks": [
+                "b139"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S36",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b141"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S37",
+            "title": "Experimental, Investigational, or Unproven",
+            "level": 6,
+            "parent_id": "S35",
+            "source_blocks": [
+                "b149"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S38",
+            "title": "Revision of Knee Replacement",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b153"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S39",
+            "title": "Revision of Knee Replacement (Partial or Total) Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b155"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S40",
+            "title": "Revision of Knee Replacement (Partial or Total) Non-Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b173"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S41",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S40",
+            "source_blocks": [
+                "b175"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S42",
+            "title": "Isolated Polyethylene Liner Exchange (IPE) Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b177"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S43",
+            "title": "Isolated Polyethylene Liner Exchange (IPE) Non-Indications",
+            "level": 3,
+            "parent_id": "S38",
+            "source_blocks": [
+                "b192"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S44",
+            "title": "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b196"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S45",
+            "title": "Arthroscopic or Open Abrasion Arthroplasty Procedures of the Patella (without prosthesis), Femoral Condyles, or Tibial Plateau Non-Indications",
+            "level": 3,
+            "parent_id": "S44",
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S46",
+            "title": "Not Medically Necessary",
+            "level": 6,
+            "parent_id": "S45",
+            "source_blocks": [
+                "b202"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S47",
+            "title": "Codes (CMM-311)",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b204"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S48",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b205"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S49",
+            "title": "Codes (CMM-311)",
+            "level": 3,
+            "parent_id": "S47",
+            "source_blocks": [
+                "b207"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S50",
+            "title": "References (CMM-311)",
+            "level": 2,
+            "parent_id": "S1",
+            "source_blocks": [
+                "b211"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S51",
+            "title": "Guideline Page",
+            "level": 6,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b212"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S52",
+            "title": "References (CMM-311)",
+            "level": 3,
+            "parent_id": "S50",
+            "source_blocks": [
+                "b214"
+            ],
+            "visible": true
+        }
+    ]
+}

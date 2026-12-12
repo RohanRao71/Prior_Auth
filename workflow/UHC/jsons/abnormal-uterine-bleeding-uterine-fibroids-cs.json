@@ -1,0 +1,2286 @@
+{
+    "document": {
+        "filename": "abnormal-uterine-bleeding-uterine-fibroids-cs"
+    },
+    "blocks": [
+        {
+            "id": "b1",
+            "page": 1,
+            "content": "UnitedHealthcare\u00ae Community Plan",
+            "bbox": [
+                346.5400085449219,
+                80.59603118896484,
+                574.677490234375,
+                94.06794738769531
+            ]
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "content": "Medical Policy",
+            "bbox": [
+                481.11077880859375,
+                94.2760238647461,
+                575.0611572265625,
+                107.74794006347656
+            ]
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids",
+            "bbox": [
+                65.56800079345703,
+                119.82328033447266,
+                551.5506591796875,
+                142.68472290039062
+            ]
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "content": "Related Community Plan Policy\n\u2022\nHysterectomy",
+            "bbox": [
+                329.5899963378906,
+                187.89761352539062,
+                482.61224365234375,
+                213.23727416992188
+            ]
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "content": "Commercial Policy\n\u2022\nAbnormal Uterine Bleeding and Uterine Fibroids",
+            "bbox": [
+                329.5899963378906,
+                218.85757446289062,
+                562.9422607421875,
+                244.57730102539062
+            ]
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "content": "Policy Number: CS002.AG\nEffective Date: November 1, 2025\n\uf0dc Instructions for Use\nTable of Contents\nPage\nApplication .......................................................................... 1\nCoverage Rationale ............................................................ 1\nMedical Records Documentation Used for Reviews ............. 2\nApplicable Codes ................................................................ 2\nDescription of Services........................................................ 2\nClinical Evidence ................................................................. 3\nU.S. Food and Drug Administration ................................... 12\nReferences ....................................................................... 13\nPolicy History/Revision Information ................................... 15\nInstructions for Use ........................................................... 15\nApplication",
+            "bbox": [
+                36.02399826049805,
+                152.58761596679688,
+                574.822265625,
+                340.8966979980469
+            ]
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "content": "This Medical Policy does not apply to the states listed below; refer to the state-specific policy/guideline, if noted:",
+            "bbox": [
+                36.02399826049805,
+                352.84759521484375,
+                532.312255859375,
+                364.0867919921875
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "content": "State\nPolicy/Guideline\nIdaho\nAbnormal Uterine Bleeding and Uterine Fibroids (for Idaho Only)\nIndiana\nNone",
+            "bbox": [
+                62.6879997253418,
+                368.6875915527344,
+                415.24224853515625,
+                408.38677978515625
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "content": "Kansas\nAbnormal Uterine Bleeding and Uterine Fibroids (for Kansas Only)\nKentucky\nAbnormal Uterine Bleeding and Uterine Fibroids (for Kentucky Only)\nNebraska\nAbnormal Uterine Bleeding and Uterine Fibroids (for Nebraska Only)",
+            "bbox": [
+                57.624000549316406,
+                412.2676086425781,
+                433.2622375488281,
+                453.4167785644531
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "content": "New Jersey\nAbnormal Uterine Bleeding and Uterine Fibroids (for New Jersey Only)\nNew Mexico\nAbnormal Uterine Bleeding and Uterine Fibroids (for New Mexico Only)",
+            "bbox": [
+                51.86399841308594,
+                457.297607421875,
+                444.7822570800781,
+                483.2967834472656
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "content": "North Carolina\nAbnormal Uterine Bleeding and Uterine Fibroids (for North Carolina Only)\nOhio\nAbnormal Uterine Bleeding and Uterine Fibroids (for Ohio Only)\nPennsylvania\nAbnormal Uterine Bleeding and Uterine Fibroids (for Pennsylvania Only)",
+            "bbox": [
+                46.82400131225586,
+                487.1976013183594,
+                454.86224365234375,
+                528.3168334960938
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "content": "Tennessee\nAbnormal Uterine Bleeding and Uterine Fibroids (for Tennessee Only)",
+            "bbox": [
+                54.38399887084961,
+                532.2175903320312,
+                439.74224853515625,
+                543.456787109375
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b13",
+            "page": 1,
+            "content": "Coverage Rationale\nEndometrial Ablation",
+            "bbox": [
+                36.02399826049805,
+                557.2653198242188,
+                179.34616088867188,
+                598.3079223632812
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b14",
+            "page": 1,
+            "content": "Endometrial ablation is proven and medically necessary for treating abnormal uterine bleeding in premenopausal\nindividuals. For medical necessity clinical coverage criteria, refer to the InterQual\u00ae CP: Procedures, Hysteroscopy,\nOperative.\nClick here to view the InterQual\u00ae criteria.",
+            "bbox": [
+                36.02399826049805,
+                600.2876586914062,
+                576.8159790039062,
+                657.6268310546875
+            ],
+            "section_id": "S3"
+        },
+        {
+            "id": "b15",
+            "page": 1,
+            "content": "Levonorgestrel-Releasing Intrauterine Device\nLevonorgestrel-releasing intrauterine devices (LNG-IUD) (e.g., Mirena\u00ae, Skyla\u00ae, Liletta\u00ae, or Kyleena\u2122) are proven\nand medically necessary for treating menorrhagia.\nRefer to the U.S. Food and Drug Administration (FDA) section for additional information.",
+            "bbox": [
+                36.02399826049805,
+                669.4559936523438,
+                569.6759033203125,
+                719.2128295898438
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b16",
+            "page": 1,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 1 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b17",
+            "page": 2,
+            "content": "Uterine Fibroids\nUterine artery embolization (UAE) is proven and medically necessary for treating symptomatic uterine fibroids,\npostpartum or post hysterectomy bleeding, or uterine arteriovenous malformation (AVM). For medical necessity\nclinical coverage criteria, refer to the InterQual\u00ae CP: Procedures, Uterine Artery Embolization (UAE).\nClick here to view the InterQual\u00ae criteria.\nUAE is unproven and not medically necessary for the purpose of preserving childbearing potential for individuals\nwith symptomatic uterine fibroids due to insufficient evidence of efficacy.\nMagnetic resonance-guided focused ultrasound ablation (MRgFUS) is unproven and not medically necessary for\ntreating uterine fibroids due to insufficient evidence of efficacy.\nMedical Records Documentation Used for Reviews",
+            "bbox": [
+                36.02399826049805,
+                36.286033630371094,
+                578.7822265625,
+                205.8267059326172
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b18",
+            "page": 2,
+            "content": "Benefit coverage for health services is determined by the federal, state, or contractual requirements, and applicable laws\nthat may require coverage for a specific service. Medical records documentation may be required to assess whether the\nmember meets the clinical criteria for coverage but does not guarantee coverage of the service requested; refer to the\nguidelines titled Medical Records Documentation Used for Reviews.\nApplicable Codes",
+            "bbox": [
+                36.02399826049805,
+                217.41757202148438,
+                570.566650390625,
+                290.8266906738281
+            ],
+            "section_id": "S6"
+        },
+        {
+            "id": "b19",
+            "page": 2,
+            "content": "The following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all\ninclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered\nhealth service. Benefit coverage for health services is determined by federal, state, or contractual requirements and\napplicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to\nreimbursement or guarantee claim payment. Other Policies and Guidelines may apply.",
+            "bbox": [
+                36.02399826049805,
+                302.4176025390625,
+                578.3447265625,
+                359.40679931640625
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b20",
+            "page": 2,
+            "content": "CPT Code\nDescription\nUterine Fibroids",
+            "bbox": [
+                41.42399978637695,
+                371.9275817871094,
+                379.5822448730469,
+                396.5068054199219
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b21",
+            "page": 2,
+            "content": "0071T\nFocused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata\nvolume less than 200 cc of tissue\n0072T\nFocused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata\nvolume greater or equal to 200 cc of tissue\n37243\nVascular embolization or occlusion, inclusive of all radiological supervision and interpretation,\nintraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for\ntumors, organ ischemia, or infarction\n58563\nHysteroscopy, surgical; with endometrial ablation (e.g., endometrial resection, electrosurgical\nablation, thermoablation)",
+            "bbox": [
+                64.8479995727539,
+                400.3876037597656,
+                552.762451171875,
+                514.27685546875
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b22",
+            "page": 2,
+            "content": "CPT\u00ae is a registered trademark of the American Medical Association",
+            "bbox": [
+                304.010009765625,
+                516.614990234375,
+                578.842041015625,
+                526.6320190429688
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b23",
+            "page": 2,
+            "content": "HCPCS Code\nDescription\nLevonorgestrel-Releasing Intrauterine Device",
+            "bbox": [
+                41.42399978637695,
+                538.6976318359375,
+                379.9422607421875,
+                563.6168212890625
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b24",
+            "page": 2,
+            "content": "J7296\nLevonorgestrel-releasing intrauterine contraceptive system, (Kyleena), 19.5 mg",
+            "bbox": [
+                65.56800079345703,
+                567.1376342773438,
+                480.4522399902344,
+                578.3768310546875
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b25",
+            "page": 2,
+            "content": "J7297\nLevonorgestrel-releasing intrauterine contraceptive system (Liletta), 52 mg\nJ7298\nLevonorgestrel-releasing intrauterine contraceptive system (Mirena), 52 mg\nJ7301\nLevonorgestrel-releasing intrauterine contraceptive system (Skyla), 13.5 mg",
+            "bbox": [
+                65.56800079345703,
+                582.2876586914062,
+                466.0222473144531,
+                623.4067993164062
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b26",
+            "page": 2,
+            "content": "J7306\nLevonorgestrel (contraceptive) implant system, including implants and supplies\nS4981\nInsertion of levonorgestrel-releasing intrauterine system",
+            "bbox": [
+                64.8479995727539,
+                627.2876586914062,
+                482.25225830078125,
+                653.3068237304688
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b27",
+            "page": 2,
+            "content": "Description of Services\nAbnormal uterine bleeding (AUB) in women of childbearing age is defined as any change in menstrual period frequency or\nduration, a change in amount of flow or any bleeding between cycles. In postmenopausal women, AUB includes vaginal\nbleeding 12 months or more after the cessation of menstruation, or unpredictable bleeding in those who have been",
+            "bbox": [
+                36.02399826049805,
+                667.1152954101562,
+                577.4312133789062,
+                728.9328002929688
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b28",
+            "page": 2,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 2 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b29",
+            "page": 3,
+            "content": "receiving hormone therapy for 12 months or more. AUB terms include oligomenorrhea (bleeding occurs at intervals of\nmore than 35 days), polymenorrhea (bleeding occurs at intervals of less than 21 days), menorrhagia (bleeding occurs at\nnormal intervals but with heavy flow or duration of more than 7 days), menometrorrhagia (bleeding occurs at irregular,\nnoncyclic intervals and with heavy flow or duration more than 7 days), and metrorrhagia (irregular bleeding occurs\nbetween ovulatory cycles). Menorrhagia can be idiopathic or can be associated with underlying uterine lesions such as\nfibroids or polyps, pelvic pathology, anatomical abnormalities, systemic illness, hormonal imbalance, or certain\nmedications. Idiopathic menorrhagia that is not related to a specific underlying condition is considered AUB. All these\nconditions associated with menorrhagia can be referred to as AUB, although it is also possible to have some conditions\nsuch as fibroids or an anatomical abnormality with normal menses. The focus in this policy is on treatment options when\nthe bleeding pattern is abnormal.\nConservative management of AUB includes watchful waiting and pharmacological therapy. Hormone therapy may cause\nthe fibroids to shrink; however, they will quickly return to their original mass once therapy has been discontinued. Another\ntreatment option is dilation and curettage. Hysterectomy is available when symptoms cannot be controlled by conservative\ntreatment.\nAccording to the American College of Obstetricians and Gynecologists (ACOG), fibroids are most commonly found in\nwomen aged 30-40 years but can occur at any age. Uterine fibroids (also known as leiomyomata) are benign tumors of\nthe uterus. They have a rich blood supply and may cause excessive uterine bleeding, uterine enlargement and mass, or\nbulk related symptoms such as pelvic pain and pressure, urinary frequency, and abdominal distension. Uterine fibroid\nembolization (UFE) is indicated for individuals with clinically documented fibroids and fibroid-related symptoms and a\nviable alternative to hysterectomy surgery. Recommendations prior to UFE treatment include an endometrial biopsy to\nrule out malignancy or hyperplasia (Bradley et al., 2019). Alternate minimally invasive procedures such as UFE are\nperformed in an outpatient setting resulting in shorter recovery times, less complications, and elimination of overnight\nhospital stays.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.7940063476562,
+                323.7367858886719
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b30",
+            "page": 3,
+            "content": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)\nThe local administration of the progestin levonorgestrel is delivered via an intrauterine device (IUD). The local delivery of\nthis hormone causes the endometrium to become insensitive to ovarian estradiol leading to atrophy of the endometrial\nglands, inactivation of the endometrial epithelium, and suppression of endometrial growth and activity.",
+            "bbox": [
+                36.02399826049805,
+                335.2360534667969,
+                570.5022583007812,
+                385.3267822265625
+            ],
+            "section_id": "S9"
+        },
+        {
+            "id": "b31",
+            "page": 3,
+            "content": "Uterine Artery Embolization (UAE)\nThis procedure injects particles via the uterine arteries to block blood supply to uterine fibroids, causing them to shrink.\nMagnetic Resonance-Guided Focused Ultrasound (MRgFUS)",
+            "bbox": [
+                36.02399826049805,
+                397.1760559082031,
+                562.582275390625,
+                449.1979675292969
+            ],
+            "section_id": "S10"
+        },
+        {
+            "id": "b32",
+            "page": 3,
+            "content": "This procedure combines real-time MR-guidance with high-intensity focused ultrasound for the noninvasive thermal\nablation of uterine fibroids. Tumor ablation is performed by focusing a collection of ultrasonic beams to increase sonic\nbeam intensity at a point deep within the tissue to cause thermal coagulation while sparing normal tissues.",
+            "bbox": [
+                36.02399826049805,
+                451.1775817871094,
+                556.898193359375,
+                485.456787109375
+            ],
+            "section_id": "S11"
+        },
+        {
+            "id": "b33",
+            "page": 3,
+            "content": "Clinical Evidence\nLevonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "bbox": [
+                36.02399826049805,
+                497.12530517578125,
+                393.4975280761719,
+                538.137939453125
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b34",
+            "page": 3,
+            "content": "Zhang et al. 2025 conducted a systematic review and meta-analysis including 28 studies, of which 9 were randomized\ncontrolled trials (RCT) and 19 were non-RCTs to summarize the evidence on the efficacy and safety of the levonorgestrel-\nreleasing intrauterine system (LNG-IUD) in managing adenomyosis (AM), both as a monotherapy and in combination with\nother therapies. The primary outcome measured was dysmenorrhea, menstrual bleeding, uterine volume, endometrial\nthickness, and quality of life. The secondary outcome was the assessment of adverse events. The results of the review\nshowed that compared with etonogestrel, LNG-IUS was more effective in reducing uterine volume and associated with a\nlower risk of weight gain but showed no significant difference in reducing dysmenorrhea and endometrial thickness.\nComparing LNG-IUS with mifepristone, there was no significant difference in terms of quality of life. The combination of\nLNG-IUS with gonadotropin-releasing hormone agonists (GnRH-a) was more effective than LNG-IUS alone, providing\nbenefits in reducing dysmenorrhea, menstrual bleeding, uterine volume, endometrial thickness, and adverse events. The\ncombination of LNG-IUS with surgical excision was more effective than surgical excision alone, providing benefits in\nreducing dysmenorrhea, menstrual bleeding at 12 months, reducing uterine volume at 6, 12 and 24 months. The\ncombination of LNG-IUS with focused ultrasound ablation (FUA) was more effective than FUA alone, providing benefits in\nreducing dysmenorrhea, menstrual bleeding. The authors concluded that for single-drug therapy intended on improving\npain and quality of life, current evidence does not support a conclusive recommendation for a favored treatment. For\nmanaging moderate to severe AM, LNG-IUS combined with GnRH-a is recommended, as this approach has",
+            "bbox": [
+                36.02399826049805,
+                540.4976196289062,
+                575.6077270507812,
+                724.2528076171875
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b35",
+            "page": 3,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 3 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b36",
+            "page": 4,
+            "content": "demonstrated significant efficacy in reducing lesion volume, alleviating pain, controlling heavy menstrual bleeding,\ninducing endometrial atrophy, reducing the probability of expulsion, and mitigating irregular bleeding. Concerning surgical\ninterventions, the addition of postoperative LNG-IUS offers benefits in reducing long-term pain and menstrual bleeding,\nthe authors speculated that younger individuals or those experiencing significant pain and bleeding might benefit from this\ncombined therapy with LNG-IUS. Moreover, in the context of combined FUA, LNG-IUS has shown advantages in\nmanaging short-term pain and menstrual bleeding, but the long-term superiority remains unclear. It is advised that those\npresenting with severe symptoms receive LNG-IUS as soon as possible following the intervention. Though, more research\nwith high quality is needed to further evaluate the effect and safety in more than 12 months.\nAs a long-term follow-up study of a multicenter RCT MIRA trial, Huijs et al. (2024) sought to assess the long-term\ndifferences in the reintervention risk and menstrual blood loss for women with the symptoms of heavy menstrual bleeding\n(HMB) treated according to a strategy starting with a 52-mg LNG-IUS or radiofrequency nonresectoscopic endometrial\nablation. The participants of the trial were separated into two groups: those receiving 52-mg LNG-IUD (n = 132) or\nradiofrequency on resectoscopic endometrial ablation (n = 138). The outcomes measured were the reintervention rate,\nmenstrual bleeding, quality of life (QOL), sexual function, and patient satisfaction. The results of the trial showed that from\nthe 270 women who were randomized in the original trial, 196 (52-mg LNG-IUS group: n = 94; radiofrequency\nnonresectoscopic endometrial ablation group: n = 102) took part in this long-term follow-up study. The cumulative\nreintervention rate (including both medical and surgical reinterventions) was 40.0% (34/85) in the 52-mg LNG-IUS group\nand 28.7% (27/94) in the radiofrequency nonresectoscopic endometrial ablation group [relative risk, 1.39; 95% confidence\ninterval (CI), 0.92-2.10]. The cumulative rate of surgical reinterventions was only significantly higher among those with a\ntreatment strategy starting with a 52-mg LNG-IUS compared with radiofrequency nonresectoscopic endometrial ablation\n[35.3% (30/85) vs. 19.1% (18/94); relative risk, 1.84; 95% CI, 1.11-3.10]. However, the hysterectomy rate was similar\n[11.8% (10/94) in the 52-mg LNG-IUS group and 18.1% (17/102) in the radiofrequency nonresectoscopic endometrial\nablation group; relative risk, 0.65; 95% CI, 0.32-1.34]. Most reinterventions occurred during the first 24 months of follow-\nup. A total of 171 Pictorial Blood Loss Assessment Chart scores showed a median bleeding score of 0.0. No clinically\nrelevant differences were found regarding QOL, sexual function, and patient satisfaction. The limitation of the study is the\npossibility that the responders to the long-term follow-up may only represent part of the original study population.\nAdditionally, the cause of the symptom of HMB was not assessed at baseline following the Federation of Gynecology and\nObstetrics (FIGO) classification. Lastly, a natural consequence of the long-term follow-up is that participants became\npostmenopausal during this period, given that the average age at baseline was approximately 45 years. The high\nproportion of postmenopausal women is another limitation of the current study, given that postmenopausal status could be\nconflated with optimal treatment effect. The authors concluded that the overall risk of reintervention after long-term follow-\nup was not different between women treated according to a treatment strategy starting with a 52-mg LNG-IUS and those\ntreated using a strategy starting with radiofrequency nonresectoscopic endometrial ablation. However, women given a\ntreatment strategy starting with a 52-mg LNG-IUS had a higher risk of surgical reintervention, which was driven by an\nincrease in later endometrial ablation. Both treatment strategies effectively lower menstrual blood loss over the long term.\nThe results of this long-term follow-up study can support physicians in improving the counseling of women with HMB, thus\npromoting informed decision-making regarding the choice of treatment.\nIn a 2024 systematic review and single-arm meta-analysis, Oliveira and associates examined the LNG-IUS in women with\ninherited bleeding disorders and HMB. The exploration uncovered six observational studies (n = 156) that met inclusion\ncriteria. The results of the review showed that LNG-IUS use in those with inherited bleeding disorders and HMB was\nassociated with amenorrhea in 60% of people and a significant increase of 1.40 g/dL in hemoglobin and 19.75 ng/mL in\nferritin levels when comparing post- and pre-treatment levels. The post-treatment mean hemoglobin was 13.32 g/dL, and\nthe mean ferritin was 43.22 ng/dL. The rate of IUD expulsion or removal due to malposition was low (13%), as was the\nneed for IUD removal due to lack of efficacy (14%). The limitations include the need for more of a control group, the small\nnumber of studies, and the lack of individual patient-level data, which precludes a more robust analysis of personal factors\nthat may be associated with better or worse efficacy of LNG-IUS in this group. The authors concluded that the LNG-IUS\nmay improve bleeding patterns and QOL in those with inherited bleeding disorders and HMB.\nLee et al. (2024) conducted a systematic review and meta-analysis to investigate the effectiveness of high intensity\nfocused ultrasound (HIFU) combined with gonadotropin-releasing hormone agonist (GnRH-a) or LNG-IUS for people with\nAM. The outcomes measured were the treatment efficacy rate of dysmenorrhea, the effective rate of menorrhagia\nseverity, and the reduction rate of AM lesion. Adverse events were also assessed. The results uncovered that HIFU plus\nLNG-IUS showed lower dysmenorrhea [within six months: risk ratio (RR) 0.88, 95% CI 0.83-0.93, p < 0.00001; over one\nyear: RR 0.73, 95% CI 0.65-0.82, p < 0.00001] and less menorrhagia severity (RR 0.63, 95% CI 0.60-0.66, p < 0.00001)\nthan HIFU plus GnRH-a. Both groups showed equal efficacy in adenomyotic lesion reduction rate (RR 1.03, 95% CI 0.97-\n1.09, p = 0.30). Adverse effects happened equally in both groups. The limitations of the study included significant\nheterogeneity, retrospective nature of research, lack of randomization, allocation, and blinding process. The authors",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                578.8809814453125,
+                714.892822265625
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b37",
+            "page": 4,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 4 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b38",
+            "page": 5,
+            "content": "concluded that combination therapy of HIFU and LNG-IUS showed better results in the effectiveness of treating\ndysmenorrhea and menorrhagia than that of HIFU and GnRH-a.\nChen et al. (2022) compares the safety and efficacy of the LNG-IUS with other medical treatments for women with HMB.\nA search was conducted using Cochrane Central Register of Controlled Trials (CENTRAL), PubMed, Embase, and\nWanfang databases. A total of thirteen RCTs were retrieved for the systematic review and twelve were included for meta-\nanalyses. A total of 1,677 individuals were included with the average age ranging from 28 to almost 42 years of age and\nall diagnosed with HMB. Included RCTs compared LNG-IUS against medical treatments. The LNG-IUS used was a\ncontinuous release system of intrauterine progesterone and comprised of 52 mg of levonorgestrel, which was released at\na rate of approximately 20 \u00b5g/day during the first year. The medical treatments included oral hormonal drugs and\ntranexamic acid. The primary outcome assessed was clinical response to treatment and secondary outcomes included\nmenstrual blood loss, QOL, adverse events, and patient satisfaction. The Cochrane Risk of Bias Tool was used for\nassessment for the risk of bias for the included RCTs. The authors found that the number of clinical responders was\ngreater in the LNG-IUS group than that of the medical treatment groups. It was concluded that the evidence was superior\nfor LNG-IUS in the short- and medium-term clinical responses, blood loss control, compliance, and satisfaction when\ncompared to that of medical treatments. Limitations included lack of long-term data, high risk of performance bias due to\nthe blinding of participants and personnel, and self-reported data.\nEvidence from a Cochrane Systematic Database Review by Bofill Rodriguez et al. (2022) suggests LNG-IUS is the best\nfirst-line action for reducing menstrual blood loss. The authors synthesized the results of studies that focused on different\ntreatments for HMB. Treatments were categorized based on patient characteristics, including the desire for future\npregnancy, failure of previous treatment or having been referred for surgery. The data analyzed included 9,950\nparticipants from 85 studies. The medical treatments included nonsteroidal anti-inflammatory drugs (NSAIDs),\nantifibrinolytics, combined oral contraceptives, combined vaginal ring, long-cycle and luteal oral progestogens, the LNG-\nIUS, ethamsylate and danazol and were compared to a sham treatment. Surgical interventions included open, minimally\ninvasive, and unspecified routes for hysterectomy, resectoscopic endometrial ablation, non-resectoscopic endometrial\nablation and unspecified endometrial ablation. In non-surgical candidates, LNG-IUS was the most effective first-line\ntreatment to reduce menstrual blood loss. For surgical candidates, hysterectomy was the most effective treatment for\nreducing menstrual blood loss and to avoid further surgery for HMB. Future research should assess the efficacy and\nsafety of progestogen-only contraceptives and compare it to different combined hormonal contraceptives for treatment of\nHMB in addition to assessment of QOL.\nA 2020 Cochrane Systematic Database Review by Bofill et al. found that the LNG-IUS had a greater reduction in\nmenstrual blood loss for women with HMB when compared to other medical treatments or placebos; the authors\u2019\nconclusion was LNG-IUS appears to be more effective than oral medical therapies and results in better QOL and higher\nsatisfaction. The analysis included 25 RCTs which included a total of 2,511 women; most studies did not provide long-\nterm data beyond 2 years. Limitations included the small number of participants in the differing trials and a high-risk of\nbias for blinding.\nCim et al. (2018) reported two-year follow-up data of people with AUB after insertion of the LNG-IUS. One hundred and\nsix parous women aged 33-48 years with recurrent HMB participated in this study, and were followed for 1, 3, 6, 12, 18,\nand 24 months following the insertion. The authors reported that all women well tolerated the LNG-IUS. Pre-treatment of\nthe use of the LNG-IUS, endometrial biopsy patterns for irregular proliferative endometrium and for atypical simple\nhyperplasia were 34/106 (32.08%) and 61/106 (57.55%) respectively and after treatment no abnormal pathologic findings\nwere determined (p < 0.001).\nLouie et al. (2017) evaluated comparative clinical outcomes after placement of LNG-IUS, ablation, or hysterectomy for\nAUB. A decision tree was generated to compare clinical outcomes in a hypothetical cohort of 100,000 premenopausal\nwomen with nonmalignant AUB. Complications, mortality, and treatment outcomes were evaluated over a 5-year period,\nwith calculated cumulative quality-adjusted life years (QALYs), and probabilistic sensitivity analysis. The LNG-IUS had the\nhighest number of QALYs (406, 920), followed by hysterectomy (403, 466), non-resectoscopic ablation (399, 244), and\nresectoscopic ablation (395, 827). Ablation had more treatment failures and complications than LNG-IUS and\nhysterectomy. According to the authors, the findings were robust in sensitivity analysis.\nA Cochrane review (Marjoribanks et al., 2016) compared the effectiveness, safety, and acceptability of surgery versus\nmedical therapy for HMB. Fifteen RCTs (n = 1,289) comparing surgery versus oral medication or LNG-IUD for treating\nHMB were included. The authors concluded that hysterectomy, endometrial surgery, and the LNG-IUD were all effective\nin reducing HMB, though surgery was most effective, at least over the short term. These treatments suited most women\nbetter than oral medication. Although hysterectomy will stop HMB, it is associated with serious complications. Both\nconservative surgery and LNG-IUD appear to be safe, acceptable, and effective.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.2518920898438,
+                726.412841796875
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b39",
+            "page": 5,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 5 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b40",
+            "page": 6,
+            "content": "An updated Cochrane systematic review by Lethaby et al. (2015) evaluated the safety and efficacy of the LNG-IUD for\nHMB. Twenty-one RCTs in women of reproductive age treated with progesterone or progestogen-releasing intrauterine\ndevices versus no treatment, placebo or other medical or surgical therapy for HMB were included. The authors concluded\nthat the LNG-IUD is more effective than oral medication as a treatment for HMB. The device is associated with a greater\nreduction in HMB, improved QOL and appears to be more acceptable long term but is associated with more minor\nadverse effects than oral therapy. When compared to endometrial ablation, it is not clear whether the LNG-IUD offers any\nbenefits regarding reduced HMB, and satisfaction rates and QOL measures were similar. Limitations included\ninconsistency and inadequate reporting of study methods.\nIn a systematic review of twenty-six studies, Matteson et al. (2013) compared the effectiveness of nonsurgical AUB\ntreatments for bleeding control, QOL, pain, sexual health, patient satisfaction, additional treatments needed and adverse\nevents. Interventions included the levonorgestrel intrauterine system, combined oral contraceptive pills (OCPs),\nprogestins, NSAIDs and antifibrinolytics. For reduction of menstrual bleeding in women with AUB presumed secondary to\nendometrial dysfunction, the levonorgestrel intrauterine system (71-95% reduction), combined OCPs (35-69% reduction),\nextended cycle oral progestins (87% reduction), tranexamic acid (26-54% reduction) and NSAIDs (10-52% reduction)\nwere all effective treatments. The levonorgestrel intrauterine system, combined OCPs and antifibrinolytics, were all\nsuperior to luteal phase progestins (20% increase in bleeding to 67% reduction). The levonorgestrel intrauterine system\nwas superior to combined OCPs and NSAIDs. Antifibrinolytics were superior to NSAIDs for menstrual bleeding reduction.\nData were limited on other important outcomes such as QOL for women with AUB presumed secondary to endometrial\ndysfunction and for all outcomes for women with AUB presumed secondary to ovulatory dysfunction.\nIn another systematic review, Matteson et al. (2012) compared hysterectomy with less-invasive alternatives for AUB. Nine\nRCTs comparing bleeding, QOL, pain, sexual health, satisfaction, need for subsequent surgery and adverse events were\nincluded. Endometrial ablation, levonorgestrel intrauterine system and medications were associated with lower risk of\nadverse events but higher risk of additional treatments than hysterectomy. Compared to ablation, hysterectomy had\nsuperior long-term pain and bleeding control. Compared with the levonorgestrel intrauterine system, hysterectomy had\nsuperior control of bleeding. No other differences between treatments were found. The review group concluded that less-\ninvasive treatment options for AUB result in improvement in QOL but carry significant risk of retreatment caused by\nunsatisfactory results. Although hysterectomy is the most effective treatment for AUB, it carries the highest risk for\nadverse events.\nUterine Artery Embolization (UAE)",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                576.6837768554688,
+                406.3279724121094
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b41",
+            "page": 6,
+            "content": "There is insufficient evidence to conclude that the treatment of fibroids with UAE preserves childbearing potential. Most\nstudies on UAE\u2019s impact on fertility are low quality and small sample size limiting the generalizability of the findings. There\nis also a scarcity of long-term follow up data on fertility and pregnancy outcomes after UAE, with some studies suggesting\na higher risk of pregnancy complications. Additional research involving larger, robust RCT\u2019s is needed to establish safety,\neffectiveness, and long-term outcomes.\nPeng et al. 2024 conducted a systematic review and meta-analysis of current evidence comparing the efficacy of uterine\nUAE versus myomectomy (MYO) for managing symptomatic uterine fibroids (UFs) in women opposed to undergoing a\nhysterectomy. A meta-analysis was completed on all available studies that assessed the relative benefits and harms of\nMYO and UEA for managing individuals suffering from UFs. The outcomes evaluated were reintervention, UFs scores for\nQOL and symptom severity, along with other complications. The results of the meta-analysis showed that UAE had a\nhigher reintervention rate, hysterectomy rate, and symptom-severity score compared to MYO at a four-year follow-up.\nHowever, UAE was associated with a lower rate of early complications, and readmission rate, compared to MYO.\nAdditionally, both procedures had similar improvement in pregnancy rates and abnormal uterine bleeding. The limitations\nof the study included the outcomes being tied to time, so variation in follow-up length might affect late-occurring events.\nNext, most of these studies were observational. More matched studies are required for specific patient groups. Lastly, the\noutcomes were inconsistent among papers, limiting the quantity of articles to synthesize, potentially introducing selection\nbias. The authors concluded that UAE and MYO are effective in treating symptomatic UFs, but they have different\noutcomes. The decision on which procedure to choose should be made based on individual preferences and the\nphysician\u2019s expertise.\nIn 2023, Yan and associates conducted a systematic review with trial sequential analysis aimed at focusing on pregnancy\nrate and outcomes for females after UAE. A subgroup analysis was also performed based on different patient populations\nor various control treatments. The overall results revealed that UAE significantly decreased postoperative pregnancy rate\n[RR (95% CI): 0.721 (0.531\u20130.979), 95% PI: 0.248-2.0970] and was associated with an increased risk of postoperative\npostpartum hemorrhage (PPH) [RR (95% CI): 3.182 (1.319-7.675), 95% PI: 0.474-22.089]. Analysis grouped by\npopulation indicated that UAE decreased the risk of preterm delivery [RR (95% CI): 0.326 (0.128-0.831), p = 0.019] and\ncesarean section [RR (95% CI): 0.693 (0.481-0.999), p = 0.050] and increased the risk of placenta previa [RR (95% CI):",
+            "bbox": [
+                36.02399826049805,
+                408.6676025390625,
+                577.3408203125,
+                730.4937133789062
+            ],
+            "section_id": "S14"
+        },
+        {
+            "id": "b42",
+            "page": 6,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 6 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S14"
+        },
+        {
+            "id": "b43",
+            "page": 7,
+            "content": "8.739 (1.580-48.341), p = 0.0130] in those with UFs, cesarean scar pregnancy (CSP), and PPH, respectively. When\ncompared with MYO, HIFU, and non-use of UAE, UAE treatment was associated with the reduced risks of preterm\ndelivery [RR (95% CI): 0.296 (0.106-0.826)] and cesarean section [(95% CI): 0.693 (0.481-0.999), p = 0.050] and\nincreased placenta previa risk [RR (95% CI): 10.682 (6.859-16.636)], respectively. Limitations of the study include\nheterogeneity, lack of specificity whether the participants in the research suggested exclusively from a single disease, and\nan insufficient number of studies to continue sub-analysis by subgroup 1 and subgroup 2. The authors concluded that\nUAE treatment was associated with a lower postoperative pregnancy rate and increased risk of PPH. The subgroup\nanalysis suggested that UAE was shown to decrease the risk of preterm delivery and cesarean section and increase\nplacenta previa risk.\nAkhatova et al. (2023) conducted a systematic review that compared and assessed UAE, USgHIFU and MRgHIFU, and\ntranscervical radiofrequency ablation (TFA) procedures. A search using PubMed, Google Scholar, ScienceDirect,\nCochrane Library, Scopus, Web of Science and Embase were performed and returned 25 articles. The number of\npregnancies varied considerably amongst the studies, as well as the mean age of the women which usually included\nwomen > 40 years of age. The rates of live births for UAE, HIFU, and TFA were similar at 70.8%, 73.5%, and 70%,\nrespectively. Miscarriage rate was the greatest in the UAE group which accounted for 19.2%. Overall, the delivery rate by\ncesarean section was greater in these minimally invasive procedures when compared to that for the general population\nrate (31.8%); this was most likely due to the greater risks associated with women with UFs. Upon analysis, the authors\nfound the estimation of pregnancy was found to be higher after UAE and HIFU when compared to TFA. The evidence\nconfirmed that minimally invasive uterine-sparing treatment options for UFs, such as UAE, HIFU, and TFA, are a good\napproach for those wishing to preserve their fertility. Future studies should include additional robust studies to help identify\nwhich subpopulation would benefit most from receiving one technique versus another. Limitations included retrospective\ndesign, low total number of pregnancies after TFA available for analysis, and lack of data around the size, location and\nnumber of fibroids which are known to influence treatment.\nMailli et al. (2023) conducted a literature review on UAE treatment for symptomatic fibroids, which included a focus on\npost-procedure fertility outcomes. A search of the literature was performed using PubMed/Medline, Google scholar,\nCochrane, and EMBASE databases. The search resulted in seventeen articles for review: two RCTs, two prospective\ncontrolled studies, seven prospective cohorts, four retrospective cohorts and three case series. One key factor identified\nduring the research was the age of the participants and the effect on fertility; studies that included women over the age of\nforty had a negative impact on fertility. However, the overall mean age was 35.9 years thus the authors suggested UAE\ncould be considered in younger people who have a desire to preserve fertility. The authors concluded that the evidence\ndoes support UAE as a viable treatment option in women with large fibroids and seeking to preserve fertility, however\nfuture RCTs are warranted.\nKarlsen et al. (2018) conducted a systematic review of the reported rates of pregnancy and miscarriage after treatment of\nUFs with UAE. RCTs, controlled clinical trials, comparative before-after trials, cohort studies, case-control studies, and\ncase series where UAE treatment of premenopausal women was performed for UFs with and where a control intervention\nwas included. The PRISMA guideline was used to do a systematic review using the main outcomes pregnancy rate and\nmiscarriage rate. Risk of bias was assessed by the Cochrane risk of bias tool or by ROBINS-I. The quality of evidence\nwas assessed by the GRADE approach. 17 studies comprising 989 patients were selected and included 1 RCT, two\ncohort studies, and 14 case series. The results showed pregnancy rates after UAE were 50% in the RCT and 51 and 69%\nin the cohort studies. Among the case series the median pregnancy rate was 29%. Miscarriage rates were 64% in the\nRCT. Miscarriage rates at 56 and 34% were found in the cohort studies after UAE. The median miscarriage rate was 25%\nin the case series. The authors concluded that pregnancy rate was found to be lower and miscarriage rate higher after\nUAE than after MYO. However, they found very low quality of evidence regarding the assessed outcomes and the\nreported proportions are uncertain. There is a need for improved prospective randomized studies to improve the evidence\nbase.\nThe Agency for Healthcare Research and Quality (AHRQ) published a comparative effectiveness review on management\nof UFs that was designed to review the treatment effectiveness and the risk of leiomyosarcoma in women with fibroids.\nThe review found high strength evidence that UAE is effective for reducing the size of fibroids and total fibroid volume.\nImprovements in bleeding and QOL had a moderate strength of supporting evidence. Over half of the women who\nreceived UAE did not require a subsequent intervention after a 5-year follow-up period. Insufficient evidence was found to\ndetermine safety of the UAE on reproductive outcomes. Additionally, the uncertainty in estimates of leiomyosarcoma\nprevalence and evolving data about methods for tissue extraction requires exploration (Hartmann et al., 2017).",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                579.1393432617188,
+                680.3068237304688
+            ],
+            "section_id": "S14"
+        },
+        {
+            "id": "b44",
+            "page": 7,
+            "content": "Magnetic Resonance-Guided Focused Ultrasound Ablation (MRgFUS)\nThere is insufficient evidence to conclude that MRgFUS is effective in treating fibroids. There is a paucity of long-term\nstudies on the durability of symptom relief and fibroid recurrence after MRgFUS treatment. There is a lack of",
+            "bbox": [
+                36.02399826049805,
+                692.1620483398438,
+                557.8419799804688,
+                730.372802734375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b45",
+            "page": 7,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 7 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b46",
+            "page": 8,
+            "content": "standardization of treatment protocols which can lead to variability in outcomes. Additional research involving larger,\nrobust RCTs is needed to establish its safety, efficacy, and long-term outcomes.\nIn a 2024 systematic review and meta-analysis, Dou and associates sought to quantify the reintervention rate and analyze\nthe risk factors for reintervention after HIFU ablation of UFs. The study enrolled 5,216 individuals with fibroids treated with\nHIFU. There were 3,247-, 1,239-, 1,762-, and 2,535-women reaching reintervention rates of 1% (95% CI: 1-1), 7% (95%\nCI: 4-11), 19% (95% CI: 11-27), and 29% (95% CI: 14-44) at 12, 24, 36, and 60-month after HIFU. The reintervention\nrates of those treated with US-guided HIFU (USgHIFU) were significantly lower than those treated with MRgFUS. When\nthe non-perfused volume rate (NPVR) of fibroids was over 50%, the reintervention rates at 12, 36, and 60-month after\nHIFU were 1% (95% CI: 0.3-2), 5% (95% CI: 3-8), and 15% (95% CI: 9-20). The reintervention risk for hypo-/iso-intensity\nfibroids on T2WI was 3.45 times higher (95% CI: 2.7-4.39) for hypo-/iso-intensity fibroids. The limitations of the study\ninclude the inclusion of several observation studies due to the limited availability of literature on the long-term outcomes of\nthis treatment. The authors concluded that the overall reintervention rates after HIFU were acceptable and provided\nconsultative suggestions regarding treatment alternatives for those with fibroids. The subgroup analysis revealed that\nUSgHIFU, NPVR \u2265 50%, and iso-intensity of fibroids on T2WI were significant factors in reducing intervention.\nThrough a systematic review and meta-analysis, Hu and colleagues (2023) compared high-intensity focused ultrasound\nand laparoscopic treatment of UFs. A total of 1,375 articles were received in the literature, 14 of which were selected. The\nauthors found that women who underwent HIFU surgery had higher rates of spontaneous pregnancy, higher rates of\nspontaneous delivery, and higher rates of full-term delivery but may have higher rates of miscarriage or postpartum\ncomplications than women who underwent laparoscopic MYO. Limitations of the study included insufficient controlled\nstudies; therefore, single-group rates were counted in this study, subgroup analysis was used, and no comparisons were\nmade between the two groups. No ratio data could be generated, leading to an absolute inability to discuss the sources of\nheterogeneity using regression analysis. The authors concluded that HIFU is not worse than laparoscopic MYO in terms\nof fertility and is even better regarding spontaneous pregnancy rates, spontaneous labor, and full-term delivery. HIFU is a\nbetter choice for women with fibroids with fertility requirements.\nKociuba et al. (2023) evaluated the most common adverse events (AEs) and complications in people following MRgFUS\ntherapy for UFs. A literature search using PubMed/MEDLINE, Scopus and CENTRAL returned forty-three publications for\nanalysis which totaled 3,102 participants; most studies were cohorts with only two RCTs. Overall, the risk bias\nassessment categorized 23 studies as low, eight studies as moderate, and 12 studies as high risk of bias based on the\nreported AEs. Three types of devices were identified for use in treating the UFs (ExAblate 2000/2100, Sonalleve V1/V2\nand Chongqing Haifu JM 2.5 C/JM 5100), with the ExAblate 2000 device being the most popular (in 22 studies) which had\na mean occurrence of 18.03% for AEs. Sonalleve was the second most popular device found in eleven studies with a\nmean occurrence of 40.3% for AEs. Pain (pelvic/abdominal) was the most common reported AE along with first- or\nsecond-degree skin burns, rashes or ulcerations being the next. The authors concluded that MRgFUS is a relatively safe\nchoice in uterine fibroid therapy with the occurrence of AEs as rather low in addition to very few major AEs identified.\nHowever, the authors did find nerve damage as another clinical problem that should be considered as a potentially\nserious AE for a patient when performing MRgFUS. Limitations included small sample size with short follow-up time, lack\nof pain assessment tools, and unclear definition of an AE. Future prospective RCTs on larger populations and long-term\noutcomes are necessary to determine the safety and efficacy of the procedure.\nAn ECRI (2022) clinical evidence assessment for HIFU indicates the evidence may be somewhat favorable based on\nreview of five systematic reviews with meta-analysis. Evidence assessment included results for symptom relief, QOL,\nreintervention rate, hospital stay, recovery time, post procedure pregnancy rate, and adverse events. When compared to\nsurgery, HIFU was associated with fewer adverse events, shorter hospital stays, and a better QOL after one year. When\ncompared to UAE, HIFU demonstrated less improvement in QOL, less symptom relief and a higher reintervention rate.\nFuture high quality RCTs that assess long-term outcomes are warranted, in addition to standardized HIFU protocols.\nA Hayes report (2019; updated 2022) concluded that, although evidence suggests that magnetic resonance-guided\nfocused ultrasound (MRgFUS) reduces fibroid volume in women with symptomatic fibroids, the overall quality of the\nevidence is low due to the lack of well-designed controlled studies. Substantial uncertainty remains regarding the effect of\nmagnetic resonance\u2013guided FUA of UFs on symptoms and the comparative effectiveness with other treatment\nalternatives.\nYu et al. (2021) conducted a comparative meta-analysis on the efficacy and safety of magnetic resonance-guided high\nintensity focused ultrasound (MR-HIFU) and ultrasound-guided HIFU. Forty-eight studies were included for review;\ntwenty-eight addressed the MR-HIFU and 20 focused on US-HIFU. UFs with of a volume of < 300 cm3 were part of the\ninclusion criteria. NPVR is considered a significant parameter that is positively connected with clinical success rate. A\nNPVR for the MR-HIFU was 58.92% which was lower than that of the US-HIFU group which was 81.07%. A NPVR of",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.9259033203125,
+                726.412841796875
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b47",
+            "page": 8,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 8 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b48",
+            "page": 9,
+            "content": "greater than 80% is considered successful. The average treatment time for MR-HIFU was almost double that of US-HIFU\nwhich had a mean of 96.9 minutes. For treatment of symptomatic UFs, the author\u2019s conclusions revealed the US\nprocedure had greater safety and efficacy than the MR procedure. Limitations included a loss of follow-up in the majority\nof the studies, poor documentation for number and location of fibroids, and lack of long-term outcomes.\nIn a 2019 systematic review (included in the 2019 Hayes report), Taheri et al. examined the change in uterine and fibroid\nvolumes associated with UAE, focused ultrasound (FUS), and RFA. Eighty-one relevant papers were identified: 52 related\nto UAE, 11 to RFA, 17 to FUS, one compared UAE and FUS. Uterine volume and fibroid volume changes seen in these\nstudies were at 1 to 36 months. The pooled fibroid volume reductions at six months seen with RFA were 70%, UAE 54%\nand FUS 32%. All three types of non-respective treatment result in fibroid volume reduction. However, fibroid volume\nreduction is most marked with RFA, with UAE resulting in the next most volume reduction. Additional larger cohort\nstudies, including those that are randomized and/or comparative, would enable definitive conclusions.\nIerardi et al. (2018) performed a systematic review for percutaneous ablation on UFs. The primary endpoint was to\ninvestigate the feasibility and safety of the technique. Six articles containing 541 individuals were evaluated and no major\ncomplications of the procedure were found. After reviewing the data, the authors concluded microwave ablation of UFs to\nbe safe and effective, however larger randomized prospective trials are needed to better demonstrate the benefits. The\nauthors found a major limitation of MRgFUS is that many women are not eligible for the procedure due to potential\nchallenges and risks associated with visceral injury.\nBarnard et al. (2017) (included in the 2022 ECRI and the 2019 Hayes report and Kociuba et al. 2023 systematic review\nabove) conducted a RCT and comprehensive cohort analysis to compare the periprocedural outcomes of fibroid\nembolization and focused ultrasound. Premenopausal women with symptomatic UFs seen at three U.S. academic\nmedical centers were enrolled in the RCT (n = 57). Women meeting identical criteria who declined randomization but\nagreed to study participation were enrolled in a nonrandomized parallel cohort (n = 34). The two treatment groups were\nanalyzed by using a comprehensive cohort design. All women undergoing focused ultrasound and UAE received the\nsame post procedure prescriptions, instructions, and symptom diaries for comparison of recovery in the first 6 weeks.\nReturn to work and normal activities, medication use, symptoms, and adverse events were captured with post procedure\ndiaries. Data were analyzed using the Wilcoxon rank sum test or \u03c72 test. Multivariable regression was used to adjust for\nbaseline pain levels and fibroid load when comparing opioid medication, adverse events, and recovery time between\ntreatment groups because these factors varied at baseline between groups and could affect outcomes. Adverse events\nwere also collected. The results showed focused ultrasound surgery was a longer procedure than embolization, with 23\n(over half) women undergoing focused ultrasound two treatment days. Immediate self-rated post procedure pain was\nhigher after UAE than focused ultrasound. Compared with those having focused ultrasound (n = 39), women undergoing\nembolization (n = 36) were more likely to use outpatient opioid (75% vs. 21%) and nonsteroidal anti-inflammatory\nmedications (97% vs. 67%) and to have a longer median recovery time (days off work, 8 vs. 4; days until return to normal,\n15 vs. 10. There were no significant differences in the incidence or severity of adverse events between treatment arms;\n86% of adverse events (42 of 49) required only observation or nominal treatment, and no events caused permanent\nsequelae or death. After adjustment for baseline pain and uterine fibroid load, UAE was still significantly associated with\nhigher opioid use and longer time to return to work and normal activities. Results were similar when restricted to the RCT.\nThe authors discussed the challenges that have inhibited mainstream adoption of MRgFUS, and they include the\nprolonged duration of most procedures, patient eligibility with numerous exclusion criteria and restrictive selection criteria\nand concluded that more comparative trials are needed to assess MRgFUS against other more established uterine-\npreserving treatments.\nIn a clinical assessment, ECRI concluded the evidence for the ExAblate Body System was inconclusive. The evidence\nsuggests that the ExAblate reduces symptoms and improves the QOL in women up to three years, however, the studies\nhave a high risk of bias and report on too few outcomes to be conclusive on how well it works. The evidence was limited\nby small sample size, retrospective design, high patient attrition, lack of control groups, randomization, and blinding (ECRI\n2017; updated August 2020).\nClinical Practice Guidelines",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                578.0521850585938,
+                636.4679565429688
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b49",
+            "page": 9,
+            "content": "American Association of Gynecologic Laparoscopists (AAGL)",
+            "bbox": [
+                36.02399826049805,
+                638.6386108398438,
+                393.0626525878906,
+                651.8848266601562
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b50",
+            "page": 9,
+            "content": "In a position statement on the treatment of submucous leiomyomas, the AAGL (2012) states that with currently available\nevidence, embolic and ablative therapies are not appropriate for women with submucous myomas who have current\ninfertility or who wish to conceive in the future. These techniques include UAE and occlusion, as well as leiomyoma\nablation with radiofrequency electricity, cryotherapy, and MRgFUS [based primarily on consensus and expert opinion\n(Level C)]. The AAGL recommends long-term studies on the impact of various ablation techniques on the symptom of\nHMB in women with submucous leiomyomas.",
+            "bbox": [
+                36.02399826049805,
+                654.3076171875,
+                569.1956787109375,
+                723.1728515625
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b51",
+            "page": 9,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 9 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b52",
+            "page": 10,
+            "content": "American College of Obstetricians and Gynecologists (ACOG)\nAn ACOG committee opinion on uterine morcellation for presumed leiomyomas recommends women should be evaluated\nto determine increased risk of malignancy of the uterine corpus before considering morcellation of the uterus. The\npreoperative evaluation should include risk stratification and use of imaging, cervical cancer screening, and endometrial\ntissue sampling to identify malignancy. Additionally, the patient should be informed of the possible risk of disseminating\noccult uterine malignancy by open morcellation, as well as the risk disseminating benign uterine tissue. Shared decision\nmaking, between the obstetrician-gynecologist and patient should include informed consent, explanation of risk and\nbenefits of each approach to surgery for presumed leiomyomas, alternatives to morcellation, and the risk and benefits of\nmorcellation (ACOG, 2021).\nAn ACOG committee opinion on acute AUB concludes that surgical management should be considered for those who are\nnot clinically stable, are not suitable for medical management or have failed to respond appropriately to medical\nmanagement. The choice of surgical management should be based on the patient\u2019s underlying medical conditions,\nunderlying pathology, and desire for future fertility. (ACOG 2013; reaffirmed 2020).",
+            "bbox": [
+                36.02399826049805,
+                36.428592681884766,
+                576.392822265625,
+                201.2967987060547
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b53",
+            "page": 10,
+            "content": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)\nIn a practice bulletin on management of symptomatic uterine leiomyomas, ACOG states that the LNG-IUD) may be\nconsidered for treatment of abnormal uterine bleeding, however there is insufficient evidence to support their use for the\ntreatment of any other uterine leiomyoma symptoms other than bleeding (ACOG, June 2021).\nAn ACOG practice bulletin on the use of non-contraceptive uses of hormonal contraceptives says the following:",
+            "bbox": [
+                36.02399826049805,
+                213.26861572265625,
+                567.6637573242188,
+                286.2967834472656
+            ],
+            "section_id": "S19"
+        },
+        {
+            "id": "b54",
+            "page": 10,
+            "content": "Combined oral contraceptives (OC) have been shown to regulate and reduce menstrual bleeding, treat\ndysmenorrhea, reduce premenstrual dysphoric disorder symptoms, and ameliorate acne. (Evidence Level A \u2013 Based\non good and consistent scientific evidence.)",
+            "bbox": [
+                54.02399826049805,
+                286.9375915527344,
+                572.9677734375,
+                321.216796875
+            ],
+            "section_id": "S19"
+        },
+        {
+            "id": "b55",
+            "page": 10,
+            "content": "Hormonal contraception should be considered for the treatment of menorrhagia in women who may desire further\npregnancies (ACOG, 2010; reaffirmed 2020). (Evidence Level B \u2013 Based on limited or inconsistent scientific\nevidence.)",
+            "bbox": [
+                54.02399826049805,
+                322.21759033203125,
+                556.6029052734375,
+                356.52679443359375
+            ],
+            "section_id": "S19"
+        },
+        {
+            "id": "b56",
+            "page": 10,
+            "content": "Magnetic Resonance Imaging-Guided Focused Ultrasound Ablation\nIn a practice bulletin on management of symptomatic uterine leiomyomas ACOG states that while limited, low quality data\nsuggests MRgFUS is associated with a reduction in leiomyoma and uterine size, smaller randomized comparative data\nsuggests when compared with UAE, MRgFUS is associated with less improvement in symptoms and a higher rate of\nreintervention (ACOG, 2008; reaffirmed 2021).\nUterine Artery Embolization (UAE)",
+            "bbox": [
+                36.02399826049805,
+                368.49859619140625,
+                574.5787353515625,
+                455.2110290527344
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b57",
+            "page": 10,
+            "content": "In a practice bulletin for AUB, ACOG states an office endometrial biopsy is the first-line procedure for tissue sampling in\nthe evaluation of people with AUB. Endometrial sampling should be performed on individuals younger than 45 years of\nage for persistent AUB and failed medical management (ACOG 2012, reaffirmed 2016).\nIn a practice bulletin on management of symptomatic uterine leiomyomas, ACOG states UAE is recommended as a\nprocedure for the treatment of uterine leiomyomas in women who desire uterine preservation and that they be counseled\non the limited available data for reproductive outcomes (ACOG, 2008; reaffirmed 2021).\nAmerican College of Radiology (ACR)",
+            "bbox": [
+                36.02399826049805,
+                457.297607421875,
+                570.9296264648438,
+                562.914794921875
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b58",
+            "page": 10,
+            "content": "The ACR revised its appropriateness criteria for managing UFs in 2023. A summary of recommendations is as follows:",
+            "bbox": [
+                36.02399826049805,
+                565.337646484375,
+                564.7422485351562,
+                576.5768432617188
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b59",
+            "page": 10,
+            "content": "Laparoscopic or open MYO, medical management, MRgFUS, or UAE is usually appropriate for the initial therapy of a\nreproductive age patient with UFs, symptomatic with heavy uterine bleeding, or bulk symptoms (e.g., pressure, pain,\nfullness, bladder, or bowel symptoms), and a desire to preserve fertility. In most cases, medical management should\nbe trialed before pursuing more invasive therapies. The procedures are equivalent alternatives (i.e., only one\nprocedure will be ordered to provide the clinical information to manage the patient\u2019s care effectively).",
+            "bbox": [
+                54.02399826049805,
+                577.57763671875,
+                573.2147827148438,
+                634.5668334960938
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b60",
+            "page": 10,
+            "content": "Laparoscopic or open MYO, medical management, MRgFUS, or UAE is usually appropriate for the initial therapy for a\nreproductive age patient with UFs, symptomatic with heavy uterine bleeding or bulk symptoms (e.g., pressure, pain,\nfullness, bowel, or bladder symptoms), and no desire for future ACR Appropriateness Criteria\u00ae 15 Management of\nUterine Fibroids fertility. In most cases, medical management should be trialed before pursuing more invasive\ntherapies. The procedures are equivalent alternatives (i.e., only one procedure will be ordered to provide the clinical\ninformation to manage the patient\u2019s care effectively).",
+            "bbox": [
+                54.02399826049805,
+                635.587646484375,
+                576.450439453125,
+                704.4528198242188
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b61",
+            "page": 10,
+            "content": "Medical management or UAE is usually appropriate for the initial therapy for a reproductive-age patient with UFs and\nconcurrent AM, symptomatic with heavy uterine bleeding or bulk symptoms (e.g., pressure, pain, fullness, bladder, or",
+            "bbox": [
+                54.02399826049805,
+                705.45361328125,
+                572.7813720703125,
+                728.2128295898438
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b62",
+            "page": 10,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 10 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b63",
+            "page": 11,
+            "content": "bowel symptoms), and no desire for future fertility. In most cases, medical management should be trialed before\npursuing more invasive therapies.",
+            "bbox": [
+                54.02399826049805,
+                36.257606506347656,
+                550.4745483398438,
+                59.016822814941406
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b64",
+            "page": 11,
+            "content": "Hysteroscopic MYO or medical management is usually appropriate for the initial therapy for a reproductive-age patient\nwith pedunculated submucosal UFs that are symptomatic with heavy uterine bleeding. In most cases, medical\nmanagement should be trialed before pursuing more invasive therapies.",
+            "bbox": [
+                54.02399826049805,
+                60.017616271972656,
+                579.0532836914062,
+                94.32682037353516
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b65",
+            "page": 11,
+            "content": "Hysterectomy is usually appropriate as a next step for a postmenopausal patient with UFs, symptomatic with heavy\nuterine bleeding or bulk symptoms (e.g., pressure, pain, fullness, bladder, or bowel symptoms) and negative\nendometrial biopsy. These procedures are equivalent alternatives (i.e., only one procedure will be ordered to provide\nthe clinical information to manage the patient\u2019s care effectively).",
+            "bbox": [
+                54.02399826049805,
+                94.9676284790039,
+                571.2229614257812,
+                140.7867889404297
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b66",
+            "page": 11,
+            "content": "Hysteroscopic MYO or laparoscopic or open MYO is usually appropriate for the initial therapy for a reproductive-age\npatient with UFs desiring pregnancy and experiencing reproductive dysfunction. These procedures are equivalent\nalternatives (i.e., only one procedure will be ordered to provide the clinical information to manage the patient\u2019s care\neffectively). The panel did not agree with recommending medical management for this clinical scenario. There is\ninsufficient medical literature to conclude whether these individuals would benefit from this procedure in this scenario.\nIntervention with this procedure in this patient population is controversial but may be appropriate.\nNational Institute of Health and Care Excellence (NICE)",
+            "bbox": [
+                36.02399826049805,
+                141.78756713867188,
+                574.993896484375,
+                235.8948211669922
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b67",
+            "page": 11,
+            "content": "The NICE guidelines on ultrasound-guided high-intensity transcutaneous focused ultrasound for symptomatic UFs state\nthat the current evidence on the safety of ultrasound-guided high intensity transcutaneous focused ultrasound for\nsymptomatic UFs shows there are well-recognized complications, including skin burns. The evidence on efficacy is limited\nin quality. Therefore, NICE recommends only using this procedure with special arrangements for clinical governance,\nconsent, and audit or research. NICE recommends that:",
+            "bbox": [
+                36.02399826049805,
+                238.31759643554688,
+                576.75537109375,
+                295.2967834472656
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b68",
+            "page": 11,
+            "content": "Clinicians wishing to do ultrasound-guided high intensity transcutaneous focused ultrasound for symptomatic UFs\nshould Inform the clinical governance leads in their NHS trusts.",
+            "bbox": [
+                54.02399826049805,
+                296.297607421875,
+                558.2622680664062,
+                319.0567932128906
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b69",
+            "page": 11,
+            "content": "Ensure that individuals understand the procedure's safety and efficacy and any uncertainties about these and provide\nthem with clear written information to support shared decision-making. In addition, using NICE's information for the\npublic is recommended.",
+            "bbox": [
+                54.02399826049805,
+                320.0575866699219,
+                574.5554809570312,
+                354.3667907714844
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b70",
+            "page": 11,
+            "content": "Audit and review clinical outcomes of all those having ultrasound-guided high-intensity transcutaneous focused\nultrasound for symptomatic UFs. NICE has identified relevant audit criteria and has developed an audit tool (which is\nfor use at local discretion).\nAdditionally, NICE recommends that during the consent process, clinicians should tell individuals that their symptoms may\nnot be thoroughly relieved and may return and that further procedures may be needed. They should also inform patients\nabout the risk of skin burns. Individuals considering pregnancy should be told that the effects of the procedure on fertility\nand future pregnancy are uncertain. A multidisciplinary team, including a gynecologist and an appropriate imaging\nspecialist should do patient selection. The procedure should only be done in specialized centers by clinicians with specific\ntraining in this technique. NICE encourages further research and prospective data collection. Studies comparing\nultrasound-guided high-intensity focused ultrasound with other therapies, such as UAE and MRI-guided high intensity\ntranscutaneous focused ultrasound, would be helpful. Studies should report patient selection (including size, location, and\nnumber of fibroids), patient-reported outcome measures, long-term outcomes, and subsequent pregnancy rates (NICE,\n2019).\nA NICE guideline on assessment and management of HMB recommends LNG-IUS as the first treatment for women with\nno identified pathology, fibroids less than 3 cm in diameter, or suspected or diagnosed AM. If the treatment is\nunsuccessful, the patient declines pharmacological treatment, or symptoms are severe, referral to a specialist is\nrecommended to discuss additional options. For women with fibroids greater than 3 cm in diameter, LNG-IUS is listed as\na pharmacologic option (NICE, 2018; updated 2021).\nThe NICE guideline on the management of HMB lists UAE as an option for women with fibroids 3 cm or more in diameter.\nThey recommend that the woman's uterus and fibroid(s) be assessed by ultrasound prior to the procedure, and if further\ninformation about fibroid position, size, number, and vascularity is needed, MRI should be considered (NICE, 2018;\nupdated 2021).\nA NICE guidance document states that current evidence on the efficacy of MRgFUS for UFs in the short term is adequate,\nalthough further treatment may be required and the effect on subsequent pregnancy is uncertain. There are well-\nrecognized complications, but the evidence on safety is adequate to support the use of this procedure provided that\nnormal arrangements are in place for clinical governance and audit. NICE encourages further research into the efficacy of\nMRgFUS for UFs. Research studies should report long-term outcomes, including the need for further treatment (NICE,\n2011).",
+            "bbox": [
+                36.02399826049805,
+                355.3675842285156,
+                578.1767578125,
+                723.1728515625
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b71",
+            "page": 11,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 11 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b72",
+            "page": 12,
+            "content": "The NICE guidance document states that current evidence on UAE for fibroids shows that the procedure is efficacious for\nsymptom relief in the short and medium term for a substantial proportion of people. There are no major safety concerns.\nTherefore, this procedure may be used provided that normal arrangements are in place for clinical governance and audit\n(NICE, 2010).",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                574.1853637695312,
+                82.0867691040039
+            ],
+            "section_id": "S23"
+        },
+        {
+            "id": "b73",
+            "page": 12,
+            "content": "Society of Interventional Radiology (SIR)\nSIR quality improvement guidelines (Dariushnia et al., 2014) state that UAE is indicated for the treatment of uterine\nleiomyomata that are causing significant symptoms, occasionally a single symptom, but more commonly a combination of\nsymptoms. The most common of these are:",
+            "bbox": [
+                36.02399826049805,
+                94.05859375,
+                574.9514770507812,
+                143.6667938232422
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b74",
+            "page": 12,
+            "content": "Heavy or prolonged menstrual bleeding",
+            "bbox": [
+                54.02399826049805,
+                144.66757202148438,
+                231.54225158691406,
+                155.9067840576172
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b75",
+            "page": 12,
+            "content": "Severe menstrual cramping",
+            "bbox": [
+                54.02399826049805,
+                156.90762329101562,
+                179.30224609375,
+                168.14683532714844
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b76",
+            "page": 12,
+            "content": "Pelvic pressure, discomfort, excessive bloating, or fullness, particularly perimenstrual, or bothersome abdominal wall\ndistortion caused by the enlarged uterus",
+            "bbox": [
+                54.02399826049805,
+                169.14761352539062,
+                570.9971313476562,
+                191.9368133544922
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b77",
+            "page": 12,
+            "content": "Pelvic pain related to identified leiomyomas, including dyspareunia",
+            "bbox": [
+                54.02399826049805,
+                192.93759155273438,
+                351.1422424316406,
+                204.1768035888672
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b78",
+            "page": 12,
+            "content": "Urinary urgency, frequency, nocturia or retention related to the enlarged leiomyomatous uterus",
+            "bbox": [
+                54.02399826049805,
+                204.81759643554688,
+                475.05224609375,
+                216.0568084716797
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b79",
+            "page": 12,
+            "content": "Hydronephrosis caused by the enlarged uterus\nU.S. Food and Drug Administration (FDA)",
+            "bbox": [
+                36.02399826049805,
+                217.05758666992188,
+                342.87615966796875,
+                255.88670349121094
+            ],
+            "section_id": "S24"
+        },
+        {
+            "id": "b80",
+            "page": 12,
+            "content": "This section is to be used for informational purposes only. FDA approval alone is not a basis for coverage.\nLevonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "bbox": [
+                36.02399826049805,
+                267.4775695800781,
+                507.812255859375,
+                304.0379638671875
+            ],
+            "section_id": "S25"
+        },
+        {
+            "id": "b81",
+            "page": 12,
+            "content": "Mirena\u00ae received FDA approval on December 8, 2000, for use as an intrauterine contraceptive. Treatment of HMB for\nwomen who choose to use intrauterine contraception as their method of contraception was approved as an additional\nindication on October 1, 2009. Search the following website for more information:\nhttp://www.accessdata.fda.gov/scripts/cder/drugsatfda/index.cfm. (Accessed June 23, 2025)\nSkyla\u00ae received FDA approval on January 9, 2013, for use as an intrauterine contraceptive. Search the following website\nfor more information: http://www.accessdata.fda.gov/scripts/cder/drugsatfda/index.cfm. (Accessed June 23, 2025)\nLiletta\u2122 received FDA approval on February 26, 2015, for use as an intrauterine contraceptive. Search the following\nwebsite for more information: http://www.accessdata.fda.gov/scripts/cder/drugsatfda/index.cfm. (Accessed June 23, 2025)\nKyleena\u2122 received FDA approval on September 16, 2016, for use as an intrauterine contraceptive. Search the following\nwebsite for more information: http://www.accessdata.fda.gov/scripts/cder/drugsatfda/index.cfm. (Accessed June 23, 2025)",
+            "bbox": [
+                36.02399826049805,
+                306.03558349609375,
+                577.7022705078125,
+                455.5767822265625
+            ],
+            "section_id": "S26"
+        },
+        {
+            "id": "b82",
+            "page": 12,
+            "content": "Uterine Artery Embolization (UAE)\nUAE is a procedure and, therefore, not subject to FDA regulation. However, the embolic agents used are subject to FDA\noversight. A number of agents are approved by the FDA for embolization procedures of the neurological system, but\nseveral have been specifically approved for UAE. Search the following website for additional information:\nhttp://www.accessdata.fda.gov/scripts/cder/drugsatfda/index.cfm. (Accessed June 23, 2025)",
+            "bbox": [
+                36.02399826049805,
+                467.4060363769531,
+                569.1757202148438,
+                528.6768188476562
+            ],
+            "section_id": "S27"
+        },
+        {
+            "id": "b83",
+            "page": 12,
+            "content": "Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)\nThe ExAblate 2000/2100 System (Insightec) received premarket approval (PMA) on October 22, 2004 (P040003);\napproval for updated labeling was given on August 9, 2011. The device is indicated for ablation of uterine fibroid tissue in\npre- or peri-menopausal women with symptomatic uterine fibroids who desire a uterine sparing procedure and whose\nuterine size is less than 24 weeks. On August 31, 2015, the indications were modified to remove the restriction of\ntreatment to women who had completed childbearing. Refer to the following website for more information:\nhttps://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040003S009. (Accessed June 23, 2025)\nLaparoscopic Power Morcellation Warning",
+            "bbox": [
+                36.02399826049805,
+                540.5260009765625,
+                571.9678344726562,
+                650.1679077148438
+            ],
+            "section_id": "S28"
+        },
+        {
+            "id": "b84",
+            "page": 12,
+            "content": "Laparoscopic power morcellators are Class II medical devices used during laparoscopic (minimally invasive) surgeries to\ncut tissue into smaller pieces so the tissue can be removed through a small incision site (typically 2 cm long or less). An\nFDA Safety Communication issued on November 24, 2014, recommends that manufacturers of laparoscopic power\nmorcellators with a general indication or a specific gynecologic indication prominently include the following black box\nwarning and contraindications in their product labeling:",
+            "bbox": [
+                36.02399826049805,
+                652.1476440429688,
+                571.6489868164062,
+                709.4927978515625
+            ],
+            "section_id": "S29"
+        },
+        {
+            "id": "b85",
+            "page": 12,
+            "content": "Warning",
+            "bbox": [
+                54.02399826049805,
+                710.4935913085938,
+                96.81024169921875,
+                721.7327880859375
+            ],
+            "section_id": "S29"
+        },
+        {
+            "id": "b86",
+            "page": 12,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 12 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S29"
+        },
+        {
+            "id": "b87",
+            "page": 13,
+            "content": "o\nUterine tissue may contain unsuspected cancer. The use of laparoscopic power morcellators during fibroid\nsurgery may spread cancer and decrease the individual\u2019s long-term survival. Because of this risk and the\navailability of alternative surgical options for most women, the FDA is warning against the use of laparoscopic\npower morcellators in the majority of women undergoing myomectomy or hysterectomy for treatment of fibroids.\nThis information should be shared with individuals when considering surgery with the use of these devices.",
+            "bbox": [
+                54.02399826049805,
+                36.257606506347656,
+                567.40966796875,
+                93.6067886352539
+            ],
+            "section_id": "S29"
+        },
+        {
+            "id": "b88",
+            "page": 13,
+            "content": "Contraindications\no\nLaparoscopic power morcellators are contraindicated in gynecologic surgery in which the tissue to be morcellated\nis known or suspected to contain malignancy.\no\nLaparoscopic power morcellators are contraindicated for removal of uterine tissue containing suspected fibroids in\nthose who are peri- or post-menopausal, or are candidates for en bloc tissue removal, for example through the\nvagina or via a mini-laparotomy incision.\nFor FDA warnings, contraindications, final guidance, updates, and additional information, refer to the following website:\nhttps://www.fda.gov/medical-devices/surgery-devices/laparoscopic-power-morcellators. (Accessed June 23, 2025)\nReferences",
+            "bbox": [
+                36.02399826049805,
+                94.60758209228516,
+                577.0764770507812,
+                225.2666473388672
+            ],
+            "section_id": "S29"
+        },
+        {
+            "id": "b89",
+            "page": 13,
+            "content": "Agency for Healthcare Research and Quality (AHRQ). Comparative Effectiveness Review. Number 195. Management of\nuterine fibroids. December 2017.",
+            "bbox": [
+                36.02399826049805,
+                236.15762329101562,
+                570.294677734375,
+                258.9167785644531
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b90",
+            "page": 13,
+            "content": "Akhatova A, Aimagambetova G, Bapayeva G, et al. Reproductive and obstetric outcomes after UAE, HIFU, and TFA of\nuterine fibroids: systematic review and meta-analysis. Int J Environ Res Public Health. 2023 Mar 2;20(5):4480.",
+            "bbox": [
+                36.02399826049805,
+                264.2375793457031,
+                564.5126342773438,
+                287.01678466796875
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b91",
+            "page": 13,
+            "content": "American Association of Gynecologic Laparoscopists (AAGL). AAGL practice report: practice guidelines for the diagnosis\nand management of submucous leiomyomas. J Minim Invasive Gynecol. 2012 Mar-Apr;19(2):152-71.",
+            "bbox": [
+                36.02399826049805,
+                292.33758544921875,
+                572.7942504882812,
+                315.0968017578125
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b92",
+            "page": 13,
+            "content": "American College of Obstetricians and Gynecologists (ACOG). ACOG Practice Bulletin. Noncontraceptive uses of\nhormonal contraceptives. Number 110, January 2010. Reaffirmed 2020.",
+            "bbox": [
+                36.02399826049805,
+                320.0575866699219,
+                541.1632690429688,
+                342.8468017578125
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b93",
+            "page": 13,
+            "content": "American College of Obstetricians and Gynecologists (ACOG). ACOG Practice Bulletin. Management of symptomatic\nuterine leiomyomas. Number 228, June 2021.",
+            "bbox": [
+                36.02399826049805,
+                348.1676025390625,
+                557.0089721679688,
+                370.9267883300781
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b94",
+            "page": 13,
+            "content": "American College of Obstetricians and Gynecologists. ACOG Committee Opinion. Management of acute abnormal uterine\nbleeding in nonpregnant reproductive-aged women. Number 557, April 2013. Reaffirmed 2020.",
+            "bbox": [
+                36.02399826049805,
+                376.2676086425781,
+                578.1871948242188,
+                399.02679443359375
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b95",
+            "page": 13,
+            "content": "American College of Obstetricians and Gynecologists. ACOG Committee Opinion. Uterine morcellation for presumed\nleiomyomas. Number 882, March 2021.",
+            "bbox": [
+                36.02399826049805,
+                404.34759521484375,
+                554.0960083007812,
+                427.1067810058594
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b96",
+            "page": 13,
+            "content": "American College of Radiology (ACR). ACR Appropriateness Criteria. Management of uterine fibroids. Updated 2023.\nhttps://www.acr.org. Accessed: June 23, 2025.",
+            "bbox": [
+                36.02399826049805,
+                432.09759521484375,
+                558.0675048828125,
+                454.8567810058594
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b97",
+            "page": 13,
+            "content": "Barnard EP, AbdElmagied AM, Vaughan LE, et al. Periprocedural outcomes comparing fibroid embolization and focused\nultrasound: a randomized controlled trial and comprehensive cohort analysis. Am J Obstet Gynecol. 2017 May;216(5):\n500.e1-500.e11.",
+            "bbox": [
+                36.02399826049805,
+                460.1775817871094,
+                570.6069946289062,
+                494.4767761230469
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b98",
+            "page": 13,
+            "content": "Bofill Rodriguez M, Dias S, Jordan V, et al. Interventions for heavy menstrual bleeding; overview of Cochrane reviews and\nnetwork meta-analysis. Cochrane Database Syst Rev. 2022 May 31;5(5):CD013180.",
+            "bbox": [
+                36.02399826049805,
+                499.797607421875,
+                577.0178833007812,
+                522.5568237304688
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b99",
+            "page": 13,
+            "content": "Bofill Rodriguez M, Lethaby A, Jordan V. Progestogen-releasing intrauterine systems for heavy menstrual bleeding.\nCochrane Database Syst Rev. 2020 Jun 12;6(6):CD002126.",
+            "bbox": [
+                36.02399826049805,
+                527.8776245117188,
+                548.77001953125,
+                550.6567993164062
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b100",
+            "page": 13,
+            "content": "Chen S, Liu J, Peng S, et al. LNG-IUS vs. medical treatments for women with heavy menstrual bleeding: a systematic\nreview and meta-analysis. Front Med (Lausanne). 2022 Aug 25;9:948709.",
+            "bbox": [
+                36.02399826049805,
+                555.6176147460938,
+                558.343505859375,
+                578.3768310546875
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b101",
+            "page": 13,
+            "content": "Cim N, Soysal S, Sayan S, et al. Two years follow-up of patients with abnormal uterine bleeding after insertion of the\nlevonorgestrel-releasing intrauterine system. Gynecol Obstet Invest. 2018;83(6):569-575.",
+            "bbox": [
+                36.02399826049805,
+                583.7276000976562,
+                552.965087890625,
+                606.48681640625
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b102",
+            "page": 13,
+            "content": "Dariushnia SR, Nikolic B, Stokes LS, et al. Society of Interventional Radiology Standards of Practice Committee. Quality\nimprovement guidelines for uterine artery embolization for symptomatic leiomyomata. J Vasc Interv Radiol. 2014\nNov;25(11):1737-47.",
+            "bbox": [
+                36.02399826049805,
+                611.8076171875,
+                568.4801025390625,
+                646.1068115234375
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b103",
+            "page": 13,
+            "content": "Dou Y, Zhang L, Liu Y, et al. Long-term outcome and risk factors of reintervention after high intensity focused ultrasound\nablation for uterine fibroids: a systematic review and meta-analysis. Int J Hyperthermia. 2024;41(1):2299479.",
+            "bbox": [
+                36.02399826049805,
+                651.4276123046875,
+                570.1155395507812,
+                674.1868286132812
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b104",
+            "page": 13,
+            "content": "ECRI Institute. ExAblate Body System (InSightec, Inc.) MRI-guided Focused Ultrasound for Treating Uterine Fibroids.\nPlymouth Meeting (PA): ECRI Institute; 2020 Aug 03. (Custom Product Brief).",
+            "bbox": [
+                36.02399826049805,
+                679.1476440429688,
+                557.4127807617188,
+                701.9328002929688
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b105",
+            "page": 13,
+            "content": "ECRI Institute. High-intensity focused ultrasound for treating uterine fibroids. Plymouth Meeting (PA): ECRI; 2022 Mar.\n(Clinical Evidence Assessment).",
+            "bbox": [
+                36.02399826049805,
+                707.2536010742188,
+                560.6981811523438,
+                730.0128173828125
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b106",
+            "page": 13,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 13 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b107",
+            "page": 14,
+            "content": "Hayes, Inc. Hayes Health Technology Brief. Magnetic resonance-guided focused ultrasound therapy for treatment of\nuterine fibroids. Lansdale, PA: Hayes, Inc.; August 2019. Updated September 2022.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                552.4475708007812,
+                59.016822814941406
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b108",
+            "page": 14,
+            "content": "Hu Y, Song X, Xu L, et al. High-intensity focused ultrasound is a better choice for women with fertility desire: a systematic\nreview and meta-analysis of the comparison between high-intensity focused ultrasound and laparoscopic treatment of\nuterine fibroids. gynecol minim invasive ther. 2023 Oct 31;13(2):79-89.",
+            "bbox": [
+                36.02399826049805,
+                64.3376235961914,
+                574.1130981445312,
+                98.6468276977539
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b109",
+            "page": 14,
+            "content": "Huijs DPC, Derickx AJM, Beelen P, et al. A 52-mg levonorgestrel-releasing intrauterine system vs. bipolar radiofrequency\nnonresectoscopic endometrial ablation in women with heavy menstrual bleeding: long-term follow-up of a multicenter\nrandomized controlled trial. Am J Obstet Gynecol. 2024 May;230(5): 542.e1-542.e10.",
+            "bbox": [
+                36.02399826049805,
+                103.60758209228516,
+                574.64697265625,
+                137.9067840576172
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b110",
+            "page": 14,
+            "content": "Ierardi AM, Savasi V, Angileri SA, et al. Percutaneous high frequency microwave ablation of uterine fibroids: systematic\nreview. Biomed Res Int. 2018 Jan 8; 2018:2360107.",
+            "bbox": [
+                36.02399826049805,
+                143.22756958007812,
+                565.1637573242188,
+                165.98680114746094
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b111",
+            "page": 14,
+            "content": "Karlsen K, Hrobjartsson A, Korsholm M, et al. Fertility after uterine artery embolization of fibroids: a systematic review.\nArch Gynecol Obstet. 2018 Jan;297(1):13-25.",
+            "bbox": [
+                36.02399826049805,
+                171.33761596679688,
+                559.4080810546875,
+                194.09678649902344
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b112",
+            "page": 14,
+            "content": "Kociuba J, \u0141ozi\u0144ski T, Zgliczy\u0144ska M, et al. Adverse events and complications after magnetic resonance-guided focused\nultrasound (MRgFUS) therapy in uterine fibroids \u2212 a systematic review and future perspectives. Int J Hyperthermia.\n2023;40(1):2174274.",
+            "bbox": [
+                36.02399826049805,
+                199.41757202148438,
+                571.098876953125,
+                234.4368133544922
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b113",
+            "page": 14,
+            "content": "Lee YL, Bai YS, Yu MH, et al. Effectiveness of high-intensity focused ultrasound combined with gonadotropin-releasing\nhormone agonist or combined with levonorgestrel-releasing intrauterine system for adenomyosis: A systematic review and\nmeta-analysis. Taiwan J Obstet Gynecol. 2024 Jul;63(4):492-499.",
+            "bbox": [
+                36.02399826049805,
+                239.39761352539062,
+                577.8870239257812,
+                273.6767883300781
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b114",
+            "page": 14,
+            "content": "Lethaby A, Hussain M, Rishworth JR, et al. Progesterone or progestogen-releasing intrauterine systems for heavy\nmenstrual bleeding. Cochrane Database Syst Rev. 2015 Apr 30;4:CD002126.",
+            "bbox": [
+                36.02399826049805,
+                279.0176086425781,
+                542.1137084960938,
+                301.77679443359375
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b115",
+            "page": 14,
+            "content": "Louie M, Spencer J, Wheeler S, et al. Comparison of the levonorgestrel-releasing intrauterine system, hysterectomy, and\nendometrial ablation for heavy menstrual bleeding in a decision analysis model. Int J Gynaecol Obstet. 2017\nNov;139(2):121-129.",
+            "bbox": [
+                36.02399826049805,
+                307.09759521484375,
+                573.3690185546875,
+                341.40679931640625
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b116",
+            "page": 14,
+            "content": "Mailli L, Patel S, Das R, et al. Uterine artery embolisation: fertility, adenomyosis and size - what is the evidence? CVIR\nEndovasc. 2023 Feb 27;6(1):8.",
+            "bbox": [
+                36.02399826049805,
+                346.72760009765625,
+                561.6658325195312,
+                369.4867858886719
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b117",
+            "page": 14,
+            "content": "Marjoribanks J, Lethaby A, Farquhar C. Surgery versus medical therapy for heavy menstrual bleeding. Cochrane\nDatabase Syst Rev. 2016 Jan 29;(1):CD003855.",
+            "bbox": [
+                36.02399826049805,
+                374.4476013183594,
+                536.4156494140625,
+                397.2267761230469
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b118",
+            "page": 14,
+            "content": "Matteson KA, Abed H, Wheeler TL 2nd, et al. Society of Gynecologic Surgeons Systematic Review Group. A systematic\nreview comparing hysterectomy with less-invasive treatments for abnormal uterine bleeding. J Minim Invasive Gynecol.\n2012 Jan-Feb;19(1):13-28.",
+            "bbox": [
+                36.02399826049805,
+                402.547607421875,
+                568.8530883789062,
+                436.8267822265625
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b119",
+            "page": 14,
+            "content": "Matteson KA, Rahn DD, Wheeler TL 2nd, et al. Nonsurgical management of heavy menstrual bleeding: a systematic\nreview. Obstet Gynecol. 2013 Mar;121(3):632-43.",
+            "bbox": [
+                36.02399826049805,
+                442.1775817871094,
+                552.0093383789062,
+                464.9367980957031
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b120",
+            "page": 14,
+            "content": "National Institute for Health and Care Excellence (NICE). IPG367. Uterine artery embolisation for fibroids. November\n2010.",
+            "bbox": [
+                36.02399826049805,
+                470.2575988769531,
+                552.9467163085938,
+                493.03680419921875
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b121",
+            "page": 14,
+            "content": "National Institute for Health and Care Excellence (NICE). IPG413. Magnetic resonance image-guided transcutaneous\nfocused ultrasound for uterine fibroids. November 2011.",
+            "bbox": [
+                36.02399826049805,
+                497.9975891113281,
+                557.7344970703125,
+                520.7568359375
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b122",
+            "page": 14,
+            "content": "National Institute for Health and Care Excellence (NICE). IPG657. Ultrasound-guided high-intensity transcutaneous\nfocused ultrasound for symptomatic uterine fibroids. July 2019.",
+            "bbox": [
+                36.02399826049805,
+                526.07763671875,
+                547.9684448242188,
+                548.8568115234375
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b123",
+            "page": 14,
+            "content": "National Institute for Health and Care Excellence (NICE). NG88. Heavy menstrual bleeding: assessment and\nmanagement. March 2018. Updated May 2021.",
+            "bbox": [
+                36.02399826049805,
+                554.1776123046875,
+                518.44287109375,
+                576.9368286132812
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b124",
+            "page": 14,
+            "content": "Oliveira JA, Eskandar K, Chagas J, et al. Heavy menstrual bleeding in women with inherited bleeding disorders in use of\nLNG-IUS: A systematic review and single-arm meta-analysis. Contraception. 2024 Jul;135:110450.",
+            "bbox": [
+                36.02399826049805,
+                582.2876586914062,
+                569.8712158203125,
+                605.0468139648438
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b125",
+            "page": 14,
+            "content": "Panagiotopoulou N, Nethra S, Karavolos S, et al. Uterine-sparing minimally invasive interventions in women with uterine\nfibroids: a systematic review and indirect treatment comparison meta-analysis. Acta Obstet Gynecol Scand. 2014\nSep;93(9):858-67.",
+            "bbox": [
+                36.02399826049805,
+                610.3676147460938,
+                569.2655029296875,
+                644.6668090820312
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b126",
+            "page": 14,
+            "content": "Peng J, Wang J, Shu Q, et al. Systematic review and meta-analysis of current evidence in uterine artery embolization vs\nmyomectomy for symptomatic uterine fibroids. Sci Rep. 2024 Aug 20;14(1):19252.",
+            "bbox": [
+                36.02399826049805,
+                649.6276245117188,
+                569.67578125,
+                672.3868408203125
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b127",
+            "page": 14,
+            "content": "Taheri M, Galo L, Potts C, et al. Nonresective treatments for uterine fibroids: a systematic review of uterine and fibroid\nvolume reductions. Int J Hyperthermia. 2019;36(1):295-301.",
+            "bbox": [
+                36.02399826049805,
+                677.7076416015625,
+                559.03515625,
+                700.4927978515625
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b128",
+            "page": 14,
+            "content": "Yan X, Zhou L, He G, et al. Pregnancy rate and outcomes after uterine artery embolization for women: a systematic\nreview and meta-analysis with trial sequential analysis. Front Med (Lausanne). 2023 Dec 21;10:1283279.",
+            "bbox": [
+                36.02399826049805,
+                705.8135986328125,
+                548.7131958007812,
+                728.5728149414062
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b129",
+            "page": 14,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 14 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b130",
+            "page": 15,
+            "content": "Yu L, Zhu S, Zhang H, et al. The efficacy and safety of MR-HIFU and US-HIFU in treating uterine fibroids with the volume\n< 300 cm3: a meta-analysis. Int J Hyperthermia. 2021;38(1):1126-1132.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                575.1162719726562,
+                59.13778305053711
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b131",
+            "page": 15,
+            "content": "Zhang B, Shi J, Gu Z, et al. The role of different LNG-IUS therapies in the management of adenomyosis: a systematic\nreview and meta-analysis. Reprod Biol Endocrinol. 2025 Feb 13;23(1):23.",
+            "bbox": [
+                36.02399826049805,
+                64.3376235961914,
+                558.5059204101562,
+                87.1268081665039
+            ],
+            "section_id": "S30"
+        },
+        {
+            "id": "b132",
+            "page": 15,
+            "content": "Policy History/Revision Information",
+            "bbox": [
+                36.02399826049805,
+                98.05531311035156,
+                303.61614990234375,
+                113.97666931152344
+            ],
+            "section_id": "S31"
+        },
+        {
+            "id": "b133",
+            "page": 15,
+            "content": "Date\nSummary of Changes\n04/01/2026\nTemplate Update",
+            "bbox": [
+                54.38399887084961,
+                125.9476089477539,
+                404.0822448730469,
+                150.50682067871094
+            ],
+            "section_id": "S31"
+        },
+        {
+            "id": "b134",
+            "page": 15,
+            "content": "Removed content/language pertaining to the state of Louisiana\n11/01/2025\nSupporting Information",
+            "bbox": [
+                54.38399887084961,
+                151.14761352539062,
+                427.12225341796875,
+                177.50682067871094
+            ],
+            "section_id": "S31"
+        },
+        {
+            "id": "b135",
+            "page": 15,
+            "content": "Updated Clinical Evidence and References sections to reflect the most current information",
+            "bbox": [
+                146.25999450683594,
+                178.17758178710938,
+                547.072265625,
+                189.4167938232422
+            ],
+            "section_id": "S31"
+        },
+        {
+            "id": "b136",
+            "page": 15,
+            "content": "Archived previous policy version CS002.AF\nInstructions for Use",
+            "bbox": [
+                36.02399826049805,
+                190.41757202148438,
+                341.0322570800781,
+                229.58665466308594
+            ],
+            "section_id": "S31"
+        },
+        {
+            "id": "b137",
+            "page": 15,
+            "content": "This Medical Policy provides assistance in interpreting UnitedHealthcare standard benefit plans. When deciding coverage,\nthe federal, state or contractual requirements for benefit plan coverage must be referenced as the terms of the federal,\nstate or contractual requirements for benefit plan coverage may differ from the standard benefit plan. In the event of a\nconflict, the federal, state or contractual requirements for benefit plan coverage govern. Before using this policy, check the\nfederal, state or contractual requirements for benefit plan coverage. UnitedHealthcare reserves the right to modify its\nPolicies and Guidelines as necessary. This Medical Policy is provided for informational purposes. It does not constitute\nmedical advice.\nUnitedHealthcare may also use tools developed by third parties, such as the InterQual\u00ae criteria, to assist us in\nadministering health benefits. The UnitedHealthcare Medical Policies are intended to be used in connection with the\nindependent professional medical judgment of a qualified health care provider and do not constitute the practice of\nmedicine or medical advice.",
+            "bbox": [
+                36.02399826049805,
+                241.19760131835938,
+                577.7027587890625,
+                378.8468017578125
+            ],
+            "section_id": "S32"
+        },
+        {
+            "id": "b138",
+            "page": 15,
+            "content": "Abnormal Uterine Bleeding and Uterine Fibroids\nPage 15 of 15\nUnitedHealthcare Community Plan Medical Policy\nEffective 11/01/2025\nProprietary Information of UnitedHealthcare. Copyright 2025 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S32"
+        }
+    ],
+    "sections": [
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 325.0,
+            "child_blocks": [
+                "b7",
+                "b8",
+                "b9",
+                "b10",
+                "b11",
+                "b12"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 557.0,
+            "child_blocks": [
+                "b13"
+            ],
+            "parent_id": null,
+            "children": [
+                "S3",
+                "S4",
+                "S5"
+            ]
+        },
+        {
+            "id": "S3",
+            "title": "Endometrial Ablation",
+            "level": 2,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 585.0,
+            "child_blocks": [
+                "b14"
+            ],
+            "parent_id": "S2",
+            "children": []
+        },
+        {
+            "id": "S4",
+            "title": "Levonorgestrel-Releasing Intrauterine Device",
+            "level": 2,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 669.0,
+            "child_blocks": [
+                "b15",
+                "b16"
+            ],
+            "parent_id": "S2",
+            "children": []
+        },
+        {
+            "id": "S5",
+            "title": "Uterine Fibroids",
+            "level": 2,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 36.0,
+            "child_blocks": [
+                "b17"
+            ],
+            "parent_id": "S2",
+            "children": []
+        },
+        {
+            "id": "S6",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 190.0,
+            "child_blocks": [
+                "b18"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S7",
+            "title": "Applicable Codes",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 275.0,
+            "child_blocks": [
+                "b19",
+                "b20",
+                "b21",
+                "b22",
+                "b23",
+                "b24",
+                "b25",
+                "b26"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S8",
+            "title": "Description of Services",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 667.0,
+            "child_blocks": [
+                "b27",
+                "b28",
+                "b29"
+            ],
+            "parent_id": null,
+            "children": [
+                "S9",
+                "S10",
+                "S11"
+            ]
+        },
+        {
+            "id": "S9",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 335.0,
+            "child_blocks": [
+                "b30"
+            ],
+            "parent_id": "S8",
+            "children": []
+        },
+        {
+            "id": "S10",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 397.0,
+            "child_blocks": [
+                "b31"
+            ],
+            "parent_id": "S8",
+            "children": []
+        },
+        {
+            "id": "S11",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 436.0,
+            "child_blocks": [
+                "b32"
+            ],
+            "parent_id": "S8",
+            "children": []
+        },
+        {
+            "id": "S12",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "page": 3,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 497.0,
+            "child_blocks": [
+                "b33"
+            ],
+            "parent_id": null,
+            "children": [
+                "S13",
+                "S14",
+                "S15"
+            ]
+        },
+        {
+            "id": "S13",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 525.0,
+            "child_blocks": [
+                "b34",
+                "b35",
+                "b36",
+                "b37",
+                "b38",
+                "b39",
+                "b40"
+            ],
+            "parent_id": "S12",
+            "children": []
+        },
+        {
+            "id": "S14",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 393.0,
+            "child_blocks": [
+                "b41",
+                "b42",
+                "b43"
+            ],
+            "parent_id": "S12",
+            "children": []
+        },
+        {
+            "id": "S15",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound Ablation (MRgFUS)",
+            "level": 2,
+            "page": 7,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 692.0,
+            "child_blocks": [
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48"
+            ],
+            "parent_id": "S12",
+            "children": [
+                "S16"
+            ]
+        },
+        {
+            "id": "S16",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "page": 9,
+            "visible": false,
+            "collapsed": true,
+            "y_coord": 623.0,
+            "child_blocks": [
+                "b49"
+            ],
+            "parent_id": "S15",
+            "children": [
+                "S17",
+                "S18",
+                "S22",
+                "S23",
+                "S24"
+            ]
+        },
+        {
+            "id": "S17",
+            "title": "American Association of Gynecologic Laparoscopists (AAGL)",
+            "level": 4,
+            "page": 9,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 639.0,
+            "child_blocks": [
+                "b50",
+                "b51"
+            ],
+            "parent_id": "S16",
+            "children": []
+        },
+        {
+            "id": "S18",
+            "title": "American College of Obstetricians and Gynecologists (ACOG)",
+            "level": 4,
+            "page": 10,
+            "visible": false,
+            "collapsed": true,
+            "y_coord": 36.0,
+            "child_blocks": [
+                "b52"
+            ],
+            "parent_id": "S16",
+            "children": [
+                "S19",
+                "S20",
+                "S21"
+            ]
+        },
+        {
+            "id": "S19",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 5,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 213.0,
+            "child_blocks": [
+                "b53",
+                "b54",
+                "b55"
+            ],
+            "parent_id": "S18",
+            "children": []
+        },
+        {
+            "id": "S20",
+            "title": "Magnetic Resonance Imaging-Guided Focused Ultrasound Ablation",
+            "level": 5,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 368.0,
+            "child_blocks": [
+                "b56"
+            ],
+            "parent_id": "S18",
+            "children": []
+        },
+        {
+            "id": "S21",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 5,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 442.0,
+            "child_blocks": [
+                "b57"
+            ],
+            "parent_id": "S18",
+            "children": []
+        },
+        {
+            "id": "S22",
+            "title": "American College of Radiology (ACR)",
+            "level": 4,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 550.0,
+            "child_blocks": [
+                "b58",
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63",
+                "b64",
+                "b65",
+                "b66"
+            ],
+            "parent_id": "S16",
+            "children": []
+        },
+        {
+            "id": "S23",
+            "title": "National Institute of Health and Care Excellence (NICE)",
+            "level": 4,
+            "page": 11,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 223.0,
+            "child_blocks": [
+                "b67",
+                "b68",
+                "b69",
+                "b70",
+                "b71",
+                "b72"
+            ],
+            "parent_id": "S16",
+            "children": []
+        },
+        {
+            "id": "S24",
+            "title": "Society of Interventional Radiology (SIR)",
+            "level": 4,
+            "page": 12,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 94.0,
+            "child_blocks": [
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79"
+            ],
+            "parent_id": "S16",
+            "children": []
+        },
+        {
+            "id": "S25",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "page": 12,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 240.0,
+            "child_blocks": [
+                "b80"
+            ],
+            "parent_id": null,
+            "children": [
+                "S26",
+                "S27",
+                "S28",
+                "S29"
+            ]
+        },
+        {
+            "id": "S26",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 291.0,
+            "child_blocks": [
+                "b81"
+            ],
+            "parent_id": "S25",
+            "children": []
+        },
+        {
+            "id": "S27",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 467.0,
+            "child_blocks": [
+                "b82"
+            ],
+            "parent_id": "S25",
+            "children": []
+        },
+        {
+            "id": "S28",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)",
+            "level": 2,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 540.0,
+            "child_blocks": [
+                "b83"
+            ],
+            "parent_id": "S25",
+            "children": []
+        },
+        {
+            "id": "S29",
+            "title": "Laparoscopic Power Morcellation Warning",
+            "level": 2,
+            "page": 12,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 637.0,
+            "child_blocks": [
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88"
+            ],
+            "parent_id": "S25",
+            "children": []
+        },
+        {
+            "id": "S30",
+            "title": "References",
+            "level": 1,
+            "page": 13,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 210.0,
+            "child_blocks": [
+                "b89",
+                "b90",
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97",
+                "b98",
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127",
+                "b128",
+                "b129",
+                "b130",
+                "b131"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S31",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "page": 15,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 98.0,
+            "child_blocks": [
+                "b132",
+                "b133",
+                "b134",
+                "b135",
+                "b136"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S32",
+            "title": "Instructions for Use",
+            "level": 1,
+            "page": 15,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 214.0,
+            "child_blocks": [
+                "b137",
+                "b138"
+            ],
+            "parent_id": null,
+            "children": []
+        }
+    ],
+    "CPT_codes": [
+        [
+            "Uterine Fibroids",
+            ""
+        ],
+        [
+            "0071T",
+            "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume less than 200 cc of tissue"
+        ],
+        [
+            "0072T",
+            "Focused ultrasound ablation of uterine leiomyomata, including MR guidance; total leiomyomata \nvolume greater or equal to 200 cc of tissue"
+        ],
+        [
+            "37243",
+            "Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, \nintraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for \ntumors, organ ischemia, or infarction"
+        ],
+        [
+            "58563",
+            "Hysteroscopy, surgical; with endometrial ablation (e.g., endometrial resection, electrosurgical \nablation, thermoablation)"
+        ],
+        [
+            "Levonorgestrel-Releasing Intrauterine Device",
+            ""
+        ],
+        [
+            "J7296",
+            "Levonorgestrel-releasing intrauterine contraceptive system, (Kyleena), 19.5 mg"
+        ],
+        [
+            "J7297",
+            "Levonorgestrel-releasing intrauterine contraceptive system (Liletta), 52 mg"
+        ],
+        [
+            "J7298",
+            "Levonorgestrel-releasing intrauterine contraceptive system (Mirena), 52 mg"
+        ],
+        [
+            "J7301",
+            "Levonorgestrel-releasing intrauterine contraceptive system (Skyla), 13.5 mg"
+        ],
+        [
+            "J7306",
+            "Levonorgestrel (contraceptive) implant system, including implants and supplies"
+        ],
+        [
+            "S4981",
+            "Insertion of levonorgestrel-releasing intrauterine system"
+        ]
+    ]
+}

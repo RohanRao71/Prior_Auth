@@ -1,0 +1,186 @@
+[
+    {
+        "page": 29,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nCodes (CMM-604)\nCMM.SP.PC.604\nv1.0.2026\nThe inclusion of any code in this table does not imply that the code is under\nmanagement or requires prior authorization. Refer to the applicable health plan for\nmanagement details. Prior authorization of a code listed in this table is not a guarantee\nof payment. The Certificate of Coverage or Evidence of Coverage policy outlines the\nterms and conditions of the member's health insurance policy.\nPage 29 of 38\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": "CMM-604: Posterior Cervical Fusion"
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22210",
+                "2": "Osteotomy of spine, posterior or posterolateral approach, 1 vertebral\nsegment; cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22216",
+                "2": "Osteotomy of spine, posterior or posterolateral approach, 1 vertebral\nsegment; each additional vertebral segment (List separately in addition to\ncode for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22590",
+                "2": "Arthrodesis, posterior technique, craniocervical (occiput-C2)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22595",
+                "2": "Arthrodesis, posterior technique, atlas-axis (C1-C2)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "22600",
+                "2": "Arthrodesis, posterior or posterolateral technique, single interspace; cervical\nbelow C2 segment",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22614",
+                "2": "Each additional vertebral segment (List separately in addition to code for\nprimary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22840",
+                "2": "Posterior non-segmental instrumentation (e.g., Harrington rod technique,\npedicle fixation across 1 interspace, atlantoaxial transarticular screw fixation,\nsublaminar wiring at C1, facet screw fixation) (List separately in addition to\ncode for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22841",
+                "2": "Internal spinal fixation by wiring of spinous processes (List separately in\naddition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22842",
+                "2": "Posterior segmental instrumentation (e.g., pedicle fixation, dual rods with\nmultiple hooks and sublaminar wires); 3 to 6 vertebral segments (List\nseparately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+22843",
+                "2": "Posterior segmental instrumentation (e.g., pedicle fixation, dual rods with\nmultiple hooks and sublaminar wires); 7 to 12 vertebral segments (List\nseparately in addition to code for primary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    },
+    {
+        "page": 30,
+        "data": [
+            {
+                "0": "Comprehensive Musculoskeletal Management Guidelines\nV1.0.2026\nPage 30 of 38\n©2026 EviCore by EVERNORTH \nwww.EviCore.com\n730 Cool Springs Blvd, Franklin, TN 37067 (800) 918-8924 \nThese guidelines apply to services or supplies managed by EviCore for Cigna as outlined by the  Cigna CPT  list.",
+                "1": "",
+                "2": "",
+                "3": "CMM-604: Posterior Cervical Fusion"
+            },
+            {
+                "0": "",
+                "1": "Code",
+                "2": "Code Description/Definition",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63001",
+                "2": "Laminectomy with exploration and/or decompression of spinal cord and/or\ncauda equina, without facetectomy, foraminotomy or discectomy (e.g. spinal\nstenosis), 1 or 2 vertebral segments; cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63015",
+                "2": "Laminectomy with exploration and/or decompression of spinal cord and/or\ncauda equina, without facetectomy, foraminotomy or discectomy (e.g., spinal\nstenosis), more than 2 vertebral segments; cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63045",
+                "2": "Laminectomy, facetectomy and foraminotomy (unilateral or bilateral with\ndecompression of spinal cord, cauda equina and/or nerve root[s], [e.g., spinal\nor lateral recess stenosis]), single vertebral segment; cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "+63048",
+                "2": "Laminectomy, facetectomy and foraminotomy (unilateral or bilateral with\ndecompression of spinal cord, cauda equina and/or nerve root[s], [e.g. spinal\nor lateral recess stenosis]), single vertebral segment; each additional vertebral\nsegment, cervical, thoracic, or lumbar (List separately in addition to code for\nprimary procedure)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63050",
+                "2": "Laminoplasty, cervical, with decompression of the spinal cord, 2 or more\nvertebral segments;",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63051",
+                "2": "Laminoplasty, cervical, with decompression of the spinal cord, 2 or more\nvertebral segments; with reconstruction of the posterior bony elements\n(including the application of bridging bone graft and non-segmental fixation\ndevices (e.g., wire, suture, mini-plates), when performed)",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63265",
+                "2": "Laminectomy for excision or evacuation of intraspinal lesion other than\nneoplasm, extradural; cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63270",
+                "2": "Laminectomy for excision of intraspinal lesion other than neoplasm, intradural;\ncervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63275",
+                "2": "Laminectomy for biopsy/excision of intraspinal neoplasm; extradural, cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63280",
+                "2": "Laminectomy for biopsy/excision of intraspinal neoplasm; intradural,\nextramedullary, cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63285",
+                "2": "Laminectomy for biopsy/excision of intraspinal neoplasm; intradural,\nintramedullary, cervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "63290",
+                "2": "Laminectomy for biopsy/excision of intraspinal neoplasm; combined\nextradural-intradural lesion, any level",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "0219T",
+                "2": "Placement of a posterior intrafacet implant(s), unilateral or bilateral, including\nimaging and placement of bone graft(s) or synthetic device(s), single level;\ncervical",
+                "3": ""
+            },
+            {
+                "0": "",
+                "1": "",
+                "2": "",
+                "3": ""
+            }
+        ]
+    }
+]

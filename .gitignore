@@ -11,8 +11,6 @@ misc/
 
 
 
-#csv files
-*.csv
 
 # Logs
 
@@ -32,7 +30,6 @@ temp/
 *.zip
 *.tar
 *.gz
-*.json
 
 
 UHC/output/groq_output.txt

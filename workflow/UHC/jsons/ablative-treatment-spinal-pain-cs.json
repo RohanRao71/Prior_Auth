@@ -1,0 +1,2053 @@
+{
+    "document": {
+        "filename": "ablative-treatment-spinal-pain-cs"
+    },
+    "blocks": [
+        {
+            "id": "b1",
+            "page": 1,
+            "content": "UnitedHealthcare\u00ae Community Plan",
+            "bbox": [
+                346.5400085449219,
+                80.59603118896484,
+                574.677490234375,
+                94.06794738769531
+            ]
+        },
+        {
+            "id": "b2",
+            "page": 1,
+            "content": "Medical Policy",
+            "bbox": [
+                481.11077880859375,
+                94.2760238647461,
+                575.0611572265625,
+                107.74794006347656
+            ]
+        },
+        {
+            "id": "b3",
+            "page": 1,
+            "content": "Ablative Treatment for Spinal Pain",
+            "bbox": [
+                135.7899932861328,
+                119.82328033447266,
+                481.6906433105469,
+                142.68472290039062
+            ]
+        },
+        {
+            "id": "b4",
+            "page": 1,
+            "content": "Related Community Plan Policies\n\u2022\nDiscogenic Pain Treatment\n\u2022\nEpidural Steroid Injections for Spinal Pain\n\u2022\nFacet Joint and Medial Branch Block Injections for\nSpinal Pain\n\u2022\nOccipital Nerve Injections and Ablation (Including\nOccipital Neuralgia and Headache)",
+            "bbox": [
+                329.95001220703125,
+                187.89761352539062,
+                572.9130249023438,
+                277.2767639160156
+            ]
+        },
+        {
+            "id": "b5",
+            "page": 1,
+            "content": "Commercial Policy\n\u2022\nAblative Treatment for Spinal Pain",
+            "bbox": [
+                329.95001220703125,
+                283.33758544921875,
+                502.4122314453125,
+                309.0372619628906
+            ]
+        },
+        {
+            "id": "b6",
+            "page": 1,
+            "content": "Policy Number: CS001.T\nEffective Date: March 1, 2026\n\uf0dc Instructions for Use\nTable of Contents\nPage\nApplication .......................................................................... 1\nCoverage Rationale ............................................................ 1\nDefinitions ........................................................................... 2\nApplicable Codes ................................................................ 2\nDescription of Services........................................................ 2\nClinical Evidence ................................................................. 3\nU.S. Food and Drug Administration ................................... 11\nReferences ....................................................................... 11\nPolicy History/Revision Information ................................... 14\nInstructions for Use ........................................................... 14\nApplication",
+            "bbox": [
+                36.02399826049805,
+                152.58761596679688,
+                574.822265625,
+                340.8966979980469
+            ]
+        },
+        {
+            "id": "b7",
+            "page": 1,
+            "content": "This Medical Policy does not apply to the states listed below; refer to the state-specific policy/guideline, if noted:",
+            "bbox": [
+                36.02399826049805,
+                352.84759521484375,
+                532.312255859375,
+                364.0867919921875
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b8",
+            "page": 1,
+            "content": "State\nPolicy/Guideline\nIdaho\nAblative Treatment for Spinal Pain (for Idaho Only)\nIndiana\nNone",
+            "bbox": [
+                62.6879997253418,
+                368.6875915527344,
+                390.7622375488281,
+                408.38677978515625
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b9",
+            "page": 1,
+            "content": "Kansas\nAblative Treatment for Spinal Pain (for Kansas Only)\nKentucky\nAblative Treatment for Spinal Pain (for Kentucky Only)\nNebraska\nAblative Treatment for Spinal Pain (for Nebraska Only)",
+            "bbox": [
+                57.624000549316406,
+                412.2676086425781,
+                372.3822326660156,
+                453.4167785644531
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b10",
+            "page": 1,
+            "content": "New Jersey\nAblative Treatment for Spinal Pain (for New Jersey Only)\nNew Mexico\nAblative Treatment for Spinal Pain (for New Mexico Only)",
+            "bbox": [
+                51.86399841308594,
+                457.297607421875,
+                384.2622375488281,
+                483.2967834472656
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b11",
+            "page": 1,
+            "content": "North Carolina\nAblative Treatment for Spinal Pain (for North Carolina Only)\nOhio\nAblative Treatment for Spinal Pain (for Ohio Only)\nPennsylvania\nAblative Treatment for Spinal Pain (for Pennsylvania Only)",
+            "bbox": [
+                46.82400131225586,
+                487.1976013183594,
+                394.36224365234375,
+                528.3168334960938
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b12",
+            "page": 1,
+            "content": "Tennessee\nAblative Treatment for Spinal Pain (for Tennessee Only)",
+            "bbox": [
+                54.38399887084961,
+                532.2175903320312,
+                379.2222595214844,
+                543.456787109375
+            ],
+            "section_id": "S1"
+        },
+        {
+            "id": "b13",
+            "page": 1,
+            "content": "Coverage Rationale\nThe following facet joint nerve ablation techniques are unproven and not medically necessary due to insufficient\nevidence of efficacy:",
+            "bbox": [
+                36.02399826049805,
+                557.2653198242188,
+                573.2276000976562,
+                607.5668334960938
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b14",
+            "page": 1,
+            "content": "Pulsed Radiofrequency Ablation of the facet nerves of the cervical, thoracic or lumbar region, sacral nerve root, or\ndorsal root ganglion",
+            "bbox": [
+                54.02399826049805,
+                608.2076416015625,
+                559.6535034179688,
+                630.966796875
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b15",
+            "page": 1,
+            "content": "Endoscopic radiofrequency ablation/endoscopic rhizotomy",
+            "bbox": [
+                54.02399826049805,
+                631.9876098632812,
+                314.75225830078125,
+                643.226806640625
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b16",
+            "page": 1,
+            "content": "Cryoablation (cryodenervation, cryoneurolysis, cryosurgery, or cryoanesthesia)",
+            "bbox": [
+                54.02399826049805,
+                644.2276000976562,
+                405.5222473144531,
+                655.466796875
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b17",
+            "page": 1,
+            "content": "Cooled Radiofrequency Ablation",
+            "bbox": [
+                54.02399826049805,
+                656.4675903320312,
+                200.20223999023438,
+                667.706787109375
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b18",
+            "page": 1,
+            "content": "Chemical ablation (including but not limited to alcohol, phenol, or sodium morrhuate)",
+            "bbox": [
+                54.02399826049805,
+                668.7076416015625,
+                429.6622314453125,
+                679.9468383789062
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b19",
+            "page": 1,
+            "content": "Laser ablation (including pulsed, continuous, or low level)\nAblation for treating sacroiliac pain is unproven and not medically necessary due to insufficient evidence of\nefficacy.",
+            "bbox": [
+                36.02399826049805,
+                680.587646484375,
+                551.2733764648438,
+                726.412841796875
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b20",
+            "page": 1,
+            "content": "Ablative Treatment for Spinal Pain\nPage 1 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b21",
+            "page": 2,
+            "content": "Intraosseous radiofrequency ablation of the basivertebral nerve (e.g., Intracept\u00ae) for the treatment of spinal pain\nis unproven and not medically necessary due to insufficient evidence of efficacy.\nDefinitions",
+            "bbox": [
+                36.02399826049805,
+                35.91563034057617,
+                570.5374755859375,
+                86.61668395996094
+            ],
+            "section_id": "S2"
+        },
+        {
+            "id": "b22",
+            "page": 2,
+            "content": "Cooled Radiofrequency Ablation: The application of continuous high frequency electrical current to ablate nerve tissue\nusing water-cooled electrodes/probes.\nPulsed Radiofrequency Ablation: Technique that delivers intermittent, short bursts of energy, instead of continuous\nenergy, using a probe temperature of 42 to 45 \u00b0C (Hayes, 2023).",
+            "bbox": [
+                36.02399826049805,
+                98.2076187133789,
+                572.30224609375,
+                155.5467987060547
+            ],
+            "section_id": "S3"
+        },
+        {
+            "id": "b23",
+            "page": 2,
+            "content": "Applicable Codes\nThe following list(s) of procedure and/or diagnosis codes is provided for reference purposes only and may not be all\ninclusive. Listing of a code in this policy does not imply that the service described by the code is a covered or non-covered\nhealth service. Benefit coverage for health services is determined by federal, state, or contractual requirements and\napplicable laws that may require coverage for a specific service. The inclusion of a code does not imply any right to\nreimbursement or guarantee claim payment. Other Policies and Guidelines may apply.\nCoding Clarification: CPT code 64999 is to be used for Pulsed Radiofrequency Ablation. (CPT\u00ae Assistant, 2016)",
+            "bbox": [
+                36.02399826049805,
+                167.2252960205078,
+                578.3447265625,
+                274.7568054199219
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b24",
+            "page": 2,
+            "content": "CPT Code\nDescription\n22899\nUnlisted procedure, spine [when used to report the Intracept procedure or cooled radiofrequency\nablation]",
+            "bbox": [
+                55.104000091552734,
+                287.297607421875,
+                556.7136840820312,
+                323.3768005371094
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b25",
+            "page": 2,
+            "content": "27299\nUnlisted procedure, pelvis or hip joint\n64625\nRadiofrequency ablation, nerves innervating the sacroiliac joint, with image guidance (i.e.,\nfluoroscopy or computed tomography)\n64628\nThermal destruction of intraosseous basivertebral nerve, including all imaging guidance; first 2\nvertebral bodies, lumbar or sacral\n64629\nThermal destruction of intraosseous basivertebral nerve, including all imaging guidance; each\nadditional vertebral body, lumbar or sacral (List separately in addition to code for primary procedure)\n64999\nUnlisted procedure, nervous system",
+            "bbox": [
+                65.20800018310547,
+                327.28759765625,
+                576.2622680664062,
+                432.8667907714844
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b26",
+            "page": 2,
+            "content": "CPT\u00ae is a registered trademark of the American Medical Association\nDescription of Services",
+            "bbox": [
+                36.02399826049805,
+                435.2350158691406,
+                578.842041015625,
+                472.7066955566406
+            ],
+            "section_id": "S4"
+        },
+        {
+            "id": "b27",
+            "page": 2,
+            "content": "Pulsed Radiofrequency Ablation delivers short bursts of radiofrequency energy instead of the conventional technique of\ncontinuous energy, allowing the tissue to cool between bursts in a pulsed manner (Hayes, 2023).\nEndoscopic rhizotomy, a posterior endoscopic method, also known as dorsal endoscopic rhizotomy, has been developed\nas an alternative to percutaneous electrode radiofrequency ablation to target the medial, intermediate, and lateral\nbranches of the dorsal ramus using a modification of the Yeung Endoscopic Spinal Surgery cannula and a specially\ndesigned Ellman radiofrequency bipolar electrode.\nCryoablation involves the use of extreme cold to destroy nerve tissue.\nCooled radiofrequency (e.g., COOLIEF) transmits thermal radiofrequency energy using water-cooled electrodes/probes.\nChemical ablation uses an injection of chemicals, such as phenol or alcohol, to destroy nerve tissue.\nLaser ablation destroys nerve tissue using a laser beam.",
+            "bbox": [
+                36.02399826049805,
+                484.3175964355469,
+                572.4315795898438,
+                645.3868408203125
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b28",
+            "page": 2,
+            "content": "Ablative Treatment for Spinal Pain\nPage 2 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S5"
+        },
+        {
+            "id": "b29",
+            "page": 3,
+            "content": "Clinical Evidence\nPulsed Radiofrequency Ablation",
+            "bbox": [
+                36.02399826049805,
+                36.10530090332031,
+                238.59751892089844,
+                77.11793518066406
+            ],
+            "section_id": "S6"
+        },
+        {
+            "id": "b30",
+            "page": 3,
+            "content": "There is insufficient evidence to establish the safety and efficacy of pulsed radiofrequency ablation (RFA) for treating\nspinal pain. Well-designed randomized controlled trials (RCTs), with large sample sizes and long-term follow-up, are\nneeded to establish the impact on health outcomes.\nAn Agency for Healthcare Research and Quality comparative effectiveness review evaluated pulsed RFA for treating facet\njoint pain in the Medicare population. The report concluded that the evidence is insufficient to assess pulsed RFA for\npresumed facet joint pain vs. sham denervation or continuous radiofrequency (CRF) denervation (Chou et al., 2021).\nIn 2021, Hayes updated a 2019 Health Technology Assessment for the use of pulsed radiofrequency (PRF) application to\nthe dorsal root ganglion (DRG) for the treatment of cervical radicular pain that has failed to respond to conservative\ntreatment. The report concluded that a very low-quality, limited body of evidence suggests that PRF application to the\nDRG may reduce pain in individuals with cervical radicular pain that has failed to respond to conservative treatment;\nhowever, the body of evidence is insufficient to draw definitive conclusions. Considerable limitations to the body of\nevidence include a small evidence base, consisting of one fair- and three poor-quality RCTs; inconsistency of PRF\ntreatment methods among studies; and lack of long-term follow-up. Additional robust, comparative evidence is needed to\ndetermine whether PRF application to the DRG is an effective and safe alternative treatment for cervical radicular pain\nthat has failed conservative treatment.\nKroll et al. (2008) compared the efficacy of CRF thermocoagulation with pulsed RFA in a prospective, randomized,\ndouble-blinded study in 50 participants with lumbar back pain. Target facet joints were identified with oblique radiographic\nviews. CRF thermocoagulation was delivered at 80 \u00b0C for 75 seconds, while PRF was delivered at 42 \u00b0C, with a pulse\nduration of 20 milliseconds and pulse rate of 2 Hz for 120 seconds. No significant differences in the relative percentage\nimprovement were noted between groups in either visual analog scale (VAS) or Oswestry Low Back Pain and Disability\nQuestionnaire (OSW) scores. In the PRF group, comparisons of the relative change over time in both VAS and OSW\nscores were not significant. However, in the CRF group, VAS and OSW scores showed significant improvement. The\ninvestigators concluded that although no significant difference between CRF and PRF therapy in long-term outcome in the\ntreatment of lumbar facet syndrome was observed, a greater improvement over time was noted in the CRF group.\nFurthermore, the sample size may have been too small to detect clinically significant differences between the\ninterventions.\nChao et al. (2008) retrospectively reviewed a case series of 154 patients with lumbar or cervical radicular pain due to a\nherniated intervertebral disk or previous failed surgery to analyze the efficacy of percutaneous pulsed RFA. Patients had\npulsed RFA in two to four spinal levels unilaterally, with follow-up from 1 week to 1 year post operation. Overall, 53% of 49\npatients with cervical pain and 50% of patients with lumbar pain had an initial improvement of 50% or more in the first\nweek of follow-up. In total, 55% of patients with cervical pain and 44% of patients with lumbar pain had pain relief of 50%\nor more at the 3-month follow-up. The authors concluded that pulsed RFA appears to provide intermediate-term relief of\npain; however, further studies, with long-term follow-up, are necessary. Limitations of this study include the lack of a\ncomparison group, retrospective design, and inability to generalize results due to a wide range of follow-up. Additional\nwell-designed studies are needed to evaluate the long-term results of pulsed RFA.\nAbej\u00f3n et al. (2007) completed a retrospective case series of the effectiveness of pulsed RFA applied to the lumbar DRG\nin 54 patients who underwent 75 PRF procedures. The patients were divided into three groups according to the etiology of\nthe lesion herniated disk, spinal stenosis, and failed back surgery syndrome. The efficacy of the technique was assessed\nusing a 10-point numeric rating scale (NRS) at baseline and the global perceived effect at 30, 60, 90, and 180 days. The\nreduction in medications and number of complications associated with the technique were assessed, although these were\nnot reported. Pain reduction was noted in all groups, except for those with failed back surgery syndrome. No\ncomplications were noted. The authors concluded that PRF was effective in herniated disk and spinal stenosis but not\nfailed back surgery syndrome. The flaws of this study include the lack of a comparison group undergoing a different\ntreatment, retrospective design, subjective outcome measures, and short-term follow-up.\nVan Zundert (2007) studied the effect of pulsed RFA in participants with cervical radicular pain. Overall, 23 of 256\nscreened participants in a randomized sham-controlled trial met the inclusion criteria and were randomly assigned in a\ndouble-blinded fashion to receive either pulsed RFA for 120 seconds or sham intervention. The evaluation was done by\nan independent observer. At 3 months, the pulsed RFA group showed a significantly better outcome regarding the global\nperceived effect (> 50% improvement) and VAS (20-point pain reduction). The quality-of-life scales also showed a positive\ntrend in favor of the pulsed RFA group, but significance was only reached in the 36-Item Short Form Survey (SF-36)",
+            "bbox": [
+                36.02399826049805,
+                79.48758697509766,
+                578.51953125,
+                723.1728515625
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b31",
+            "page": 3,
+            "content": "Ablative Treatment for Spinal Pain\nPage 3 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b32",
+            "page": 4,
+            "content": "domain vitality at 3 months. The need for pain medication was significantly reduced in the pulsed RFA group after 6\nmonths. No complications were observed during the study period. The authors concluded that these study results are in\nagreement with the findings of a previously completed clinical audit that suggested that pulsed RFA of the cervical DRG\nmay provide pain relief for a limited number of carefully selected individuals with chronic cervical radicular pain, as\nassessed by clinical and neurological examination. Although the study results are promising for certain individuals, the\nsmall sample size, use of subjective outcomes, and lack of long-term follow-up minimize the generalizations of the\nconclusions.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                566.4367065429688,
+                116.6468276977539
+            ],
+            "section_id": "S7"
+        },
+        {
+            "id": "b33",
+            "page": 4,
+            "content": "Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy\nThere is insufficient evidence to establish the safety and efficacy of endoscopic RFA for treating spinal pain. Well-\ndesigned RCTs, with large sample sizes and long-term follow-up, are needed to establish the impact on health outcomes.\nDu et al. (2024) conducted a systematic review and meta-analysis of 11 RCTs that compared the efficiency of\npercutaneous RFA and conservative treatment (sham procedures, facet joint injection, physiotherapy, exercise, or oral\nmedication) or compared the efficiency of percutaneous RFA and endoscopic neurotomy for lumbar facet joint syndrome.\nOf these 11 articles, nine reported on the effects of percutaneous RFA, and two studies evaluated the efficiency of\nendoscopic neurotomy. Of the two reporting on endoscopic neurotomy, the results showed that at 1 month, no difference\nbetween that and percutaneous RFA or placebo was observed. Twelve-month results showed that when compared with\nRFA, endoscopic neurotomy can significantly reduce pain. The authors concluded that endoscopic neurotomy can be\nused successfully as a complement to the percutaneous technique in individuals with therapy-refractory low back pain\n(LBP). Compared with percutaneous RFA, endoscopic neurotomy seems to reduce LBP for a longer period of time.\nFurther research, with a longer follow-up period, is needed to confirm these findings.\nHayes published an Evidence Analysis Research Brief in 2024 to summarize and evaluate the evidence related to\nendoscopic rhizotomy for the treatment of LBP. A review of abstracts suggested that there is adequate published, peer-\nreviewed literature; however, conclusions about safety and effectiveness cannot be made in this report. Further\ninvestigation is needed before the clinical usefulness of this technology is proven.\nMeloncelli et al. (2020) conducted a prospective cohort study to assess the effectiveness of endoscopic rhizotomy for\ndenervation of lumbar facet joints in participants with chronic low back pain (CLBP) due to facet joint syndrome. The study\nincluded 40 of 50 screened participants divided into two equal groups: group A participants were previously treated with\npercutaneous RFA (n = 20), and group B participants were having their first interventional treatment (n = 20). NRS and\nOswestry Disability Index (ODI) scores were assessed before and after the procedure. All participants had a reduction in\nNRS and an improvement in the ODI. NRS was reduced significantly after 1 month and remained the same until the end\nof the study. The ODI was significantly improved from 1 month after surgery up to the end of the study. The improvements\ndid not differ, despite whether participants were already treated with percutaneous rhizotomy. Participants aged less than\n60 years or who had one to two joints treated had better improvement than the others. The authors concluded that\nparticipants treated with endoscopic rhizotomy achieved pain relief through follow-up at 2 years. Study limitations include\nthe lack of randomization and a control and the small sample size. Larger, randomized studies are needed to confirm\nthese results.",
+            "bbox": [
+                36.02399826049805,
+                128.4960479736328,
+                578.4222412109375,
+                500.2367858886719
+            ],
+            "section_id": "S8"
+        },
+        {
+            "id": "b34",
+            "page": 4,
+            "content": "Cryoablation\nThere is insufficient evidence to establish the safety and efficacy of cryoablation for treating spinal pain. Well-designed\nRCTs, with large sample sizes and long-term follow-up, are needed to establish the impact on health outcomes.\nIn a 2023 multicenter, randomized comparative effectiveness study, Cohen et al. compared cooled radiofrequency\nablation (CRFA) with standard medical management (SMM) for treating chronic sacroiliac joint (SIJ) pain. Overall, 210\nparticipants with clinically suspected SIJ pain who obtained short-term benefit from diagnostic SIJ injections and\nprognostic lateral branch blocks were randomly assigned to receive CRFA of the L5 dorsal ramus and S1 to S3 lateral\nbranches or SMM that included pharmacotherapy, injections into the sacroiliac ligaments or joint cavity, physical therapy,\nchiropractic care, lifestyle changes, acupuncture, and yoga. The primary outcome measure was mean reduction in LBP\nscore via the numeric pain rating scale at 3 months. The secondary outcomes included quality of life and function, as\nassessed by the ODI, SF-36 physical function domain, and EuroQoL-5. Participant satisfaction was assessed using the\nPatient Global Impression of Change scale. The results showed that CRFA resulted in superior improvements across all\ndomains compared with medical management. A total of 105 adverse events (CRFA: 65 events in 47 of 96 participants,\n49.0%; SMM: 40 events in 28 of 104 participants, 26.9%) occurred. In the CRFA cohort, 16 of these events were related\nto the procedure, while in the SMM participants, five events were related to procedures. The majority of CRFA-related\nadverse events involved worsening pain in the lower back or around the SIJ and reported postprocedural pain. No serious\nrelated adverse events were reported, including nerve injury, in either group. The authors concluded that CRFA is",
+            "bbox": [
+                36.02399826049805,
+                512.0659790039062,
+                576.5509643554688,
+                723.1728515625
+            ],
+            "section_id": "S9"
+        },
+        {
+            "id": "b35",
+            "page": 4,
+            "content": "Ablative Treatment for Spinal Pain\nPage 4 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S9"
+        },
+        {
+            "id": "b36",
+            "page": 5,
+            "content": "superior to medical management for treating chronic SIJ pain. This study is limited by a short follow-up period as well as\nthe lack of specific requirements for the control group, which could undermine generalizability. Furthermore, the CRFA\ngroup may have tried and experienced failure of multiple medical management strategies, leading to a placebo effect of\nthe treatment. Additional high-quality research, with longer follow-up, is needed to validate these findings.\nBirkenmaier et al. (2007) conducted a prospective clinical case series to examine the effects of medial branch\ncryodenervation (cryoablation) in the treatment of lumbar facet joint pain. Selection of participants was based on medical\nhistory, physical examination, and positive medial branch blocks. Percutaneous medial branch cryodenervation was\nperformed using a Lloyd Neurostat 2000. Target parameters were LBP (by means of VAS), limitation of activity (McNab),\nand overall satisfaction. A total of 50 participants were recruited, and 46 completed the study. The follow-up time was 1\nyear. At 6 weeks, 33 participants (72%) were pain free or had major improvement of LBP; 13 (28%) had no or little\nimprovement. Including failures, mean LBP decreased significantly from 7.7 prior to the operation to 3.2 at 6 weeks, 3.3 at\n3 months, 3.0 at 6 months, and 4.2 at 12 months. However, the authors noted that at the 12-month follow-up period, the\nfailure rate rose to 43%. The findings are limited by the lack of a comparison group.\nA prospective study by Staender et al. (2005) evaluated the therapeutic effect of computed tomography-guided\ncryorhizotomy in the treatment of 76 participants with lumbar facet joint syndrome. All participants received one treatment\nafter confirmation with a medial branch block using a 1.3-cm needle. Twenty-six participants required two to four\nadditional treatments, and a 2.0-cm needle was used. The VAS was used as an evaluation tool, along with reports of\nreturn to work and pain medication use. Success was determined to be a 50% reduction in VAS scores. Prior to\ntreatment, the median score was 6.7 and post treatment was 3.2 for up to 6 months. Participants without prior back\nsurgery had a better result than postsurgical participants. The authors concluded that the computed tomography-guided\ntreatment was effective. The intervening variable of the medial branch blocks must be considered as part of the pain relief\nresponse, which the authors acknowledged. Overall, 50% of participants had 50% pain relief for at least up to 1 year in\nthe reported aggregate data. In total, 6% of participants experienced treatment failure. Although the results are promising,\nfurther study is needed to identify the placebo effect of the medial branch blocks. The findings are limited by the lack of a\ncomparison group.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                576.8757934570312,
+                346.44677734375
+            ],
+            "section_id": "S9"
+        },
+        {
+            "id": "b37",
+            "page": 5,
+            "content": "Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints\nThere is insufficient evidence to establish the safety and efficacy of CRFA for treating facet joint or sacroiliac pain. Well-\ndesigned RCTs, with large sample sizes and long-term follow-up, are needed to establish the impact on health outcomes.\nIn 2022 (updated 2024), a Hayes Health Technology Assessment evaluated the safety and effectiveness of CRFA for the\ntreatment of CLBP that originates from the SIJ. The report showed an overall low-quality body of evidence, which\nsuggests that CRFA of the SIJ is safe and may be effective for reducing the intensity of CLBP and improving physical\nfunction for 6 to 12 months. Additional well-designed and well-executed research studies, with adequate sample sizes, are\nnecessary to evaluate the treatment efficacy of CRFA.\nAn Agency for Healthcare Research and Quality comparative effectiveness review by Chou et al. (2021) evaluated CRFA\nfor treating sacroiliac and facet joint pain. CRFA for sacroiliac pain was associated with a moderate to large reduction in\npain and small to large improvement in function vs sham radiofrequency at 1 month. Improvements in pain and function at\n3 months were moderate. Evidence beyond 6 months is lacking. Additionally, the trials used different techniques, with\ninsufficient evidence to determine the optimal method. CRFA for presumed facet joint pain was associated with a small,\nnon-statistically significant reduction in pain vs conventional RFA at 6 months and no difference in function. No differences\nat the 1- and 3-month follow-ups were observed. Evidence beyond 6 months is lacking. All studies were limited by a small\nsample size and short-term follow-up. Larger, long-term studies are needed to confirm these findings.\nMcCormick et al. (2019) conducted a randomized prospective trial of CRFA vs. traditional RFA of the medial branch\nnerves for the treatment of lumbar facet joint pain. The primary outcome was the proportion of responders (\u2265 50% NRS\nreduction) at 6 months. The secondary outcomes included the NRS, ODI, and Patient Global Impression of Change.\nOverall, 43 participants were randomized to medical branch nerve CRFA (n = 21) or traditional RFA (n = 22). A \u2265 50%\nNRS reduction was observed in 52% (95% CI, 31%-74%) and 44% (95% CI, 22%-69%) of participants in the CRFA and\ntraditional RFA groups, respectively (p = 0.75). A \u2265 15-point or \u2265 30% reduction in ODI score was observed in 62% (95%\nCI, 38%-82%) and 44% (95% CI, 22%-69%) of participants in the CRFA and traditional RFA groups, respectively (p =\n0.21). The authors concluded that when using a single diagnostic block paradigm with a threshold of > 75% pain\nreduction, treatment with both CRFA and traditional RFA resulted in a success rate of approximately 50% when defined\nby both improvement in pain and physical function at the 6-month follow-up. While the success rate was higher in the\nCRFA group, this difference was not statistically significant. Due to the small sample size, the lack of statistically\nsignificant findings could be due to type 2 errors, and the study should therefore be considered inconclusive.",
+            "bbox": [
+                36.02399826049805,
+                358.27606201171875,
+                578.4222412109375,
+                718.8528442382812
+            ],
+            "section_id": "S10"
+        },
+        {
+            "id": "b38",
+            "page": 5,
+            "content": "Ablative Treatment for Spinal Pain\nPage 5 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S10"
+        },
+        {
+            "id": "b39",
+            "page": 6,
+            "content": "Sun et al. (2018) conducted a meta-analysis to assess the efficacy and safety of using CRFA in treating individuals with\nchronic SIJ pain in terms of pain and disability relief, individuals' satisfaction degree, and complications. A total of seven\nstudies, with 240 eligible individuals, were enrolled, but only two of these included a comparison group. The overall pooled\nresults demonstrated that pain intensity decreased significantly after CRFA procedures compared with that measured\nbefore treatment. The authors suggested that high-quality and large-scale RCTs are required to validate their findings.\nThe findings are limited by the lack of a comparison group in most included studies.\nTinnirello et al. (2017) compared two radiofrequency devices, Simplicity III (conventional RFA) and SInergy (CRFA), which\nare specifically designed to denervate the SIJ, as part of a retrospective cohort study. Of 43 patients with SIJ-derived pain\nrefractory to conservative treatment, 21 and 22 received Simplicity III or SInergy, respectively, to denervate the SIJ. Mean\nNRS and ODI scores were determined for each study group up to 12 months post procedure. The secondary outcomes\nincluded the average amount of time required to complete each RFA procedure and the adverse events associated with\neach technique. Average SInergy group NRS and ODI scores were consistently less than those in the Simplicity III cohort\nat each post-RFA follow-up, and such differences were statistically significant at 6 and 12 months. The authors reported\nthat the study results suggest that SInergy safely afforded patients greater and more durable analgesia and disability relief\nthan Simplicity III for SIJ-derived pain. The Simplicity III procedure may be more conducive than SInergy for bilateral\nprocedures and for individuals who have limited tolerance to be in an RFA procedure-required prone position. RCTs are\nneeded to confirm the implication made in this study that SInergy is the preferred RFA option for treating SIJ-derived pain\nand the disability associated with it. The findings of this study are limited by the observational design of the study, which\ncould have introduced biases.\nThe use of CRFA lateral branch neurotomy to treat chronic SIJ-mediated LBP in 126 patients was retrospectively\nreviewed in a case series by Stelzer et al. (2013; included in the Hayes report cited above). When stratified by time to final\nfollow-up (4-6, 6-12, and > 12 months, respectively), 86%, 71%, and 48% of patients experienced a \u2265 50% reduction in\nVAS pain scores; 96%, 93%, and 85% reported their quality of life as much improved or improved; and 100%, 62%, and\n67% of opioid users stopped or decreased the use of opioids. The authors concluded that the results show promising,\ndurable improvements in pain, quality of life, and medication usage, with benefits persisting in some patients at 20 months\nafter treatment. However, the findings are limited by the lack of a comparison group.\nChemical Ablation",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                578.4222412109375,
+                383.2679748535156
+            ],
+            "section_id": "S10"
+        },
+        {
+            "id": "b40",
+            "page": 6,
+            "content": "There is insufficient evidence to establish the safety and efficacy of chemical ablation for treating spinal pain. Well-\ndesigned RCTs, with large sample sizes and long-term follow-up, are needed to establish the impact on health outcomes.\nJoo et al. (2013) compared alcohol ablation with RFA in a randomized study of 40 participants with recurrent\nthoracolumbar facet joint pain after thermal RFA treatment. Participants were randomly allocated to two groups and\nreceived either the same repeated RFA (n = 20) or alcohol ablation (n = 20). At the 24-month follow-up, three participants\nin the alcohol ablation group had recurring pain compared with 19 in the RFA group. The median effective periods were\n10.7 months (range, 5.4-24 months) for RFA and 24 months (range, 16.8-24 months) for alcohol ablation. No significant\ncomplications were observed. This study is limited by a small sample size and short-term follow-up.\nLaser Ablation",
+            "bbox": [
+                36.02399826049805,
+                385.6275939941406,
+                578.4222412109375,
+                514.0179443359375
+            ],
+            "section_id": "S11"
+        },
+        {
+            "id": "b41",
+            "page": 6,
+            "content": "There is insufficient evidence to establish the safety and efficacy of laser ablation for treating spinal pain. Well-designed\nRCTs, with large sample sizes and long-term follow-up, are needed to establish the impact on health outcomes.\nIwatsuki et al. (2007) reported the treatment of facet syndrome by laser neurolysis in a case series of 21 individuals,\nincluding five who had undergone previous spinal surgery. One year after laser denervation, 17 individuals experienced\npain reduction of at least 70%. Of the five individuals who had previously undergone spinal surgery, four did not have a\nsuccessful outcome with laser denervation at the 1-year follow-up. This study is limited by a small sample size, short-term\nfollow-up, and the lack of a control group.\nIntraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+            "bbox": [
+                36.02399826049805,
+                516.3576049804688,
+                575.8792114257812,
+                633.2279663085938
+            ],
+            "section_id": "S12"
+        },
+        {
+            "id": "b42",
+            "page": 6,
+            "content": "There is insufficient evidence of low quality to establish the safety and efficacy of intraosseous RFA of the basivertebral\nnerve (BVN) for treating LBP. Well-designed, non-industry funded RCTs, with large sample sizes and long-term follow-up,\nare needed to establish the impact on health outcomes.\nSakellariou et al. (2025) performed a retrospective comparative analysis of intradiscal steroid injections (IDSIs) vs.\nintraosseous basivertebral nerve radiofrequency ablation (BVNA) treatments for vertebrogenic CLBP. The study\ncompared two intervention strategies for this condition: IDSIs in one group with 12 patients vs. BVNA in another group of\n10 patients. The study included patients aged 18 to 70 years, irrespective of sex, while specific inclusion and exclusion",
+            "bbox": [
+                36.02399826049805,
+                635.2276000976562,
+                576.9635620117188,
+                727.1328125
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b43",
+            "page": 6,
+            "content": "Ablative Treatment for Spinal Pain\nPage 6 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b44",
+            "page": 7,
+            "content": "criteria were applied. IDSIs involved corticosteroid injections into the intervertebral disc, reducing inflammation and pain,\nwhereas BVNA targeted the BVN to disrupt pain signals. A retrospective analysis of ODI scores in the patients, before\nand after treatment, revealed that both treatments effectively reduced disability. The IDSIs revealed a higher percentage\nof complete symptom resolution (at 75%), whereas BVNA appeared to provide more consistent and notable\nimprovements across patients, with complete symptom resolution at 70%. The authors concluded that despite potential\nside effects, such as transient pain, increased blood sugar levels, nerve damage, or infection, both treatments provided\npain relief and reduced disability, presumably underscoring the importance of personalized treatment plans. This study\nhas many limitations, including the retrospective design of the study, small sample size, exclusion of outliers, absence of a\nplacebo or sham control group, methodological flaws, reliance on subjective data (ODI scores), limited follow-up duration,\nand low statistical power. Taking into consideration the notable limitations of this study, it is essential to emphasize the\nrequirement for further larger-scale research.\nKhalil et al. (2024) conducted a pooled analysis from three prospective clinical trials (two randomized and one single-arm\nstudy) to assess the clinical impact and safety of intraosseous RFA of the BVN for the treatment of vertebrogenic CLBP\nand the aggregate long-term outcomes at 5 years from the three studies. The pooled results at 5 years post BVNA are\nreported for three clinical trials, which had similar inclusion/exclusion criteria and outcomes measurements: (1) a\nprospective, open-label, single-arm follow-up of the treatment arm of an RCT comparing BVNA with sham ablation\n(SMART); (2) a prospective, open-label, single-arm follow-up of the treatment arm of an RCT comparing BVNA with\nstandard care (INTRACEPT); and (3) a prospective, open-label, single-arm long-term follow-up study of BVNA-treated\nparticipants (CLBP Single-Arm). Paired datasets (baseline and 5 years) for mean changes in ODI and numeric pain\nscores (NPSs) were analyzed using a two-sided paired t test, with a 0.05 level of significance. The secondary outcomes\nincluded responder rates, participant satisfaction, adverse events, and health care utilization. Overall, 249 of 320 BVNA-\ntreated participants (78% participation rate) completed a 5-year visit (mean of 5.6 years of follow-up). At baseline, 71.9%\nof these participants reported back pain for \u2265 5 years, 27.7% were taking opioids, and 61.8% had prior therapeutic lumbar\nspinal injections. Pain and functional improvements were noted at 5 years, with a mean improvement in NPS of 4.32\n\u00b12.45 points (95% CI, 4.01-4.63; p < 0.0001) from 6.79 \u00b11.32 at baseline and a mean improvement in the ODI of 28.0\n\u00b117.5 (95% CI, 25.8-30.2; p < 0.0001) from 44.5 \u00b111.0 at baseline. Nearly one-third (32.1%) of participants reported being\npain free (NPS = 0) at 5 years, 72.7% of participants indicated that their condition improved, and 68.7% had resumed\nactivity levels that they had prior to the onset of CLBP. In the 69 participants taking opioids at baseline, 65.2% were no\nlonger taking them at 5 years, and spinal injections decreased by 58.1%. The rate of lumbosacral treatment (therapeutic\nspinal injection, RFA, or surgery) for the same index pain source and vertebral level was 33 of 249 (13.2%) at 5 years\npost BVNA, including a 6.0% rate of lumbar fusion. There were no serious device- or device procedure-related adverse\nevents reported during the long-term follow-up. The authors concluded that in this 5-year aggregate analysis, BVNA\nimproved pain and function scores compared with baseline. Similarly, there were reductions in opioid consumption and\nspinal injections post BVNA. The data demonstrate a strong safety profile, with no serious device or device-related events\nand a low health care utilization rate for the same index pain source through a mean of 5.6 years. The results\ndemonstrate that intraosseous BVNA treatment for individuals with vertebrogenic pain is safe, effective, and durable\nthrough 5 years. There are numerous limitations of this pooled analysis, including the open-label design, industry\nsponsorship (as it is standard for new therapies), and lack of a long-term comparator with the high crossover rate of the\nstandard care/sham arms in the two RCTs. Nonresponders to the therapy continue to exhibit little to no response to other\nmodalities as well. This continues to be an area of potential further study.\nMcCormick et al. (2024) conducted a pooled analysis from three prospective clinical trials on the effectiveness and safety\nof BVNA for treating vertebrogenic pain. All participants in the original studies had refractory CLBP for a minimum of 6\nmonths, with Modic changes (type 1 and/or type 2 from L3 to S1). The results demonstrated that 247 participants received\nBVNA and had a 1-year follow-up; 205 had long-term follow-up (mean, 5.3 \u00b11.33 years). Overall, 27% fewer participants\ninitiated conservative care in the year post BVNA compared with the year preceding BVNA (p < 0.001; 95% CI, 19.8%-\n34.5%). Of 77 of 247 participants taking opioids at baseline, 40.3% and 61.7% fewer were taking them at 1 year and 5.3\n\u00b11.33 years post BVNA, respectively (p < 0.001). Of the participants receiving lumbosacral spinal injections (LSIs) in the\nyear preceding BVNA, 81.2% fewer received an LSI(s) in the year post BVNA (p < 0.001; 95% CI, 70.7%-90.7%); a\n76.4% reduction in LSIs was maintained through a mean of 5.3 \u00b11.33 years post BVNA. Lumbosacral RFA rates were\n1.6% at 1 year post BVNA and 8.3% at 5.3 \u00b11.33 years post BVNA. Lumbar fusion surgery was 0.8% at 1 year post\nBVNA and 6.5% at 5.3 \u00b11.33 years post BVNA. The authors concluded, in this aggregate analysis of 247 participants with\nvertebrogenic pain, that use of conservative care and opioids and the need for functional strengthening activities were\nsubstantially reduced through 5 years post BVNA compared with baseline. Lumbar fusion rates were less than half the\npublished value at 5 years in similar populations. Study limitations include the conflict of interest, and all data were derived\nfrom an open-label, industry-sponsored data collection series. In addition, there was no long-term comparator group for\nuse in the non\u2013surgical care arm due to a crossover to intervention design.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                579.1422729492188,
+                703.372802734375
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b45",
+            "page": 7,
+            "content": "Ablative Treatment for Spinal Pain\nPage 7 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b46",
+            "page": 8,
+            "content": "Mekhail et al. (2023) performed a systematic review and meta-analysis to determine the relative effectiveness and safety\nprofiles of percutaneous and minimally invasive interventions for CLBP. A search for RCTs was conducted over a 20-year\nperiod, and 27 studies met the inclusion criteria. BVNA was the subject of comparison to all other therapies, with\nevaluation of pain improvement, level of disability, adverse events, and quality of life conducted using VAS and ODI\nscores. The comparisons of other therapies included in the study were RFA of the basivertebral, disk annulus, and facet\nnerve structures; steroid injection of the disk, facet joint, and medial branch; biological therapies; and multifidus muscle\nstimulation. The results demonstrated that at the 6-, 12-, and 24-month follow-ups, BVNA displayed considerable\nimprovement in VAS and ODI scores but did not show a difference from two of the interventions: biological therapy and\nmultifidus muscle stimulation. The authors concluded that BVNA, biological therapy, and multifidus stimulation provide\nimprovement in both pain and disability compared with other interventions. The limited number of studies available has\nresulted in CIs that are too broad to declare a statistical difference and an inability to estimate accurate effects for each\ntested treatment. The available evidence is limited, with possible bias related to manufacturer-sponsored study, overall\npoor-quality methodology and design, and diversity in reporting outcome measures. (Authors Fischgrund et al., 2018, and\nFischgrund et al., 2019, included in this systematic review and meta-analysis, are cited in this policy below.)\nNwosu et al. (2023) conducted a systematic review to determine the efficacy of intraosseous BVNA in treating\nnonradiating axial CLBP compared with standard therapy, sham, or without contrast. The population of interest was\nindividuals who were at least 18 years old with chronic, nonradiating vertebrogenic pain. The key outcome was the\npercentage of individuals with at least a 50% pain reduction; at least a 10-point improvement in function and disability,\nmeasured by the ODI; at least a two-point pain reduction in the VAS or numeric pain rating scale; and a decrease in\nopioid use by 10 morphine milligram equivalents. Three databases, including PubMed, MEDLINE, and Google Scholar,\nwere used to retrieve the studies for the review. Overall, 286 articles were retrieved; however, only 11 publications with\nextensive data on 413 individuals matched the inclusion criteria and were used for this review. At 3 months, many of the\nindividuals reported at least a 10-point improvement in the ODI, which is a measure of functional and disability\nimprovement on a 10-point scale, and at least a two-point improvement in the VAS. A good number of individuals in the\nBVNA arm reported complete pain resolution, demonstrating therapy success and the superiority of BVNA over sham and\nstandard treatment. The authors concluded that BVNA, among other criteria, is a safe and minimally invasive therapy that\nsignificantly lowers pain and impairment in individuals with vertebrogenic pain with distinct Modic type 1 and 2 changes at\nL3-S1 vertebral levels. The absence of grey literature is a limitation of the present review. A meta-analysis was not\nperformed because of the novelty of the intervention and the scarcity of RCTs. Proper selection of individuals and exact\nprocedural methods are essential to the success of BVN neurotomy. The findings of the existing investigations require\nconfirmation by non\u2013industry-funded, large-scale, high-quality trials using generalizable study participants. Further\ninvestigation is needed before the clinical usefulness of this procedure is proven. (Authors Fischgrund et al., 2018,\nFischgrund et al., 2019, Fischgrund et al., 2020, and Khalil et al., 2019, included in this systematic review, are cited in this\npolicy below.)\nSchnapp et al. (2023) conducted a follow-up study describing the 6-month results of an independent case series for the\nefficacy and safety of BVNA as a treatment modality for CLBP in a community practice setting. These data represent the\nclinical outcomes in 16 consecutively treated individuals in a community practice setting. BVNAs were performed on 16\nconsecutive individuals by a single surgeon using the Intracept device (Relievant Medsystems, Inc.). Evaluations were\nperformed at baseline, 1 month, 3 months, and 6 months. The ODI, VAS, and SF-36 were recorded in Medrio electronic\ndata capture software. All individuals (n = 16) completed the baseline, 1-month, 3-month, and 6-month follow-ups. The\nODI, VAS, and SF-36 Pain Component Summary showed improvements above minimal clinically important differences at\n1 month, 3 months, and 6 months (all p values < 0.05). Change in ODI pain impact declined by 13.1 points (95% CI, 0.01-\n27.2) at 1 month from baseline, 16.5 points (95% CI, 2.5-30.6) at 3 months from baseline, and 21.1 points (95% CI, 7.0-\n35.2) at 6 months from baseline. The SF-36 Mental Component Summary also showed some improvements but with\nsignificance only at 3 months (p = 0.0091). The authors concluded that BVNA appears to be a durable, minimally invasive\ntreatment for the relief of CLBP that can be successfully implemented in a community practice setting. However, further\nresearch, with RCTs, is needed to validate these findings. This study has several limitations; it is a small-scale study that\nfollowed up only 16 individuals, with no controls, as has been done in the past in much larger studies, and therapeutic\nprocedures were not specifically withheld post BVNA.\nSmuck et al. (2023) conducted a pooled analysis from two prospective clinical trials to assess the aggregate long-term\noutcomes of intraosseous RFA of the BVN for the treatment of vertebrogenic CLBP. Pooled results at 3 years post BVNA\nare reported for two studies that had similar inclusion/exclusion criteria and outcomes measurements: (1) a prospective,\nopen-label, single-arm follow-up of the treatment arm of an RCT comparing BVNA with standard care (INTRACEPT trial)\nand (2) a prospective, open-label, single-cohort, long-term follow-up study of BVNA-treated participants. Paired datasets\n(baseline and 3 years) for mean changes in the ODI and NPSs were analyzed using a two-sided t test, with a 0.05 level of\nsignificance. Overall, 95 of 113 (84%) BVNA participants completed a 3-year visit across 22 study sites. At baseline, 71%\nof participants reported back pain for \u2265 5 years, 28% were taking opioids, 34% had spinal injections in the prior 12",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                577.0737915039062,
+                726.412841796875
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b47",
+            "page": 8,
+            "content": "Ablative Treatment for Spinal Pain\nPage 8 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b48",
+            "page": 9,
+            "content": "months, and 14% had prior low back surgery. Pain and functional improvements were significant at 3 years, with a mean\nreduction in NPS of 4.3 points from 6.7 at baseline (95% CI, 3.8-4.8; p < 0.0001) and a mean reduction in the ODI of 31.2\npoints from 46.1 at baseline (95% CI, 28.4-34.0; p < 0.0001). Responder rates, using minimal clinically important\ndifferences of \u2265 15 points for the ODI and \u2265 50% reduction in NPS from baseline to 3 years, were 85.3% and 72.6%,\nrespectively (combined response 69.5%), with 26.3% of participants reporting 100% pain relief at 3 years. There was a\n74% reduction in the use of opioids and 84% reduction in the use of therapeutic spinal interventions from baseline to 3\nyears. There were no serious device- or device procedure-related adverse events reported through 3 years. The authors\nconcluded that intraosseous BVNA demonstrated clinically meaningful and durable improvements in pain and function\nthrough 3 years in participants with primary vertebrogenic LBP. BVNA-treated participants reduced opioid use and\ninterventions for LBP. The study includes several limitations, including an open-label design, industry sponsorship, small\nsample size, and lack of a long-term comparator group in the two studies, although the average improvement without\nBVNA would be expected to follow outcomes reported from nonsurgical care, in which ODI improvement was only 7.4.\nWell-designed, comparative studies, with larger populations of individuals, are needed to further describe safety and\nclinical outcomes.\nConger et al. (2021) conducted a systematic review of seven studies (n = 321) evaluating intraosseous BVN\nradiofrequency neurotomy for the treatment of CLBP with type 1 or 2 Modic changes. Studies included comparisons with\nsham, placebo procedure, active standard care treatment, or no treatment. The primary outcome of interest was the\nproportion of individuals with \u2265 50% pain reduction. The secondary outcomes included a \u2265 10-point improvement in\nfunction, as measured by the ODI, as well as a \u2265 two-point reduction in pain score on the VAS or NRS and decreased use\nof pain medication. The reported 3-month success rate for \u2265 50% pain reduction ranged from 45% to 63%. Rates of\nfunctional improvement (\u2265 10-point ODI improvement threshold) ranged from 75% to 93%. For comparison with the sham\ntreatment, the relative risks of treatment success, defined by \u2265 50% pain reduction and a \u2265 10-point ODI improvement,\nwere 1.25 and 1.38, respectively. For comparison with continued standard care treatment, the relative risks of treatment\nsuccess, defined by \u2265 50% pain reduction and a \u2265 10-point ODI improvement, were 4.16 and 2.32, respectively. The\nauthors concluded that there is moderate-quality evidence suggesting that this procedure is effective in reducing pain and\ndisability in individuals with CLBP with type 1 or 2 Modic changes. However, further high-quality, non-industry-funded\nstudies are needed to confirm these findings. (Fischgrund et al., noted below, and Becker et al., previously cited in this\npolicy, are included in this systematic review.)\nA Hayes report (2021, updated 2025) found minimal support in the clinical evidence for using the Intracept device for\nCLBP that is thought to be of vertebrogenic origin. Clinical studies consistently indicated benefits in individual-oriented\noutcomes after the Intracept system was used to treat CLBP; however, an RCT did not convincingly indicate advantages\nover the sham. A second RCT did find short-term treatment advantages over continued standard care; however, given the\nplacebo response observed in the sham-controlled trial, Hayes cautioned that the findings of the open-label study should\nbe interpreted carefully. Studies were of generally poor or fair quality. In the most recent update, there were two newly\npublished studies, with no systematic reviews, and no clinical guidelines. A review of these clinical studies indicates no\nnew evidence, which suggests minimal support for using Intracept for improvement in back pain and function in adults\nwith CLBP. Based on a review of clinical practice guidelines and position statements, guidance appears to confer weak\nsupport for the Intracept Intraosseous Nerve Ablation System for CLBP. The review concluded that Intracept has the\npotential to reduce health care utilization, but more robust data, with statistical analyses, are needed.\nThe manufacturer-sponsored Intracept study by Khalil et al. (2019), included in the Hayes report cited above, is a\nprospective, parallel, randomized controlled, open-label, multicenter clinical trial. The study compared the effectiveness of\nintraosseous RFA of the BVN with that of standard care for the treatment of CLBP that is thought to be of vertebrogenic\norigin. A total of 140 participants with CLBP of at least 6 months\u2019 duration, with Modic type 1 or 2 vertebral endplate\nchanges between L3 and S1, were randomized 1:1 to undergo either RFA of the BVN (n = 67) or continue standard care (n\n= 73). The primary outcome was the ODI at baseline and 3, 6, 9, and 12 months post procedure. The secondary outcome\nmeasures included the VAS and quality-of-life measures. Self-reported participant outcomes were collected using validated\nquestionnaires at each study visit. A prespecified interim analysis for superiority assessment was conducted when 60% of\nrandomized participants completed their 3-month primary end point visit. The interim analysis showed statistical superiority\n(p < 0.001) for all primary and secondary participant-reported outcome measures in the RFA arm compared with the\nstandard care arm. This resulted in a recommendation to halt enrollment in the study and offer early crossover to the\ncontrol arm. At 3 months, results from 104 participants in the intent-to-treat analysis included 51 participants in the RFA\narm and 53 participants in the standard care arm. The mean changes in the ODI at 3 months were -25.3 points vs. -4.4\npoints, respectively, resulting in an adjusted difference of 20.9 points (p < 0.001). Mean changes in the VAS were -3.46 vs.\n-1.02, respectively, with an adjusted difference of 2.44 cm (p < 0.001). In the RFA arm, 74.5% of participants achieved a \u2265\n10-point improvement in the ODI compared with 32.7% in the standard care arm (p < 0.001). At 12 months, RFA of the\nBVN demonstrated a 25.7 \u00b118.5-point reduction in mean ODI (p < 0.001) and a 3.8 \u00b12.7-cm VAS reduction (p < 0.001)\nfrom baseline, with 64% of participants demonstrating a \u2265 50% reduction and 29% being pain free. Similarly, the former",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                582.7422485351562,
+                726.412841796875
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b49",
+            "page": 9,
+            "content": "Ablative Treatment for Spinal Pain\nPage 9 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b50",
+            "page": 10,
+            "content": "standard care participants who elected BVNA (92%) demonstrated a 25.9 \u00b115.5-point mean ODI reduction (p < 0.001) from\nbaseline. The proportion of opioid use did not change in either group (p = 0.56). Longer-term results from the study are\nneeded to confirm these findings. The findings are limited by the lack of blinding, sham intervention, or comparison with\nestablished approaches.\nAn ECRI report (2020b; updated 2024) on Intracept focused on how well the procedure worked and how it compared with\nconservative and other minimally invasive treatments for vertebrogenic LBP. One RCT showed that Intracept and a\ncontrol sham procedure reduced pain and improved individuals\u2019 functional status at the 1-year follow-up; however, the\ndifference in gains between Intracept and the sham were too small to be clinically significant. One other RCT that\ncompared Intracept with standard care is at a high risk of bias because it reports on subjective outcomes in unblinded\nindividuals and pools outcomes from individuals who received nonsurgical treatments. Additional studies suggest that\nIntracept is more effective than conservative treatment for resolving LBP; however, the studies reported too few events\nand are at too high of a risk of bias to be conclusive. Ongoing trials do not address evidence gaps. The assessment of\nfindings suggests that the Intracept system has potential benefits, but too few data exist. Multicenter, blinded RCTs are\nneeded to validate the available evidence and compare Intracept with other interventions for treating LBP.\nIn the multicenter, randomized, double-blinded, sham-controlled SMART trial, Fischgrund et al. (2018, included in the\nHayes report cited above) evaluated the safety and efficacy of RFA of the BVN for the treatment of CLBP. A total of 225\nparticipants diagnosed with CLBP were randomized to treatment with the Intracept procedure (n = 147) or sham therapy\n(n = 78). All participants had type 1 or type 2 Modic changes of the treated vertebral bodies. The primary end point was\nthe comparative change in the ODI from baseline to 3 months. At 3 months, the average ODI in the treatment arm\ndecreased by 20.5 points, as compared with a 15.2-point decrease in the sham arm in the per-protocol population. A\nresponder analysis based on an ODI decrease of \u2265 10 points showed that 75.6% of participants in the treatment arm, as\ncompared with 55.3% in the sham control arm, exhibited a clinically meaningful improvement at 3 months. Two\nsubsequently published open-label extension studies at 2 years of follow-up (Fischgrund et al., 2019, included in the\nHayes report cited above) and 5 years of follow-up (Fischgrund et al., 2020, included in the Hayes report cited above)\nreported secondary analyses. Participants who were randomized to the sham control arm were allowed to cross over to\nRFA at 12 months. Due to a high rate of crossover, RFA-treated participants acted as their own control in a comparison\nwith baseline. Clinically meaningful improvements in function and pain compared with baseline were sustained through\nthe 2-year follow-up; however, 8% of participants at 2 years and 10% at 5 years had inadequate pain relief and underwent\nsurgery. The limitations of the study include the potential bias due to manufacturer-sponsored, poor-quality design related\nto the sham group crossover to the active treatment group; collection of safety data only up to 3 months; and\npostoperative follow-up that was limited to 12 months. (Fischgrund et al., 2018, and Fischgrund et al., 2019, are included\nin the Mekhail et al., 2024, study summary listed above.)\nClinical Practice Guidelines",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                583.3674926757812,
+                452.4379577636719
+            ],
+            "section_id": "S13"
+        },
+        {
+            "id": "b51",
+            "page": 10,
+            "content": "American Society of Interventional Pain Physicians (ASIPP)",
+            "bbox": [
+                36.02399826049805,
+                454.5885925292969,
+                379.0026550292969,
+                467.8348083496094
+            ],
+            "section_id": "S14"
+        },
+        {
+            "id": "b52",
+            "page": 10,
+            "content": "ASIPP clinical practice guidelines (Manchikanti et al., 2020) reviewed the evidence for facet joint interventions for\nmanaging chronic spinal pain. The guidelines make the following recommendations:",
+            "bbox": [
+                36.02399826049805,
+                470.2575988769531,
+                537.9915771484375,
+                493.03680419921875
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b53",
+            "page": 10,
+            "content": "The level of evidence is II, with moderate strength of recommendation for cervical and lumbar RFA.",
+            "bbox": [
+                54.02399826049805,
+                494.03759765625,
+                494.85223388671875,
+                505.27679443359375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b54",
+            "page": 10,
+            "content": "The level of evidence is III, with weak to moderate strength of recommendation, with emerging evidence for thoracic\nRFA.",
+            "bbox": [
+                54.02399826049805,
+                506.2776184082031,
+                567.7312622070312,
+                529.036865234375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b55",
+            "page": 10,
+            "content": "For facet joint nerve ablation, the suggested frequency would be 6 months or longer (maximum of two times per year)\nbetween each procedure, provided that 50% or greater relief is obtained for 5 to 6 months.",
+            "bbox": [
+                54.02399826049805,
+                530.0576171875,
+                574.95849609375,
+                552.456787109375
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b56",
+            "page": 10,
+            "content": "If the interventional procedures are applied for different regions, they may be performed at intervals of no sooner than\n1 week or preferably 2 weeks for most types of procedures if they are not allowed to be performed in one setting or\nare contraindicated.",
+            "bbox": [
+                54.02399826049805,
+                553.4576416015625,
+                574.8780517578125,
+                587.73681640625
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b57",
+            "page": 10,
+            "content": "The therapeutic frequency for medial branch neurotomy should remain at intervals of at least 6 months per each\nregion with multiple regions involved. It is further suggested that all regions be treated at the same time, provided all\nprocedures are performed safely.",
+            "bbox": [
+                54.02399826049805,
+                588.7676391601562,
+                567.680908203125,
+                623.0468139648438
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b58",
+            "page": 10,
+            "content": "In the treatment or therapeutic phase, the interventional procedures should be repeated only as necessary, according\nto the medical necessity criteria.",
+            "bbox": [
+                54.02399826049805,
+                624.047607421875,
+                575.2407836914062,
+                646.8268432617188
+            ],
+            "section_id": "S15"
+        },
+        {
+            "id": "b59",
+            "page": 10,
+            "content": "American Society of Regional Anesthesia (ASRA) Pain Medicine\nConsensus practice guidelines on interventions for lumbar facet joint pain from a multispecialty, international working\ngroup (Cohen et al., 2020) make the following recommendations:",
+            "bbox": [
+                36.02399826049805,
+                658.798583984375,
+                553.2290649414062,
+                696.892822265625
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b60",
+            "page": 10,
+            "content": "Medial branch blocks should be the prognostic screening test of choice before lumbar facet RFA.",
+            "bbox": [
+                54.02399826049805,
+                697.8936157226562,
+                485.1322326660156,
+                709.1328125
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b61",
+            "page": 10,
+            "content": "Repeat RFA procedures for recurrence of pain are recommended in patients who experienced a good outcome from\nthe first RFA procedure, typically defined as at least 50% relief of pain at 3 months.",
+            "bbox": [
+                54.02399826049805,
+                710.1336059570312,
+                569.8985595703125,
+                732.892822265625
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b62",
+            "page": 10,
+            "content": "Ablative Treatment for Spinal Pain\nPage 10 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b63",
+            "page": 11,
+            "content": "Given the drop-off in success rates reported in some studies and the mean duration of benefit, the guidelines\nrecommend repeating the procedure no more than two times per year.\nNational Institute for Health and Care Excellence (NICE)",
+            "bbox": [
+                36.02399826049805,
+                36.977577209472656,
+                537.3573608398438,
+                84.98478698730469
+            ],
+            "section_id": "S16"
+        },
+        {
+            "id": "b64",
+            "page": 11,
+            "content": "NICE guidelines (2016; updated 2020) on the management of LBP and sciatica make the following recommendations:",
+            "bbox": [
+                36.02399826049805,
+                87.40763092041016,
+                560.062255859375,
+                98.6468276977539
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b65",
+            "page": 11,
+            "content": "Consider referral for assessment for radiofrequency denervation for people with CLBP when:\no\nNonsurgical treatment has not worked for them; and\no\nThe main source of pain is thought to come from structures supplied by the medial branch nerve; and\no\nThey have moderate or severe levels of localized back pain (rated as 5 or more on the VAS or equivalent) at the\ntime of referral",
+            "bbox": [
+                54.02399826049805,
+                99.2875747680664,
+                569.5668334960938,
+                156.62681579589844
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b66",
+            "page": 11,
+            "content": "Only perform radiofrequency denervation in people with CLBP after a positive response to a diagnostic medial branch\nblock.",
+            "bbox": [
+                54.02399826049805,
+                157.62759399414062,
+                575.5938110351562,
+                180.38682556152344
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b67",
+            "page": 11,
+            "content": "Do not offer imaging for people with LBP with specific facet joint pain as a prerequisite for radiofrequency denervation.",
+            "bbox": [
+                54.02399826049805,
+                181.41757202148438,
+                578.4222412109375,
+                192.6567840576172
+            ],
+            "section_id": "S17"
+        },
+        {
+            "id": "b68",
+            "page": 11,
+            "content": "North American Spine Society (NASS)\nNASS clinical guidelines (Kreiner et al., 2020) provide evidence-based recommendations, which are endorsed by the\nAmerican Academy of Physical Medicine and Rehabilitation and American Association of Neurological Surgeons and\nCongress of Neurological Surgeons, for the diagnosis and treatment of adults with LBP. The guidelines make the\nfollowing recommendations regarding RFA:",
+            "bbox": [
+                36.02399826049805,
+                204.62860107421875,
+                554.6233520507812,
+                265.7568054199219
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b69",
+            "page": 11,
+            "content": "Thermal RFA is suggested as a treatment for patients with LBP from the zygapophyseal joints. The outcomes of this\nprocedure become more reliable when more stringent diagnostic criteria are used. The relief from these ablations is\ndurable for at least 6 months following the procedure. Grade of recommendation: B - fair evidence (level II or III\nstudies with consistent findings) for or against recommending intervention.",
+            "bbox": [
+                54.02399826049805,
+                266.7575988769531,
+                569.2333374023438,
+                312.5767822265625
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b70",
+            "page": 11,
+            "content": "CRFA of the sacral lateral branch nerves and dorsal ramus of L5 may be considered in patients with SIJ pain\ndiagnosed with dual diagnostic blocks. Grade of recommendation: C \u2013 poor-quality evidence (level IV or V studies) for\nor against recommending intervention.",
+            "bbox": [
+                54.02399826049805,
+                313.5776062011719,
+                577.34326171875,
+                347.88677978515625
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b71",
+            "page": 11,
+            "content": "There is insufficient evidence to make a recommendation for or against the use of cryodenervation for the treatment of\nzygapophyseal joint pain. Grade of recommendation: I - insufficient or conflicting evidence not allowing a\nrecommendation for or against intervention.\nU.S. Food and Drug Administration (FDA)",
+            "bbox": [
+                36.02399826049805,
+                348.527587890625,
+                578.1439819335938,
+                410.3966979980469
+            ],
+            "section_id": "S18"
+        },
+        {
+            "id": "b72",
+            "page": 11,
+            "content": "This section is to be used for informational purposes only. FDA approval alone is not a basis for coverage.\nRadiofrequency ablation (RFA) for spinal pain is a procedure and, therefore, is not subject to regulation by the FDA.\nHowever, the FDA regulates RFA devices, and there are numerous devices listed in the FDA 510(k) database approved\nfor use in performing RFA for neurosurgical procedures. Three product codes are used to represent these devices:\nradiofrequency lesion generators (GXD), radiofrequency lesion probes (GXI), and electrosurgical cutting and coagulating\ndevice and accessories (GEI). Refer to the following website for more information:\nhttp://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm. (Accessed October 28, 2025)\nProducts for other types of spinal ablation therapies can be searched at the following website:\nhttps://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm. (Accessed October 28, 2025)",
+            "bbox": [
+                36.02399826049805,
+                421.9875793457031,
+                570.9497680664062,
+                548.496826171875
+            ],
+            "section_id": "S19"
+        },
+        {
+            "id": "b73",
+            "page": 11,
+            "content": "References",
+            "bbox": [
+                36.02399826049805,
+                560.1453247070312,
+                119.9161605834961,
+                576.0667114257812
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b74",
+            "page": 11,
+            "content": "Abej\u00f3n D, Garcia-del-Valle S, Fuentes ML, et al. Pulsed radiofrequency in lumbar radicular pain: clinical effects in various\netiological groups. Pain Pract. 2007 Mar;7(1):21-6.",
+            "bbox": [
+                36.02399826049805,
+                586.9675903320312,
+                574.9554443359375,
+                609.726806640625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b75",
+            "page": 11,
+            "content": "Aydin SM, Gharibo CG, Mehnert M, et al. The role of radiofrequency ablation for sacroiliac joint pain: a meta-analysis. PM\nR. 2010 Sep;2(9):842-51.",
+            "bbox": [
+                36.02399826049805,
+                614.6876220703125,
+                576.5432739257812,
+                637.4468383789062
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b76",
+            "page": 11,
+            "content": "Becker S, Hadjipavlou A, Heggeness MH. Ablation of the basivertebral nerve for treatment of back pain: a clinical study.\nSpine J. 2017 Feb;17(2):218-223.",
+            "bbox": [
+                36.02399826049805,
+                642.7876586914062,
+                568.2288818359375,
+                665.5468139648438
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b77",
+            "page": 11,
+            "content": "Birkenmaier C, Veihelmann A, Trouillier H, et al. Percutaneous cryodenervation of lumbar facet joints: a prospective\nclinical trial. Int Orthop. 2007; 31(4):525-530.",
+            "bbox": [
+                36.02399826049805,
+                670.8676147460938,
+                550.1857299804688,
+                693.6567993164062
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b78",
+            "page": 11,
+            "content": "Chao SC, Lee HT, Kao TH, et al. Percutaneous pulsed radiofrequency in the treatment of cervical and lumbar radicular\npain. Surg Neurol. 2008 Jul;70(1):59-65; discussion 65.",
+            "bbox": [
+                36.02399826049805,
+                698.9736328125,
+                563.4702758789062,
+                721.7327880859375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b79",
+            "page": 11,
+            "content": "Ablative Treatment for Spinal Pain\nPage 11 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b80",
+            "page": 12,
+            "content": "Chen CH, Weng PW, Wu LC, et al. Radiofrequency neurotomy in chronic lumbar and sacroiliac joint pain: a meta-\nanalysis. Medicine (Baltimore). 2019 Jun;98(26):e16230.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                539.7066040039062,
+                59.016822814941406
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b81",
+            "page": 12,
+            "content": "Chou R, Fu R, Dana T, et al. Interventional treatments for acute and chronic pain: systematic review. Comparative\nEffectiveness Review No. 247. (Prepared by the Pacific Northwest Evidence-based Practice Center under Contract No.\n75Q80120D00006.) AHRQ Publication No. 21-EHC030. Rockville, MD: Agency for Healthcare Research and Quality;\nSeptember 2021.",
+            "bbox": [
+                36.02399826049805,
+                64.3376235961914,
+                565.1177978515625,
+                110.16678619384766
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b82",
+            "page": 12,
+            "content": "Cohen SP, Bhaskar A, Bhatia A, et al. Consensus practice guidelines on interventions for lumbar facet joint pain from a\nmultispecialty, international working group. Reg Anesth Pain Med. 2020 Jun;45(6):424-467.",
+            "bbox": [
+                36.02399826049805,
+                115.12760162353516,
+                564.0549926757812,
+                137.9067840576172
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b83",
+            "page": 12,
+            "content": "Cohen SP, Kapural L, Kohan L, et al. Cooled radiofrequency ablation versus standard medical management for chronic\nsacroiliac joint pain: a multicenter, randomized comparative effectiveness study. Reg Anesth Pain Med. 2024 Mar\n4;49(3):184-191.",
+            "bbox": [
+                36.02399826049805,
+                143.22756958007812,
+                565.2040405273438,
+                177.50682067871094
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b84",
+            "page": 12,
+            "content": "Conger A, Schuster NM, Cheng DS, et al. The effectiveness of intraosseous basivertebral nerve radiofrequency\nneurotomy for the treatment of chronic low back pain in patients with Modic changes: a systematic review. Pain Med.\n2021 May 21;22(5):1039-1054.",
+            "bbox": [
+                36.02399826049805,
+                182.85757446289062,
+                554.4255981445312,
+                217.13682556152344
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b85",
+            "page": 12,
+            "content": "CPT\u00ae Assistant. Frequently Asked Questions. Surgery: Musculoskeletal System. October 2016. p. 11.",
+            "bbox": [
+                36.02399826049805,
+                222.11558532714844,
+                488.73223876953125,
+                233.71678161621094
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b86",
+            "page": 12,
+            "content": "Du R, Gao J, Wang B, et al. Percutaneous radiofrequency ablation and endoscopic neurotomy for lumbar facet joint\nsyndrome: are they good enough? Eur Spine J. 2024 Feb;33(2):463-473.",
+            "bbox": [
+                36.02399826049805,
+                238.67758178710938,
+                549.3986206054688,
+                261.4367980957031
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b87",
+            "page": 12,
+            "content": "ECRI Institute. Clinical Evidence Assessment. Intracept intraosseous nerve ablation system (Relievant Medsystems, Inc.)\nfor treating low-back pain. October 2020b. Updated December 2024.",
+            "bbox": [
+                36.02399826049805,
+                266.7575988769531,
+                574.9212036132812,
+                289.53680419921875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b88",
+            "page": 12,
+            "content": "Fischgrund JS, Rhyne A, Franke J, et al. Intraosseous basivertebral nerve ablation for the treatment of chronic low back\npain: 2-year results from a prospective randomized double-blind sham-controlled multicenter study. Int J Spine Surg. 2019\nApr 30;13(2):110-119.",
+            "bbox": [
+                36.02399826049805,
+                294.85760498046875,
+                577.9944458007812,
+                329.13677978515625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b89",
+            "page": 12,
+            "content": "Fischgrund JS, Rhyne A, Franke J, et al. Intraosseous basivertebral nerve ablation for the treatment of chronic low back\npain: a prospective randomized double-blind sham-controlled multi-center study. Eur Spine J. 2018 May;27(5):1146-1156.",
+            "bbox": [
+                36.02399826049805,
+                334.4875793457031,
+                576.9822387695312,
+                357.2467956542969
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b90",
+            "page": 12,
+            "content": "Fischgrund JS, Rhyne A, Macadaeg K, et al. Long-term outcomes following intraosseous basivertebral nerve ablation for\nthe treatment of chronic low back pain: 5-year treatment arm results from a prospective randomized double-blind sham-\ncontrolled multi-center study. Eur Spine J. 2020 Aug;29(8):1925-1934.",
+            "bbox": [
+                36.02399826049805,
+                362.20758056640625,
+                571.3091430664062,
+                396.5068054199219
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b91",
+            "page": 12,
+            "content": "Geurts JW, van Wijk RM, Stolker RJ, et al. Efficacy of radiofrequency procedures for the treatment of spinal pain: a\nsystematic review of randomized clinical trials. Reg Anesth Pain Med. 2001 Sep-Oct;26(5):394-400.",
+            "bbox": [
+                36.02399826049805,
+                401.8276062011719,
+                546.7127685546875,
+                424.5867919921875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b92",
+            "page": 12,
+            "content": "Gofeld M, Jitendra J, Faclier G. Radiofrequency denervation of the lumbar zygapophysial joints:10-year prospective audit.\nPain Physician 2007;10(2):291\u2013300.Hayes, Inc. Evidence Analysis Research Brief. Pulsed radiofrequency in adults for\ntreatment of lumbar facet joint pain. Hayes, Inc.; May 25, 2023.",
+            "bbox": [
+                36.02399826049805,
+                429.9375915527344,
+                576.8012084960938,
+                464.216796875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b93",
+            "page": 12,
+            "content": "Hayes, Inc. Evolving Evidence Review. Intracept Intraosseous Nerve Ablation System (Relievant Medsystems) for\ntreatment of adults with low back pain. Lansdale, PA: Hayes, Inc.; July 2021. Updated June 2025.",
+            "bbox": [
+                36.02399826049805,
+                469.53759765625,
+                541.8989868164062,
+                492.3168029785156
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b94",
+            "page": 12,
+            "content": "Hayes, Inc. Health Technology Assessment. Cooled or pulsed radiofrequency for chronic low back pain arising from the\nsacroiliac joint. Lansdale, PA: Hayes, Inc.; December 2022. Updated December 2024.",
+            "bbox": [
+                36.02399826049805,
+                497.277587890625,
+                566.2725219726562,
+                520.036865234375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b95",
+            "page": 12,
+            "content": "Hayes, Inc. Health Technology Assessment. Pulsed radiofrequency application to the dorsal root ganglion for treatment of\ncervical radicular pain. Lansdale, PA: Hayes, Inc.; May 2019. Updated June 2021.",
+            "bbox": [
+                36.02399826049805,
+                525.3576049804688,
+                576.33251953125,
+                548.1368408203125
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b96",
+            "page": 12,
+            "content": "Hayes, Inc. Medical Technology Directory. Percutaneous radiofrequency ablation for cervical and thoracic spinal\nindications. Lansdale, PA: Hayes, Inc.; November 2016a. Updated March 2021.",
+            "bbox": [
+                36.02399826049805,
+                553.4576416015625,
+                534.2483520507812,
+                576.216796875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b97",
+            "page": 12,
+            "content": "Hayes, Inc. Medical Technology Directory. Radiofrequency ablation for facet joint denervation for chronic low back pain.\nLansdale, PA: Hayes, Inc.; December 2016b. Updated April 2021.",
+            "bbox": [
+                36.02399826049805,
+                581.567626953125,
+                566.9781494140625,
+                604.3268432617188
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b98",
+            "page": 12,
+            "content": "Hayes, Inc. Medical Technology Directory. Radiofrequency ablation for sacroiliac joint denervation for chronic low back\npain. Lansdale, PA: Hayes, Inc. February 2017. Updated August 2021.",
+            "bbox": [
+                36.02399826049805,
+                609.2876586914062,
+                562.2708129882812,
+                632.0468139648438
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b99",
+            "page": 12,
+            "content": "Iwatsuki K, Yoshimine T, Awazu K. Alternative denervation using laser irradiation in lumbar facet syndrome. Lasers Surg\nMed. 2007; 39(3):225-229.",
+            "bbox": [
+                36.02399826049805,
+                637.3876342773438,
+                570.2037353515625,
+                660.1468505859375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b100",
+            "page": 12,
+            "content": "Joo YC, Park JY, Kim KH. Comparison of alcohol ablation with repeated thermal radiofrequency ablation in medial branch\nneurotomy for the treatment of recurrent thoracolumbar facet joint pain. J Anesth 2013; 27(3):390-5.",
+            "bbox": [
+                36.02399826049805,
+                665.4675903320312,
+                575.6773071289062,
+                688.226806640625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b101",
+            "page": 12,
+            "content": "Khalil JG, Smuck M, Koreckij T, et al.; INTRACEPT Trial Investigators. A prospective, randomized, multicenter study of\nintraosseous basivertebral nerve ablation for the treatment of chronic low back pain. Spine J. 2019 Oct;19(10):1620-1632.",
+            "bbox": [
+                36.02399826049805,
+                693.5736083984375,
+                576.9822387695312,
+                716.3328247070312
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b102",
+            "page": 12,
+            "content": "Ablative Treatment for Spinal Pain\nPage 12 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b103",
+            "page": 13,
+            "content": "Khalil JG, Truumees E, Macadaeg K, et al. Intraosseous basivertebral nerve ablation: a 5-year pooled analysis from three\nprospective clinical trials. Interv Pain Med. 2024 Dec 13;3(4):100529.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                576.0369262695312,
+                59.016822814941406
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b104",
+            "page": 13,
+            "content": "Kreiner DS, Matz P, Bono CM, et al. Guideline summary review: an evidence-based clinical guideline for the diagnosis\nand treatment of low back pain. Spine J. 2020 Jul;20(7):998-1024. Erratum in: Spine J. 2021 Feb 24.",
+            "bbox": [
+                36.02399826049805,
+                64.3376235961914,
+                561.4933471679688,
+                87.1268081665039
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b105",
+            "page": 13,
+            "content": "Kroll HR, Kim D, Danic MJ, et al. A randomized, double-blind, prospective study comparing the efficacy of continuous\nversus pulsed radiofrequency in the treatment of lumbar facet syndrome. J Clin Anesth 2008 Nov;20(7):534-7.",
+            "bbox": [
+                36.02399826049805,
+                92.0876235961914,
+                556.330078125,
+                114.8467788696289
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b106",
+            "page": 13,
+            "content": "Lord SM, Barnsley L, Wallis BJ, et al. Percutaneous radio-frequency neurotomy for chronic cervical zygapophyseal-joint\npain. n Engl J Med. 1996 Dec 5;335(23):1721-6.",
+            "bbox": [
+                36.02399826049805,
+                120.1875991821289,
+                567.5576782226562,
+                142.9468231201172
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b107",
+            "page": 13,
+            "content": "Manchikanti L, Hirsch JA, Falco FJ, et al. Management of lumbar zygapophysial (facet) joint pain. World J Orthop. 2016\nMay 18;7(5):315-37.",
+            "bbox": [
+                36.02399826049805,
+                148.26760864257812,
+                565.546875,
+                171.0267791748047
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b108",
+            "page": 13,
+            "content": "Manchikanti L, Kaye AD, Soin A, et al. Comprehensive evidence-based guidelines for facet joint interventions in the\nmanagement of chronic spinal pain: American Society of Interventional Pain Physicians (ASIPP) Guidelines Facet Joint\nInterventions 2020 Guidelines. Pain Physician. 2020 May;23(3S):S1-S127.",
+            "bbox": [
+                36.02399826049805,
+                176.37759399414062,
+                564.829345703125,
+                210.6567840576172
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b109",
+            "page": 13,
+            "content": "McCormick Z, Choi H, Reddy R, et al. Randomized prospective trial of cooled versus traditional radiofrequency ablation of\nthe medial branch nerves for the treatment of lumbar facet joint pain. Reg Anesth Pain Med 2019; 44:389\u2013397.",
+            "bbox": [
+                36.02399826049805,
+                215.97756958007812,
+                576.312255859375,
+                238.75682067871094
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b110",
+            "page": 13,
+            "content": "McCormick ZL, Curtis T, Cooper A, Wheatley M, Smuck M. Low back pain-related healthcare utilization following\nintraosseous basivertebral nerve radiofrequency ablation: a pooled analysis from three prospective clinical trials. Pain\nMed. 2024 Jan 4;25(1):20-32.",
+            "bbox": [
+                36.02399826049805,
+                243.71762084960938,
+                557.3870239257812,
+                277.9967956542969
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b111",
+            "page": 13,
+            "content": "Mekhail N, Eldabe S, Templeton E, Costandi S, Rosenquist R. Pain management interventions for the treatment of\nchronic low back pain: a systematic review and meta-analysis. Clin J Pain. 2023 Jul 1;39(7):349-364.",
+            "bbox": [
+                36.02399826049805,
+                283.33758544921875,
+                544.761962890625,
+                306.0968017578125
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b112",
+            "page": 13,
+            "content": "Meloncelli S, Germani G, Urti I, et al. Endoscopic radiofrequency facet joint treatment in patients with low back pain:\ntechnique and long-term results. A prospective cohort study. Ther Adv Musculoskelet Dis. 2020 Dec\n1;12:1759720X20958979.",
+            "bbox": [
+                36.02399826049805,
+                311.4176025390625,
+                550.6722412109375,
+                345.7267761230469
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b113",
+            "page": 13,
+            "content": "National Institute for Health and Care Excellence (NICE). Low back pain and sciatica in over 16s: assessment and\nmanagement. NG59. November 2016. Updated September 2020.",
+            "bbox": [
+                36.02399826049805,
+                350.6875915527344,
+                543.0087890625,
+                373.44677734375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b114",
+            "page": 13,
+            "content": "National Institute of Neurological Disorders and Stroke (NINDS). Complex regional pain syndrome fact sheet. October\n2020. Available at: https://www.ninds.nih.gov/sites/default/files/migrate-documents/CRPS_FactSheet-E_508C.pdf.\nAccessed November 07, 2024.",
+            "bbox": [
+                36.02399826049805,
+                378.78759765625,
+                558.4100952148438,
+                413.0668029785156
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b115",
+            "page": 13,
+            "content": "Nwosu M, Agyeman WY, Bisht A, et al. The effectiveness of Intraosseous basivertebral nerve ablation in the treatment of\nnonradiating vertebrogenic pain: a systematic review. Cureus. 2023 Apr 4;15(4):e37114.",
+            "bbox": [
+                36.02399826049805,
+                418.3876037597656,
+                572.3912963867188,
+                441.1767883300781
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b116",
+            "page": 13,
+            "content": "Qaseem A, Wilt TJ, McLean RM, et al. Clinical Guidelines Committee of the American College of Physicians. Noninvasive\ntreatments for acute, subacute, and chronic low back pain: a clinical practice guideline from the American College of\nPhysicians. Ann Intern Med. 2017 Apr 4;166(7):514-530.",
+            "bbox": [
+                36.02399826049805,
+                446.4975891113281,
+                576.0402221679688,
+                480.77679443359375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b117",
+            "page": 13,
+            "content": "Sakellariou E, Karampinas P, Galanis A, et al. Comparative analysis of treatments for vertebrogenic chronic low back\npain: intradiscal steroid injections vs. basivertebral nerve radiofrequency ablation. Med Int (Lond). 2025 Oct 14;5(6):76.",
+            "bbox": [
+                36.02399826049805,
+                485.7575988769531,
+                564.022216796875,
+                508.51678466796875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b118",
+            "page": 13,
+            "content": "Schnapp W, Martiatu K, Delcroix GJ. Basivertebral nerve ablation for the treatment of chronic low back pain in a\ncommunity practice setting: 6 months follow-up. n Am Spine Soc J. 2023 Jan 29;14:100201.",
+            "bbox": [
+                36.02399826049805,
+                513.8375854492188,
+                532.46435546875,
+                536.5968017578125
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b119",
+            "page": 13,
+            "content": "Smuck M, Khalil J, Barrette K, et al. INTRACEPT Trial Investigators. Prospective, randomized, multicenter study of\nintraosseous basivertebral nerve ablation for the treatment of chronic low back pain: 12-month results. Reg Anesth Pain\nMed. 2021 Aug;46(8):683-693.",
+            "bbox": [
+                36.02399826049805,
+                541.9376220703125,
+                567.7081909179688,
+                576.216796875
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b120",
+            "page": 13,
+            "content": "Smuck M, Truumees E, Macadaeg K, et al. Intraosseous basivertebral nerve ablation: pooled long-term outcomes from\ntwo prospective clinical trials. Interv Pain Med. 2023 Jun 10;2(2):100256.",
+            "bbox": [
+                36.02399826049805,
+                581.567626953125,
+                564.9471435546875,
+                604.3268432617188
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b121",
+            "page": 13,
+            "content": "Staender M, Maer U, Tonn JS, et al. Computerized tomography-guided kryorhizotomy in 76 patients with lumbar facet\njoint syndrome. J Neurosurg Spine. 2005 Dec;3(6):444-9.",
+            "bbox": [
+                36.02399826049805,
+                609.2876586914062,
+                558.5517578125,
+                632.0468139648438
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b122",
+            "page": 13,
+            "content": "Stelzer W, Aiglesberger M, Stelzer D, et al. Use of cooled radiofrequency lateral branch neurotomy for the treatment of\nsacroiliac joint-mediated low back pain: a large case series. Pain Med. 2013;14(1):29-35.",
+            "bbox": [
+                36.02399826049805,
+                637.3876342773438,
+                561.9080810546875,
+                660.1468505859375
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b123",
+            "page": 13,
+            "content": "Sun HH, Zhuang SY, Hong X, et al. The efficacy and safety of using cooled radiofrequency in treating chronic sacroiliac\njoint pain: a PRISMA-compliant meta-analysis. Medicine (Baltimore). 2018 Feb;97(6): e9809.",
+            "bbox": [
+                36.02399826049805,
+                665.4675903320312,
+                565.9398193359375,
+                688.226806640625
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b124",
+            "page": 13,
+            "content": "Tinnirello A, Barbieri S, Todeschini M, et al. Conventional (Simplicity III) and cooled (SInergy) radiofrequency for sacroiliac\njoint denervation: one-year retrospective study comparing two devices. Pain Med. 2017 Sep 1;18(9):1731-1744.",
+            "bbox": [
+                36.02399826049805,
+                693.5736083984375,
+                578.4078369140625,
+                716.3328247070312
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b125",
+            "page": 13,
+            "content": "Ablative Treatment for Spinal Pain\nPage 13 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b126",
+            "page": 14,
+            "content": "Van Zundert J. Pulsed radiofrequency adjacent to the cervical dorsal root ganglion in chronic cervical radicular pain: a\ndouble-blind sham controlled randomized clinical trial. Pain. 2007 Jan;127(1-2):173-82.",
+            "bbox": [
+                36.02399826049805,
+                36.257606506347656,
+                558.9827270507812,
+                59.016822814941406
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b127",
+            "page": 14,
+            "content": "Policy History/Revision Information",
+            "bbox": [
+                36.02399826049805,
+                69.97529602050781,
+                303.61614990234375,
+                85.89665222167969
+            ],
+            "section_id": "S20"
+        },
+        {
+            "id": "b128",
+            "page": 14,
+            "content": "Date\nSummary of Changes\n04/01/2026\nTemplate Update",
+            "bbox": [
+                54.38399887084961,
+                97.84757232666016,
+                404.0822448730469,
+                122.7668228149414
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b129",
+            "page": 14,
+            "content": "Removed content/language pertaining to the state of Louisiana\n03/01/2026\nSupporting Information",
+            "bbox": [
+                54.38399887084961,
+                123.4275894165039,
+                427.12225341796875,
+                149.4268035888672
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b130",
+            "page": 14,
+            "content": "Updated Clinical Evidence and References sections to reflect the most current information",
+            "bbox": [
+                146.25999450683594,
+                150.06759643554688,
+                547.072265625,
+                161.3068084716797
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b131",
+            "page": 14,
+            "content": "Archived previous policy version CS001.S\n Instructions for Use",
+            "bbox": [
+                36.02399826049805,
+                162.30758666992188,
+                334.9122314453125,
+                201.50669860839844
+            ],
+            "section_id": "S21"
+        },
+        {
+            "id": "b132",
+            "page": 14,
+            "content": "This Medical Policy provides assistance in interpreting UnitedHealthcare standard benefit plans. When deciding coverage,\nthe federal, state, or contractual requirements for benefit plan coverage must be referenced as the terms of the federal,\nstate, or contractual requirements for benefit plan coverage may differ from the standard benefit plan. In the event of a\nconflict, the federal, state, or contractual requirements for benefit plan coverage govern. Before using this policy, check\nthe federal, state, or contractual requirements for benefit plan coverage. UnitedHealthcare reserves the right to modify its\nPolicies and Guidelines as necessary. This Medical Policy is provided for informational purposes. It does not constitute\nmedical advice.\nUnitedHealthcare may also use tools developed by third parties, such as the InterQual\u00ae criteria, to assist us in\nadministering health benefits. The UnitedHealthcare Medical Policies are intended to be used in connection with the\nindependent professional medical judgment of a qualified health care provider and do not constitute the practice of\nmedicine or medical advice.",
+            "bbox": [
+                36.02399826049805,
+                213.09756469726562,
+                577.4816284179688,
+                351.1268005371094
+            ],
+            "section_id": "S22"
+        },
+        {
+            "id": "b133",
+            "page": 14,
+            "content": "Ablative Treatment for Spinal Pain\nPage 14 of 14\nUnitedHealthcare Community Plan Medical Policy\nEffective 03/01/2026\nProprietary Information of UnitedHealthcare. Copyright 2026 United HealthCare Services, Inc.",
+            "bbox": [
+                36.02399826049805,
+                738.135009765625,
+                576.6640014648438,
+                768.7529907226562
+            ],
+            "section_id": "S22"
+        }
+    ],
+    "sections": [
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 325.0,
+            "child_blocks": [
+                "b7",
+                "b8",
+                "b9",
+                "b10",
+                "b11",
+                "b12"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "page": 1,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 557.0,
+            "child_blocks": [
+                "b13",
+                "b14",
+                "b15",
+                "b16",
+                "b17",
+                "b18",
+                "b19",
+                "b20",
+                "b21"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S3",
+            "title": "Definitions",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 71.0,
+            "child_blocks": [
+                "b22"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S4",
+            "title": "Applicable Codes",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 167.0,
+            "child_blocks": [
+                "b23",
+                "b24",
+                "b25",
+                "b26"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S5",
+            "title": "Description of Services",
+            "level": 1,
+            "page": 2,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 457.0,
+            "child_blocks": [
+                "b27",
+                "b28"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S6",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "page": 3,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 36.0,
+            "child_blocks": [
+                "b29"
+            ],
+            "parent_id": null,
+            "children": [
+                "S7",
+                "S8",
+                "S9",
+                "S10",
+                "S11",
+                "S12",
+                "S13"
+            ]
+        },
+        {
+            "id": "S7",
+            "title": "Pulsed Radiofrequency Ablation",
+            "level": 2,
+            "page": 3,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 64.0,
+            "child_blocks": [
+                "b30",
+                "b31",
+                "b32"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S8",
+            "title": "Endoscopic Radiofrequency Ablation/Endoscopic Rhizotomy",
+            "level": 2,
+            "page": 4,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 128.0,
+            "child_blocks": [
+                "b33"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S9",
+            "title": "Cryoablation",
+            "level": 2,
+            "page": 4,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 512.0,
+            "child_blocks": [
+                "b34",
+                "b35",
+                "b36"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S10",
+            "title": "Cooled Radiofrequency Ablation for Facet or Sacroiliac Joints",
+            "level": 2,
+            "page": 5,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 358.0,
+            "child_blocks": [
+                "b37",
+                "b38",
+                "b39"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S11",
+            "title": "Chemical Ablation",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 370.0,
+            "child_blocks": [
+                "b40"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S12",
+            "title": "Laser Ablation",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 501.0,
+            "child_blocks": [
+                "b41"
+            ],
+            "parent_id": "S6",
+            "children": []
+        },
+        {
+            "id": "S13",
+            "title": "Intraosseous Radiofrequency Ablation of the Basivertebral Nerve",
+            "level": 2,
+            "page": 6,
+            "visible": true,
+            "collapsed": true,
+            "y_coord": 620.0,
+            "child_blocks": [
+                "b42",
+                "b43",
+                "b44",
+                "b45",
+                "b46",
+                "b47",
+                "b48",
+                "b49",
+                "b50"
+            ],
+            "parent_id": "S6",
+            "children": [
+                "S14"
+            ]
+        },
+        {
+            "id": "S14",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "page": 10,
+            "visible": false,
+            "collapsed": true,
+            "y_coord": 439.0,
+            "child_blocks": [
+                "b51"
+            ],
+            "parent_id": "S13",
+            "children": [
+                "S15",
+                "S16",
+                "S17",
+                "S18"
+            ]
+        },
+        {
+            "id": "S15",
+            "title": "American Society of Interventional Pain Physicians (ASIPP)",
+            "level": 4,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 455.0,
+            "child_blocks": [
+                "b52",
+                "b53",
+                "b54",
+                "b55",
+                "b56",
+                "b57",
+                "b58"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S16",
+            "title": "American Society of Regional Anesthesia (ASRA) Pain Medicine",
+            "level": 4,
+            "page": 10,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 658.0,
+            "child_blocks": [
+                "b59",
+                "b60",
+                "b61",
+                "b62",
+                "b63"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S17",
+            "title": "National Institute for Health and Care Excellence (NICE)",
+            "level": 4,
+            "page": 11,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 72.0,
+            "child_blocks": [
+                "b64",
+                "b65",
+                "b66",
+                "b67"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S18",
+            "title": "North American Spine Society (NASS)",
+            "level": 4,
+            "page": 11,
+            "visible": false,
+            "collapsed": false,
+            "y_coord": 204.0,
+            "child_blocks": [
+                "b68",
+                "b69",
+                "b70",
+                "b71"
+            ],
+            "parent_id": "S14",
+            "children": []
+        },
+        {
+            "id": "S19",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "page": 11,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 395.0,
+            "child_blocks": [
+                "b72"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S20",
+            "title": "References",
+            "level": 1,
+            "page": 11,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 560.0,
+            "child_blocks": [
+                "b73",
+                "b74",
+                "b75",
+                "b76",
+                "b77",
+                "b78",
+                "b79",
+                "b80",
+                "b81",
+                "b82",
+                "b83",
+                "b84",
+                "b85",
+                "b86",
+                "b87",
+                "b88",
+                "b89",
+                "b90",
+                "b91",
+                "b92",
+                "b93",
+                "b94",
+                "b95",
+                "b96",
+                "b97",
+                "b98",
+                "b99",
+                "b100",
+                "b101",
+                "b102",
+                "b103",
+                "b104",
+                "b105",
+                "b106",
+                "b107",
+                "b108",
+                "b109",
+                "b110",
+                "b111",
+                "b112",
+                "b113",
+                "b114",
+                "b115",
+                "b116",
+                "b117",
+                "b118",
+                "b119",
+                "b120",
+                "b121",
+                "b122",
+                "b123",
+                "b124",
+                "b125",
+                "b126",
+                "b127"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S21",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "page": 14,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 70.0,
+            "child_blocks": [
+                "b128",
+                "b129",
+                "b130",
+                "b131"
+            ],
+            "parent_id": null,
+            "children": []
+        },
+        {
+            "id": "S22",
+            "title": "Instructions for Use",
+            "level": 1,
+            "page": 14,
+            "visible": true,
+            "collapsed": false,
+            "y_coord": 186.0,
+            "child_blocks": [
+                "b132",
+                "b133"
+            ],
+            "parent_id": null,
+            "children": []
+        }
+    ],
+    "CPT_codes": [
+        [
+            "22899",
+            "Unlisted procedure, spine [when used to report the Intracept procedure or cooled radiofrequency \nablation]"
+        ],
+        [
+            "27299",
+            "Unlisted procedure, pelvis or hip joint"
+        ],
+        [
+            "64625",
+            "Radiofrequency ablation, nerves innervating the sacroiliac joint, with image guidance (i.e., \nfluoroscopy or computed tomography)"
+        ],
+        [
+            "64628",
+            "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; first 2 \nvertebral bodies, lumbar or sacral"
+        ],
+        [
+            "64629",
+            "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; each \nadditional vertebral body, lumbar or sacral (List separately in addition to code for primary procedure)"
+        ],
+        [
+            "64999",
+            "Unlisted procedure, nervous system"
+        ]
+    ]
+}

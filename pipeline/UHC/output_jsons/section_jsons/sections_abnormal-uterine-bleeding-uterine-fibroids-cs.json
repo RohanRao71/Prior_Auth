@@ -1,0 +1,369 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "abnormal-uterine-bleeding-uterine-fibroids-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "Abnormal Uterine Bleeding and Uterine Fibroids",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b1"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S1",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b6"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S2",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b8"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S3",
+            "title": "Endometrial Ablation",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S4",
+            "title": "Levonorgestrel-Releasing Intrauterine Device",
+            "level": 2,
+            "parent_id": "S2",
+            "source_blocks": [
+                "b12"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S5",
+            "title": "\uf0dc Instructions for Use",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b15"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S6",
+            "title": "Uterine Fibroids",
+            "level": 2,
+            "parent_id": "S5",
+            "source_blocks": [
+                "b16"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S7",
+            "title": "Click here to view the InterQual \u00ae  criteria.",
+            "level": 6,
+            "parent_id": "S6",
+            "source_blocks": [
+                "b18"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S8",
+            "title": "Medical Records Documentation Used for Reviews",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b21"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S9",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b23"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S10",
+            "title": "Description of Services",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S11",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b30"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S12",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b32"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S13",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)",
+            "level": 2,
+            "parent_id": "S10",
+            "source_blocks": [
+                "b34"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S14",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b36"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S15",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b37"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S16",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b51"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S17",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound Ablation (MRgFUS)",
+            "level": 2,
+            "parent_id": "S14",
+            "source_blocks": [
+                "b60"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S18",
+            "title": "Clinical Practice Guidelines",
+            "level": 3,
+            "parent_id": "S17",
+            "source_blocks": [
+                "b72"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S19",
+            "title": "American Association of Gynecologic Laparoscopists (AAGL)",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b73"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S20",
+            "title": "American College of Obstetricians and Gynecologists (ACOG)",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b75"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S21",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b78"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S22",
+            "title": "Magnetic Resonance Imaging-Guided Focused Ultrasound Ablation",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b83"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S23",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 5,
+            "parent_id": "S20",
+            "source_blocks": [
+                "b85"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S24",
+            "title": "American College of Radiology (ACR)",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b88"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S25",
+            "title": "National Institute of Health and Care Excellence (NICE )",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S26",
+            "title": "Society of Interventional Radiology (SIR)",
+            "level": 4,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b107"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S27",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b115"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S28",
+            "title": "Levonorgestrel-Releasing Intrauterine Device (LNG-IUD)",
+            "level": 2,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b117"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S29",
+            "title": "Uterine Artery Embolization (UAE)",
+            "level": 2,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b123"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S30",
+            "title": "Magnetic Resonance-Guided Focused Ultrasound (MRgFUS)",
+            "level": 2,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b125"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S31",
+            "title": "Laparoscopic Power Morcellation Warning",
+            "level": 2,
+            "parent_id": "S27",
+            "source_blocks": [
+                "b127"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S32",
+            "title": "Contraindications",
+            "level": 6,
+            "parent_id": "S31",
+            "source_blocks": [
+                "b131"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S33",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b135"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S34",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b177"
+            ],
+            "visible": true
+        },
+        {
+            "id": "S35",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S34",
+            "source_blocks": [
+                "b178"
+            ],
+            "visible": true
+        }
+    ]
+}

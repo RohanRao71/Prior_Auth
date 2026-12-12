@@ -1,0 +1,51 @@
+page,table,row,column_0,column_1
+1,1,0,Related Community Plan Policy,
+1,1,1,"Prolotherapy and Platelet Rich Plasma Therapies 
+•",
+1,1,2,,
+1,1,3,"C
+ommercial Policy",
+1,1,4,"Apheresis 
+•",
+1,2,0,State,Policy/Guideline
+1,2,1,Idaho,Apheresis (for Idaho Only)
+1,2,2,Indiana,None
+1,2,3,Kansas,Apheresis (for Kansas Only)
+1,2,4,Kentucky,Apheresis (for Kentucky Only)
+1,2,5,Nebraska,Apheresis (for Nebraska Only)
+1,2,6,New Jersey,Apheresis (for New Jersey Only)
+1,2,7,New Mexico,Apheresis (for New Mexico Only)
+1,2,8,North Carolina,Apheresis (for North Carolina Only)
+1,2,9,Ohio,Apheresis (for Ohio Only)
+1,2,10,Pennsylvania,Apheresis (for Pennsylvania Only)
+1,2,11,Tennessee,Apheresis (for Tennessee Only)
+4,3,0,CPT Code,Description
+4,3,1,0342T,Therapeutic apheresis with selective HDL delipidation and plasma reinfusion
+5,4,0,CPT Code,Description
+5,4,1,36511,Therapeutic apheresis; for white blood cells
+5,4,2,36512,Therapeutic apheresis; for red blood cells
+5,4,3,36513,Therapeutic apheresis; for platelets
+5,4,4,36514,Therapeutic apheresis; for plasma pheresis
+5,4,5,36516,"Therapeutic apheresis; with extracorporeal immunoadsorption, selective adsorption or selective 
+filtration and plasma reinfusion"
+5,4,6,36522,"Photopheresis, extracorporeal"
+5,5,0,HCPCS Code,Description
+5,5,1,S2120,Low density lipoprotein (LDL) apheresis using heparin-induced extracorporeal LDL precipitation
+27,6,0,Date,Summary of Changes
+27,6,1,04/01/2026,"Template Update 
+ 
+Removed content/language pertaining to the state of Louisiana"
+27,6,2,12/01/2025,"Coverage Rationale 
+ 
+Replaced language indicating “therapeutic apheresis including plasma exchange 
+(plasmapheresis) or photopheresis is unproven and not medically necessary for treating or 
+managing the [listed] conditions/diagnoses” with “therapeutic apheresis including plasma 
+exchange (plasmapheresis) or photopheresis is unproven and not medically necessary for 
+treating or managing any other conditions/diagnoses [not listed in the policy as proven and 
+medically necessary]” 
+Supporting Information 
+ 
+Updated Clinical Evidence, FDA, and References sections to reflect the most current 
+information 
+ 
+Archived previous policy version CS004.Q"

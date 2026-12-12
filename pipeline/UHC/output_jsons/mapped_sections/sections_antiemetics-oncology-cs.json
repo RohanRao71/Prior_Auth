@@ -1,0 +1,367 @@
+{
+    "document": {
+        "id": 1,
+        "version": "1.10.0",
+        "filename": "antiemetics-oncology-cs.pdf"
+    },
+    "sections": [
+        {
+            "id": "S0",
+            "title": "UnitedHealthcare \u00ae  Community Plan",
+            "level": 3,
+            "parent_id": null,
+            "source_blocks": [
+                "b0"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S0"
+            ],
+            "path_list": [
+                "UnitedHealthcare \u00ae  Community Plan"
+            ],
+            "path": "UnitedHealthcare \u00ae  Community Plan"
+        },
+        {
+            "id": "S1",
+            "title": "Antiemetics for Oncology",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b2"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S1"
+            ],
+            "path_list": [
+                "Antiemetics for Oncology"
+            ],
+            "path": "Antiemetics for Oncology"
+        },
+        {
+            "id": "S2",
+            "title": "Application",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b7"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S2"
+            ],
+            "path_list": [
+                "Application"
+            ],
+            "path": "Application"
+        },
+        {
+            "id": "S3",
+            "title": "Coverage Rationale",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b9"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3"
+            ],
+            "path_list": [
+                "Coverage Rationale"
+            ],
+            "path": "Coverage Rationale"
+        },
+        {
+            "id": "S4",
+            "title": "Commercial Policy",
+            "level": 4,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b22"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S4"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Commercial Policy"
+            ],
+            "path": "Coverage Rationale > Commercial Policy"
+        },
+        {
+            "id": "S5",
+            "title": "Preferred Product Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b26"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S5"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Preferred Product Criteria"
+            ],
+            "path": "Coverage Rationale > Preferred Product Criteria"
+        },
+        {
+            "id": "S6",
+            "title": "Diagnosis-Specific Criteria",
+            "level": 2,
+            "parent_id": "S3",
+            "source_blocks": [
+                "b35"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S3",
+                "S6"
+            ],
+            "path_list": [
+                "Coverage Rationale",
+                "Diagnosis-Specific Criteria"
+            ],
+            "path": "Coverage Rationale > Diagnosis-Specific Criteria"
+        },
+        {
+            "id": "S7",
+            "title": "Definitions",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b82"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S7"
+            ],
+            "path_list": [
+                "Definitions"
+            ],
+            "path": "Definitions"
+        },
+        {
+            "id": "S8",
+            "title": "Applicable Codes",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b89"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S8"
+            ],
+            "path_list": [
+                "Applicable Codes"
+            ],
+            "path": "Applicable Codes"
+        },
+        {
+            "id": "S9",
+            "title": "Background",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b91"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9"
+            ],
+            "path_list": [
+                "Background"
+            ],
+            "path": "Background"
+        },
+        {
+            "id": "S10",
+            "title": "Neurokinin 1 Receptor Antagonist (NK1 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b93"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S10"
+            ],
+            "path_list": [
+                "Background",
+                "Neurokinin 1 Receptor Antagonist (NK1 RA)"
+            ],
+            "path": "Background > Neurokinin 1 Receptor Antagonist (NK1 RA)"
+        },
+        {
+            "id": "S11",
+            "title": "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b95"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S11"
+            ],
+            "path_list": [
+                "Background",
+                "5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)"
+            ],
+            "path": "Background > 5-Hydroxytryptamine Receptor Antagonist (5HT3 RA)"
+        },
+        {
+            "id": "S12",
+            "title": "NK1 RA and 5HT3 RA Combination",
+            "level": 2,
+            "parent_id": "S9",
+            "source_blocks": [
+                "b97"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S9",
+                "S12"
+            ],
+            "path_list": [
+                "Background",
+                "NK1 RA and 5HT3 RA Combination"
+            ],
+            "path": "Background > NK1 RA and 5HT3 RA Combination"
+        },
+        {
+            "id": "S13",
+            "title": "Clinical Evidence",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b99"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13"
+            ],
+            "path_list": [
+                "Clinical Evidence"
+            ],
+            "path": "Clinical Evidence"
+        },
+        {
+            "id": "S14",
+            "title": "National Comprehensive Cancer Network",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b100"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S14"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "National Comprehensive Cancer Network"
+            ],
+            "path": "Clinical Evidence > National Comprehensive Cancer Network"
+        },
+        {
+            "id": "S15",
+            "title": "American Society of Clinical Oncology (ASCO) 28",
+            "level": 2,
+            "parent_id": "S13",
+            "source_blocks": [
+                "b148"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S13",
+                "S15"
+            ],
+            "path_list": [
+                "Clinical Evidence",
+                "American Society of Clinical Oncology (ASCO) 28"
+            ],
+            "path": "Clinical Evidence > American Society of Clinical Oncology (ASCO) 28"
+        },
+        {
+            "id": "S16",
+            "title": "U.S. Food and Drug Administration (FDA)",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b154"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S16"
+            ],
+            "path_list": [
+                "U.S. Food and Drug Administration (FDA)"
+            ],
+            "path": "U.S. Food and Drug Administration (FDA)"
+        },
+        {
+            "id": "S17",
+            "title": "References",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b170"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S17"
+            ],
+            "path_list": [
+                "References"
+            ],
+            "path": "References"
+        },
+        {
+            "id": "S18",
+            "title": "Policy History/Revision Information",
+            "level": 1,
+            "parent_id": null,
+            "source_blocks": [
+                "b198"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18"
+            ],
+            "path_list": [
+                "Policy History/Revision Information"
+            ],
+            "path": "Policy History/Revision Information"
+        },
+        {
+            "id": "S19",
+            "title": "Instructions for Use",
+            "level": 2,
+            "parent_id": "S18",
+            "source_blocks": [
+                "b199"
+            ],
+            "visible": true,
+            "path_list_ids": [
+                "S18",
+                "S19"
+            ],
+            "path_list": [
+                "Policy History/Revision Information",
+                "Instructions for Use"
+            ],
+            "path": "Policy History/Revision Information > Instructions for Use"
+        }
+    ]
+}

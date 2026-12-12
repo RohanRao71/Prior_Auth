@@ -1,0 +1,125 @@
+[
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "Related Community Plan Policies"
+            },
+            {
+                "0": "Discogenic Pain Treatment \n• \nEpidural Steroid Injections for Spinal Pain \n• \nFacet Joint and Medial Branch Block Injections for \n• \nSpinal Pain \nOccipital Nerve Injections and Ablation (Including \n• \nOccipital Neuralgia and Headache)"
+            },
+            {
+                "0": ""
+            },
+            {
+                "0": "C\nommercial Policy"
+            },
+            {
+                "0": "Ablative Treatment for Spinal Pain \n•"
+            }
+        ]
+    },
+    {
+        "page": 1,
+        "data": [
+            {
+                "0": "State",
+                "1": "Policy/Guideline"
+            },
+            {
+                "0": "Idaho",
+                "1": "Ablative Treatment for Spinal Pain (for Idaho Only)"
+            },
+            {
+                "0": "Indiana",
+                "1": "None"
+            },
+            {
+                "0": "Kansas",
+                "1": "Ablative Treatment for Spinal Pain (for Kansas Only)"
+            },
+            {
+                "0": "Kentucky",
+                "1": "Ablative Treatment for Spinal Pain (for Kentucky Only)"
+            },
+            {
+                "0": "Nebraska",
+                "1": "Ablative Treatment for Spinal Pain (for Nebraska Only)"
+            },
+            {
+                "0": "New Jersey",
+                "1": "Ablative Treatment for Spinal Pain (for New Jersey Only)"
+            },
+            {
+                "0": "New Mexico",
+                "1": "Ablative Treatment for Spinal Pain (for New Mexico Only)"
+            },
+            {
+                "0": "North Carolina",
+                "1": "Ablative Treatment for Spinal Pain (for North Carolina Only)"
+            },
+            {
+                "0": "Ohio",
+                "1": "Ablative Treatment for Spinal Pain (for Ohio Only)"
+            },
+            {
+                "0": "Pennsylvania",
+                "1": "Ablative Treatment for Spinal Pain (for Pennsylvania Only)"
+            },
+            {
+                "0": "Tennessee",
+                "1": "Ablative Treatment for Spinal Pain (for Tennessee Only)"
+            }
+        ]
+    },
+    {
+        "page": 2,
+        "data": [
+            {
+                "0": "CPT Code",
+                "1": "Description"
+            },
+            {
+                "0": "22899",
+                "1": "Unlisted procedure, spine [when used to report the Intracept procedure or cooled radiofrequency \nablation]"
+            },
+            {
+                "0": "27299",
+                "1": "Unlisted procedure, pelvis or hip joint"
+            },
+            {
+                "0": "64625",
+                "1": "Radiofrequency ablation, nerves innervating the sacroiliac joint, with image guidance (i.e., \nfluoroscopy or computed tomography)"
+            },
+            {
+                "0": "64628",
+                "1": "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; first 2 \nvertebral bodies, lumbar or sacral"
+            },
+            {
+                "0": "64629",
+                "1": "Thermal destruction of intraosseous basivertebral nerve, including all imaging guidance; each \nadditional vertebral body, lumbar or sacral (List separately in addition to code for primary procedure)"
+            },
+            {
+                "0": "64999",
+                "1": "Unlisted procedure, nervous system"
+            }
+        ]
+    },
+    {
+        "page": 14,
+        "data": [
+            {
+                "0": "Date",
+                "1": "Summary of Changes"
+            },
+            {
+                "0": "04/01/2026",
+                "1": "Template Update \n \nRemoved content/language pertaining to the state of Louisiana"
+            },
+            {
+                "0": "03/01/2026",
+                "1": "Supporting Information \n \nUpdated Clinical Evidence and References sections to reflect the most current information \n \nArchived previous policy version CS001.S"
+            }
+        ]
+    }
+]
