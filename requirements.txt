@@ -1,0 +1,29 @@
+# Python 3.12 or 3.13 recommended (3.12+ required).
+# Install: pip install -r requirements.txt
+
+# --- Core: query workflow (main_workflow.py, find_policy.py, test_inference.py) ---
+langchain>=1.0            # create_agent (langchain.agents) requires LangChain 1.x
+langchain-openai
+langchain-groq
+openai
+python-dotenv
+chromadb                  # imported by test_inference.py and the UHC RAG path
+pymupdf                   # PDF parsing (ingestion) and reading synthetic patient docs (test.py)
+
+# --- Ingestion: document_ingestion.py ---
+camelot-py                # lattice-mode table extraction
+reductoai                 # UHC master-table extraction (import name: reducto)
+
+# --- Evaluation: tests/ ---
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# --- Legacy: pipeline/UHC hybrid RAG, docling_scripts ---
+langchain-community
+langchain-text-splitters
+rank-bm25
+sentence-transformers
+cohere

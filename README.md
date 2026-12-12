@@ -48,18 +48,16 @@ Prior-Authorization/
 
 ## Setup
 
-**Requirements:** Python 3.12 or newer (the code uses nested f-string quotes), plus Ghostscript for Camelot's lattice mode.
+**Requirements:** Python 3.12 or 3.13 (3.12+ is required because the code uses nested f-string quotes; newer versions may lack wheels for some dependencies).
 
 ```bash
 python -m venv venv
 venv\Scripts\activate            # Windows  (source venv/bin/activate on Linux/macOS)
 
-pip install pymupdf "camelot-py[base]" opencv-python pandas python-dotenv \
-            langchain langchain-openai langchain-groq openai reducto \
-            scikit-learn matplotlib seaborn
-# Only needed for the legacy UHC RAG path:
-pip install chromadb sentence-transformers rank-bm25
+pip install -r requirements.txt
 ```
+
+`requirements.txt` is grouped into core, ingestion, evaluation and legacy sections. Only the core group is needed to run queries against the already-ingested data in `workflow/`.
 
 Copy `.env.example` to `.env` and fill in:
 

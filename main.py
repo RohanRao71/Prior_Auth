@@ -43,8 +43,8 @@ while True:
     
     os.makedirs(f"{BASE_DIR}/output",exist_ok=True)
     if payer == "UHC":
-        doc_tree_path = f"{BASE_DIR}/UHC/procedure_directory/Documentation_requirements_UHC.txt"
-        doc_data_path=f"{BASE_DIR}/UHC/output_table_json/Documentation_requirements_UHC.json"
+        doc_tree_path = f"{BASE_DIR}/workflow/UHC/doc_list/procedure_directory/Medical-Record-Requirements-for-Pre-Service.txt"
+        doc_data_path=f"{BASE_DIR}/workflow/UHC/doc_list/json/Medical-Record-Requirements-for-Pre-Service.json"
 
         cpt_map_path=f"{BASE_DIR}/table_scripts/UHC/policy_docs/CPT_map.json"
 
